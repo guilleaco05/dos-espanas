@@ -1,0 +1,153 @@
+{
+  "project": "Dos Españas",
+  "snapshot_cutoff": "2026-11-27",
+  "simulation_start_year": 2027,
+  "note": "Observaciones de referencia con distintos periodos estadísticos. No forman una fotografía simultánea ni son todavía el estado completo al 31-12-2026.",
+  "observations": [
+    {
+      "indicator_id": "population_total",
+      "value": 49618622,
+      "unit": "persons",
+      "reference_period": "2026-01-01",
+      "published_at": "2026-11-24",
+      "status": "observed_census",
+      "source_name": "INE — Censo Anual de Población 2026",
+      "source_url": "https://www.ine.es/dyngs/Prensa/es/Censo22026.htm",
+      "notes": "Primera publicación de resultados de 2026."
+    },
+    {
+      "indicator_id": "gdp_nominal",
+      "value": 1690012,
+      "unit": "EUR_million",
+      "reference_period": "2025",
+      "published_at": "2026-09-18",
+      "status": "observed_advance",
+      "source_name": "INE — Contabilidad Nacional Anual 2023-2025",
+      "source_url": "https://www.ine.es/dyngs/Prensa/CNA2025.htm",
+      "notes": "PIB a precios corrientes. El INE estima crecimiento real del 2,6% en 2025."
+    },
+    {
+      "indicator_id": "gdp_real_growth_yoy",
+      "value": 2.7,
+      "unit": "percent",
+      "reference_period": "2026-Q3",
+      "published_at": "2026-10-30",
+      "status": "observed_advance",
+      "source_name": "INE — Contabilidad Nacional Trimestral T3 2026",
+      "source_url": "https://www.ine.es/dyngs/Prensa/avCNTR3T26.htm",
+      "notes": "Variación interanual del PIB en volumen. No es tasa anual de 2026."
+    },
+    {
+      "indicator_id": "unemployment_rate_epa",
+      "value": 10.18,
+      "unit": "percent_of_active_population",
+      "reference_period": "2026-Q3",
+      "published_at": "2026-10-27",
+      "status": "observed",
+      "source_name": "INE — EPA T3 2026",
+      "source_url": "https://www.ine.es/dyngs/Prensa/EPA3T26.htm",
+      "notes": "Tasa EPA; mantener esta definición al comparar series."
+    },
+    {
+      "indicator_id": "cpi_annual_rate",
+      "value": 4.9,
+      "unit": "percent",
+      "reference_period": "2026-10",
+      "published_at": "2026-11-13",
+      "status": "observed",
+      "source_name": "INE — IPC octubre 2026",
+      "source_url": "https://www.ine.es/dyngs/Prensa/IPC1026.htm",
+      "notes": "Inflación general IPC; inflación subyacente publicada: 3,1%. No confundir con IAPC."
+    },
+    {
+      "indicator_id": "public_debt_gdp",
+      "value": 101.4,
+      "unit": "percent_of_gdp",
+      "reference_period": "2026-Q2",
+      "published_at": "2026-09-30",
+      "status": "observed",
+      "source_name": "Banco de España — Deuda de las AAPP T2 2026",
+      "source_url": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/deuda-aapp-2026t2.html",
+      "notes": "Definición PDE."
+    },
+    {
+      "indicator_id": "public_net_lending_borrowing",
+      "value": -40330,
+      "unit": "EUR_million",
+      "reference_period": "2025",
+      "published_at": "2026-06-29",
+      "status": "observed_advance",
+      "source_name": "IGAE — Operaciones no financieras anuales del sector AAPP",
+      "source_url": "https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/Contabilidad/ContabilidadNacional/Publicaciones/paginas/informeoperacionestadisticaanual.aspx",
+      "notes": "Necesidad de financiación/deficit: -40.330 M EUR; datos 2025 avance. La misma fuente recoge recursos de 724.554 M EUR y empleos de 764.884 M EUR."
+    },
+    {
+      "indicator_id": "house_price_index_yoy",
+      "value": 12.2,
+      "unit": "percent",
+      "reference_period": "2026-Q2",
+      "published_at": "2026-09-07",
+      "status": "observed",
+      "source_name": "INE — Índice de Precios de Vivienda T2 2026",
+      "source_url": "https://www.ine.es/dyngs/Prensa/IPV2T26.htm",
+      "notes": "Variación interanual de precios de compraventa, no de alquiler."
+    },
+    {
+      "indicator_id": "rental_price_index_yoy",
+      "value": 3.5,
+      "unit": "percent",
+      "reference_period": "2024",
+      "published_at": "2026-05-11",
+      "status": "observed_experimental_statistic",
+      "source_name": "INE — Índice de Precios de Vivienda en Alquiler 2024",
+      "source_url": "https://www.ine.es/dyngs/Prensa/IPVA2024.htm",
+      "notes": "Índice de alquiler residencial habitual basado en información tributaria. Nuevos contratos: +8,8%; contratos existentes: +2,8%."
+    },
+    {
+      "indicator_id": "households_total",
+      "value": 19953529,
+      "unit": "households",
+      "reference_period": "2026-10-01",
+      "published_at": "2026-11",
+      "status": "observed_provisional",
+      "source_name": "INE — Estadística Continua de Población T3 2026",
+      "source_url": "https://www.ine.es/dyngs/Prensa/es/ECP3T26.htm",
+      "notes": "Dato provisional; conservar como serie separada de la población censal."
+    },
+    {
+      "indicator_id": "arope_rate",
+      "value": 25.7,
+      "unit": "percent_of_population",
+      "reference_period": "2025",
+      "published_at": "2026-02-05",
+      "status": "observed_final",
+      "source_name": "INE — Encuesta de Condiciones de Vida 2025",
+      "source_url": "https://www.ine.es/dyngs/Prensa/es/ECV2025.htm",
+      "notes": "Riesgo de pobreza o exclusión social. Renta media por persona: 15.620 EUR, referida a 2024."
+    },
+    {
+      "indicator_id": "public_education_spending",
+      "value": 71348.8,
+      "unit": "EUR_million",
+      "reference_period": "2024",
+      "published_at": "2026-03-18",
+      "status": "observed_provisional_release",
+      "source_name": "Ministerio de Educación — Gasto público en educación 2024",
+      "source_url": "https://www.educacionfpydeportes.gob.es/servicios-al-ciudadano/estadisticas/economicas/gasto/2024.html",
+      "notes": "Gasto de AAPP y universidades públicas; revisar fichero detallado y metodología."
+    },
+    {
+      "indicator_id": "public_health_spending",
+      "value": 101739,
+      "unit": "EUR_million",
+      "reference_period": "2024",
+      "published_at": "2026-05-13",
+      "status": "observed_official_statistic",
+      "source_name": "Ministerio de Sanidad — Estadística de Gasto Sanitario Público",
+      "source_url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6908&metodo=detalle",
+      "notes": "6,4% del PIB; 2.084 EUR por habitante; CCAA gestionan el 93,6% del gasto."
+    }
+  ],
+  "simulation_end_year": "2047-01-01 (estado final tras el ejercicio 2046)",
+  "annual_rounds": 20
+}
