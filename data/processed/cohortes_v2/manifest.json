@@ -1,0 +1,24 @@
+{
+  "dataset": "cohortes_v2",
+  "script": "scripts/correccion_normaliza.py",
+  "ficheros_sha256": {
+    "estado_civil_2021.csv": "aff8663100282f2cd17fbf88b7ed5cb319eb4ec92657edc54a293ef45dc86560",
+    "edad_matrimonio.csv": "d2ebecfc3738f52d937597fdbf8adb14064c4fbd27d7dca6f9a470c151a6e3d0",
+    "revalorizacion_legal.csv": "1ee1d8860e7105aa644e3c75649e8069c99a84c24a65b8188a5a9319c6345e84",
+    "movimientos_sexo.csv": "b344a30c64d077003b6eeb9013aaa3bf0af90b9e6349e8d34562adc12d16790b",
+    "nomina_mensual.csv": "c81890a36db6ec639ba6cc00674c1b278173a23cbf5acabdb03a870f07ee090f",
+    "clase_principal.csv": "b47ed0fa0de7f9205cb89bb5fe08d307c3cacc500082879934eef9a7c7f382a6",
+    "resto_diciembre.csv": "108570aab8e5c54e69f3f9cdf3e0200be1fad19f0d99253bbc2c6bb074f6a96d"
+  },
+  "originales": {
+    "data/raw/cohortes_v2/boe/BOE-A-2022-22694.xml": "fccd87ee2cd6ae9a1f1aeb3baf15d6eaff0e9828d322036b1c5327580ab4df7c",
+    "data/raw/cohortes_v2/boe/BOE-A-2023-26452.xml": "7e3ee95b7c12179a1ab8235aa21e19f44c32c46ac8457ca51d0a5a21272995e7",
+    "data/raw/cohortes_v2/boe/BOE-A-2025-1560.xml": "8cbb035553ffde9bf329de3ce47979c389f4069b4850004edc057cbf68789e13",
+    "data/raw/cohortes_v2/eurostat/eurostat_cens_21m_ES.json": "5ddcfd4ce5219efe6de21e75e1007d85118432c25d3137356009fb6e2e4ea249",
+    "data/raw/cohortes_v2/eurostat/eurostat_demo_nind_ES.json": "1ff17eef751645fe70467c1a2cd83c06c296465dacaf34ff08aa244133551e20",
+    "data/raw/pensiones/seg_social/ss_libro_pensiones_202610.xlsx": "4f3bacb5c032654113515dc9bd692a9b1d2b4d17f6e490c94518833b95e880e8"
+  },
+  "otras_entradas": [
+    "data/raw/ingresos_pensiones/boe/BOE-A-2026-2548.xml"
+  ]
+}

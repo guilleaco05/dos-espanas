@@ -1,0 +1,30 @@
+{
+  "id": "protocolo_estimacion_exterior_v1",
+  "nota": "Fijado antes de calcular ningun coeficiente. Ya se conocian las trayectorias y correlaciones simples de las series. Ninguna regla usa resultados de PIB, deuda ni del backtest.",
+  "ecuaciones": {
+    "exportaciones": "dln X[t] = a + eps_xd * dln XMKT[t] - eta_x * dln REER[t-1] + u[t]",
+    "importaciones": "dln M[t] = a + eps_md * dln Z[t] + eta_m * dln REER[t-1] + u[t]",
+    "Z": "dln Z[t] = ln( sum_k w_k N_k[t-1] V_k[t]/V_k[t-1] / sum_k w_k N_k[t-1] ); w_k = intensidad importadora (1, import_rel_g, import_rel_i, import_rel_i, 1, import_rel_x); la FBCF publica y privada comparten peso y volumen; existencias con el volumen del PIB, como en el motor"
+  },
+  "medida_principal": "NRD0",
+  "medida_alternativa": "NRC0",
+  "retardo_anios": 1,
+  "muestra_series": [2000, 2025],
+  "anios_dependientes": [2002, 2025],
+  "anios_excepcionales": [2009, 2020, 2021, 2022],
+  "especificacion_principal": "muestra completa, con constante",
+  "robustez": ["sin constante", "sin anios excepcionales, con y sin constante", "dejar un anio fuera", "medida alternativa"],
+  "inferencia": {"estimador": "MCO", "errores": "Newey-West, nucleo de Bartlett, 2 retardos, factor n/(n-k)", "intervalo": "95 %, t con n-k grados de libertad"},
+  "regla_adopcion": {
+    "aplica_a": ["eps_xd", "eta_x", "eps_md", "eta_m"],
+    "medida": "solo la principal",
+    "condiciones": [
+      "1. signo teorico en las cuatro variantes (completa o sin excepcionales; con o sin constante)",
+      "2. el intervalo del 95 % excluye cero en la especificacion principal y en la misma sin anios excepcionales",
+      "3. la diferencia entre esas dos estimaciones puntuales no supera la semiamplitud del intervalo principal"
+    ],
+    "si_cumple": "valor central = estimacion principal redondeada a 2 decimales; rango = intervalo del 95 %; etiqueta E (estimacion reducida, no causal)",
+    "si_no_cumple": "se conserva el valor central hipotetico (H); rango de sensibilidad = union del rango anterior y la parte no negativa del intervalo principal"
+  },
+  "intensidades_importadoras": "No se estiman: con estas series no estan identificadas. Siguen como H. Se informa de como cambian eps_md y eta_m en sus rangos."
+}

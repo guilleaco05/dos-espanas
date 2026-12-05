@@ -1,0 +1,15 @@
+{
+  "id": "ecb_hci_calendario",
+  "grupo": "sector exterior",
+  "tipo": "soporte",
+  "organismo": "BCE",
+  "fichero": "data/raw/exterior/ecb/ecb_hci_calendario.html",
+  "url_peticion": "https://www.ecb.europa.eu/press/calendars/statscal/ext/html/stphci.en.html",
+  "url_final": "https://www.ecb.europa.eu/press/calendars/statscal/ext/html/stphci.en.html",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T13:25:49Z",
+  "tamano_bytes": 100847,
+  "sha256": "78c1fcadb8973314d2eabd66eb66337d6815f5023c0e7cdb38fb5b9efab42f53",
+  "motivo": "Calendario de difusion de los HCI."
+}

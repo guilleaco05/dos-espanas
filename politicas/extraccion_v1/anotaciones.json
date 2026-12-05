@@ -1,0 +1,801 @@
+{
+ "psoe": {
+  "8a": {
+   "mag": [
+    [
+     1.25,
+     1.5
+    ],
+    "porcentaje_pib_objetivo",
+    "1,25% del PIB), y aumentando la ambición en este objetivo hasta el 1,5% del PIB para 2035"
+   ],
+   "cost": [
+    [
+     1.25,
+     "pct_pib",
+     "aumenta_gasto",
+     "Nivel total de inversión pública en I+D fijado como objetivo; no es un incremento declarado."
+    ],
+    [
+     1.5,
+     "pct_pib",
+     "aumenta_gasto",
+     "Nivel total objetivo para 2035; no es un incremento declarado."
+    ]
+   ],
+   "dur": {
+    "calendario": "para 2035"
+   }
+  },
+  "23": {
+   "mag": [
+    19000,
+    "millones_eur_2026_2030",
+    "unos 19.000 millones de euros en 2026-2030"
+   ],
+   "cost": [
+    [
+     19000,
+     "millones_eur",
+     "aumenta_gasto",
+     "Recursos 2026-2030 ligados a convenios ya firmados; incluye 2026 y no declara incremento sobre la base."
+    ]
+   ],
+   "dur": {
+    "calendario": "durante los próximos 5 años",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "inicio": 2026,
+    "fin": 2030
+   }
+  },
+  "32": {
+   "mag": [
+    1629,
+    "millones_eur_cuatro_anios",
+    "una inversión de 1.629 millones de euros"
+   ],
+   "cost": [
+    [
+     1629,
+     "millones_eur",
+     "aumenta_gasto",
+     "Inversión a cuatro años en firmes; no declara si es adicional a la conservación ordinaria."
+    ]
+   ],
+   "dur": {
+    "calendario": "en los próximos cuatro años",
+    "tipo": "temporal",
+    "persistencia": "temporal"
+   }
+  },
+  "38": {
+   "mag": [
+    1,
+    "porcentaje_pib_anual_movilizado",
+    "anualmente un 1% del PIB"
+   ],
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "el ICO a través del Fondo España Crece",
+    null
+   ]
+  },
+  "40": {
+   "mag": [
+    1,
+    "porcentaje_licitacion_obra_publica",
+    "el 1% de la licitación anual de obra pública"
+   ]
+  },
+  "42": {
+   "mag": [
+    100000,
+    "viviendas",
+    "100.000 viviendas"
+   ]
+  },
+  "55": {
+   "mag": [
+    25000,
+    "millones_eur_avales_y_prestamos",
+    "más de 25.000 millones de euros"
+   ],
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "a través del ICO",
+    null
+   ]
+  },
+  "56": {
+   "mag": [
+    4700,
+    "millones_eur",
+    "más de 4.700 millones de euros"
+   ],
+   "cost": [
+    [
+     4700,
+     "millones_eur",
+     "aumenta_gasto",
+     "Importe del Plan Social del Clima; sin reparto anual ni naturaleza económica."
+    ]
+   ],
+   "fin": [
+    "identificada",
+    "identificada_no_representable",
+    "del Plan Social del Clima",
+    4700
+   ]
+  },
+  "57": {
+   "mag": [
+    400,
+    "millones_eur_anuales_en_fondo",
+    "400 millones de euros anuales"
+   ]
+  },
+  "59": {
+   "mag": [
+    550000,
+    "viviendas_rehabilitadas",
+    "otras 550.000 viviendas"
+   ]
+  },
+  "67": {
+   "mag": [
+    10000,
+    "millones_eur_prestamos",
+    "los 10.000 millones de euros"
+   ]
+  },
+  "87": {
+   "mag": [
+    60,
+    "porcentaje_salario_medio_minimo",
+    "del 60% del salario medio"
+   ]
+  },
+  "102": {
+   "mag": [
+    75,
+    "porcentaje_base_reguladora",
+    "75 % de la base reguladora"
+   ]
+  },
+  "105a": {
+   "mag": [
+    4,
+    "semanas",
+    "cuatro semanas"
+   ]
+  },
+  "105b": {
+   "mag": [
+    1,
+    "semana_adicional",
+    "una semana adicional"
+   ]
+  },
+  "106": {
+   "mag": [
+    [
+     20,
+     30
+    ],
+    "porcentaje_pension_orfandad",
+    "Elevar del 20% al 30 %"
+   ]
+  },
+  "108": {
+   "mag": [
+    37.5,
+    "horas_semanales",
+    "37,5 horas"
+   ]
+  },
+  "123": {
+   "mag": [
+    80,
+    "porcentaje_jornada",
+    "el 80 % de la jornada ordinaria"
+   ]
+  },
+  "124": {
+   "mag": [
+    2,
+    "porcentaje_cuota_reserva",
+    "cuota de reserva del 2%"
+   ]
+  },
+  "130": {
+   "mag": [
+    35,
+    "tipo_maximo_rentas_capital_porcentaje",
+    "un tipo máximo del 35%"
+   ]
+  },
+  "133": {
+   "mag": [
+    [
+     100,
+     200
+    ],
+    "ratio_salarial_a_1",
+    "100 a 1, con un tramo superior a partir de 200 a 1"
+   ]
+  },
+  "134a": {
+   "mag": [
+    2000000,
+    "hogares",
+    "2 millones de hogares"
+   ]
+  },
+  "135": {
+   "mag": [
+    [
+     0.2,
+     0.4
+    ],
+    "tipo_porcentaje_actual_y_propuesto",
+    "del 0,2% al 0,4%"
+   ]
+  },
+  "136": {
+   "mag": [
+    7,
+    "porcentaje_pib_nivel",
+    "en torno al 7% del PIB"
+   ],
+   "cost": [
+    [
+     7,
+     "pct_pib",
+     "aumenta_gasto",
+     "Nivel total de financiación pública sanitaria; no es un incremento declarado."
+    ]
+   ]
+  },
+  "137b": {
+   "mag": [
+    200,
+    "euros_por_persona_y_anio",
+    "hasta 200 euros anuales por persona"
+   ]
+  },
+  "143": {
+   "mag": [
+    30,
+    "dias_plazo",
+    "plazo máximo de 30 días"
+   ]
+  },
+  "160": {
+   "mag": [
+    10,
+    "porcentaje_abandono_objetivo",
+    "por debajo del 10%"
+   ],
+   "dur": {
+    "calendario": "antes de 2030"
+   }
+  },
+  "161": {
+   "mag": [
+    250,
+    "estudiantes_por_orientador",
+    "cada 250 estudiantes"
+   ]
+  },
+  "178": {
+   "mag": [
+    [
+     1000,
+     1500
+    ],
+    "euros_mensuales",
+    "hasta 1.000 y 1.500€ mensuales"
+   ]
+  },
+  "193": {
+   "mag": [
+    1000,
+    "euros_por_nacimiento",
+    "1.000 euros"
+   ]
+  },
+  "229": {
+   "mag": [
+    21000,
+    "millones_eur_adicionales",
+    "21.000 millones de euros adicionales"
+   ],
+   "cost": [
+    [
+     21000,
+     "millones_eur",
+     "aumenta_gasto",
+     "Recursos adicionales para las comunidades autónomas: transferencia entre administraciones, sin año."
+    ]
+   ]
+  },
+  "231": {
+   "mag": [
+    83000,
+    "millones_eur_deuda_asumida",
+    "83.000 millones de euros de deuda autonómica"
+   ]
+  },
+  "234": {
+   "mag": [
+    81,
+    "porcentaje_generacion_renovable",
+    "el 81% de generación eléctrica en 2030"
+   ],
+   "dur": {
+    "calendario": "en 2030"
+   }
+  },
+  "338": {
+   "mag": [
+    26,
+    "edad_anios",
+    "hasta los 26 años"
+   ]
+  },
+  "388": {
+   "mag": [
+    500,
+    "millones_eur_dotacion_inicial",
+    "dotación inicial de 500 millones de euros"
+   ],
+   "cost": [
+    [
+     500,
+     "millones_eur",
+     "aumenta_gasto",
+     "Dotación inicial; sin reparto anual, naturaleza económica ni adicionalidad declarada."
+    ]
+   ],
+   "dur": {
+    "calendario": "2026-2030",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "inicio": 2026,
+    "fin": 2030
+   }
+  },
+  "453": {
+   "mag": [
+    15,
+    "euros_mensuales",
+    "15 euros al mes"
+   ]
+  },
+  "459": {
+   "mag": [
+    0.7,
+    "porcentaje_rnb_objetivo",
+    "el 0,7 % de la RNB"
+   ]
+  },
+  "1": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "A través del Fondo España Crece y de nuevos instrumentos de financiación público-privada",
+    null
+   ]
+  },
+  "52": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "a través del ICO",
+    null
+   ]
+  },
+  "103": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "El coste de estas mejoras se podría compensar mediante aportaciones de empresas con beneficios que realicen ERE",
+    null
+   ]
+  },
+  "128": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "También contribuirán el Fondo España Crece y el ICO para los proyectos con retorno y los fondos del próximo presupuesto europeo.",
+    null
+   ]
+  },
+  "192": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "procedente de la nueva tributación de los grandes patrimonios y rentas del capital",
+    null
+   ]
+  },
+  "215": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "PERTE financiado con el Fondo España Crece",
+    null
+   ]
+  },
+  "9": {
+   "dur": {
+    "calendario": "Estrategia Deep Tech España 2026-2030",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "inicio": 2026,
+    "fin": 2030
+   }
+  },
+  "41": {
+   "dur": {
+    "calendario": "Plan Estatal de Vivienda 2026-2030",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "inicio": 2026,
+    "fin": 2030
+   }
+  },
+  "62": {
+   "dur": {
+    "calendario": "temporalmente",
+    "tipo": "temporal",
+    "persistencia": "temporal"
+   }
+  },
+  "125": {
+   "dur": {
+    "calendario": "en la primavera de 2027",
+    "inicio": 2027
+   }
+  },
+  "212": {
+   "dur": {
+    "calendario": "2026-2030",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "inicio": 2026,
+    "fin": 2030
+   }
+  },
+  "240": {
+   "dur": {
+    "calendario": "hasta 2035"
+   }
+  },
+  "398": {
+   "dur": {
+    "calendario": "2021-2030",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "inicio": 2021,
+    "fin": 2030
+   }
+  },
+  "p100": {
+   "mag": [
+    48,
+    "horas_plazo_desalojo",
+    "en 48 horas"
+   ]
+  },
+  "p101": {
+   "mag": [
+    30,
+    "dias_plazo",
+    "un máximo de 30 días"
+   ]
+  },
+  "325": {
+   "mag": [
+    16,
+    "edad_menor_anios",
+    "hasta los 16 años"
+   ]
+  },
+  "214b": {
+   "mag": [
+    80,
+    "edad_anios",
+    "A partir de los 80 años"
+   ]
+  }
+ },
+ "pp": {
+  "105": {
+   "mag": [
+    250,
+    "habitantes_umbral",
+    "menos de 250 habitantes"
+   ]
+  },
+  "114a": {
+   "mag": [
+    50,
+    "porcentaje_coste_publico_dependencia",
+    "del 50% del coste público del sistema"
+   ]
+  },
+  "114b": {
+   "mag": [
+    40,
+    "porcentaje_deduccion",
+    "el 40% de lo que paguen"
+   ]
+  },
+  "117": {
+   "mag": [
+    300000,
+    "millones_eur_movilizados_publico_privado",
+    "más de 300.000 millones en los próximos 15 años"
+   ],
+   "dur": {
+    "calendario": "en los próximos 15 años",
+    "tipo": "temporal",
+    "persistencia": "temporal"
+   }
+  },
+  "122": {
+   "mag": [
+    26500,
+    "kilometros",
+    "26.500 kilómetros"
+   ]
+  },
+  "126": {
+   "mag": [
+    40000,
+    "millones_eur_movilizados_maximo",
+    "hasta 40.000 millones de euros en inversiones hasta 2030"
+   ],
+   "dur": {
+    "calendario": "hasta 2030",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "fin": 2030
+   }
+  },
+  "144a": {
+   "mag": [
+    1000000,
+    "viviendas",
+    "UN MILLÓN DE VIVIENDAS"
+   ]
+  },
+  "148a": {
+   "mag": [
+    4,
+    "tipo_iva_porcentaje",
+    "IVA superreducido del 4%"
+   ]
+  },
+  "153a": {
+   "mag": [
+    4,
+    "tipo_iva_porcentaje_desde_10",
+    "del 10% al 4%"
+   ]
+  },
+  "154": {
+   "mag": [
+    20,
+    "porcentaje_valor_vivienda_avalado",
+    "hasta el 20% del valor de la vivienda"
+   ]
+  },
+  "155": {
+   "mag": [
+    2000,
+    "euros_aportacion_anual_maxima",
+    "hasta 2.000 euros al año a una cuenta de ahorro para la compra de su primera vivienda, con una deducción fiscal del 20% de lo aportado. El límite de aportaciones acumuladas será de 40.000 euros"
+   ]
+  },
+  "157": {
+   "mag": [
+    48,
+    "horas_plazo",
+    "en 48 horas"
+   ]
+  },
+  "161b": {
+   "mag": [
+    100,
+    "porcentaje_bonificacion_cuota",
+    "bonificada al 100% su cuota durante dos años"
+   ],
+   "dur": {
+    "calendario": "durante dos años"
+   }
+  },
+  "163": {
+   "mag": [
+    50,
+    "porcentaje_coste_plaza_estado",
+    "financie la mitad del coste de cada plaza"
+   ],
+   "dur": {
+    "calendario": "Al terminar la legislatura"
+   }
+  },
+  "171a": {
+   "mag": [
+    85000,
+    "euros_facturacion_umbral",
+    "85.000 EUROS"
+   ]
+  },
+  "171b": {
+   "mag": [
+    [
+     50,
+     100
+    ],
+    "porcentaje_bonificacion",
+    "bonificaremos el 100% de las cotizaciones empresariales por el primer trabajador durante un año y el 50% por el segundo"
+   ]
+  },
+  "175a": {
+   "mag": [
+    100,
+    "porcentaje_base_reguladora_maximo",
+    "hasta el 100% de la base reguladora"
+   ]
+  },
+  "179": {
+   "mag": [
+    [
+     25,
+     100
+    ],
+    "porcentaje_reduccion_irpf",
+    "del 100% el primer año, del 75% el segundo, del 50% el tercero y del 25% el cuarto"
+   ],
+   "dur": {
+    "calendario": "durante los cuatro primeros años en que paguen IRPF"
+   }
+  },
+  "180": {
+   "mag": [
+    0,
+    "tipo_iva_porcentaje",
+    "un IVA del 0%"
+   ],
+   "dur": {
+    "calendario": "Mientras persista la actual crisis de inflación y de poder adquisitivo",
+    "tipo": "temporal",
+    "persistencia": "temporal"
+   }
+  },
+  "188a": {
+   "mag": [
+    20,
+    "tipo_porcentaje",
+    "tributarán al 20% durante seis años"
+   ],
+   "dur": {
+    "calendario": "durante seis años"
+   }
+  },
+  "203": {
+   "mag": [
+    70,
+    "porcentaje_anticipo_maximo",
+    "hasta el 70% de la ayuda de la PAC"
+   ]
+  },
+  "220a": {
+   "mag": [
+    4500,
+    "medicos_atencion_primaria_minimo",
+    "al menos 4.500 médicos más"
+   ]
+  },
+  "229a": {
+   "mag": [
+    7,
+    "tipo_impuesto_suprimido_porcentaje",
+    "impuesto del 7% a la producción eléctrica"
+   ],
+   "dur": {
+    "calendario": "de inmediato"
+   }
+  },
+  "51": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "cofinanciado con las Comunidades Autónomas",
+    null
+   ]
+  },
+  "150": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "movilizaremos el ICO, el Banco Europeo de Inversiones, los fondos europeos y fondos propios",
+    null
+   ]
+  },
+  "169": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "Lo financiaremos con las cuotas de formación que ya pagan empresas y trabajadores",
+    null
+   ]
+  },
+  "183": {
+   "fin": [
+    "sin_identificar",
+    "declarada_sin_cuantificar",
+    "Los ingresos que recuperemos servirán para bajar los impuestos a quienes cumplen",
+    null
+   ]
+  },
+  "1": {
+   "dur": {
+    "calendario": "EN CIEN DÍAS"
+   }
+  },
+  "15": {
+   "dur": {
+    "calendario": "En los primeros seis meses"
+   }
+  },
+  "191": {
+   "dur": {
+    "calendario": "durante siete años"
+   }
+  },
+  "223": {
+   "dur": {
+    "calendario": "2027-2037",
+    "tipo": "temporal",
+    "persistencia": "temporal",
+    "inicio": 2027,
+    "fin": 2037
+   }
+  },
+  "228": {
+   "dur": {
+    "calendario": "En los primeros cien días de Gobierno"
+   }
+  },
+  "230": {
+   "dur": {
+    "calendario": "En 18 meses"
+   }
+  },
+  "231": {
+   "dur": {
+    "calendario": "En seis meses"
+   }
+  },
+  "46": {
+   "mag": [
+    72,
+    "horas_plazo",
+    "72 horas"
+   ]
+  },
+  "187": {
+   "mag": [
+    250,
+    "trabajadores_umbral",
+    "hasta 250 trabajadores"
+   ]
+  }
+ }
+}

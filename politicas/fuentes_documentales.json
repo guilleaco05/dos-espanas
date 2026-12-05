@@ -1,0 +1,85 @@
+{
+  "fecha_comprobacion": "2026-11-29",
+  "nota": "Comprobar un enlace no es revisar su contenido: no se ha extraído ninguna medida ni se ha guardado ningún programa.",
+  "documentos": [
+    {
+      "id": "psoe_programa_pagina",
+      "partido_id": "psoe",
+      "tipo": "programa",
+      "titulo": "PSOE: página de programas electorales",
+      "url": "https://www.psoe.es/transparencia/informacion-politica-organizativa/programa/",
+      "acceso_2026_11_29": "bloqueado",
+      "nota": "HTTP 200 con 212 bytes. Contenido no verificado."
+    },
+    {
+      "id": "psoe_programa_29n2026",
+      "partido_id": "psoe",
+      "tipo": "programa",
+      "titulo": "PSOE: programa de las generales del 29-11-2026 (PDF)",
+      "url": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf",
+      "acceso_2026_11_29": "bloqueado",
+      "nota": "La respuesta es una página anti-bots (Incapsula), no el PDF. No se ha intentado sortear. Requiere descarga manual. Nuevo intento a las 10:56 UTC con una petición estándar: mismo bloqueo. Descargado a mano por el responsable y archivado el 29-11-2026; ver politicas/programas_v1.json. Extraído el 29-11-2026; ver politicas/extraccion_v1/."
+    },
+    {
+      "id": "pp_programa_pagina",
+      "partido_id": "pp",
+      "tipo": "programa",
+      "titulo": "PP: página del programa electoral 2026",
+      "url": "https://www.pp.es/programa-electoral-pp-2026/",
+      "acceso_2026_11_29": "responde",
+      "nota": "La página enlaza a https://programaelectoralpp.com/."
+    },
+    {
+      "id": "pp_programa_2026",
+      "partido_id": "pp",
+      "tipo": "programa",
+      "titulo": "PP: programa electoral 2026 (PDF)",
+      "url": "https://programaelectoralpp.com/programa-electoral.pdf",
+      "acceso_2026_11_29": "responde",
+      "nota": "Descargado y archivado el 29-11-2026; ver politicas/programas_v1.json. Extraído el 29-11-2026; ver politicas/extraccion_v1/."
+    },
+    {
+      "id": "boe_rd_806_2026",
+      "partido_id": null,
+      "tipo": "legislacion",
+      "titulo": "Real Decreto 806/2026, de disolución de las Cortes y convocatoria de elecciones",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
+      "acceso_2026_11_29": "responde",
+      "nota": "Título comprobado."
+    }
+  ],
+  "pendientes": [
+    {
+      "tipo": "presupuesto",
+      "que": "Presupuestos Generales del Estado aprobados y prórrogas, por ejercicio",
+      "url": null
+    },
+    {
+      "tipo": "legislacion",
+      "que": "Normas por área, con gobierno, tramitación y vigencia (BOE, Congreso)",
+      "url": null
+    },
+    {
+      "tipo": "ejecucion",
+      "que": "Ejecución presupuestaria y recaudatoria (IGAE, AEAT)",
+      "url": null
+    },
+    {
+      "tipo": "coste",
+      "que": "Coste o recaudación estimados por medida (AIReF u organismo competente)",
+      "url": null
+    },
+    {
+      "tipo": "programa",
+      "que": "Programas anteriores de ambos partidos, si se usa el historial",
+      "url": null
+    }
+  ],
+  "normas_ya_descargadas_para_el_motor": {
+    "nota": "Son fuentes de parámetros legales. No se atribuyen a ningún partido sin ficha documental.",
+    "manifiestos": [
+      "data/raw/ingresos_pensiones/manifest.json",
+      "data/raw/cohortes_v2/manifest.json"
+    ]
+  }
+}

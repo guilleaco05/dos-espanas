@@ -1,0 +1,116 @@
+[
+  {
+    "serie": "DANPDE2010_P00000_PS_APU",
+    "descripcion": "PDE2010.ADMINISTRACIONES PUBLICAS ADMINISTRACIONES PUBLICAS DEUDA SEGUN PROTOCOLO DE DEFICIT EXCESIVO",
+    "descripcionCorta": "PDE (SEC 2010). AAPP. Deuda PDE. Total",
+    "codFrecuencia": "A",
+    "decimales": 0,
+    "simbolo": "M  EUR",
+    "informacion": [
+      {
+        "titulo": "Nombre",
+        "descripcion": "PDE (SEC 2010). AAPP. Deuda PDE. Total"
+      },
+      {
+        "titulo": "Descripción",
+        "descripcion": "PDE2010.ADMINISTRACIONES PUBLICAS ADMINISTRACIONES PUBLICAS DEUDA SEGUN PROTOCOLO DE DEFICIT EXCESIVO"
+      },
+      {
+        "titulo": "Unidades",
+        "descripcion": "Millones de euros"
+      },
+      {
+        "titulo": "Decimales",
+        "descripcion": "0"
+      },
+      {
+        "titulo": "Número de observaciones",
+        "descripcion": "31"
+      },
+      {
+        "titulo": "Primer valor",
+        "descripcion": "[1995] 283.457M  EUR"
+      },
+      {
+        "titulo": "Último valor",
+        "descripcion": "[2025] 1.698.355M  EUR"
+      },
+      {
+        "titulo": "Valor mínimo",
+        "descripcion": "[1995] 283.457M  EUR"
+      },
+      {
+        "titulo": "Valor máximo",
+        "descripcion": "[2025] 1.698.355M  EUR"
+      }
+    ],
+    "fechaInicio": "1995-01-01T09:15:00Z",
+    "fechaFin": "2025-01-01T09:15:00Z",
+    "fechas": [
+      "2025-01-01T09:15:00Z",
+      "2024-01-01T09:15:00Z",
+      "2023-01-01T09:15:00Z",
+      "2022-01-01T09:15:00Z",
+      "2021-01-01T09:15:00Z",
+      "2020-01-01T09:15:00Z",
+      "2019-01-01T09:15:00Z",
+      "2018-01-01T09:15:00Z",
+      "2017-01-01T09:15:00Z",
+      "2016-01-01T09:15:00Z",
+      "2015-01-01T09:15:00Z",
+      "2014-01-01T09:15:00Z",
+      "2013-01-01T09:15:00Z",
+      "2012-01-01T09:15:00Z",
+      "2011-01-01T09:15:00Z",
+      "2010-01-01T09:15:00Z",
+      "2009-01-01T09:15:00Z",
+      "2008-01-01T09:15:00Z",
+      "2007-01-01T09:15:00Z",
+      "2006-01-01T09:15:00Z",
+      "2005-01-01T09:15:00Z",
+      "2004-01-01T09:15:00Z",
+      "2003-01-01T09:15:00Z",
+      "2002-01-01T09:15:00Z",
+      "2001-01-01T09:15:00Z",
+      "2000-01-01T09:15:00Z",
+      "1999-01-01T09:15:00Z",
+      "1998-01-01T09:15:00Z",
+      "1997-01-01T09:15:00Z",
+      "1996-01-01T09:15:00Z",
+      "1995-01-01T09:15:00Z"
+    ],
+    "valores": [
+      1698355,
+      1620578,
+      1575377,
+      1504105,
+      1429404,
+      1346916,
+      1224364,
+      1209742,
+      1184148,
+      1145655,
+      1114129,
+      1085165,
+      1025805,
+      927813,
+      743043,
+      649153,
+      569535,
+      440621,
+      384662,
+      392132,
+      393479,
+      389888,
+      382775,
+      384145,
+      378883,
+      374557,
+      362223,
+      346417,
+      333627,
+      319976,
+      283457
+    ]
+  }
+]

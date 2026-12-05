@@ -1,0 +1,53 @@
+{
+  "id": "eurostat_gov_10a_exp",
+  "grupo": "P0.2 core_ext",
+  "organismo": "Eurostat",
+  "codigo_oficial": "gov_10a_exp",
+  "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+  "http_status": 200,
+  "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+  "actualizado_fuente": "2026-10-21T23:00:00+0200",
+  "tamano_bytes": 6314,
+  "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1",
+  "frecuencia": "anual",
+  "periodos_solicitados": [
+    "1995",
+    "2025"
+  ],
+  "valores_por_codigo": {
+    "TOTAL": 30,
+    "GF02": 30,
+    "GF07": 30,
+    "GF09": 30,
+    "GF10": 30,
+    "GF1002": 30
+  },
+  "etiquetas": {
+    "freq": {
+      "A": "Annual"
+    },
+    "unit": {
+      "MIO_EUR": "Million euro"
+    },
+    "sector": {
+      "S13": "General government"
+    },
+    "cofog99": {
+      "TOTAL": "Total",
+      "GF02": "Defence",
+      "GF07": "Health",
+      "GF09": "Education",
+      "GF10": "Social protection",
+      "GF1002": "Old age"
+    },
+    "na_item": {
+      "TE": "Total general government expenditure"
+    },
+    "geo": {
+      "ES": "Spain"
+    }
+  },
+  "motivo": "Gasto por funcion (defensa, sanidad, educacion, proteccion social, vejez)."
+}

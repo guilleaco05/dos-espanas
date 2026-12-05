@@ -1,0 +1,602 @@
+{
+  "id": "catalogo_v1",
+  "fecha": "2026-11-29",
+  "version_motor": "0.8.3",
+  "parametros_citados": "motor_parametros_v1",
+  "nota": "Los rangos de los instrumentos simulables son hipótesis que acotan un modelo lineal (spec 5.2). null = no definido; no equivale a cero.",
+  "disponibilidad": {
+    "simulable": "Instrumento del motor: distinto por país y año",
+    "parcial": "El motor responde, pero no como palanca por país y año",
+    "requiere_desarrollo": "Sin mecanismo de política"
+  },
+  "areas": [
+    {
+      "id": "iva",
+      "nombre": "IVA"
+    },
+    {
+      "id": "irpf",
+      "nombre": "IRPF"
+    },
+    {
+      "id": "sociedades",
+      "nombre": "Impuesto de sociedades"
+    },
+    {
+      "id": "cotizaciones",
+      "nombre": "Cotizaciones"
+    },
+    {
+      "id": "inversion_publica",
+      "nombre": "Inversión pública"
+    },
+    {
+      "id": "gasto_publico",
+      "nombre": "Gasto público"
+    },
+    {
+      "id": "pensiones",
+      "nombre": "Pensiones"
+    },
+    {
+      "id": "salario_minimo",
+      "nombre": "Salarios y salario mínimo"
+    },
+    {
+      "id": "empleo",
+      "nombre": "Políticas de empleo"
+    },
+    {
+      "id": "vivienda",
+      "nombre": "Vivienda"
+    },
+    {
+      "id": "energia",
+      "nombre": "Energía"
+    },
+    {
+      "id": "defensa",
+      "nombre": "Defensa"
+    },
+    {
+      "id": "otros_impuestos",
+      "nombre": "Otros impuestos y fiscalidad"
+    },
+    {
+      "id": "sanidad",
+      "nombre": "Sanidad"
+    },
+    {
+      "id": "educacion",
+      "nombre": "Educación"
+    },
+    {
+      "id": "proteccion_social",
+      "nombre": "Protección social"
+    },
+    {
+      "id": "demografia_familia",
+      "nombre": "Demografía y familia"
+    }
+  ],
+  "medidas": [
+    {
+      "id": "iva",
+      "area": "iva",
+      "nombre": "Recaudación ex ante del IVA",
+      "disponibilidad": "simulable",
+      "instrumento_motor": "iva",
+      "por_pais_y_anio": true,
+      "variable": "z_iva",
+      "unidad": "pp del PIB sin cuña de IVA; positivo = subir",
+      "valor_referencia": "0 pp (statu quo 2025). Recaudación 2025: 6,77 % del PIB",
+      "rango_permitido": [
+        -2.0,
+        2.0
+      ],
+      "mecanismo": "Cuña sobre precios de consumo (traslado chi = 0,7), que cambia renta real y consumo. La parte no trasladada reduce el excedente: renta de hogares propietarios, beneficio retenido (inversión) y recaudación de Sociedades.",
+      "coste_fiscal": "Ingreso ex ante = +z × PIB sin cuña. El ex post incluye la respuesta de las bases y la pérdida de Sociedades.",
+      "retardo": "t: 100 %",
+      "efectos_secundarios": [
+        "Segunda ronda por salarios indexados y precios interiores",
+        "Con bloque de pensiones: la revalorización sigue la inflación de t-1, así que una subida de IVA eleva el gasto en pensiones al año siguiente",
+        "El resto de prestaciones no se indexa al consumo y pierde valor real"
+      ],
+      "nivel_evidencia": "H: mecanismo económico habitual con magnitud hipotética; sin revisión de literatura en el repositorio",
+      "no_modelado": [
+        "Tipos legales, reducidos y exenciones (no hay conversión de tipo a pp)",
+        "Composición del consumo y distribución",
+        "Fraude y anticipación"
+      ]
+    },
+    {
+      "id": "irpf",
+      "area": "irpf",
+      "nombre": "Recaudación ex ante del IRPF",
+      "disponibilidad": "simulable",
+      "instrumento_motor": "irpf",
+      "por_pais_y_anio": true,
+      "variable": "z_irpf",
+      "unidad": "pp del PIB sin cuña de IVA; positivo = subir",
+      "valor_referencia": "0 pp (statu quo 2025). Recaudación 2025: 9,55 % del PIB",
+      "rango_permitido": [
+        -3.0,
+        3.0
+      ],
+      "mecanismo": "Renta disponible y consumo; oferta de trabajo (eps_l = 0,1) con un año de retardo.",
+      "coste_fiscal": "Ingreso ex ante = +z × PIB sin cuña. Lo pagan íntegramente los hogares.",
+      "retardo": "t: 100 % (oferta de trabajo: t+1)",
+      "efectos_secundarios": [
+        "Población activa, empleo y potencial",
+        "Importaciones a través del consumo"
+      ],
+      "nivel_evidencia": "H: mecanismo económico habitual con magnitud hipotética; sin revisión de literatura en el repositorio",
+      "no_modelado": [
+        "Tarifa, mínimos, deducciones, deflactación y progresividad",
+        "Distribución de la renta",
+        "Tramo autonómico",
+        "Respuesta de las horas trabajadas y por tipo de contribuyente"
+      ]
+    },
+    {
+      "id": "sociedades",
+      "area": "sociedades",
+      "nombre": "Recaudación ex ante de Sociedades",
+      "disponibilidad": "simulable",
+      "instrumento_motor": "is",
+      "por_pais_y_anio": true,
+      "variable": "z_is",
+      "unidad": "pp del PIB sin cuña de IVA; positivo = subir",
+      "valor_referencia": "0 pp (statu quo 2025). Recaudación 2025: 3,17 % del PIB",
+      "rango_permitido": [
+        -1.5,
+        1.5
+      ],
+      "mecanismo": "Inversión privada ante el cambio de la medida (iota_cit = 1,5) y capital; reparto de la carga entre hogares propietarios y empresas.",
+      "coste_fiscal": "Ingreso ex ante = +z × PIB sin cuña.",
+      "retardo": "t: 50 %; t+1: 50 %",
+      "efectos_secundarios": [
+        "Capital privado y potencial en años posteriores",
+        "Renta y consumo de hogares propietarios"
+      ],
+      "nivel_evidencia": "H: mecanismo económico habitual con magnitud hipotética; sin revisión de literatura en el repositorio",
+      "no_modelado": [
+        "Tipos, deducciones y tamaño de empresa",
+        "Traslado de beneficios y localización de la inversión",
+        "Traslado a salarios o precios"
+      ]
+    },
+    {
+      "id": "cot_tipos_generales",
+      "area": "cotizaciones",
+      "nombre": "Tipos generales de cotización",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "tipo legal (%)",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin instrumento. Las cotizaciones siguen la remuneración (elasticidad 0,9) con las reglas de 2025.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Instrumento de cotizaciones",
+        "Incidencia sobre salarios, precios, empleo y márgenes",
+        "Reparto entre empresa y trabajador"
+      ]
+    },
+    {
+      "id": "cot_medidas_pensiones",
+      "area": "cotizaciones",
+      "nombre": "MEI, cuota de solidaridad y tope máximo legislados",
+      "disponibilidad": "parcial",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": "contribution_block.measures",
+      "unidad": "lista de medidas activas (sin cambiar sus parámetros)",
+      "valor_referencia": "Las tres activas (normas consultadas el 28-11-2026)",
+      "rango_permitido": [
+        "mei",
+        "solidaridad",
+        "base_maxima"
+      ],
+      "mecanismo": "Solo el incremento sobre las reglas de 2025. Reduce la renta disponible de los hogares; no cambia directamente salarios, empleo ni precios.",
+      "coste_fiscal": "Lo calcula el módulo con bases estimadas (AEAT); la cuota patronal pública es una cota superior.",
+      "retardo": "Calendario legal desde 2026",
+      "efectos_secundarios": [
+        "Consumo",
+        "Gasto de las AAPP como empleadoras",
+        "Derechos de pensión por el tope (cota superior)"
+      ],
+      "nivel_evidencia": "Parámetros legales del BOE; bases estimadas e incidencia supuesta",
+      "no_modelado": [
+        "Parámetros alternativos: los legales no se modifican desde un escenario",
+        "Año de activación: rige desde 2026",
+        "Diferencia entre países: está en el entorno compartido",
+        "Subida condicional del MEI y dos cotizaciones sin cuantificar"
+      ]
+    },
+    {
+      "id": "inversion_publica",
+      "area": "inversion_publica",
+      "nombre": "Inversión pública",
+      "disponibilidad": "simulable",
+      "instrumento_motor": "ig",
+      "por_pais_y_anio": true,
+      "variable": "z_ig",
+      "unidad": "pp del PIB potencial (volumen)",
+      "valor_referencia": "0 pp. Inversión pública 2025: 3,00 % del potencial",
+      "rango_permitido": [
+        -1.5,
+        2.0
+      ],
+      "mecanismo": "Demanda e importaciones; capital público que eleva el potencial (alpha_g = 0,05).",
+      "coste_fiscal": "Gasto ex ante = +z × potencial.",
+      "retardo": "Gasto: t 40 %, t+1 40 %, t+2 20 %. El capital actúa sobre el potencial 2 años después",
+      "efectos_secundarios": [
+        "Importaciones",
+        "Deuda e intereses"
+      ],
+      "nivel_evidencia": "H: mecanismo económico habitual con magnitud hipotética; sin revisión de literatura en el repositorio",
+      "no_modelado": [
+        "Tipo de proyecto, calidad y capacidad de ejecución",
+        "Fondos europeos y financiación",
+        "Efecto distinto por sector (vivienda, energía, defensa)"
+      ]
+    },
+    {
+      "id": "consumo_publico",
+      "area": "gasto_publico",
+      "nombre": "Consumo público",
+      "disponibilidad": "simulable",
+      "instrumento_motor": "g",
+      "por_pais_y_anio": true,
+      "variable": "z_g",
+      "unidad": "pp del PIB potencial (volumen)",
+      "valor_referencia": "0 pp. Consumo público 2025: 19,20 % del potencial",
+      "rango_permitido": [
+        -2.0,
+        2.0
+      ],
+      "mecanismo": "Demanda agregada, con contenido importado propio (import_rel_g = 0,3).",
+      "coste_fiscal": "Gasto ex ante = +z × potencial.",
+      "retardo": "t: 80 %; t+1: 20 %",
+      "efectos_secundarios": [
+        "Empleo solo a través del PIB (Okun)",
+        "Precios por la brecha",
+        "Deuda e intereses"
+      ],
+      "nivel_evidencia": "H: mecanismo económico habitual con magnitud hipotética; sin revisión de literatura en el repositorio",
+      "no_modelado": [
+        "Composición: sanidad, educación, dependencia o defensa",
+        "Empleo público directo",
+        "Calidad de los servicios y efecto sobre la productividad: solo tiene efecto de demanda"
+      ]
+    },
+    {
+      "id": "transferencia_extraordinaria",
+      "area": "gasto_publico",
+      "nombre": "Transferencia extraordinaria a hogares",
+      "disponibilidad": "parcial",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": "extraordinary_spending_pct_gdp",
+      "unidad": "% del PIB sin cuña de IVA",
+      "valor_referencia": "0",
+      "rango_permitido": null,
+      "mecanismo": "Renta disponible de los hogares y consumo.",
+      "coste_fiscal": "Gasto = valor × PIB sin cuña.",
+      "retardo": "Mismo año",
+      "efectos_secundarios": [
+        "Deuda e intereses"
+      ],
+      "nivel_evidencia": "H: mecanismo económico habitual con magnitud hipotética; sin revisión de literatura en el repositorio",
+      "no_modelado": [
+        "Es una exógena del entorno compartido: no puede diferir entre países",
+        "Sin rango declarado",
+        "Destinatarios",
+        "Subvenciones y demás transferencias no tienen instrumento"
+      ]
+    },
+    {
+      "id": "pensiones_revalorizacion",
+      "area": "pensiones",
+      "nombre": "Revalorización de las pensiones",
+      "disponibilidad": "parcial",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": "pension_block.revaluation (extra_pp, fixed_pct, floor_pct)",
+      "unidad": "pp sobre la inflación de t-1, o % anual",
+      "valor_referencia": "extra_pp = 0; floor_pct = 0 (supuesto: inflación de consumo de t-1)",
+      "rango_permitido": null,
+      "mecanismo": "Pensión media, gasto, renta disponible y consumo.",
+      "coste_fiscal": "Lo calcula el módulo de pensiones.",
+      "retardo": "Un año respecto de la inflación; la regla rige desde 2026",
+      "efectos_secundarios": [
+        "Base del IRPF",
+        "Deuda e intereses"
+      ],
+      "nivel_evidencia": "Cálculo sobre datos oficiales de 2025; la regla futura es un supuesto",
+      "no_modelado": [
+        "Año de inicio: hoy afecta también al año puente 2026",
+        "Diferencia entre países: está en el entorno compartido",
+        "Sin rango declarado",
+        "Efecto de las cuantías mínimas y máxima"
+      ]
+    },
+    {
+      "id": "pensiones_edad_efectiva",
+      "area": "pensiones",
+      "nombre": "Edad efectiva de jubilación",
+      "disponibilidad": "parcial",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": "pension_block.retirement_age (shift_years, start_year, end_year)",
+      "unidad": "años, con rampa lineal",
+      "valor_referencia": "0 años",
+      "rango_permitido": [
+        -3.0,
+        3.0
+      ],
+      "mecanismo": "Cobertura de jubilación y actividad de 60-74 años; empleo e ingresos.",
+      "coste_fiscal": "Lo calcula el módulo. El efecto sobre la pensión inicial es un rango, no una estimación.",
+      "retardo": "Rampa desde start_year (2027 o posterior)",
+      "efectos_secundarios": [
+        "PIB potencial y cotizaciones"
+      ],
+      "nivel_evidencia": "Supuesto de comportamiento; no es una medida legal",
+      "no_modelado": [
+        "Relación entre edad legal y edad efectiva",
+        "Quién se retrasa, coeficientes reductores y pensión máxima",
+        "Diferencia entre países: está en el entorno compartido"
+      ]
+    },
+    {
+      "id": "pensiones_calculo",
+      "area": "pensiones",
+      "nombre": "Cálculo y cuantías (base reguladora, mínimas, máxima, no contributivas)",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": null,
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin mecanismo de política. Las variantes de pensión inicial son hipótesis de mecanismo, no políticas.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Reforma de la base reguladora",
+        "Cuantías mínimas y máxima",
+        "Complementos",
+        "Reacción fiscal"
+      ]
+    },
+    {
+      "id": "salario_minimo",
+      "area": "salario_minimo",
+      "nombre": "Salario mínimo interprofesional",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "EUR al mes",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Ninguno.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Distribución salarial con respuesta de empleo, precios y bases",
+        "Revisión de la evidencia sobre sus efectos"
+      ]
+    },
+    {
+      "id": "empleo",
+      "area": "empleo",
+      "nombre": "Políticas activas, jornada y regulación laboral",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": null,
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Ninguno. Actividad y horas son supuestos del entorno; traducir una política a ellos exigiría una elasticidad sin respaldo.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Intermediación y formación",
+        "Reducción de jornada",
+        "Contratación y despido",
+        "Migración y actividad como decisiones públicas"
+      ]
+    },
+    {
+      "id": "vivienda",
+      "area": "vivienda",
+      "nombre": "Vivienda",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": null,
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Ninguno: bloque excluido.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Stock, construcción, precios, alquiler y suelo",
+        "Datos del bloque",
+        "Regulación y vivienda pública"
+      ]
+    },
+    {
+      "id": "energia",
+      "area": "energia",
+      "nombre": "Política energética",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": null,
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin mecanismo de política. Hay un shock de precio de la energía, común a todos los países.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Mix de generación, redes, dependencia y emisiones",
+        "Impuestos, topes y subvenciones a la energía",
+        "Inversión sectorial"
+      ]
+    },
+    {
+      "id": "defensa",
+      "area": "defensa",
+      "nombre": "Gasto en defensa",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "% del PIB",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin instrumento propio. Solo cabría dentro de los agregados de consumo o inversión pública, como cualquier otro gasto.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Composición del gasto y contenido importado",
+        "Compromisos internacionales",
+        "Industria de defensa y productividad"
+      ]
+    },
+    {
+      "id": "otros_impuestos",
+      "area": "otros_impuestos",
+      "nombre": "Otros impuestos, tasas y gestión tributaria",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "No definido",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin instrumento. IVA, IRPF y Sociedades tienen área propia; el resto de ingresos sigue la actividad con reglas fijas.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Impuestos especiales, patrimonio, sucesiones, sectoriales y ambientales",
+        "Lucha contra el fraude",
+        "Simplificación y gestión"
+      ]
+    },
+    {
+      "id": "sanidad",
+      "area": "sanidad",
+      "nombre": "Sanidad",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "No definido",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin mecanismo sanitario. Un gasto con coste y naturaleza contable documentados cabe en consumo o inversión pública, solo como agregado.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Capacidad, calidad, listas de espera y resultados en salud",
+        "Gasto por envejecimiento",
+        "Competencias autonómicas"
+      ]
+    },
+    {
+      "id": "educacion",
+      "area": "educacion",
+      "nombre": "Educación",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "No definido",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin mecanismo educativo. Un gasto con coste y naturaleza contable documentados cabe en consumo o inversión pública, solo como agregado.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Capital humano y productividad",
+        "Abandono, aprendizaje y formación",
+        "Competencias autonómicas"
+      ]
+    },
+    {
+      "id": "proteccion_social",
+      "area": "proteccion_social",
+      "nombre": "Protección social y dependencia",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "No definido",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin instrumento de transferencias por país. Las prestaciones no pensionarias siguen reglas agregadas comunes.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Prestaciones, subsidios y rentas mínimas",
+        "Dependencia y cuidados",
+        "Distribución y pobreza"
+      ]
+    },
+    {
+      "id": "demografia_familia",
+      "area": "demografia_familia",
+      "nombre": "Demografía y familia",
+      "disponibilidad": "requiere_desarrollo",
+      "instrumento_motor": null,
+      "por_pais_y_anio": false,
+      "variable": null,
+      "unidad": "No definido",
+      "valor_referencia": null,
+      "rango_permitido": null,
+      "mecanismo": "Sin mecanismo de política. La población es una proyección oficial común y la actividad un supuesto compartido.",
+      "coste_fiscal": null,
+      "retardo": null,
+      "efectos_secundarios": [],
+      "nivel_evidencia": "Sin mecanismo en el motor",
+      "no_modelado": [
+        "Natalidad, migración y hogares",
+        "Ayudas a familias",
+        "Conciliación y participación laboral"
+      ]
+    }
+  ],
+  "revision": "1.1 (29-11-2026): cinco áreas temáticas añadidas antes de leer el contenido de los programas."
+}

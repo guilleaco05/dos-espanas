@@ -1,0 +1,12 @@
+﻿variable_id,period,value,unit,status,source_file
+gdp_nominal_meur_q,2026-Q3,441029,millones EUR,provisional,ine_CNTR6548_pib_nominal_trimestral.json
+gov_debt_meur_q,2026-Q2,1762936,millones EUR,final,bde_DTNPDE2010_P00000_PS_APU_deuda_pde_trimestral.json
+households_ecp_q,2026-Q4,19953529,hogares,provisional,ine_ECP355533_hogares_trimestral.json
+population_ecp_q,2026-Q4,49935642,personas,provisional,ine_ECP320_poblacion_trimestral.json
+population_jan,2026,49590099,personas,observed,eurostat_demo_gind_ES.json
+births,2025,321442,personas,observed,eurostat_demo_gind_ES.json
+deaths,2025,442536,personas,observed,eurostat_demo_gind_ES.json
+net_migration,2025,582896,personas,observed,eurostat_demo_gind_ES.json
+house_price_growth_pct,2025,12.7,% anual,observed,eurostat_prc_hpi_a_ES.json
+cpi_headline_pct,2025,2.7,% anual,observed,eurostat_prc_hicp_aind_ES.json
+cpi_core_pct,2025,2.4,% anual,observed,eurostat_prc_hicp_aind_ES.json

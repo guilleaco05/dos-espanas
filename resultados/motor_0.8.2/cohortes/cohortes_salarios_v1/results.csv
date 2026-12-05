@@ -1,0 +1,1555 @@
+escenario,politica,periodo,variable,valor,unidad,tipo,estado
+cohortes_salarios_v1,neutral,2026,gdp_real_meur_2025,1689985.814,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,gdp_real_growth_pct,-0.001549437016,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,potential_gdp_meur_2025,1714491.433,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,potential_growth_pct,1.448476901,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,output_gap_pct,-1.429322925,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,gdp_nominal_meur,1735004.469,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,gdp_nominal_growth_pct,2.662257393,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,gdp_per_capita_eur_2025,33912.01013,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,consumption_real_meur_2025,942743.6414,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,government_consumption_real_meur_2025,329214.5103,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,private_investment_real_meur_2025,298212.0732,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,government_investment_real_meur_2025,51361.33489,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,inventories_real_meur_2025,13117.79674,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,exports_real_meur_2025,611394.5548,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,imports_real_meur_2025,556058.097,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,exports_long_run_real_meur_2025,611394.5548,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,imports_long_run_real_meur_2025,556058.097,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,imports_gdp_pct,32.90312216,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,exports_gdp_pct,36.17749626,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,net_exports_gdp_pct,3.274374095,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,relative_price_domestic_foreign,1.006508315,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,domestic_demand_net_of_imports_meur_2025,1260495.635,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,exports_net_of_import_content_meur_2025,429490.1795,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,private_capital_meur_2025,4649660.5,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,public_capital_meur_2025,1114285.189,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,private_capital_vs_reference,0.9978770443,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,labour_force_ths,25019.71063,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,employment_ths,22187.44172,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,unemployment_pct,11.32015055,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,productivity_per_hour_eur_2025,46.65476834,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,productivity_growth_pct,0.06812077578,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,wage_nominal_eur,43271.41251,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,wage_growth_pct,3.074292311,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,wage_real_eur_2025,42148.63684,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,compensation_meur,841799.4995,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,business_surplus_meur,893204.9699,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,disposable_income_meur,1073218.594,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,disposable_income_real_meur_2025,1045371.485,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,operational_saving_indicator_pct,9.817356361,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,inflation_cpi_pct,2.663848105,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,inflation_domestic_pct,2.663848105,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,inflation_gdp_deflator_pct,2.663848105,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,price_level_consumption,1.026638481,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,gdp_deflator,1.026638481,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,long_rate_pct,3.21381,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,implicit_rate_pct,2.602746963,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,revenue_meur,750165.9887,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,expenditure_meur,806515.2935,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,interest_meur,44203.88318,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,balance_meur,-56349.30479,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,primary_balance_meur,-12145.42161,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_meur,1754704.305,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,revenue_gdp_pct,43.2371214,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,social_contributions_gdp_pct,13.32579383,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,expenditure_gdp_pct,46.48491158,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,interest_gdp_pct,2.547767683,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,balance_gdp_pct,-3.24779018,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,primary_balance_gdp_pct,-0.700022497,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_gdp_pct,101.1354343,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_change_pp,0.6417691387,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_change_interest_pp,2.547767683,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_change_nominal_growth_pp,-2.606021042,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_change_primary_deficit_pp,0.700022497,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2026,debt_stabilising_primary_balance_gdp_pct,-0.05825335838,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,gdp_real_meur_2025,1701454.607,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,gdp_real_growth_pct,0.6786325044,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,potential_gdp_meur_2025,1738207.061,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,potential_growth_pct,1.383245616,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,output_gap_pct,-2.114388698,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,gdp_nominal_meur,1783571.269,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,gdp_nominal_growth_pct,2.799231963,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,gdp_per_capita_eur_2025,33815.14418,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,consumption_real_meur_2025,955207.7053,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,government_consumption_real_meur_2025,333768.3556,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,private_investment_real_meur_2025,296453.4624,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,government_investment_real_meur_2025,52071.7883,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,inventories_real_meur_2025,13206.81838,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,exports_real_meur_2025,611879.1485,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,imports_real_meur_2025,561132.6711,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,exports_long_run_real_meur_2025,611879.1485,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,imports_long_run_real_meur_2025,561132.6711,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,imports_gdp_pct,32.97958515,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,exports_gdp_pct,35.96212005,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,net_exports_gdp_pct,2.982534895,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,relative_price_domestic_foreign,1.007557307,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,domestic_demand_net_of_imports_meur_2025,1272215.466,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,exports_net_of_import_content_meur_2025,429239.1413,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,private_capital_meur_2025,4667134.333,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,public_capital_meur_2025,1121785.57,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,private_capital_vs_reference,0.9946272128,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,labour_force_ths,25227.45545,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,employment_ths,22327.14372,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,unemployment_pct,11.49664791,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,productivity_per_hour_eur_2025,46.67748059,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,productivity_growth_pct,0.04868150823,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,wage_nominal_eur,44518.70888,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,wage_growth_pct,2.882495157,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,wage_real_eur_2025,42469.04155,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,compensation_meur,871517.4555,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,business_surplus_meur,912053.8136,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,disposable_income_meur,1110739.294,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,disposable_income_real_meur_2025,1059600.209,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,operational_saving_indicator_pct,9.852065205,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,inflation_cpi_pct,2.106305386,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,inflation_domestic_pct,2.106305386,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,inflation_gdp_deflator_pct,2.106305386,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,price_level_consumption,1.048262623,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,gdp_deflator,1.048262623,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,long_rate_pct,3.226645383,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,implicit_rate_pct,2.696331726,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,revenue_meur,776830.6049,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,expenditure_meur,842716.8797,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,interest_meur,47312.64886,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,balance_meur,-65886.27481,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,primary_balance_meur,-18573.62595,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_meur,1820590.58,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,revenue_gdp_pct,43.5547835,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,social_contributions_gdp_pct,13.48152404,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,expenditure_gdp_pct,47.2488481,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,interest_gdp_pct,2.652691803,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,balance_gdp_pct,-3.694064597,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,primary_balance_gdp_pct,-1.041372794,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_gdp_pct,102.0755723,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_change_pp,0.9401379888,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_change_interest_pp,2.652691803,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_change_nominal_growth_pp,-2.753926608,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_change_primary_deficit_pp,1.041372794,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2027,debt_stabilising_primary_balance_gdp_pct,-0.1012348048,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,gdp_real_meur_2025,1718475.273,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,gdp_real_growth_pct,1.000359655,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,potential_gdp_meur_2025,1760763.112,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,potential_growth_pct,1.297661894,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,output_gap_pct,-2.401676784,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,gdp_nominal_meur,1832871.674,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,gdp_nominal_growth_pct,2.764139894,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,gdp_per_capita_eur_2025,33843.206,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,consumption_real_meur_2025,968368.5414,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,government_consumption_real_meur_2025,338099.5404,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,private_investment_real_meur_2025,297411.5638,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,government_investment_real_meur_2025,52747.50405,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,inventories_real_meur_2025,13338.93406,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,exports_real_meur_2025,615037.6782,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,imports_real_meur_2025,566528.4892,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,exports_long_run_real_meur_2025,615037.6782,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,imports_long_run_real_meur_2025,566528.4892,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,imports_gdp_pct,32.96692703,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,exports_gdp_pct,35.78973105,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,net_exports_gdp_pct,2.82280402,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,relative_price_domestic_foreign,1.005051363,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,domestic_demand_net_of_imports_meur_2025,1287116.033,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,exports_net_of_import_content_meur_2025,431359.2395,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,private_capital_meur_2025,4684517.837,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,public_capital_meur_2025,1129661.651,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,private_capital_vs_reference,0.9909659162,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,labour_force_ths,25422.67679,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,employment_ths,22492.60997,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,unemployment_pct,11.52540639,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,productivity_per_hour_eur_2025,46.79760665,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,productivity_growth_pct,0.257353369,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,wage_nominal_eur,45586.38541,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,wage_growth_pct,2.398264827,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,wage_real_eur_2025,42741.16798,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,compensation_meur,899032.4589,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,business_surplus_meur,933839.2151,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,disposable_income_meur,1147081.326,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,disposable_income_real_meur_2025,1075487.674,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,operational_saving_indicator_pct,9.96005211,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,inflation_cpi_pct,1.74631085,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,inflation_domestic_pct,1.74631085,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,inflation_gdp_deflator_pct,1.74631085,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,price_level_consumption,1.066568547,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,gdp_deflator,1.066568547,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,long_rate_pct,3.245448143,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,implicit_rate_pct,2.778699188,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,revenue_meur,802285.5463,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,expenditure_meur,876389.5719,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,interest_meur,50588.73566,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,balance_meur,-74104.02563,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,primary_balance_meur,-23515.28997,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_meur,1894694.605,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,revenue_gdp_pct,43.77205222,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,social_contributions_gdp_pct,13.59170241,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,expenditure_gdp_pct,47.81510808,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,interest_gdp_pct,2.760080609,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,balance_gdp_pct,-4.04305586,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,primary_balance_gdp_pct,-1.282975251,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_gdp_pct,103.3730093,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_change_pp,1.297436991,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_change_interest_pp,2.760080609,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_change_nominal_growth_pp,-2.745618869,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_change_primary_deficit_pp,1.282975251,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2028,debt_stabilising_primary_balance_gdp_pct,0.01446173971,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,gdp_real_meur_2025,1738900.575,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,gdp_real_growth_pct,1.188571178,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,potential_gdp_meur_2025,1781615.236,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,potential_growth_pct,1.184266329,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,output_gap_pct,-2.397524497,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,gdp_nominal_meur,1881932.532,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,gdp_nominal_growth_pct,2.676720829,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,gdp_per_capita_eur_2025,33958.52251,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,consumption_real_meur_2025,981982.0146,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,government_consumption_real_meur_2025,342103.5394,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,private_investment_real_meur_2025,300053.0201,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,government_investment_real_meur_2025,53372.17498,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,inventories_real_meur_2025,13497.47679,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,exports_real_meur_2025,619961.761,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,imports_real_meur_2025,572069.4123,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,exports_long_run_real_meur_2025,619961.761,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,imports_long_run_real_meur_2025,572069.4123,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,imports_gdp_pct,32.89833936,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,exports_gdp_pct,35.65251344,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,net_exports_gdp_pct,2.754174071,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,relative_price_domestic_foreign,0.9998356359,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,domestic_demand_net_of_imports_meur_2025,1303857.419,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,exports_net_of_import_content_meur_2025,435043.1553,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,private_capital_meur_2025,4703499.787,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,public_capital_meur_2025,1137847.36,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,private_capital_vs_reference,0.9873508699,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,labour_force_ths,25593.45403,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,employment_ths,22681.30732,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,unemployment_pct,11.37848258,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,productivity_per_hour_eur_2025,46.95986889,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,productivity_growth_pct,0.3467319059,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,wage_nominal_eur,46544.953,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,wage_growth_pct,2.10274972,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,wage_real_eur_2025,43007.41081,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,compensation_meur,925637.7131,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,business_surplus_meur,956294.8188,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,disposable_income_meur,1182404.6,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,disposable_income_real_meur_2025,1092538.655,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,operational_saving_indicator_pct,10.11924295,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,inflation_cpi_pct,1.470669696,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,inflation_domestic_pct,1.470669696,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,inflation_gdp_deflator_pct,1.470669696,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,price_level_consumption,1.082254247,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,gdp_deflator,1.082254247,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,long_rate_pct,3.271396882,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,implicit_rate_pct,2.852603842,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,revenue_meur,826990.6536,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,expenditure_meur,907888.9895,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,interest_meur,54048.13111,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,balance_meur,-80898.33587,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,primary_balance_meur,-26850.20476,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_meur,1975592.941,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,revenue_gdp_pct,43.94369296,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,social_contributions_gdp_pct,13.68402781,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,expenditure_gdp_pct,48.24237713,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,interest_gdp_pct,2.871948393,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,balance_gdp_pct,-4.298684171,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,primary_balance_gdp_pct,-1.426735778,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_gdp_pct,104.9768208,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_change_pp,1.603811519,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_change_interest_pp,2.871948393,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_change_nominal_growth_pp,-2.694872653,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_change_primary_deficit_pp,1.426735778,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2029,debt_stabilising_primary_balance_gdp_pct,0.1770757402,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,gdp_real_meur_2025,1762242.372,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,gdp_real_growth_pct,1.342330787,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,potential_gdp_meur_2025,1800592.919,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,potential_growth_pct,1.06519537,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,output_gap_pct,-2.12988436,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,gdp_nominal_meur,1932259.51,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,gdp_nominal_growth_pct,2.674217985,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,gdp_per_capita_eur_2025,34153.81356,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,consumption_real_meur_2025,996095.7126,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,government_consumption_real_meur_2025,345747.6105,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,private_investment_real_meur_2025,304340.3342,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,government_investment_real_meur_2025,53940.69292,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,inventories_real_meur_2025,13678.65757,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,exports_real_meur_2025,626282.9665,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,imports_real_meur_2025,577843.6018,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,exports_long_run_real_meur_2025,626282.9665,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,imports_long_run_real_meur_2025,577843.6018,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,imports_gdp_pct,32.79024559,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,exports_gdp_pct,35.53898012,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,net_exports_gdp_pct,2.748734532,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,relative_price_domestic_foreign,0.9931136593,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,domestic_demand_net_of_imports_meur_2025,1322278.123,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,exports_net_of_import_content_meur_2025,439964.2497,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,private_capital_meur_2025,4725630.134,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,public_capital_meur_2025,1146274.158,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,private_capital_vs_reference,0.9841969169,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,labour_force_ths,25734.8449,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,employment_ths,22876.24096,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,unemployment_pct,11.10791208,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,productivity_per_hour_eur_2025,47.18469856,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,productivity_growth_pct,0.478769811,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,wage_nominal_eur,47434.18099,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,wage_growth_pct,1.910471343,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,wage_real_eur_2025,43260.50575,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,compensation_meur,951429.0994,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,business_surplus_meur,980830.4108,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,disposable_income_meur,1217875.572,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,disposable_income_real_meur_2025,1110716.198,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,operational_saving_indicator_pct,10.31951146,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,inflation_cpi_pct,1.314245674,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,inflation_domestic_pct,1.314245674,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,inflation_gdp_deflator_pct,1.314245674,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,price_level_consumption,1.096477727,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,gdp_deflator,1.096477727,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,long_rate_pct,3.303473113,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,implicit_rate_pct,2.920234233,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,revenue_meur,850607.9088,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,expenditure_meur,937525.4346,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,interest_meur,57691.94137,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,balance_meur,-86917.52581,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,primary_balance_meur,-29225.58444,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_meur,2062510.467,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,revenue_gdp_pct,44.02141143,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,social_contributions_gdp_pct,13.71334626,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,expenditure_gdp_pct,48.51964396,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,interest_gdp_pct,2.985724281,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,balance_gdp_pct,-4.498232528,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,primary_balance_gdp_pct,-1.512508247,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_gdp_pct,106.7408625,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_change_pp,1.764041729,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_change_interest_pp,2.985724281,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_change_nominal_growth_pp,-2.734190799,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_change_primary_deficit_pp,1.512508247,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2030,debt_stabilising_primary_balance_gdp_pct,0.2515334816,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,gdp_real_meur_2025,1787243.962,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,gdp_real_growth_pct,1.418737266,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,potential_gdp_meur_2025,1818267.899,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,potential_growth_pct,0.9816199396,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,output_gap_pct,-1.706235746,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,gdp_nominal_meur,1984391.638,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,gdp_nominal_growth_pct,2.697987907,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,gdp_per_capita_eur_2025,34404.97834,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,consumption_real_meur_2025,1010325.17,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,government_consumption_real_meur_2025,349141.5379,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,private_investment_real_meur_2025,309721.0017,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,government_investment_real_meur_2025,54470.18552,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,inventories_real_meur_2025,13872.72178,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,exports_real_meur_2025,633449.9496,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,imports_real_meur_2025,583736.6054,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,exports_long_run_real_meur_2025,633449.9496,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,imports_long_run_real_meur_2025,583736.6054,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,imports_gdp_pct,32.66127165,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,exports_gdp_pct,35.44283619,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,net_exports_gdp_pct,2.781564534,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,relative_price_domestic_foreign,0.985921913,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,domestic_demand_net_of_imports_meur_2025,1341610.347,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,exports_net_of_import_content_meur_2025,445633.6144,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,private_capital_meur_2025,4751813.327,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,public_capital_meur_2025,1154893.377,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,private_capital_vs_reference,0.9817448095,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,labour_force_ths,25852.67579,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,employment_ths,23066.14328,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,unemployment_pct,10.77850718,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,productivity_per_hour_eur_2025,47.46014502,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,productivity_growth_pct,0.5837622538,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,wage_nominal_eur,48306.5045,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,wage_growth_pct,1.839018794,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,wage_real_eur_2025,43507.29302,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,compensation_meur,976969.3959,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,business_surplus_meur,1007422.242,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,disposable_income_meur,1253430.224,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,disposable_income_real_meur_2025,1128902.963,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,operational_saving_indicator_pct,10.50380736,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,inflation_cpi_pct,1.261355323,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,inflation_domestic_pct,1.261355323,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,inflation_gdp_deflator_pct,1.261355323,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,price_level_consumption,1.110308207,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,gdp_deflator,1.110308207,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,long_rate_pct,3.338753947,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,implicit_rate_pct,2.98301219,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,revenue_meur,874253.1574,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,expenditure_meur,966282.5885,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,interest_meur,61524.93865,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,balance_meur,-92029.43107,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,primary_balance_meur,-30504.49242,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_meur,2154539.898,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,revenue_gdp_pct,44.05648263,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,social_contributions_gdp_pct,13.72366254,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,expenditure_gdp_pct,48.69414736,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,interest_gdp_pct,3.100443353,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,balance_gdp_pct,-4.637664728,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,primary_balance_gdp_pct,-1.537221375,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_gdp_pct,108.5743286,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_change_pp,1.833466105,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_change_interest_pp,3.100443353,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_change_nominal_growth_pp,-2.804198623,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_change_primary_deficit_pp,1.537221375,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2031,debt_stabilising_primary_balance_gdp_pct,0.2962447307,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,gdp_real_meur_2025,1812714.32,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,gdp_real_growth_pct,1.425119282,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,potential_gdp_meur_2025,1834150.956,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,potential_growth_pct,0.8735268015,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,output_gap_pct,-1.168749818,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,gdp_nominal_meur,2038863.045,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,gdp_nominal_growth_pct,2.744992772,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,gdp_per_capita_eur_2025,34688.12979,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,consumption_real_meur_2025,1024364.82,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,government_consumption_real_meur_2025,352191.3828,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,private_investment_real_meur_2025,315863.069,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,government_investment_real_meur_2025,54945.99719,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,inventories_real_meur_2025,14070.42462,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,exports_real_meur_2025,640966.6528,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,imports_real_meur_2025,589688.0266,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,exports_long_run_real_meur_2025,640966.6528,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,imports_long_run_real_meur_2025,589688.0266,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,imports_gdp_pct,32.53066521,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,exports_gdp_pct,35.3594963,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,net_exports_gdp_pct,2.82883109,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,relative_price_domestic_foreign,0.9791686187,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,domestic_demand_net_of_imports_meur_2025,1361103.319,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,exports_net_of_import_content_meur_2025,451611.0005,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,private_capital_meur_2025,4782567.597,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,public_capital_meur_2025,1163643.64,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,private_capital_vs_reference,0.9801611024,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,labour_force_ths,25938.67483,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,employment_ths,23235.40769,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,unemployment_pct,10.42176269,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,productivity_per_hour_eur_2025,47.78584569,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,productivity_growth_pct,0.6862614206,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,wage_nominal_eur,49206.32392,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,wage_growth_pct,1.862729331,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,wage_real_eur_2025,43748.40587,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,compensation_meur,1002470.45,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,business_surplus_meur,1036392.595,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,disposable_income_meur,1289835.718,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,disposable_income_real_meur_2025,1146768.383,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,operational_saving_indicator_pct,10.67378247,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,inflation_cpi_pct,1.301328014,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,inflation_domestic_pct,1.301328014,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,inflation_gdp_deflator_pct,1.301328014,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,price_level_consumption,1.124756958,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,gdp_deflator,1.124756958,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,long_rate_pct,3.375423269,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,implicit_rate_pct,3.041873852,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,revenue_meur,898278.5081,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,expenditure_meur,995106.6049,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,interest_meur,65538.38579,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,balance_meur,-96828.09679,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,primary_balance_meur,-31289.71101,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_meur,2251367.995,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,revenue_gdp_pct,44.05781498,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,social_contributions_gdp_pct,13.71640961,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,expenditure_gdp_pct,48.80693714,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,interest_gdp_pct,3.214457486,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,balance_gdp_pct,-4.749122165,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,primary_balance_gdp_pct,-1.534664679,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_gdp_pct,110.4227182,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_change_pp,1.848389592,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_change_interest_pp,3.214457486,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_change_nominal_growth_pp,-2.900732573,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_change_primary_deficit_pp,1.534664679,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2032,debt_stabilising_primary_balance_gdp_pct,0.313724913,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,gdp_real_meur_2025,1837644.845,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,gdp_real_growth_pct,1.375314599,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,potential_gdp_meur_2025,1848304.07,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,potential_growth_pct,0.7716439218,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,output_gap_pct,-0.5767030329,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,gdp_nominal_meur,2096147.107,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,gdp_nominal_growth_pct,2.80960815,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,gdp_per_capita_eur_2025,34982.21134,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,consumption_real_meur_2025,1038013.17,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,government_consumption_real_meur_2025,354909.0462,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,private_investment_real_meur_2025,322372.022,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,government_investment_real_meur_2025,55369.98463,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,inventories_real_meur_2025,14263.93722,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,exports_real_meur_2025,648367.8062,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,imports_real_meur_2025,595651.1215,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,exports_long_run_real_meur_2025,648367.8062,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,imports_long_run_real_meur_2025,595651.1215,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,imports_gdp_pct,32.41383248,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,exports_gdp_pct,35.28254157,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,net_exports_gdp_pct,2.868709089,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,relative_price_domestic_foreign,0.9735512158,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,domestic_demand_net_of_imports_meur_2025,1380162.022,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,exports_net_of_import_content_meur_2025,457482.823,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,private_capital_meur_2025,4817985.563,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,public_capital_meur_2025,1172467.879,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,private_capital_vs_reference,0.9795126714,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,labour_force_ths,25992.95464,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,employment_ths,23375.07738,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,unemployment_pct,10.07148782,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,productivity_per_hour_eur_2025,48.15359672,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,productivity_growth_pct,0.7695814966,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,wage_nominal_eur,50174.05397,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,wage_growth_pct,1.966678208,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,wage_real_eur_2025,43986.46035,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,compensation_meur,1028330.249,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,business_surplus_meur,1067816.858,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,disposable_income_meur,1327677.841,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,disposable_income_real_meur_2025,1163945.189,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,operational_saving_indicator_pct,10.81941142,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,inflation_cpi_pct,1.414835116,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,inflation_domestic_pct,1.414835116,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,inflation_gdp_deflator_pct,1.414835116,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,price_level_consumption,1.140670415,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,gdp_deflator,1.140670415,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,long_rate_pct,3.412391061,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,implicit_rate_pct,3.097451433,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,revenue_meur,923070.2105,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,expenditure_meur,1024814.593,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,interest_meur,69735.03022,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,balance_meur,-101744.3822,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,primary_balance_meur,-32009.35194,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_meur,2353112.377,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,revenue_gdp_pct,44.03651858,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,social_contributions_gdp_pct,13.69581513,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,expenditure_gdp_pct,48.89039462,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,interest_gdp_pct,3.326819476,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,balance_gdp_pct,-4.853876038,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,primary_balance_gdp_pct,-1.527056561,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_gdp_pct,112.258933,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_change_pp,1.836214804,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_change_interest_pp,3.326819476,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_change_nominal_growth_pp,-3.017661234,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_change_primary_deficit_pp,1.527056561,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2033,debt_stabilising_primary_balance_gdp_pct,0.3091582428,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,gdp_real_meur_2025,1861225.458,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,gdp_real_growth_pct,1.283197513,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,potential_gdp_meur_2025,1861020.02,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,potential_growth_pct,0.6879793089,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,output_gap_pct,0.01103898669,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,gdp_nominal_meur,2156597.742,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,gdp_nominal_growth_pct,2.883892745,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,gdp_per_capita_eur_2025,35269.55157,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,consumption_real_meur_2025,1051131.158,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,government_consumption_real_meur_2025,357350.747,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,private_investment_real_meur_2025,328862.3377,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,government_investment_real_meur_2025,55750.91867,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,inventories_real_meur_2025,14446.97171,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,exports_real_meur_2025,655267.1094,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,imports_real_meur_2025,601583.7845,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,exports_long_run_real_meur_2025,655267.1094,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,imports_long_run_real_meur_2025,601583.7845,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,imports_gdp_pct,32.32191898,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,exports_gdp_pct,35.20621893,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,net_exports_gdp_pct,2.884299946,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,relative_price_domestic_foreign,0.9695464402,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,domestic_demand_net_of_imports_meur_2025,1398320.377,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,exports_net_of_import_content_meur_2025,462905.0802,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,private_capital_meur_2025,4857768.767,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,public_capital_meur_2025,1181320.082,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,private_capital_vs_reference,0.9797704136,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,labour_force_ths,26019.52466,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,employment_ths,23480.49586,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,unemployment_pct,9.758167502,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,productivity_per_hour_eur_2025,48.552537,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,productivity_growth_pct,0.8284745247,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,wage_nominal_eur,51242.01219,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,wage_growth_pct,2.128506929,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,wage_real_eur_2025,44223.79554,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,compensation_meur,1054954.675,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,business_surplus_meur,1101643.067,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,disposable_income_meur,1367410.462,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,disposable_income_real_meur_2025,1180126.972,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,operational_saving_indicator_pct,10.93067249,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,inflation_cpi_pct,1.580415381,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,inflation_domestic_pct,1.580415381,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,inflation_gdp_deflator_pct,1.580415381,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,price_level_consumption,1.158697746,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,gdp_deflator,1.158697746,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,long_rate_pct,3.449115357,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,implicit_rate_pct,3.150201022,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,revenue_meur,948974.4854,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,expenditure_meur,1056113.607,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,interest_meur,74127.77015,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,balance_meur,-107139.1215,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,primary_balance_meur,-33011.35138,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_meur,2460251.498,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,revenue_gdp_pct,44.00331443,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,social_contributions_gdp_pct,13.66667709,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,expenditure_gdp_pct,48.9712841,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,interest_gdp_pct,3.437255298,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,balance_gdp_pct,-4.967969661,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,primary_balance_gdp_pct,-1.530714363,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_gdp_pct,114.0802223,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_change_pp,1.821289323,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_change_interest_pp,3.437255298,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_change_nominal_growth_pp,-3.146680339,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_change_primary_deficit_pp,1.530714363,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2034,debt_stabilising_primary_balance_gdp_pct,0.2905749598,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,gdp_real_meur_2025,1882792.86,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,gdp_real_growth_pct,1.158774302,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,potential_gdp_meur_2025,1872417.412,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,potential_growth_pct,0.6124271679,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,output_gap_pct,0.5541204535,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,gdp_nominal_meur,2220351.165,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,gdp_nominal_growth_pct,2.95620373,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,gdp_per_capita_eur_2025,35535.09268,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,consumption_real_meur_2025,1063595.681,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,government_consumption_real_meur_2025,359539.2601,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,private_investment_real_meur_2025,335015.1879,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,government_investment_real_meur_2025,56092.35244,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,inventories_real_meur_2025,14614.37951,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,exports_real_meur_2025,661376.1049,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,imports_real_meur_2025,607440.1056,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,exports_long_run_real_meur_2025,661376.1049,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,imports_long_run_real_meur_2025,607440.1056,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,imports_gdp_pct,32.26271559,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,exports_gdp_pct,35.12739606,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,net_exports_gdp_pct,2.864680464,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,relative_price_domestic_foreign,0.9674252234,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,domestic_demand_net_of_imports_meur_2025,1415172.41,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,exports_net_of_import_content_meur_2025,467620.4499,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,private_capital_meur_2025,4901317.829,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,public_capital_meur_2025,1190159.631,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,private_capital_vs_reference,0.9808386021,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,labour_force_ths,26020.56078,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,employment_ths,23548.81638,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,unemployment_pct,9.499197266,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,productivity_per_hour_eur_2025,48.972657,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,productivity_growth_pct,0.8652894939,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,wage_nominal_eur,52433.29135,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,wage_growth_pct,2.324809493,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,wage_real_eur_2025,44461.89781,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,compensation_meur,1082621.294,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,business_surplus_meur,1137729.871,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,disposable_income_meur,1409428.391,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,disposable_income_real_meur_2025,1195154.061,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,operational_saving_indicator_pct,11.00765034,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,inflation_cpi_pct,1.776839864,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,inflation_domestic_pct,1.776839864,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,inflation_gdp_deflator_pct,1.776839864,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,price_level_consumption,1.179285949,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,gdp_deflator,1.179285949,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,long_rate_pct,3.485541144,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,implicit_rate_pct,3.20050204,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,revenue_meur,976237.0889,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,expenditure_meur,1089631.615,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,interest_meur,78740.3994,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,balance_meur,-113394.5257,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,primary_balance_meur,-34654.12633,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_meur,2573646.024,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,revenue_gdp_pct,43.96768874,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,social_contributions_gdp_pct,13.63298146,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,expenditure_gdp_pct,49.07474241,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,interest_gdp_pct,3.546303876,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,balance_gdp_pct,-5.107053674,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,primary_balance_gdp_pct,-1.560749798,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_gdp_pct,115.9116659,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_change_pp,1.831443594,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_change_interest_pp,3.546303876,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_change_nominal_growth_pp,-3.27561008,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_change_primary_deficit_pp,1.560749798,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2035,debt_stabilising_primary_balance_gdp_pct,0.2706937954,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,gdp_real_meur_2025,1901895.996,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,gdp_real_growth_pct,1.014617005,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,potential_gdp_meur_2025,1882655.804,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,potential_growth_pct,0.5468007215,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,output_gap_pct,1.021970794,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,gdp_nominal_meur,2287383.675,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,gdp_nominal_growth_pct,3.019004909,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,gdp_per_capita_eur_2025,35767.82287,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,consumption_real_meur_2025,1075324.232,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,government_consumption_real_meur_2025,361505.2234,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,private_investment_real_meur_2025,340570.008,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,government_investment_real_meur_2025,56399.06583,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,inventories_real_meur_2025,14762.65948,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,exports_real_meur_2025,666511.1952,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,imports_real_meur_2025,613176.3878,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,exports_long_run_real_meur_2025,666511.1952,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,imports_long_run_real_meur_2025,613176.3878,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,imports_gdp_pct,32.24026913,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,exports_gdp_pct,35.04456587,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,net_exports_gdp_pct,2.804296739,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,relative_price_domestic_foreign,0.9672758919,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,domestic_demand_net_of_imports_meur_2025,1430431.108,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,exports_net_of_import_content_meur_2025,471464.8889,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,private_capital_meur_2025,4947808.767,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,public_capital_meur_2025,1198952.312,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,private_capital_vs_reference,0.9825719831,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,labour_force_ths,25999.25085,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,employment_ths,23580.13164,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,unemployment_pct,9.304572748,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,productivity_per_hour_eur_2025,49.40384458,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,productivity_growth_pct,0.8804659707,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,wage_nominal_eur,53762.47555,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,wage_growth_pct,2.535000497,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,wage_real_eur_2025,44702.00523,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,compensation_meur,1111541.917,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,business_surplus_meur,1175841.759,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,disposable_income_meur,1453965.594,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,disposable_income_real_meur_2025,1208932.009,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,operational_saving_indicator_pct,11.05171969,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,inflation_cpi_pct,1.984255312,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,inflation_domestic_pct,1.984255312,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,inflation_gdp_deflator_pct,1.984255312,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,price_level_consumption,1.202685993,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,gdp_deflator,1.202685993,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,long_rate_pct,3.522170016,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,implicit_rate_pct,3.248752237,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,revenue_meur,1005020.707,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,expenditure_meur,1125827.891,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,interest_meur,83611.38277,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,balance_meur,-120807.184,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,primary_balance_meur,-37195.80128,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_meur,2694453.208,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,revenue_gdp_pct,43.93756578,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,social_contributions_gdp_pct,13.59851742,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,expenditure_gdp_pct,49.21902272,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,interest_gdp_pct,3.655328298,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,balance_gdp_pct,-5.281456948,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,primary_balance_gdp_pct,-1.62612865,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_gdp_pct,117.7962944,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_change_pp,1.884628482,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_change_interest_pp,3.655328298,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_change_nominal_growth_pp,-3.396828466,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_change_primary_deficit_pp,1.62612865,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2036,debt_stabilising_primary_balance_gdp_pct,0.258499832,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,gdp_real_meur_2025,1918262.198,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,gdp_real_growth_pct,0.8605203367,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,potential_gdp_meur_2025,1891602.285,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,potential_growth_pct,0.4752053314,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,output_gap_pct,1.409382604,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,gdp_nominal_meur,2357542.51,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,gdp_nominal_growth_pct,3.067208864,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,gdp_per_capita_eur_2025,35960.26809,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,consumption_real_meur_2025,1086258.046,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,government_consumption_real_meur_2025,363223.1155,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,private_investment_real_meur_2025,345390.5569,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,government_investment_real_meur_2025,56667.0772,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,inventories_real_meur_2025,14889.69517,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,exports_real_meur_2025,670593.0737,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,imports_real_meur_2025,618759.366,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,exports_long_run_real_meur_2025,670593.0737,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,imports_long_run_real_meur_2025,618759.366,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,imports_gdp_pct,32.2562456,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,exports_gdp_pct,34.95836358,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,net_exports_gdp_pct,2.702117977,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,relative_price_domestic_foreign,0.9690574011,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,domestic_demand_net_of_imports_meur_2025,1443894.796,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,exports_net_of_import_content_meur_2025,474367.4022,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,private_capital_meur_2025,4996330.798,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,public_capital_meur_2025,1207661.297,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,private_capital_vs_reference,0.9848156508,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,labour_force_ths,25955.0735,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,employment_ths,23574.87614,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,unemployment_pct,9.170451226,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,productivity_per_hour_eur_2025,49.84008298,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,productivity_growth_pct,0.8830049603,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,wage_nominal_eur,55236.15371,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,wage_growth_pct,2.741090597,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,wage_real_eur_2025,44944.01487,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,compensation_meur,1141755.758,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,business_surplus_meur,1215786.752,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,disposable_income_meur,1501268.509,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,disposable_income_real_meur_2025,1221537.519,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,operational_saving_indicator_pct,11.07452463,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,inflation_cpi_pct,2.187861534,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,inflation_domestic_pct,2.187861534,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,inflation_gdp_deflator_pct,2.187861534,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,price_level_consumption,1.228999097,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,gdp_deflator,1.228999097,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,long_rate_pct,3.559862585,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,implicit_rate_pct,3.295418789,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,revenue_meur,1035381.148,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,expenditure_meur,1165107.04,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,interest_meur,88793.51728,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,balance_meur,-129725.8919,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,primary_balance_meur,-40932.37459,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_meur,2824179.1,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,revenue_gdp_pct,43.91781458,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,social_contributions_gdp_pct,13.56479369,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,expenditure_gdp_pct,49.4204043,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,interest_gdp_pct,3.766359118,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,balance_gdp_pct,-5.502589723,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,primary_balance_gdp_pct,-1.736230605,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_gdp_pct,119.7933479,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_change_pp,1.997053458,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_change_interest_pp,3.766359118,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_change_nominal_growth_pp,-3.505536265,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_change_primary_deficit_pp,1.736230605,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2037,debt_stabilising_primary_balance_gdp_pct,0.2608228527,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,gdp_real_meur_2025,1931712.326,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,gdp_real_growth_pct,0.7011620883,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,potential_gdp_meur_2025,1899176.185,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,potential_growth_pct,0.4003959946,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,output_gap_pct,1.713171285,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,gdp_nominal_meur,2430485.525,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,gdp_nominal_growth_pct,3.094027533,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,gdp_per_capita_eur_2025,36107.0654,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,consumption_real_meur_2025,1096280.42,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,government_consumption_real_meur_2025,364677.4463,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,private_investment_real_meur_2025,349372.3245,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,government_investment_real_meur_2025,56893.96991,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,inventories_real_meur_2025,14994.09607,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,exports_real_meur_2025,673624.2807,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,imports_real_meur_2025,624130.2124,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,exports_long_run_real_meur_2025,673624.2807,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,imports_long_run_real_meur_2025,624130.2124,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,imports_gdp_pct,32.30968732,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,exports_gdp_pct,34.87187361,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,net_exports_gdp_pct,2.562186291,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,relative_price_domestic_foreign,0.9726315546,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,domestic_demand_net_of_imports_meur_2025,1455382.129,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,exports_net_of_import_content_meur_2025,476330.1967,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,private_capital_meur_2025,5045923.275,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,public_capital_meur_2025,1216248.815,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,private_capital_vs_reference,0.9874107479,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,labour_force_ths,25888.34458,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,employment_ths,23534.61991,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,unemployment_pct,9.091831507,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,productivity_per_hour_eur_2025,50.27539252,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,productivity_growth_pct,0.8734125495,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,wage_nominal_eur,56855.64546,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,wage_growth_pct,2.931941557,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,wage_real_eur_2025,45187.98816,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,compensation_meur,1173224.556,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,business_surplus_meur,1257260.968,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,disposable_income_meur,1551208.23,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,disposable_income_real_meur_2025,1232876.323,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,operational_saving_indicator_pct,11.07944895,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,inflation_cpi_pct,2.3762044,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,inflation_domestic_pct,2.3762044,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,inflation_gdp_deflator_pct,2.3762044,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,price_level_consumption,1.258202628,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,gdp_deflator,1.258202628,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,long_rate_pct,3.599803654,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,implicit_rate_pct,3.341076519,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,revenue_meur,1067247.072,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,expenditure_meur,1207508.311,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,interest_meur,94357.98476,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,balance_meur,-140261.2389,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,primary_balance_meur,-45903.25414,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_meur,2964440.339,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,revenue_gdp_pct,43.91085901,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,social_contributions_gdp_pct,13.53360095,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,expenditure_gdp_pct,49.6817734,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,interest_gdp_pct,3.882268946,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,balance_gdp_pct,-5.770914391,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,primary_balance_gdp_pct,-1.888645445,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_gdp_pct,121.9690596,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_change_pp,2.175711784,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_change_interest_pp,3.882268946,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_change_nominal_growth_pp,-3.595202607,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_change_primary_deficit_pp,1.888645445,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2038,debt_stabilising_primary_balance_gdp_pct,0.2870663395,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,gdp_real_meur_2025,1942434.741,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,gdp_real_growth_pct,0.5550731111,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,potential_gdp_meur_2025,1905635.192,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,potential_growth_pct,0.3400952217,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,output_gap_pct,1.93109098,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,gdp_nominal_meur,2506078.077,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,gdp_nominal_growth_pct,3.110183194,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,gdp_per_capita_eur_2025,36210.21857,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,consumption_real_meur_2025,1105483.656,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,government_consumption_real_meur_2025,365917.6968,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,private_investment_real_meur_2025,352491.546,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,government_investment_real_meur_2025,57087.46358,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,inventories_real_meur_2025,15077.32427,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,exports_real_meur_2025,675673.1042,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,imports_real_meur_2025,629296.0498,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,exports_long_run_real_meur_2025,675673.1042,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,imports_long_run_real_meur_2025,629296.0498,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,imports_gdp_pct,32.39728143,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,exports_gdp_pct,34.78485479,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,net_exports_gdp_pct,2.387573362,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,relative_price_domestic_foreign,0.9777903699,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,domestic_demand_net_of_imports_meur_2025,1465020.398,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,exports_net_of_import_content_meur_2025,477414.3432,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,private_capital_meur_2025,5095659.424,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,public_capital_meur_2025,1224686.326,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,private_capital_vs_reference,0.9901990828,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,labour_force_ths,25804.01558,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,employment_ths,23465.16222,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,unemployment_pct,9.063912362,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,productivity_per_hour_eur_2025,50.70410064,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,productivity_growth_pct,0.8527196048,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,wage_nominal_eur,58617.79589,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,wage_growth_pct,3.099341184,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,wage_real_eur_2025,45434.03665,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,compensation_meur,1206016.936,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,business_surplus_meur,1300061.141,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,disposable_income_meur,1603801.265,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,disposable_income_real_meur_2025,1243089.481,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,operational_saving_indicator_pct,11.06966368,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,inflation_cpi_pct,2.541005643,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,inflation_domestic_pct,2.541005643,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,inflation_gdp_deflator_pct,2.541005643,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,price_level_consumption,1.290173628,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,gdp_deflator,1.290173628,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,long_rate_pct,3.64331789,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,implicit_rate_pct,3.386412724,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,revenue_meur,1100639.887,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,expenditure_meur,1253189.212,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,interest_meur,100388.1848,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,balance_meur,-152549.3249,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,primary_balance_meur,-52161.14006,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_meur,3116989.664,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,revenue_gdp_pct,43.9188187,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,social_contributions_gdp_pct,13.50640768,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,expenditure_gdp_pct,50.00599237,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,interest_gdp_pct,4.005788398,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,balance_gdp_pct,-6.087173673,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,primary_balance_gdp_pct,-2.081385275,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_gdp_pct,124.3771969,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_change_pp,2.408137251,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_change_interest_pp,4.005788398,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_change_nominal_growth_pp,-3.679036422,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_change_primary_deficit_pp,2.081385275,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2039,debt_stabilising_primary_balance_gdp_pct,0.3267519761,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,gdp_real_meur_2025,1950776.272,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,gdp_real_growth_pct,0.4294368358,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,potential_gdp_meur_2025,1911276.37,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,potential_growth_pct,0.2960261404,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,output_gap_pct,2.066676588,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,gdp_nominal_meur,2584216.507,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,gdp_nominal_growth_pct,3.117956716,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,gdp_per_capita_eur_2025,36275.38377,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,consumption_real_meur_2025,1114016.651,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,government_consumption_real_meur_2025,367000.9089,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,private_investment_real_meur_2025,354787.7247,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,government_investment_real_meur_2025,57256.45739,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,inventories_real_meur_2025,15142.07185,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,exports_real_meur_2025,676856.6374,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,imports_real_meur_2025,634284.1792,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,exports_long_run_real_meur_2025,676856.6374,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,imports_long_run_real_meur_2025,634284.1792,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,imports_gdp_pct,32.5144502,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,exports_gdp_pct,34.69678442,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,net_exports_gdp_pct,2.18233422,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,relative_price_domestic_foreign,0.9842804415,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,domestic_demand_net_of_imports_meur_2025,1473051.677,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,exports_net_of_import_content_meur_2025,477724.5948,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,private_capital_meur_2025,5144707.583,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,public_capital_meur_2025,1232955.33,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,private_capital_vs_reference,0.9930338828,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,labour_force_ths,25707.45517,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,employment_ths,23373.30529,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,unemployment_pct,9.079661401,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,productivity_per_hour_eur_2025,51.12196523,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,productivity_growth_pct,0.8241238459,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,wage_nominal_eur,60515.60157,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,wage_growth_pct,3.237593035,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,wage_real_eur_2025,45682.08558,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,compensation_meur,1240188.923,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,business_surplus_meur,1344027.584,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,disposable_income_meur,1659061.692,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,disposable_income_real_meur_2025,1252394.362,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,operational_saving_indicator_pct,11.04905254,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,inflation_cpi_pct,2.677023754,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,inflation_domestic_pct,2.677023754,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,inflation_gdp_deflator_pct,2.677023754,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,price_level_consumption,1.324711882,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,gdp_deflator,1.324711882,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,long_rate_pct,3.691480635,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,implicit_rate_pct,3.432172911,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,revenue_meur,1135572.837,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,expenditure_meur,1302281.99,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,interest_meur,106980.4749,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,balance_meur,-166709.1532,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,primary_balance_meur,-59728.67835,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_meur,3283698.817,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,revenue_gdp_pct,43.94263539,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,social_contributions_gdp_pct,13.48408997,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,expenditure_gdp_pct,50.39368749,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,interest_gdp_pct,4.139764397,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,balance_gdp_pct,-6.451052101,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,primary_balance_gdp_pct,-2.311287704,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_gdp_pct,127.0674809,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_change_pp,2.690284058,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_change_interest_pp,4.139764397,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_change_nominal_growth_pp,-3.760768043,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_change_primary_deficit_pp,2.311287704,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2040,debt_stabilising_primary_balance_gdp_pct,0.3789963539,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,gdp_real_meur_2025,1957067.5,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,gdp_real_growth_pct,0.3224987386,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,potential_gdp_meur_2025,1916332.773,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,potential_growth_pct,0.2645563233,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,output_gap_pct,2.12566044,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,gdp_nominal_meur,2664658.876,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,gdp_nominal_growth_pct,3.112833958,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,gdp_per_capita_eur_2025,36308.32947,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,consumption_real_meur_2025,1121952.583,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,government_consumption_real_meur_2025,367971.833,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,private_investment_real_meur_2025,356317.6249,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,government_investment_real_meur_2025,57407.93297,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,inventories_real_meur_2025,15190.90484,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,exports_real_meur_2025,677323.5765,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,imports_real_meur_2025,639096.9547,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,exports_long_run_real_meur_2025,677323.5765,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,imports_long_run_real_meur_2025,639096.9547,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,imports_gdp_pct,32.65584629,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,exports_gdp_pct,34.60910655,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,net_exports_gdp_pct,1.953260265,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,relative_price_domestic_foreign,0.9918204673,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,domestic_demand_net_of_imports_meur_2025,1479673.571,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,exports_net_of_import_content_meur_2025,477393.9295,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,private_capital_meur_2025,5192342.753,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,public_capital_meur_2025,1241045.05,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,private_capital_vs_reference,0.9957840808,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,labour_force_ths,25602.97133,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,employment_ths,23264.98411,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,unemployment_pct,9.131702649,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,productivity_per_hour_eur_2025,51.52562311,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,productivity_growth_pct,0.7895977381,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,wage_nominal_eur,62539.1789,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,wage_growth_pct,3.343893609,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,wage_real_eur_2025,45932.10623,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,compensation_meur,1275719.802,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,business_surplus_meur,1388939.074,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,disposable_income_meur,1716756.772,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,disposable_income_real_meur_2025,1260877.674,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,operational_saving_indicator_pct,11.018126,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,inflation_cpi_pct,2.781365351,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,inflation_domestic_pct,2.781365351,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,inflation_gdp_deflator_pct,2.781365351,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,price_level_consumption,1.36155696,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,gdp_deflator,1.36155696,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,long_rate_pct,3.745286316,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,implicit_rate_pct,3.479139922,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,revenue_meur,1171958.285,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,expenditure_meur,1354675.842,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,interest_meur,114244.4765,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,balance_meur,-182717.5572,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,primary_balance_meur,-68473.08075,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_meur,3466416.374,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,revenue_gdp_pct,43.98155034,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,social_contributions_gdp_pct,13.46734669,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,expenditure_gdp_pct,50.83862158,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,interest_gdp_pct,4.287395941,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,balance_gdp_pct,-6.857071233,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,primary_balance_gdp_pct,-2.569675292,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_gdp_pct,130.0885605,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_change_pp,3.021079587,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_change_interest_pp,4.287395941,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_change_nominal_growth_pp,-3.835991646,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_change_primary_deficit_pp,2.569675292,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2041,debt_stabilising_primary_balance_gdp_pct,0.4514042945,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,gdp_real_meur_2025,1961718.53,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,gdp_real_growth_pct,0.2376530108,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,potential_gdp_meur_2025,1921128.161,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,potential_growth_pct,0.2502377844,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,output_gap_pct,2.112840238,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,gdp_nominal_meur,2747188.123,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,gdp_nominal_growth_pct,3.097178704,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,gdp_per_capita_eur_2025,36316.53494,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,consumption_real_meur_2025,1129394.551,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,government_consumption_real_meur_2025,368892.6376,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,private_investment_real_meur_2025,357158.7276,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,government_investment_real_meur_2025,57551.58931,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,inventories_real_meur_2025,15227.00648,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,exports_real_meur_2025,677240.3181,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,imports_real_meur_2025,643746.2994,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,exports_long_run_real_meur_2025,677240.3181,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,imports_long_run_real_meur_2025,643746.2994,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,imports_gdp_pct,32.81542634,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,exports_gdp_pct,34.52280782,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,net_exports_gdp_pct,1.707381473,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,relative_price_domestic_foreign,1.00011234,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,domestic_demand_net_of_imports_meur_2025,1485147.503,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,exports_net_of_import_content_meur_2025,476571.0269,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,private_capital_meur_2025,5237960.916,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,public_capital_meur_2025,1248954.837,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,private_capital_vs_reference,0.9983335483,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,labour_force_ths,25495.86415,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,employment_ths,23146.68233,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,unemployment_pct,9.213972141,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,productivity_per_hour_eur_2025,51.9120466,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,productivity_growth_pct,0.7499637392,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,wage_nominal_eur,64676.39177,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,wage_growth_pct,3.417398346,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,wage_real_eur_2025,46184.26934,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,compensation_meur,1312607.543,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,business_surplus_meur,1434580.579,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,disposable_income_meur,1776601.018,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,disposable_income_real_meur_2025,1268639.417,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,operational_saving_indicator_pct,10.97592146,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,inflation_cpi_pct,2.852746056,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,inflation_domestic_pct,2.852746056,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,inflation_gdp_deflator_pct,2.852746056,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,price_level_consumption,1.400398722,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,gdp_deflator,1.400398722,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,long_rate_pct,3.805707908,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,implicit_rate_pct,3.52812512,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,revenue_meur,1209706.335,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,expenditure_meur,1410206.191,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,interest_meur,122299.5069,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,balance_meur,-200499.856,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,primary_balance_meur,-78200.34918,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_meur,3666916.23,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,revenue_gdp_pct,44.03434643,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,social_contributions_gdp_pct,13.45683745,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,expenditure_gdp_pct,51.33271287,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,interest_gdp_pct,4.451806771,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,balance_gdp_pct,-7.298366442,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,primary_balance_gdp_pct,-2.846559671,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_gdp_pct,133.4788907,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_change_pp,3.390330118,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_change_interest_pp,4.451806771,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_change_nominal_growth_pp,-3.908036324,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_change_primary_deficit_pp,2.846559671,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2042,debt_stabilising_primary_balance_gdp_pct,0.5437704468,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,gdp_real_meur_2025,1965032.182,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,gdp_real_growth_pct,0.168915752,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,potential_gdp_meur_2025,1925632.396,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,potential_growth_pct,0.23445781,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,output_gap_pct,2.046069929,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,gdp_nominal_meur,2831439.888,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,gdp_nominal_growth_pct,3.06683641,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,gdp_per_capita_eur_2025,36305.92616,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,consumption_real_meur_2025,1136344.362,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,government_consumption_real_meur_2025,369757.5352,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,private_investment_real_meur_2025,357429.715,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,government_investment_real_meur_2025,57686.52351,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,inventories_real_meur_2025,15252.7273,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,exports_real_meur_2025,676781.0815,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,imports_real_meur_2025,648219.763,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,exports_long_run_real_meur_2025,676781.0815,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,imports_long_run_real_meur_2025,648219.763,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,imports_gdp_pct,32.98774285,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,exports_gdp_pct,34.44122125,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,net_exports_gdp_pct,1.453478408,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,relative_price_domestic_foreign,1.008868557,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,domestic_demand_net_of_imports_meur_2025,1489620.828,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,exports_net_of_import_content_meur_2025,475411.3544,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,private_capital_meur_2025,5281112.976,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,public_capital_meur_2025,1256683.167,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,private_capital_vs_reference,1.000599396,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,labour_force_ths,25386.53296,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,employment_ths,23021.8338,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,unemployment_pct,9.314777897,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,productivity_per_hour_eur_2025,52.28173131,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,productivity_growth_pct,0.7121366528,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,wage_nominal_eur,66913.09132,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,wage_growth_pct,3.458293648,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,wage_real_eur_2025,46437.99021,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,compensation_meur,1350676.582,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,business_surplus_meur,1480763.307,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,disposable_income_meur,1838243.114,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,disposable_income_real_meur_2025,1275749.095,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,operational_saving_indicator_pct,10.92728448,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,inflation_cpi_pct,2.893033868,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,inflation_domestic_pct,2.893033868,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,inflation_gdp_deflator_pct,2.893033868,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,price_level_consumption,1.440912731,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,gdp_deflator,1.440912731,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,long_rate_pct,3.87351451,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,implicit_rate_pct,3.579933528,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,revenue_meur,1248603.826,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,expenditure_meur,1468601.623,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,interest_meur,131273.1636,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,balance_meur,-219997.7969,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,primary_balance_meur,-88724.63329,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_meur,3886914.027,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,revenue_gdp_pct,44.0978398,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,social_contributions_gdp_pct,13.4516713,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,expenditure_gdp_pct,51.8676603,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,interest_gdp_pct,4.636268781,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,balance_gdp_pct,-7.7698205,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,primary_balance_gdp_pct,-3.133551719,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_gdp_pct,137.2769397,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_change_pp,3.798049016,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_change_interest_pp,4.636268781,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_change_nominal_growth_pp,-3.971771484,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_change_primary_deficit_pp,3.133551719,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2043,debt_stabilising_primary_balance_gdp_pct,0.6644972971,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,gdp_real_meur_2025,1967433.184,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,gdp_real_growth_pct,0.1221864201,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,potential_gdp_meur_2025,1930173.84,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,potential_growth_pct,0.2358416502,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,output_gap_pct,1.930362121,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,gdp_nominal_meur,2917223.637,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,gdp_nominal_growth_pct,3.02968639,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,gdp_per_capita_eur_2025,36284.78391,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,consumption_real_meur_2025,1142904.123,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,government_consumption_real_meur_2025,370629.5774,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,private_investment_real_meur_2025,357228.2407,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,government_investment_real_meur_2025,57822.57236,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,inventories_real_meur_2025,15271.36406,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,exports_real_meur_2025,676110.2966,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,imports_real_meur_2025,652532.9892,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,exports_long_run_real_meur_2025,676110.2966,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,imports_long_run_real_meur_2025,652532.9892,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,imports_gdp_pct,33.16671663,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,exports_gdp_pct,34.3650957,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,net_exports_gdp_pct,1.198379061,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,relative_price_domestic_foreign,1.017809425,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,domestic_demand_net_of_imports_meur_2025,1493371.756,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,exports_net_of_import_content_meur_2025,474061.4284,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,private_capital_meur_2025,5321474.438,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,public_capital_meur_2025,1264238.413,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,private_capital_vs_reference,1.002512845,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,labour_force_ths,25279.85189,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,employment_ths,22896.06329,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,unemployment_pct,9.429598763,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,productivity_per_hour_eur_2025,52.63315251,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,productivity_growth_pct,0.6721682549,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,wage_nominal_eur,69235.26691,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,wage_growth_pct,3.470435379,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,wage_real_eur_2025,46693.63017,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,compensation_meur,1389915.983,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,business_surplus_meur,1527307.654,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,disposable_income_meur,1901316.515,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,disposable_income_real_meur_2025,1282285.375,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,operational_saving_indicator_pct,10.86975294,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,inflation_cpi_pct,2.903951735,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,inflation_domestic_pct,2.903951735,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,inflation_gdp_deflator_pct,2.903951735,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,price_level_consumption,1.482756142,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,gdp_deflator,1.482756142,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,long_rate_pct,3.949475491,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,implicit_rate_pct,3.635364823,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,revenue_meur,1288538.928,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,expenditure_meur,1529607.603,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,interest_meur,141303.5052,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,balance_meur,-241068.6757,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,primary_balance_meur,-99765.17042,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_meur,4127982.703,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,revenue_gdp_pct,44.17004275,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,social_contributions_gdp_pct,13.45221314,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,expenditure_gdp_pct,52.43367646,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,interest_gdp_pct,4.843766636,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,balance_gdp_pct,-8.263633702,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,primary_balance_gdp_pct,-3.419867066,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_gdp_pct,141.5038138,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_change_pp,4.226874101,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_change_interest_pp,4.843766636,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_change_nominal_growth_pp,-4.036759602,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_change_primary_deficit_pp,3.419867066,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2044,debt_stabilising_primary_balance_gdp_pct,0.8070070343,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,gdp_real_meur_2025,1969403.172,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,gdp_real_growth_pct,0.1001298163,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,potential_gdp_meur_2025,1935115.929,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,potential_growth_pct,0.256043747,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,output_gap_pct,1.771844362,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,gdp_nominal_meur,3004479.793,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,gdp_nominal_growth_pct,2.991068437,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,gdp_per_capita_eur_2025,36262.46583,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,consumption_real_meur_2025,1149239.661,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,government_consumption_real_meur_2025,371578.5513,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,private_investment_real_meur_2025,356671.401,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,government_investment_real_meur_2025,57970.62344,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,inventories_real_meur_2025,15286.65525,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,exports_real_meur_2025,675382.8458,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,imports_real_meur_2025,656726.566,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,exports_long_run_real_meur_2025,675382.8458,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,imports_long_run_real_meur_2025,656726.566,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,imports_gdp_pct,33.34647651,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,exports_gdp_pct,34.29378278,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,net_exports_gdp_pct,0.947306272,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,relative_price_domestic_foreign,1.026670821,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,domestic_demand_net_of_imports_meur_2025,1496744.172,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,exports_net_of_import_content_meur_2025,472658.9991,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,private_capital_meur_2025,5358857.373,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,public_capital_meur_2025,1271639.5,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,private_capital_vs_reference,1.004020312,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,labour_force_ths,25180.93741,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,employment_ths,22775.08648,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,unemployment_pct,9.554254836,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,productivity_per_hour_eur_2025,52.96571095,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,productivity_growth_pct,0.631842145,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,wage_nominal_eur,71628.12072,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,wage_growth_pct,3.456119864,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,wage_real_eur_2025,46951.43847,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,compensation_meur,1430355.377,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,business_surplus_meur,1574124.415,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,disposable_income_meur,1965615.864,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,disposable_income_real_meur_2025,1288439.392,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,operational_saving_indicator_pct,10.80374691,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,inflation_cpi_pct,2.888046825,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,inflation_domestic_pct,2.888046825,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,inflation_gdp_deflator_pct,2.888046825,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,price_level_consumption,1.525578833,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,gdp_deflator,1.525578833,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,long_rate_pct,4.034012973,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,implicit_rate_pct,3.695162045,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,revenue_meur,1329460.183,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,expenditure_meur,1593118.405,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,interest_meur,152535.6501,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,balance_meur,-263658.2223,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,primary_balance_meur,-111122.5723,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_meur,4391640.925,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,revenue_gdp_pct,44.24926359,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,social_contributions_gdp_pct,13.45844642,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,expenditure_gdp_pct,53.02476686,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,interest_gdp_pct,5.076940455,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,balance_gdp_pct,-8.775503266,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,primary_balance_gdp_pct,-3.698562811,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_gdp_pct,146.1697608,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_change_pp,4.665946996,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_change_interest_pp,5.076940455,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_change_nominal_growth_pp,-4.109556271,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_change_primary_deficit_pp,3.698562811,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2045,debt_stabilising_primary_balance_gdp_pct,0.9673841849,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,gdp_real_meur_2025,1971329.81,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,gdp_real_growth_pct,0.09782853568,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,potential_gdp_meur_2025,1940520.288,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,potential_growth_pct,0.2792783202,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,output_gap_pct,1.587693862,% del potencial,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,gdp_nominal_meur,3093119.221,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,gdp_nominal_growth_pct,2.950242102,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,gdp_per_capita_eur_2025,36246.70781,EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,consumption_real_meur_2025,1155469.626,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,government_consumption_real_meur_2025,372616.2896,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,private_investment_real_meur_2025,355905.1407,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,government_investment_real_meur_2025,58132.52282,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,inventories_real_meur_2025,15301.60996,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,exports_real_meur_2025,674739.6096,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,imports_real_meur_2025,660834.9889,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,exports_long_run_real_meur_2025,674739.6096,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,imports_long_run_real_meur_2025,660834.9889,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,imports_gdp_pct,33.52229473,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,exports_gdp_pct,34.22763691,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,net_exports_gdp_pct,0.7053421812,% PIB nominal,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,relative_price_domestic_foreign,1.035222645,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,domestic_demand_net_of_imports_meur_2025,1500000.713,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,exports_net_of_import_content_meur_2025,471329.0973,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,private_capital_meur_2025,5393231.071,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,public_capital_meur_2025,1278906.443,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,private_capital_vs_reference,1.005097557,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,labour_force_ths,25090.78149,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,employment_ths,22662.11797,miles de personas,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,unemployment_pct,9.679505268,% de activos,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,productivity_per_hour_eur_2025,53.28181387,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,productivity_growth_pct,0.5968067161,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,wage_nominal_eur,74076.54044,EUR por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,wage_growth_pct,3.418238111,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,wage_real_eur_2025,47211.01321,EUR de 2025 por asalariado,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,compensation_meur,1471910.993,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,business_surplus_meur,1621208.227,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,disposable_income_meur,2031051.812,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,disposable_income_real_meur_2025,1294445.088,millones EUR de 2025,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,operational_saving_indicator_pct,10.73629647,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,inflation_cpi_pct,2.849625819,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,inflation_domestic_pct,2.849625819,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,inflation_gdp_deflator_pct,2.849625819,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,price_level_consumption,1.569052122,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,gdp_deflator,1.569052122,indice 2025=1,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,long_rate_pct,4.127331913,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,implicit_rate_pct,3.759987525,%,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,revenue_meur,1371066.835,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,expenditure_meur,1658898.47,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,interest_meur,165125.1509,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,balance_meur,-287831.6349,millones EUR (negativo = deficit),simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,primary_balance_meur,-122706.484,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_meur,4679472.56,millones EUR,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,revenue_gdp_pct,44.32634947,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,social_contributions_gdp_pct,13.463234,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,expenditure_gdp_pct,53.63189556,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,interest_gdp_pct,5.338467068,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,balance_gdp_pct,-9.305546098,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,primary_balance_gdp_pct,-3.967079031,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_gdp_pct,151.2865243,% PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_change_pp,5.116763504,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_change_interest_pp,5.338467068,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_change_nominal_growth_pp,-4.188782594,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_change_primary_deficit_pp,3.967079031,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+cohortes_salarios_v1,neutral,2046,debt_stabilising_primary_balance_gdp_pct,1.149684473,% PIB,simulado,experimental_no_validado

@@ -1,0 +1,1555 @@
+escenario,politica,periodo,variable,valor,unidad,tipo,estado
+pensiones_central_v1,neutral,2026,gdp_real_meur_2025,1690836.041,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,gdp_real_growth_pct,0.04875949887,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,potential_gdp_meur_2025,1714491.433,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,potential_growth_pct,1.448476901,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,output_gap_pct,-1.379732298,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,gdp_nominal_meur,1736003.12,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,gdp_nominal_growth_pct,2.721348704,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,gdp_per_capita_eur_2025,33929.07116,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,consumption_real_meur_2025,943577.107,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,government_consumption_real_meur_2025,329214.5103,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,private_investment_real_meur_2025,298534.4139,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,government_investment_real_meur_2025,51361.33489,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,inventories_real_meur_2025,13124.39627,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,exports_real_meur_2025,611394.5548,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,imports_real_meur_2025,556370.2758,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,exports_long_run_real_meur_2025,611394.5548,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,imports_long_run_real_meur_2025,556370.2758,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,imports_gdp_pct,32.90504,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,exports_gdp_pct,36.15930462,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,net_exports_gdp_pct,3.254264615,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,relative_price_domestic_foreign,1.006581242,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,domestic_demand_net_of_imports_meur_2025,1261345.862,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,exports_net_of_import_content_meur_2025,429490.1795,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,private_capital_meur_2025,4649982.841,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,public_capital_meur_2025,1114285.189,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,private_capital_vs_reference,0.9979462228,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,labour_force_ths,25019.71063,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,employment_ths,22193.73381,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,unemployment_pct,11.29500202,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,productivity_per_hour_eur_2025,46.66500659,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,productivity_growth_pct,0.09008042697,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,wage_nominal_eur,43271.41251,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,wage_growth_pct,3.074292311,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,wage_real_eur_2025,42145.58315,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,compensation_meur,842038.2236,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,business_surplus_meur,893964.896,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,disposable_income_meur,1074878.296,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,disposable_income_real_meur_2025,1046912.268,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,operational_saving_indicator_pct,9.870469983,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,inflation_cpi_pct,2.671286699,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,inflation_domestic_pct,2.671286699,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,inflation_gdp_deflator_pct,2.671286699,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,price_level_consumption,1.026712867,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,gdp_deflator,1.026712867,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,long_rate_pct,3.21381,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,implicit_rate_pct,2.602746963,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,revenue_meur,749563.7803,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,expenditure_meur,806842.3432,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,interest_meur,44203.88318,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,balance_meur,-57278.56287,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,primary_balance_meur,-13074.6797,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_meur,1755633.563,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,revenue_gdp_pct,43.17755952,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,social_contributions_gdp_pct,13.26311209,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,expenditure_gdp_pct,46.47700998,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,interest_gdp_pct,2.546302059,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,balance_gdp_pct,-3.299450458,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,primary_balance_gdp_pct,-0.7531483986,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_gdp_pct,101.1307839,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_change_pp,0.6371187339,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_change_interest_pp,2.546302059,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_change_nominal_growth_pp,-2.662331724,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_change_primary_deficit_pp,0.7531483986,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2026,debt_stabilising_primary_balance_gdp_pct,-0.1160296647,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,gdp_real_meur_2025,1703281.467,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,gdp_real_growth_pct,0.7360516066,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,potential_gdp_meur_2025,1738237.186,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,potential_growth_pct,1.385002685,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,output_gap_pct,-2.010986699,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,gdp_nominal_meur,1785951.95,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,gdp_nominal_growth_pct,2.877231623,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,gdp_per_capita_eur_2025,33851.45166,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,consumption_real_meur_2025,957056.7786,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,government_consumption_real_meur_2025,333774.1401,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,private_investment_real_meur_2025,297142.6725,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,government_investment_real_meur_2025,52072.69075,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,inventories_real_meur_2025,13220.9986,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,exports_real_meur_2025,611843.6834,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,imports_real_meur_2025,561829.4968,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,exports_long_run_real_meur_2025,611843.6834,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,imports_long_run_real_meur_2025,561829.4968,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,imports_gdp_pct,32.98512357,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,exports_gdp_pct,35.92146661,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,net_exports_gdp_pct,2.93634303,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,relative_price_domestic_foreign,1.007820077,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,domestic_demand_net_of_imports_meur_2025,1274073.821,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,exports_net_of_import_content_meur_2025,429207.646,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,private_capital_meur_2025,4668126.543,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,public_capital_meur_2025,1121786.472,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,private_capital_vs_reference,0.994837518,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,labour_force_ths,25227.45545,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,employment_ths,22340.1924,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,unemployment_pct,11.44492381,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,productivity_per_hour_eur_2025,46.70030531,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,productivity_growth_pct,0.07564280133,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,wage_nominal_eur,44523.48892,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,wage_growth_pct,2.89354182,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,wage_real_eur_2025,42462.52735,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,compensation_meur,872120.4283,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,business_surplus_meur,913831.5221,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,disposable_income_meur,1114405.605,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,disposable_income_real_meur_2025,1062820.539,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,operational_saving_indicator_pct,9.951234121,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,inflation_cpi_pct,2.125534982,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,inflation_domestic_pct,2.125534982,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,inflation_gdp_deflator_pct,2.125534982,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,price_level_consumption,1.048536008,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,gdp_deflator,1.048536008,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,long_rate_pct,3.226552375,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,implicit_rate_pct,2.696317775,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,revenue_meur,775677.6212,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,expenditure_meur,843545.8659,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,interest_meur,47337.45981,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,balance_meur,-67868.24465,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,primary_balance_meur,-20530.78484,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_meur,1823501.808,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,revenue_gdp_pct,43.4321663,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,social_contributions_gdp_pct,13.35233331,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,expenditure_gdp_pct,47.23228224,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,interest_gdp_pct,2.650544982,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,balance_gdp_pct,-3.800115935,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,primary_balance_gdp_pct,-1.149570952,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_gdp_pct,102.1025122,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_change_pp,0.9717283034,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_change_interest_pp,2.650544982,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_change_nominal_growth_pp,-2.828387631,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_change_primary_deficit_pp,1.149570952,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2027,debt_stabilising_primary_balance_gdp_pct,-0.1778426486,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,gdp_real_meur_2025,1721273.963,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,gdp_real_growth_pct,1.056343043,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,potential_gdp_meur_2025,1760856.179,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,potential_growth_pct,1.301260448,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,output_gap_pct,-2.247896039,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,gdp_nominal_meur,1836964.942,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,gdp_nominal_growth_pct,2.856347385,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,gdp_per_capita_eur_2025,33898.32267,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,consumption_real_meur_2025,971315.3598,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,government_consumption_real_meur_2025,338117.411,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,private_investment_real_meur_2025,298467.7785,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,government_investment_real_meur_2025,52750.29208,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,inventories_real_meur_2025,13360.6577,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,exports_real_meur_2025,614909.3876,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,imports_real_meur_2025,567646.9241,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,exports_long_run_real_meur_2025,614909.3876,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,imports_long_run_real_meur_2025,567646.9241,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,imports_gdp_pct,32.97830191,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,exports_gdp_pct,35.72408582,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,net_exports_gdp_pct,2.745783906,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,relative_price_domestic_foreign,1.005658094,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,domestic_demand_net_of_imports_meur_2025,1290028.645,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,exports_net_of_import_content_meur_2025,431245.3173,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,private_capital_meur_2025,4686506.729,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,public_capital_meur_2025,1129665.305,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,private_capital_vs_reference,0.9913820731,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,labour_force_ths,25422.67679,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,employment_ths,22511.44848,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,unemployment_pct,11.45130521,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,productivity_per_hour_eur_2025,46.83459478,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,productivity_growth_pct,0.2875558697,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,wage_nominal_eur,45602.80426,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,wage_growth_pct,2.424148161,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,wage_real_eur_2025,42730.76627,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,compensation_meur,900109.512,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,business_surplus_meur,936855.4302,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,disposable_income_meur,1152974.914,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,disposable_income_real_meur_2025,1080361.227,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,operational_saving_indicator_pct,10.09346363,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,inflation_cpi_pct,1.781188876,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,inflation_domestic_pct,1.781188876,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,inflation_gdp_deflator_pct,1.781188876,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,price_level_consumption,1.067212415,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,gdp_deflator,1.067212415,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,long_rate_pct,3.245986941,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,implicit_rate_pct,2.778768149,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,revenue_meur,800681.0427,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,expenditure_meur,877892.4301,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,interest_meur,50670.88743,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,balance_meur,-77211.3874,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,primary_balance_meur,-26540.49997,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_meur,1900713.195,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,revenue_gdp_pct,43.58717057,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,social_contributions_gdp_pct,13.39680718,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,expenditure_gdp_pct,47.79037476,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,interest_gdp_pct,2.758402529,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,balance_gdp_pct,-4.203204189,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,primary_balance_gdp_pct,-1.44480166,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_gdp_pct,103.4703032,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_change_pp,1.367791003,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_change_interest_pp,2.758402529,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_change_nominal_growth_pp,-2.835413186,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_change_primary_deficit_pp,1.44480166,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2028,debt_stabilising_primary_balance_gdp_pct,-0.07701065619,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,gdp_real_meur_2025,1742611.272,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,gdp_real_growth_pct,1.23962307,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,potential_gdp_meur_2025,1781802.255,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,potential_growth_pct,1.189539272,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,output_gap_pct,-2.199513601,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,gdp_nominal_meur,1888059.351,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,gdp_nominal_growth_pct,2.781458028,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,gdp_per_capita_eur_2025,34030.98772,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,consumption_real_meur_2025,986088.9228,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,government_consumption_real_meur_2025,342139.4504,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,private_investment_real_meur_2025,301455.0599,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,government_investment_real_meur_2025,53377.77752,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,inventories_real_meur_2025,13526.27949,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,exports_real_meur_2025,619662.5157,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,imports_real_meur_2025,573638.7343,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,exports_long_run_real_meur_2025,619662.5157,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,imports_long_run_real_meur_2025,573638.7343,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,imports_gdp_pct,32.91834178,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,exports_gdp_pct,35.55942314,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,net_exports_gdp_pct,2.64108136,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,relative_price_domestic_foreign,1.00095473,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,domestic_demand_net_of_imports_meur_2025,1307833.885,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,exports_net_of_import_content_meur_2025,434777.3865,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,private_capital_meur_2025,4706771.385,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,public_capital_meur_2025,1137856.471,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,private_capital_vs_reference,0.9880264152,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,labour_force_ths,25593.45403,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,employment_ths,22704.62429,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,unemployment_pct,11.28737739,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,productivity_per_hour_eur_2025,47.01174881,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,productivity_growth_pct,0.3782546508,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,wage_nominal_eur,46581.31708,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,wage_growth_pct,2.145729485,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,wage_real_eur_2025,42992.8901,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,compensation_meur,927313.2068,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,business_surplus_meur,960746.1443,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,disposable_income_meur,1190772.705,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,disposable_income_real_meur_2025,1099040.629,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,operational_saving_indicator_pct,10.27730034,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,inflation_cpi_pct,1.522956043,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,inflation_domestic_pct,1.522956043,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,inflation_gdp_deflator_pct,1.522956043,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,price_level_consumption,1.083465591,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,gdp_deflator,1.083465591,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,long_rate_pct,3.273342761,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,implicit_rate_pct,2.852954341,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,revenue_meur,825042.122,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,expenditure_meur,910287.5565,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,interest_meur,54226.47961,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,balance_meur,-85245.43448,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,primary_balance_meur,-31018.95487,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_meur,1985958.629,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,revenue_gdp_pct,43.69789125,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,social_contributions_gdp_pct,13.42438826,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,expenditure_gdp_pct,48.21286767,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,interest_gdp_pct,2.872074947,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,balance_gdp_pct,-4.514976419,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,primary_balance_gdp_pct,-1.642901472,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_gdp_pct,105.1851801,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_change_pp,1.714876956,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_change_interest_pp,2.872074947,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_change_nominal_growth_pp,-2.800099463,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_change_primary_deficit_pp,1.642901472,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2029,debt_stabilising_primary_balance_gdp_pct,0.07197548432,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,gdp_real_meur_2025,1766400.181,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,gdp_real_growth_pct,1.365130025,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,potential_gdp_meur_2025,1800900.832,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,potential_growth_pct,1.071868502,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,output_gap_pct,-1.915744041,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,gdp_nominal_meur,1940264.903,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,gdp_nominal_growth_pct,2.765037641,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,gdp_per_capita_eur_2025,34234.39557,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,consumption_real_meur_2025,1001043.94,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,government_consumption_real_meur_2025,345806.7354,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,private_investment_real_meur_2025,305917.4312,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,government_investment_real_meur_2025,53949.91711,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,inventories_real_meur_2025,13710.9308,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,exports_real_meur_2025,625722.7428,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,imports_real_meur_2025,579751.5154,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,exports_long_run_real_meur_2025,625722.7428,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,imports_long_run_real_meur_2025,579751.5154,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,imports_gdp_pct,32.82107427,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,exports_gdp_pct,35.42361178,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,net_exports_gdp_pct,2.602537513,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,relative_price_domestic_foreign,0.9948808431,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,domestic_demand_net_of_imports_meur_2025,1326933.638,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,exports_net_of_import_content_meur_2025,439466.5433,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,private_capital_meur_2025,4730282.533,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,public_capital_meur_2025,1146292.129,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,private_capital_vs_reference,0.9851440728,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,labour_force_ths,25734.8449,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,employment_ths,22899.8724,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,unemployment_pct,11.01608544,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,productivity_per_hour_eur_2025,47.24721848,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,productivity_growth_pct,0.5008740974,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,wage_nominal_eur,47499.38026,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,wage_growth_pct,1.970882843,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,wage_real_eur_2025,43243.01996,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,compensation_meur,953721.0477,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,business_surplus_meur,986543.8551,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,disposable_income_meur,1228202.318,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,disposable_income_real_meur_2025,1118144.638,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,operational_saving_indicator_pct,10.47276839,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,inflation_cpi_pct,1.381054427,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,inflation_domestic_pct,1.381054427,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,inflation_gdp_deflator_pct,1.381054427,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,price_level_consumption,1.09842884,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,gdp_deflator,1.09842884,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,long_rate_pct,3.3076403,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,implicit_rate_pct,2.921157235,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,revenue_meur,849008.6423,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,expenditure_meur,941220.098,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,interest_meur,58012.97419,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,balance_meur,-92211.45577,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,primary_balance_meur,-34198.48158,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_meur,2078170.085,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,revenue_gdp_pct,43.7573571,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,social_contributions_gdp_pct,13.43022407,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,expenditure_gdp_pct,48.50987598,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,interest_gdp_pct,2.989951223,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,balance_gdp_pct,-4.752518877,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,primary_balance_gdp_pct,-1.762567654,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_gdp_pct,107.107544,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_change_pp,1.922363904,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_change_interest_pp,2.989951223,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_change_nominal_growth_pp,-2.830154973,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_change_primary_deficit_pp,1.762567654,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2030,debt_stabilising_primary_balance_gdp_pct,0.1597962501,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,gdp_real_meur_2025,1791691.042,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,gdp_real_growth_pct,1.431774126,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,potential_gdp_meur_2025,1818705.2,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,potential_growth_pct,0.9886367812,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,output_gap_pct,-1.485351096,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,gdp_nominal_meur,1994414.998,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,gdp_nominal_growth_pct,2.790860923,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,gdp_per_capita_eur_2025,34490.58596,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,consumption_real_meur_2025,1016091.083,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,government_consumption_real_meur_2025,349225.508,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,private_investment_real_meur_2025,311411.081,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,government_investment_real_meur_2025,54483.28583,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,inventories_real_meur_2025,13907.24036,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,exports_real_meur_2025,632549.6436,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,imports_real_meur_2025,585976.7997,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,exports_long_run_real_meur_2025,632549.6436,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,imports_long_run_real_meur_2025,585976.7997,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,imports_gdp_pct,32.70523689,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,exports_gdp_pct,35.30461607,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,net_exports_gdp_pct,2.599379176,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,relative_price_domestic_foreign,0.9884424271,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,domestic_demand_net_of_imports_meur_2025,1346857.587,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,exports_net_of_import_content_meur_2025,444833.4548,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,private_capital_meur_2025,4757876.662,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,public_capital_meur_2025,1154923.729,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,private_capital_vs_reference,0.9829612874,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,labour_force_ths,25852.67579,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,employment_ths,23088.61659,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,unemployment_pct,10.69157877,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,productivity_per_hour_eur_2025,47.53192665,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,productivity_growth_pct,0.6025924302,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,wage_nominal_eur,48407.21848,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,wage_growth_pct,1.911263294,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,wage_real_eur_2025,43486.82688,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,compensation_meur,979960.1192,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,business_surplus_meur,1014454.879,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,disposable_income_meur,1265884.993,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,disposable_income_real_meur_2025,1137213.07,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,operational_saving_indicator_pct,10.65077334,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,inflation_cpi_pct,1.33990242,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,inflation_domestic_pct,1.33990242,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,inflation_gdp_deflator_pct,1.33990242,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,price_level_consumption,1.113146715,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,gdp_deflator,1.113146715,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,long_rate_pct,3.346087578,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,implicit_rate_pct,2.984896786,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,revenue_meur,873114.5937,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,expenditure_meur,971533.9595,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,interest_meur,62031.23209,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,balance_meur,-98419.36585,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,primary_balance_meur,-36388.13376,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_meur,2176589.451,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,revenue_gdp_pct,43.77797974,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,social_contributions_gdp_pct,13.41968696,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,expenditure_gdp_pct,48.71272832,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,interest_gdp_pct,3.110246973,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,balance_gdp_pct,-4.934748583,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,primary_balance_gdp_pct,-1.824501611,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_gdp_pct,109.13423,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_change_pp,2.026685974,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_change_interest_pp,3.110246973,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_change_nominal_growth_pp,-2.908062609,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_change_primary_deficit_pp,1.824501611,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2031,debt_stabilising_primary_balance_gdp_pct,0.2021843634,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,gdp_real_meur_2025,1817276.419,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,gdp_real_growth_pct,1.42800158,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,potential_gdp_meur_2025,1834718.865,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,potential_growth_pct,0.8804981414,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,output_gap_pct,-0.950687707,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,gdp_nominal_meur,2050966.454,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,gdp_nominal_growth_pct,2.835490922,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,gdp_per_capita_eur_2025,34775.43018,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,consumption_real_meur_2025,1030894.437,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,government_consumption_real_meur_2025,352300.4321,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,private_investment_real_meur_2025,317595.2601,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,government_investment_real_meur_2025,54963.01015,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,inventories_real_meur_2025,14105.83597,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,exports_real_meur_2025,639658.7544,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,imports_real_meur_2025,592241.3117,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,exports_long_run_real_meur_2025,639658.7544,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,imports_long_run_real_meur_2025,592241.3117,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,imports_gdp_pct,32.58950073,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,exports_gdp_pct,35.19875941,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,net_exports_gdp_pct,2.609258682,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,relative_price_domestic_foreign,0.982508607,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,domestic_demand_net_of_imports_meur_2025,1366828.331,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,exports_net_of_import_content_meur_2025,450448.0878,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,private_capital_meur_2025,4789999.323,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,public_capital_meur_2025,1163689.79,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,private_capital_vs_reference,0.9816299228,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,labour_force_ths,25938.67483,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,employment_ths,23255.51687,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,unemployment_pct,10.34423684,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,productivity_per_hour_eur_2025,47.86468471,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,productivity_growth_pct,0.7000727386,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,wage_nominal_eur,49347.98154,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,wage_growth_pct,1.943435477,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,wage_real_eur_2025,43725.20232,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,compensation_meur,1006226.502,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,business_surplus_meur,1044739.952,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,disposable_income_meur,1304505.352,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,disposable_income_real_meur_2025,1155868.157,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,operational_saving_indicator_pct,10.8121085,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,inflation_cpi_pct,1.387673345,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,inflation_domestic_pct,1.387673345,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,inflation_gdp_deflator_pct,1.387673345,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,price_level_consumption,1.128593555,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,gdp_deflator,1.128593555,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,long_rate_pct,3.386621298,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,implicit_rate_pct,3.045155463,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,revenue_meur,897672.4152,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,expenditure_meur,1002098.392,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,interest_meur,66280.53258,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,balance_meur,-104425.9771,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,primary_balance_meur,-38145.44457,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_meur,2281015.428,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,revenue_gdp_pct,43.76826415,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,social_contributions_gdp_pct,13.39421333,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,expenditure_gdp_pct,48.85981389,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,interest_gdp_pct,3.231673168,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,balance_gdp_pct,-5.09154974,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,primary_balance_gdp_pct,-1.859876572,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_gdp_pct,111.2166132,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_change_pp,2.082383199,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_change_interest_pp,3.231673168,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_change_nominal_growth_pp,-3.009166541,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_change_primary_deficit_pp,1.859876572,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2032,debt_stabilising_primary_balance_gdp_pct,0.2225066268,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,gdp_real_meur_2025,1842173.316,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,gdp_real_growth_pct,1.370011576,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,potential_gdp_meur_2025,1848996.126,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,potential_growth_pct,0.778171553,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,output_gap_pct,-0.3690007565,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,gdp_nominal_meur,2110359.179,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,gdp_nominal_growth_pct,2.895840893,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,gdp_per_capita_eur_2025,35068.41729,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,consumption_real_meur_2025,1045251.188,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,government_consumption_real_meur_2025,355041.9338,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,private_investment_real_meur_2025,324082.8893,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,government_investment_real_meur_2025,55390.71666,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,inventories_real_meur_2025,14299.08755,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,exports_real_meur_2025,646603.9311,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,imports_real_meur_2025,598496.4304,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,exports_long_run_real_meur_2025,646603.9311,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,imports_long_run_real_meur_2025,598496.4304,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,imports_gdp_pct,32.488606,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,exports_gdp_pct,35.10005956,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,net_exports_gdp_pct,2.611453562,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,relative_price_domestic_foreign,0.9777425521,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,domestic_demand_net_of_imports_meur_2025,1386259.465,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,exports_net_of_import_content_meur_2025,455913.8511,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,private_capital_meur_2025,4826682.253,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,public_capital_meur_2025,1172532.915,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,private_capital_vs_reference,0.9812053442,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,labour_force_ths,25992.95464,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,employment_ths,23392.00376,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,unemployment_pct,10.0063687,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,productivity_per_hour_eur_2025,48.23733099,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,productivity_growth_pct,0.7785411915,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,wage_nominal_eur,50360.48796,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,wage_growth_pct,2.051768657,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,wage_real_eur_2025,43960.64329,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,compensation_meur,1032898.665,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,business_surplus_meur,1077460.515,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,disposable_income_meur,1344628.923,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,disposable_income_real_meur_2025,1173752.575,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,operational_saving_indicator_pct,10.94791099,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,inflation_cpi_pct,1.505207795,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,inflation_domestic_pct,1.505207795,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,inflation_gdp_deflator_pct,1.505207795,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,price_level_consumption,1.145581233,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,gdp_deflator,1.145581233,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,long_rate_pct,3.428268961,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,implicit_rate_pct,3.102622488,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,revenue_meur,923044.8678,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,expenditure_meur,1033708.489,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,interest_meur,70771.29763,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,balance_meur,-110663.6209,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,primary_balance_meur,-39892.32327,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_meur,2391679.049,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,revenue_gdp_pct,43.73875674,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,social_contributions_gdp_pct,13.35766781,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,expenditure_gdp_pct,48.98258547,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,interest_gdp_pct,3.353519075,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,balance_gdp_pct,-5.243828728,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,primary_balance_gdp_pct,-1.890309653,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_gdp_pct,113.3304261,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_change_pp,2.113812843,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_change_interest_pp,3.353519075,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_change_nominal_growth_pp,-3.130015885,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_change_primary_deficit_pp,1.890309653,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2033,debt_stabilising_primary_balance_gdp_pct,0.2235031902,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,gdp_real_meur_2025,1865609.415,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,gdp_real_growth_pct,1.27219841,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,potential_gdp_meur_2025,1861823.496,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,potential_growth_pct,0.6937478082,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,output_gap_pct,0.2033447238,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,gdp_nominal_meur,2172927.643,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,gdp_nominal_growth_pct,2.964825342,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,gdp_per_capita_eur_2025,35352.62599,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,consumption_real_meur_2025,1059031.163,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,government_consumption_real_meur_2025,357505.0295,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,private_investment_real_meur_2025,330500.4652,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,government_investment_real_meur_2025,55774.98854,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,inventories_real_meur_2025,14481.00032,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,exports_real_meur_2025,653018.9723,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,imports_real_meur_2025,604702.2032,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,exports_long_run_real_meur_2025,653018.9723,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,imports_long_run_real_meur_2025,604702.2032,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,imports_gdp_pct,32.41311917,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,exports_gdp_pct,35.00298438,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,net_exports_gdp_pct,2.589865205,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,relative_price_domestic_foreign,0.974592341,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,domestic_demand_net_of_imports_meur_2025,1404704.718,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,exports_net_of_import_content_meur_2025,460904.6974,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,private_capital_meur_2025,4867581.783,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,public_capital_meur_2025,1181406.587,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,private_capital_vs_reference,0.9816506874,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,labour_force_ths,26019.52466,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,employment_ths,23493.88138,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,unemployment_pct,9.70672338,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,productivity_per_hour_eur_2025,48.63917065,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,productivity_growth_pct,0.8330470299,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,wage_nominal_eur,51475.64158,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,wage_growth_pct,2.214342366,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,wage_real_eur_2025,44195.41622,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,compensation_meur,1060368.704,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,business_surplus_meur,1112558.939,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,disposable_income_meur,1386707.09,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,disposable_income_real_meur_2025,1190584.422,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,operational_saving_indicator_pct,11.04946924,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,inflation_cpi_pct,1.671363868,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,inflation_domestic_pct,1.671363868,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,inflation_gdp_deflator_pct,1.671363868,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,price_level_consumption,1.164728064,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,gdp_deflator,1.164728064,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,long_rate_pct,3.470545218,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,implicit_rate_pct,3.157810897,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,revenue_meur,949560.5728,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,expenditure_meur,1067063.087,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,interest_meur,75524.70164,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,balance_meur,-117502.5141,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,primary_balance_meur,-41977.81243,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_meur,2509181.563,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,revenue_gdp_pct,43.69959469,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,social_contributions_gdp_pct,13.31438571,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,expenditure_gdp_pct,49.1071615,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,interest_gdp_pct,3.475711761,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,balance_gdp_pct,-5.407566812,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,primary_balance_gdp_pct,-1.931855051,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_gdp_pct,115.4746948,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_change_pp,2.144268709,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_change_interest_pp,3.475711761,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_change_nominal_growth_pp,-3.263298103,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_change_primary_deficit_pp,1.931855051,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2034,debt_stabilising_primary_balance_gdp_pct,0.2124136578,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,gdp_real_meur_2025,1886945.25,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,gdp_real_growth_pct,1.143638879,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,potential_gdp_meur_2025,1873315.104,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,potential_growth_pct,0.6172232787,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,output_gap_pct,0.7275949675,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,gdp_nominal_meur,2238775.434,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,gdp_nominal_growth_pct,3.030371993,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,gdp_per_capita_eur_2025,35613.46326,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,consumption_real_meur_2025,1072105.044,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,government_consumption_real_meur_2025,359711.6337,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,private_investment_real_meur_2025,336537.399,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,government_investment_real_meur_2025,56119.24475,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,inventories_real_meur_2025,14646.61067,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,exports_real_meur_2025,658635.2915,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,imports_real_meur_2025,610809.974,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,exports_long_run_real_meur_2025,658635.2915,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,imports_long_run_real_meur_2025,610809.974,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,imports_gdp_pct,32.37030719,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,exports_gdp_pct,34.90484377,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,net_exports_gdp_pct,2.534536573,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,relative_price_domestic_foreign,0.9733062583,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,domestic_demand_net_of_imports_meur_2025,1421764.119,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,exports_net_of_import_content_meur_2025,465181.1314,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,private_capital_meur_2025,4912064.275,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,public_capital_meur_2025,1190269.569,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,private_capital_vs_reference,0.982865042,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,labour_force_ths,26020.56078,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,employment_ths,23558.5822,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,unemployment_pct,9.461666095,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,productivity_per_hour_eur_2025,49.06031777,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,productivity_growth_pct,0.8658599949,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,wage_nominal_eur,52715.35874,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,wage_growth_pct,2.40835689,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,wage_real_eur_2025,44430.98414,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,compensation_meur,1088896.691,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,business_surplus_meur,1149878.743,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,disposable_income_meur,1431096.923,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,disposable_income_real_meur_2025,1206195.807,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,operational_saving_indicator_pct,11.11683209,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,inflation_cpi_pct,1.865399678,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,inflation_domestic_pct,1.865399678,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,inflation_gdp_deflator_pct,1.865399678,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,price_level_consumption,1.186454898,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,gdp_deflator,1.186454898,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,long_rate_pct,3.513430593,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,implicit_rate_pct,3.211153852,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,revenue_meur,977437.2219,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,expenditure_meur,1102750.055,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,interest_meur,80573.68041,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,balance_meur,-125312.8334,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,primary_balance_meur,-44739.15295,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_meur,2634494.397,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,revenue_gdp_pct,43.65945808,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,social_contributions_gdp_pct,13.26791155,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,expenditure_gdp_pct,49.25684098,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,interest_gdp_pct,3.599006814,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,balance_gdp_pct,-5.597382903,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,primary_balance_gdp_pct,-1.998376089,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_gdp_pct,117.6756881,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_change_pp,2.200993333,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_change_interest_pp,3.599006814,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_change_nominal_growth_pp,-3.39638957,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_change_primary_deficit_pp,1.998376089,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2035,debt_stabilising_primary_balance_gdp_pct,0.2026172436,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,gdp_real_meur_2025,1905759.763,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,gdp_real_growth_pct,0.9970884179,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,potential_gdp_meur_2025,1883627.456,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,potential_growth_pct,0.5504868182,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,output_gap_pct,1.174983205,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,gdp_nominal_meur,2307859.695,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,gdp_nominal_growth_pct,3.085805773,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,gdp_per_capita_eur_2025,35840.48642,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,consumption_real_meur_2025,1084391.292,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,government_consumption_real_meur_2025,361691.7989,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,private_investment_real_meur_2025,341944.7891,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,government_investment_real_meur_2025,56428.1738,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,inventories_real_meur_2025,14792.65033,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,exports_real_meur_2025,663287.4208,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,imports_real_meur_2025,616776.3619,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,exports_long_run_real_meur_2025,663287.4208,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,imports_long_run_real_meur_2025,616776.3619,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,imports_gdp_pct,32.3638044,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,exports_gdp_pct,34.80435645,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,net_exports_gdp_pct,2.440552046,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,relative_price_domestic_foreign,0.9739560509,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,domestic_demand_net_of_imports_meur_2025,1437164.338,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,exports_net_of_import_content_meur_2025,468595.4248,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,private_capital_meur_2025,4959285.207,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,public_capital_meur_2025,1199086.96,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,private_capital_vs_reference,0.9847009255,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,labour_force_ths,25999.25085,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,employment_ths,23586.45987,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,unemployment_pct,9.280232704,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,productivity_per_hour_eur_2025,49.49092822,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,productivity_growth_pct,0.8777163976,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,wage_nominal_eur,54093.24656,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,wage_growth_pct,2.61382612,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,wage_real_eur_2025,44668.54416,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,compensation_meur,1118680.765,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,business_surplus_meur,1189178.93,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,disposable_income_meur,1478012.369,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,disposable_income_real_meur_2025,1220497.289,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,operational_saving_indicator_pct,11.15168369,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,inflation_cpi_pct,2.068096604,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,inflation_domestic_pct,2.068096604,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,inflation_gdp_deflator_pct,2.068096604,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,price_level_consumption,1.210991931,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,gdp_deflator,1.210991931,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,long_rate_pct,3.557450459,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,implicit_rate_pct,3.263098343,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,revenue_meur,1006812.994,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,expenditure_meur,1141202.439,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,interest_meur,85966.14299,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,balance_meur,-134389.4456,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,primary_balance_meur,-48423.30261,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_meur,2768883.842,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,revenue_gdp_pct,43.62539871,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,social_contributions_gdp_pct,13.22143702,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,expenditure_gdp_pct,49.44851897,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,interest_gdp_pct,3.724929343,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,balance_gdp_pct,-5.823120265,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,primary_balance_gdp_pct,-2.098190922,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_gdp_pct,119.9762641,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_change_pp,2.300575964,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_change_interest_pp,3.724929343,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_change_nominal_growth_pp,-3.522544301,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_change_primary_deficit_pp,2.098190922,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2036,debt_stabilising_primary_balance_gdp_pct,0.202385042,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,gdp_real_meur_2025,1921850.904,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,gdp_real_growth_pct,0.8443426149,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,potential_gdp_meur_2025,1892626.089,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,potential_growth_pct,0.4777288788,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,output_gap_pct,1.544141017,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,gdp_nominal_meur,2380075.842,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,gdp_nominal_growth_pct,3.129139364,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,gdp_per_capita_eur_2025,36027.54296,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,consumption_real_meur_2025,1095874.538,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,government_consumption_real_meur_2025,363419.705,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,private_investment_real_meur_2025,346615.0925,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,government_investment_real_meur_2025,56697.74748,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,inventories_real_meur_2025,14917.55098,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,exports_real_meur_2025,666910.9779,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,imports_real_meur_2025,622584.7075,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,exports_long_run_real_meur_2025,666910.9779,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,imports_long_run_real_meur_2025,622584.7075,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,imports_gdp_pct,32.3950576,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,exports_gdp_pct,34.70149408,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,net_exports_gdp_pct,2.306436485,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,relative_price_domestic_foreign,0.9764927935,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,domestic_demand_net_of_imports_meur_2025,1450760.864,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,exports_net_of_import_content_meur_2025,471090.0406,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,private_capital_meur_2025,5008343.187,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,public_capital_meur_2025,1207821.229,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,private_capital_vs_reference,0.9870071911,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,labour_force_ths,25955.0735,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,employment_ths,23578.43083,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,unemployment_pct,9.156755668,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,productivity_per_hour_eur_2025,49.92579639,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,productivity_growth_pct,0.8786825896,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,wage_nominal_eur,55615.14089,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,wage_growth_pct,2.813464583,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,wage_real_eur_2025,44907.81636,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,compensation_meur,1149762.93,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,business_surplus_meur,1230312.912,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,disposable_income_meur,1527787.462,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,disposable_income_real_meur_2025,1233649.645,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,operational_saving_indicator_pct,11.16809034,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,inflation_cpi_pct,2.265666759,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,inflation_domestic_pct,2.265666759,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,inflation_gdp_deflator_pct,2.265666759,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,price_level_consumption,1.238428973,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,gdp_deflator,1.238428973,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,long_rate_pct,3.603461978,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,implicit_rate_pct,3.314152888,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,revenue_meur,1037767.829,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,expenditure_meur,1182908.316,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,interest_meur,91765.04382,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,balance_meur,-145140.4874,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,primary_balance_meur,-53375.44362,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_meur,2914024.33,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,revenue_gdp_pct,43.60230085,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,social_contributions_gdp_pct,13.17616885,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,expenditure_gdp_pct,49.70044634,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,interest_gdp_pct,3.855551248,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,balance_gdp_pct,-6.098145484,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,primary_balance_gdp_pct,-2.242594235,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_gdp_pct,122.4340955,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_change_pp,2.457831476,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_change_interest_pp,3.855551248,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_change_nominal_growth_pp,-3.640314007,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_change_primary_deficit_pp,2.242594235,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2037,debt_stabilising_primary_balance_gdp_pct,0.2152372412,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,gdp_real_meur_2025,1935063.64,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,gdp_real_growth_pct,0.6875005362,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,potential_gdp_meur_2025,1900231.878,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,potential_growth_pct,0.4018643204,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,output_gap_pct,1.833026929,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,gdp_nominal_meur,2455091.084,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,gdp_nominal_growth_pct,3.151800497,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,gdp_per_capita_eur_2025,36169.70729,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,consumption_real_meur_2025,1106443.585,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,government_consumption_real_meur_2025,364880.1592,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,private_investment_real_meur_2025,350455.5197,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,government_investment_real_meur_2025,56925.5955,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,inventories_real_meur_2025,15020.10922,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,exports_real_meur_2025,669517.7588,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,imports_real_meur_2025,628179.0872,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,exports_long_run_real_meur_2025,669517.7588,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,imports_long_run_real_meur_2025,628179.0872,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,imports_gdp_pct,32.46296785,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,exports_gdp_pct,34.59926305,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,net_exports_gdp_pct,2.136295197,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,relative_price_domestic_foreign,0.9807766633,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,domestic_demand_net_of_imports_meur_2025,1462388.077,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,exports_net_of_import_content_meur_2025,472675.563,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,private_capital_meur_2025,5058298.116,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,public_capital_meur_2025,1216433.975,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,private_capital_vs_reference,0.9896307128,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,labour_force_ths,25888.34458,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,employment_ths,23536.16015,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,unemployment_pct,9.08588198,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,productivity_per_hour_eur_2025,50.35931915,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,productivity_growth_pct,0.8683341928,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,wage_nominal_eur,57282.10236,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,wage_growth_pct,2.99731592,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,wage_real_eur_2025,45148.83958,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,compensation_meur,1182101.915,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,business_surplus_meur,1272989.169,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,disposable_income_meur,1580290.236,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,disposable_income_real_meur_2025,1245559.562,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,operational_saving_indicator_pct,11.16895424,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,inflation_cpi_pct,2.447473567,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,inflation_domestic_pct,2.447473567,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,inflation_gdp_deflator_pct,2.447473567,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,price_level_consumption,1.268739195,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,gdp_deflator,1.268739195,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,long_rate_pct,3.652618608,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,implicit_rate_pct,3.364922746,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,revenue_meur,1070221.245,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,expenditure_meur,1227901.476,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,interest_meur,98054.66749,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,balance_meur,-157680.2301,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,primary_balance_meur,-59625.5626,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_meur,3071704.56,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,revenue_gdp_pct,43.5919161,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,social_contributions_gdp_pct,13.13344315,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,expenditure_gdp_pct,50.01449778,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,interest_gdp_pct,3.993931962,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,balance_gdp_pct,-6.422581677,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,primary_balance_gdp_pct,-2.428649715,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_gdp_pct,125.1157067,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_change_pp,2.681611172,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_change_interest_pp,3.993931962,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_change_nominal_growth_pp,-3.740970505,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_change_primary_deficit_pp,2.428649715,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2038,debt_stabilising_primary_balance_gdp_pct,0.252961457,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,gdp_real_meur_2025,1945597.941,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,gdp_real_growth_pct,0.5443904441,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,potential_gdp_meur_2025,1906705.385,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,potential_growth_pct,0.3406693514,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,output_gap_pct,2.039777947,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,gdp_nominal_meur,2532782.855,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,gdp_nominal_growth_pct,3.164516863,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,gdp_per_capita_eur_2025,36269.18588,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,consumption_real_meur_2025,1116192.043,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,government_consumption_real_meur_2025,366123.194,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,private_investment_real_meur_2025,353449.1086,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,government_investment_real_meur_2025,57119.52356,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,inventories_real_meur_2025,15101.87726,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,exports_real_meur_2025,671180.3247,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,imports_real_meur_2025,633568.1295,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,exports_long_run_real_meur_2025,671180.3247,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,imports_long_run_real_meur_2025,633568.1295,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,imports_gdp_pct,32.56418585,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,exports_gdp_pct,34.4973805,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,net_exports_gdp_pct,1.933194647,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,relative_price_domestic_foreign,0.9866030529,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,domestic_demand_net_of_imports_meur_2025,1472180.988,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,exports_net_of_import_content_meur_2025,473416.9533,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,private_capital_meur_2025,5108249.337,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,public_capital_meur_2025,1224896.14,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,private_capital_vs_reference,0.9924197737,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,labour_force_ths,25804.01558,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,employment_ths,23465.41409,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,unemployment_pct,9.062936271,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,productivity_per_hour_eur_2025,50.78612571,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,productivity_growth_pct,0.8475224902,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,wage_nominal_eur,59091.01199,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,wage_growth_pct,3.157896704,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,wage_real_eur_2025,45391.71253,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,compensation_meur,1215766.05,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,business_surplus_meur,1317016.805,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,disposable_income_meur,1635532.987,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,disposable_income_real_meur_2025,1256361.005,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,operational_saving_indicator_pct,11.15674249,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,inflation_cpi_pct,2.605939931,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,inflation_domestic_pct,2.605939931,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,inflation_gdp_deflator_pct,2.605939931,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,price_level_consumption,1.301801776,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,gdp_deflator,1.301801776,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,long_rate_pct,3.706250831,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,implicit_rate_pct,3.416121959,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,revenue_meur,1104190.615,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,expenditure_meur,1276340.6,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,interest_meur,104933.174,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,balance_meur,-172149.985,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,primary_balance_meur,-67216.81104,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_meur,3243854.545,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,revenue_gdp_pct,43.5959448,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,social_contributions_gdp_pct,13.09449582,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,expenditure_gdp_pct,50.39281587,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,interest_gdp_pct,4.142999222,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,balance_gdp_pct,-6.796871065,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,primary_balance_gdp_pct,-2.653871843,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_gdp_pct,128.0747198,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_change_pp,2.959013091,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_change_interest_pp,4.142999222,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_change_nominal_growth_pp,-3.837857974,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_change_primary_deficit_pp,2.653871843,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2039,debt_stabilising_primary_balance_gdp_pct,0.3051412481,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,gdp_real_meur_2025,1953809.471,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,gdp_real_growth_pct,0.4220568575,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,potential_gdp_meur_2025,1912347.061,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,potential_growth_pct,0.2958860943,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,output_gap_pct,2.168142501,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,gdp_nominal_meur,2613070.999,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,gdp_nominal_growth_pct,3.16995765,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,gdp_per_capita_eur_2025,36331.7872,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,consumption_real_meur_2025,1125275.021,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,government_consumption_real_meur_2025,367206.5016,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,private_investment_real_meur_2025,355640.6136,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,government_investment_real_meur_2025,57288.53228,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,inventories_real_meur_2025,15165.61577,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,exports_real_meur_2025,672015.5656,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,imports_real_meur_2025,638782.3791,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,exports_long_run_real_meur_2025,672015.5656,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,imports_long_run_real_meur_2025,638782.3791,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,imports_gdp_pct,32.69420016,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,exports_gdp_pct,34.39514322,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,net_exports_gdp_pct,1.700943054,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,relative_price_domestic_foreign,0.9937254742,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,domestic_demand_net_of_imports_meur_2025,1480390.656,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,exports_net_of_import_content_meur_2025,473418.8149,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,private_capital_meur_2025,5157394.991,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,public_capital_meur_2025,1233188.826,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,private_capital_vs_reference,0.9952344153,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,labour_force_ths,25707.45517,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,employment_ths,23372.94003,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,unemployment_pct,9.081082242,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,productivity_per_hour_eur_2025,51.20225328,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,productivity_growth_pct,0.8193725493,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,wage_nominal_eur,61035.13552,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,wage_growth_pct,3.290049479,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,wage_real_eur_2025,45636.3512,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,compensation_meur,1250816.551,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,business_surplus_meur,1362254.448,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,disposable_income_meur,1693546.682,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,disposable_income_real_meur_2025,1266275.408,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,operational_saving_indicator_pct,11.135049,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,inflation_cpi_pct,2.736351832,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,inflation_domestic_pct,2.736351832,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,inflation_gdp_deflator_pct,2.736351832,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,price_level_consumption,1.337423653,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,gdp_deflator,1.337423653,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,long_rate_pct,3.765431093,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,implicit_rate_pct,3.468518329,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,revenue_meur,1139695.17,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,expenditure_meur,1328384.658,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,interest_meur,112513.6894,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,balance_meur,-188689.488,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,primary_balance_meur,-76175.79854,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_meur,3432544.033,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,revenue_gdp_pct,43.61516278,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,social_contributions_gdp_pct,13.06006991,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,expenditure_gdp_pct,50.83614866,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,interest_gdp_pct,4.305802999,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,balance_gdp_pct,-7.220985885,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,primary_balance_gdp_pct,-2.915182885,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_gdp_pct,131.3605346,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_change_pp,3.285814765,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_change_interest_pp,4.305802999,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_change_nominal_growth_pp,-3.93517112,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_change_primary_deficit_pp,2.915182885,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2040,debt_stabilising_primary_balance_gdp_pct,0.3706318794,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,gdp_real_meur_2025,1960048.586,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,gdp_real_growth_pct,0.3193307994,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,potential_gdp_meur_2025,1917393.525,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,potential_growth_pct,0.2638884998,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,output_gap_pct,2.224637784,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,gdp_nominal_meur,2695766.661,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,gdp_nominal_growth_pct,3.164692515,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,gdp_per_capita_eur_2025,36363.63581,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,consumption_real_meur_2025,1133788.461,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,government_consumption_real_meur_2025,368175.5174,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,private_investment_real_meur_2025,357095.8038,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,government_investment_real_meur_2025,57439.71013,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,inventories_real_meur_2025,15214.04425,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,exports_real_meur_2025,672168.4731,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,imports_real_meur_2025,643833.4238,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,exports_long_run_real_meur_2025,672168.4731,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,imports_long_run_real_meur_2025,643833.4238,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,imports_gdp_pct,32.84782981,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,exports_gdp_pct,34.29345976,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,net_exports_gdp_pct,1.445629948,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,relative_price_domestic_foreign,1.001873093,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,domestic_demand_net_of_imports_meur_2025,1487237.774,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,exports_net_of_import_content_meur_2025,472810.8124,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,private_capital_meur_2025,5205047.095,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,public_capital_meur_2025,1241300.983,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,private_capital_vs_reference,0.9979514034,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,labour_force_ths,25602.97133,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,employment_ths,23264.69444,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,unemployment_pct,9.132834058,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,productivity_per_hour_eur_2025,51.60475159,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,productivity_growth_pct,0.7860949228,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,wage_nominal_eur,63105.05414,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,wage_growth_pct,3.391355824,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,wage_real_eur_2025,45882.67001,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,compensation_meur,1287246.91,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,business_surplus_meur,1408519.751,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,disposable_income_meur,1754165.143,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,disposable_income_real_meur_2025,1275425.265,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,operational_saving_indicator_pct,11.10506493,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,inflation_cpi_pct,2.836304522,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,inflation_domestic_pct,2.836304522,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,inflation_gdp_deflator_pct,2.836304522,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,price_level_consumption,1.37535706,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,gdp_deflator,1.37535706,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,long_rate_pct,3.831147389,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,implicit_rate_pct,3.522912688,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,revenue_meur,1176669.083,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,expenditure_meur,1383997.006,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,interest_meur,120925.5292,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,balance_meur,-207327.9225,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,primary_balance_meur,-86402.39325,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_meur,3639871.955,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,revenue_gdp_pct,43.64877347,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,social_contributions_gdp_pct,13.03061547,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,expenditure_gdp_pct,51.33964396,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,interest_gdp_pct,4.485756538,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,balance_gdp_pct,-7.690870485,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,primary_balance_gdp_pct,-3.205113947,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_gdp_pct,135.0217735,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_change_pp,3.661238928,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_change_interest_pp,4.485756538,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_change_nominal_growth_pp,-4.029631557,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_change_primary_deficit_pp,3.205113947,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2041,debt_stabilising_primary_balance_gdp_pct,0.456124981,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,gdp_real_meur_2025,1964736.546,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,gdp_real_growth_pct,0.2391756805,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,potential_gdp_meur_2025,1922172.642,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,potential_growth_pct,0.2492507209,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,output_gap_pct,2.214364218,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,gdp_nominal_meur,2780710.359,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,gdp_nominal_growth_pct,3.151003344,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,gdp_per_capita_eur_2025,36372.40629,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,consumption_real_meur_2025,1141855.589,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,government_consumption_real_meur_2025,369093.1975,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,private_investment_real_meur_2025,357897.2757,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,government_investment_real_meur_2025,57582.87902,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,inventories_real_meur_2025,15250.43255,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,exports_real_meur_2025,671798.5894,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,imports_real_meur_2025,648741.4177,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,exports_long_run_real_meur_2025,671798.5894,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,imports_long_run_real_meur_2025,648741.4177,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,imports_gdp_pct,33.01925742,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,exports_gdp_pct,34.19280773,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,net_exports_gdp_pct,1.173550302,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,relative_price_domestic_foreign,1.010761081,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,domestic_demand_net_of_imports_meur_2025,1493001.069,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,exports_net_of_import_content_meur_2025,471735.4762,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,private_capital_meur_2025,5250641.545,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,public_capital_meur_2025,1249231.823,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,private_capital_vs_reference,1.000462599,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,labour_force_ths,25495.86415,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,employment_ths,23147.12545,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,unemployment_pct,9.212234134,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,productivity_per_hour_eur_2025,51.99091563,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,productivity_growth_pct,0.7483110013,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,wage_nominal_eur,65289.36399,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,wage_growth_pct,3.461386539,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,wage_real_eur_2025,46130.80218,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,compensation_meur,1325073.183,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,business_surplus_meur,1455637.176,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,disposable_income_meur,1817168.892,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,disposable_income_real_meur_2025,1283937.437,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,operational_saving_indicator_pct,11.06610368,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,inflation_cpi_pct,2.904879897,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,inflation_domestic_pct,2.904879897,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,inflation_gdp_deflator_pct,2.904879897,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,price_level_consumption,1.415309531,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,gdp_deflator,1.415309531,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,long_rate_pct,3.904372167,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,implicit_rate_pct,3.58013161,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,revenue_meur,1215046.57,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,expenditure_meur,1443091.54,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,interest_meur,130312.2064,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,balance_meur,-228044.9704,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,primary_balance_meur,-97732.76399,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_meur,3867916.926,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,revenue_gdp_pct,43.69554586,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,social_contributions_gdp_pct,13.00658816,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,expenditure_gdp_pct,51.8965068,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,interest_gdp_pct,4.686291976,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,balance_gdp_pct,-8.200960941,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,primary_balance_gdp_pct,-3.514668965,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_gdp_pct,139.0981593,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_change_pp,4.076385843,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_change_interest_pp,4.686291976,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_change_nominal_growth_pp,-4.124575098,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_change_primary_deficit_pp,3.514668965,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2042,debt_stabilising_primary_balance_gdp_pct,0.561716878,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,gdp_real_meur_2025,1968130.22,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,gdp_real_growth_pct,0.1727292398,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,potential_gdp_meur_2025,1926658.23,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,potential_growth_pct,0.2333602696,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,output_gap_pct,2.152534881,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,gdp_nominal_meur,2867513.837,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,gdp_nominal_growth_pct,3.121629612,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,gdp_per_capita_eur_2025,36363.1655,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,consumption_real_meur_2025,1149447.197,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,government_consumption_real_meur_2025,369954.5144,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,private_investment_real_meur_2025,358146.0291,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,government_investment_real_meur_2025,57717.25458,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,inventories_real_meur_2025,15276.7745,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,exports_real_meur_2025,671070.9355,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,imports_real_meur_2025,653482.4844,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,exports_long_run_real_meur_2025,671070.9355,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,imports_long_run_real_meur_2025,653482.4844,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,imports_gdp_pct,33.20321378,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,exports_gdp_pct,34.09687675,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,net_exports_gdp_pct,0.8936629731,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,relative_price_domestic_foreign,1.020113748,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,domestic_demand_net_of_imports_meur_2025,1497790.2,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,exports_net_of_import_content_meur_2025,470340.0207,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,private_capital_meur_2025,5293749.082,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,public_capital_meur_2025,1256979.805,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,private_capital_vs_reference,1.002688954,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,labour_force_ths,25386.53296,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,employment_ths,23023.26689,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,unemployment_pct,9.309132823,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,productivity_per_hour_eur_2025,52.36089843,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,productivity_growth_pct,0.7116297179,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,wage_nominal_eur,67574.88439,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,wage_growth_pct,3.500601409,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,wage_real_eur_2025,46380.307,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,compensation_meur,1364120.139,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,business_surplus_meur,1503393.698,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,disposable_income_meur,1882136.817,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,disposable_income_real_meur_2025,1291812.546,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,operational_saving_indicator_pct,11.02058882,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,inflation_cpi_pct,2.943815542,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,inflation_domestic_pct,2.943815542,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,inflation_gdp_deflator_pct,2.943815542,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,price_level_consumption,1.456973633,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,gdp_deflator,1.456973633,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,long_rate_pct,3.985899884,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,implicit_rate_pct,3.640996851,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,revenue_meur,1254607.246,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,expenditure_meur,1505373.052,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,interest_meur,140830.7335,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,balance_meur,-250765.8062,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,primary_balance_meur,-109935.0728,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_meur,4118682.732,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,revenue_gdp_pct,43.75243912,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,social_contributions_gdp_pct,12.98752382,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,expenditure_gdp_pct,52.49749914,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,interest_gdp_pct,4.91124861,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,balance_gdp_pct,-8.745060024,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,primary_balance_gdp_pct,-3.833811414,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_gdp_pct,143.6325321,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_change_pp,4.534372754,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_change_interest_pp,4.91124861,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_change_nominal_growth_pp,-4.21068727,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_change_primary_deficit_pp,3.833811414,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2043,debt_stabilising_primary_balance_gdp_pct,0.7005613397,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,gdp_real_meur_2025,1970659.469,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,gdp_real_growth_pct,0.1285102619,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,potential_gdp_meur_2025,1931180.75,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,potential_growth_pct,0.2347339213,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,output_gap_pct,2.044278834,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,gdp_nominal_meur,2956038.249,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,gdp_nominal_growth_pct,3.08714855,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,gdp_per_capita_eur_2025,36344.28533,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,consumption_real_meur_2025,1156684.568,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,government_consumption_real_meur_2025,370822.9231,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,private_investment_real_meur_2025,357940.9944,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,government_investment_real_meur_2025,57852.73656,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,inventories_real_meur_2025,15296.40672,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,exports_real_meur_2025,670141.2308,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,imports_real_meur_2025,658079.3905,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,exports_long_run_real_meur_2025,670141.2308,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,imports_long_run_real_meur_2025,658079.3905,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,imports_gdp_pct,33.3938664,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,exports_gdp_pct,34.00593766,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,net_exports_gdp_pct,0.6120712606,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,relative_price_domestic_foreign,1.029663223,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,domestic_demand_net_of_imports_meur_2025,1501896.329,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,exports_net_of_import_content_meur_2025,468763.1406,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,private_capital_meur_2025,5334065.131,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,public_capital_meur_2025,1264553.349,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,private_capital_vs_reference,1.004565359,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,labour_force_ths,25279.85189,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,employment_ths,22898.71322,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,unemployment_pct,9.419116371,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,productivity_per_hour_eur_2025,52.7133618,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,productivity_growth_pct,0.6731423246,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,wage_nominal_eur,69948.41234,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,wage_growth_pct,3.512441012,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,wage_real_eur_2025,46631.5012,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,compensation_meur,1404395.085,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,business_surplus_meur,1551643.163,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,disposable_income_meur,1948777.73,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,disposable_income_real_meur_2025,1299163.598,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,operational_saving_indicator_pct,10.96698137,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,inflation_cpi_pct,2.954841014,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,inflation_domestic_pct,2.954841014,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,inflation_gdp_deflator_pct,2.954841014,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,price_level_consumption,1.500024887,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,gdp_deflator,1.500024887,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,long_rate_pct,4.076587339,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,implicit_rate_pct,3.706335424,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,revenue_meur,1295265.323,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,expenditure_meur,1570688.939,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,interest_meur,152652.1971,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,balance_meur,-275423.6158,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,primary_balance_meur,-122771.4187,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_meur,4394106.348,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,revenue_gdp_pct,43.81761039,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,social_contributions_gdp_pct,12.9736251,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,expenditure_gdp_pct,53.13493285,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,interest_gdp_pct,5.164080579,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,balance_gdp_pct,-9.317322463,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,primary_balance_gdp_pct,-4.153241885,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_gdp_pct,148.6484943,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_change_pp,5.015962212,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_change_interest_pp,5.164080579,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_change_nominal_growth_pp,-4.301360251,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_change_primary_deficit_pp,4.153241885,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2044,debt_stabilising_primary_balance_gdp_pct,0.8627203277,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,gdp_real_meur_2025,1972784.502,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,gdp_real_growth_pct,0.1078335817,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,potential_gdp_meur_2025,1936105.643,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,potential_growth_pct,0.2550198019,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,output_gap_pct,1.89446577,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,gdp_nominal_meur,3046234.061,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,gdp_nominal_growth_pct,3.051239689,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,gdp_per_capita_eur_2025,36324.72601,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,consumption_real_meur_2025,1163727.613,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,government_consumption_real_meur_2025,371768.595,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,private_investment_real_meur_2025,357389.9431,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,government_investment_real_meur_2025,58000.27249,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,inventories_real_meur_2025,15312.90139,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,exports_real_meur_2025,669155.4805,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,imports_real_meur_2025,662570.3031,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,exports_long_run_real_meur_2025,669155.4805,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,imports_long_run_real_meur_2025,662570.3031,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,imports_gdp_pct,33.58553873,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,exports_gdp_pct,33.91933988,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,net_exports_gdp_pct,0.3338011521,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,relative_price_domestic_foreign,1.039154654,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,domestic_demand_net_of_imports_meur_2025,1505649.883,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,exports_net_of_import_content_meur_2025,467134.6192,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,private_capital_meur_2025,5371411.166,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,public_capital_meur_2025,1271971.488,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,private_capital_vs_reference,1.006039758,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,labour_force_ths,25180.93741,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,employment_ths,22779.00544,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,unemployment_pct,9.538691644,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,productivity_per_hour_eur_2025,53.04752146,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,productivity_growth_pct,0.6339183137,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,wage_nominal_eur,72396.03696,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,wage_growth_pct,3.499185385,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,wage_real_eur_2025,46884.70317,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,compensation_meur,1445938.804,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,business_surplus_meur,1600295.257,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,disposable_income_meur,2016887.285,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,disposable_income_real_meur_2025,1306164.891,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,operational_saving_indicator_pct,10.90499974,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,inflation_cpi_pct,2.940235546,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,inflation_domestic_pct,2.940235546,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,inflation_gdp_deflator_pct,2.940235546,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,price_level_consumption,1.544129152,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,gdp_deflator,1.544129152,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,long_rate_pct,4.176906583,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,implicit_rate_pct,3.776921098,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,revenue_meur,1336976.267,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,expenditure_meur,1638978.467,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,interest_meur,165961.9297,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,balance_meur,-302002.1997,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,primary_balance_meur,-136040.27,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_meur,4696108.547,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,revenue_gdp_pct,43.88947928,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,social_contributions_gdp_pct,12.96497854,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,expenditure_gdp_pct,53.80343184,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,interest_gdp_pct,5.448101702,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,balance_gdp_pct,-9.913952562,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,primary_balance_gdp_pct,-4.46585086,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_gdp_pct,154.16112,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_change_pp,5.512625737,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_change_interest_pp,5.448101702,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_change_nominal_growth_pp,-4.401326825,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_change_primary_deficit_pp,4.46585086,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2045,debt_stabilising_primary_balance_gdp_pct,1.046774877,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,gdp_real_meur_2025,1974803.009,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,gdp_real_growth_pct,0.1023176361,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,potential_gdp_meur_2025,1941495.324,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,potential_growth_pct,0.2783774151,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,output_gap_pct,1.715568608,% del potencial,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,gdp_nominal_meur,3137887.67,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,gdp_nominal_growth_pct,3.008751363,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,gdp_per_capita_eur_2025,36310.56928,EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,consumption_real_meur_2025,1170619.695,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,government_consumption_real_meur_2025,372803.5148,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,private_investment_real_meur_2025,356602.8196,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,government_investment_real_meur_2025,58161.73215,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,inventories_real_meur_2025,15328.56919,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,exports_real_meur_2025,668247.0208,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,imports_real_meur_2025,666960.343,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,exports_long_run_real_meur_2025,668247.0208,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,imports_long_run_real_meur_2025,666960.343,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,imports_gdp_pct,33.7735126,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,exports_gdp_pct,33.83866734,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,net_exports_gdp_pct,0.06515473869,% PIB nominal,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,relative_price_domestic_foreign,1.048358946,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,domestic_demand_net_of_imports_meur_2025,1509230.298,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,exports_net_of_import_content_meur_2025,465572.7107,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,private_capital_meur_2025,5405729.316,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,public_capital_meur_2025,1279254.36,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,private_capital_vs_reference,1.007082575,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,labour_force_ths,25090.78149,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,employment_ths,22666.76401,miles de personas,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,unemployment_pct,9.660988339,% de activos,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,productivity_per_hour_eur_2025,53.36474824,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,productivity_growth_pct,0.5980049192,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,wage_nominal_eur,74903.38083,EUR por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,wage_growth_pct,3.463371717,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,wage_real_eur_2025,47139.80785,EUR de 2025 por asalariado,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,compensation_meur,1488645.555,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,business_surplus_meur,1649242.115,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,disposable_income_meur,2086162.865,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,disposable_income_real_meur_2025,1312908.917,millones EUR de 2025,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,operational_saving_indicator_pct,10.83770703,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,inflation_cpi_pct,2.903462972,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,inflation_domestic_pct,2.903462972,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,inflation_gdp_deflator_pct,2.903462972,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,price_level_consumption,1.58896237,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,gdp_deflator,1.58896237,indice 2025=1,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,long_rate_pct,4.287159098,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,implicit_rate_pct,3.853456798,%,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,revenue_meur,1379590.229,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,expenditure_meur,1710083.967,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,interest_meur,180962.5141,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,balance_meur,-330493.738,millones EUR (negativo = deficit),simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,primary_balance_meur,-149531.224,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_meur,5026602.285,millones EUR,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,revenue_gdp_pct,43.96557094,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,social_contributions_gdp_pct,12.96100449,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,expenditure_gdp_pct,54.49793451,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,interest_gdp_pct,5.767016959,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,balance_gdp_pct,-10.53236358,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,primary_balance_gdp_pct,-4.765346618,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_gdp_pct,160.1906382,% PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_change_pp,6.029518199,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_change_interest_pp,5.767016959,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_change_nominal_growth_pp,-4.502845378,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_change_primary_deficit_pp,4.765346618,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+pensiones_central_v1,neutral,2046,debt_stabilising_primary_balance_gdp_pct,1.264171581,% PIB,simulado,experimental_no_validado

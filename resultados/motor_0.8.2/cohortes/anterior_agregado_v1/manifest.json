@@ -1,0 +1,775 @@
+{
+  "definicion_sha256": "709d0c43f6b6747b7f07ff090a8b124a23bcb6d06987f0499d737672d00465e0",
+  "estado": "experimental_no_validado",
+  "aviso": "Salida SIMULADA y EXPERIMENTAL. No es una prevision ni una proyeccion validada de Espana. La mayoria de parametros de comportamiento son hipotesis; el backtest es condicional y no valida el modelo. Sin vivienda, politicas de pensiones ni reaccion fiscal: la sostenibilidad fiscal a largo plazo no es interpretable.",
+  "escenario": "anterior_agregado_v1",
+  "modo": "experimental",
+  "etiqueta_escenario": "SUPUESTO: comparacion de mecanismos de pension. NO es una prevision ni una politica de ningun partido",
+  "descripcion": "modelo anterior: pension media agregada (efecto composicion 1,17 -> 0,6 %)",
+  "version_motor": "0.8.2",
+  "version_especificacion": "spec-0.2",
+  "codigo_sha256_lf": {
+    "motor/__init__.py": "81ae7a45565f2da1553c260ae706455199fd9371b9d6fb7e81e909eb75ba6715",
+    "motor/__main__.py": "b60720b9273874f3222acf76e7915ee420e6f5f4385dc38099cd7cd81f9f548e",
+    "motor/backtest.py": "eb3d2e9bdb599c99552f5041651922ed80d4f7fba15e1a6885e647a9bcb3cdf3",
+    "motor/checks.py": "33cff348709451294b7e8024265adc0edb1be9a5ad27e248fb473fd294688bb3",
+    "motor/cohorts.py": "9afa0989b53b72bf61bbd6e7e1f40335e44b1f04808dc0d3bb22b7bf1ceac59d",
+    "motor/contributions.py": "563fa86b55038860655ba3acf158e77f484ceacf3fa4477841964970cafa7574",
+    "motor/demand.py": "59473d4c249b118ac618ce9ec4e4956ac278e52feb46544f7dad660757044ca4",
+    "motor/demography.py": "130d3132d205be28207f7055d6e1251c312ed7aaf0eae97c00a00f672c1237f0",
+    "motor/engine.py": "c3d1489cac939ac9c82f87a12f82bf57ff31b8d4b69ecb0d5a9a4b80d2b365bf",
+    "motor/exterior.py": "7e7653a538d759e83711f2e1e7c54b2e0ca5c447ae7eb2f034791bd87e7eaedb",
+    "motor/incidence.py": "d406d1eed51ac530bf740b4b10846d65afa8bd21e5fb6327800ec3347a08c898",
+    "motor/inputs.py": "742e2e0d6d971f434f549e68f585003cc8d576a650a2de4b59e428041186ca24",
+    "motor/labour.py": "5a74b620a12f43d79ef7b071f647b1cb791308bae1a3ebe397fa95b07c495099",
+    "motor/outputs.py": "65fcfb6265ba16a2d18dc47431fdddf401caf0470556bb46cdc552ca489bcff2",
+    "motor/pensions.py": "c8e09141263d0168160537986a27872376617c0b4bbc884a062badd2399cc0ea",
+    "motor/prices.py": "cf4aba677b7529e6db8a926802330129f581006cfcad038027abeec465620481",
+    "motor/public_sector.py": "bf4f791a8de9b5351545f7b32b1fec1c4009a9c76ff94b22fabb396a04fc6e82",
+    "motor/sensitivity.py": "425db4e2224c0ebe8e86ef0c46f15b6dceb2debbc9752c7cc29d370256194bda",
+    "motor/state.py": "cc282d4b334d477db879d9fdb09d3782e11ea2f5094cb1443839578f35cffdaf",
+    "motor/supply.py": "263999a1556c72c1796a31b13cd4fdbd7937de00488fa800b2ebec51c4b2854e",
+    "nucleo_contable/__init__.py": "3a2e0c06abc3b8588852f976db9fba04d09160c08c53d565a36d93695ae6ed34",
+    "nucleo_contable/__main__.py": "47aa6aebefbcc406f5c43a2969673e1005fadedfbff8bd620b6df1ce9118def2",
+    "nucleo_contable/accounts.py": "be5fd57b71d1dcfe0ac84a554ad0b8af1e451298779f05a0bdebe6d8a1c9a5f2",
+    "nucleo_contable/checks.py": "92b70fa0e05f31c8af763c2c8caef85934adb1bd73cfa430dff1a2de2611583a",
+    "nucleo_contable/debt.py": "62e29c1cd2c4f86337548449cb3fd375e07f224197eb0c22ca6e2e9ffe79aabb",
+    "nucleo_contable/fiscal.py": "b7687a17d41dda9f5df014425b7c0c2a9909f97c89f25f47c6515d2b261b1726",
+    "nucleo_contable/init_state.py": "34ca81433d054b7cb39adbba4d6f0734352ea2294d78f97e1c8dd95e1898aee0",
+    "nucleo_contable/schema.py": "db34a55ffda44ea5f60fee86e2e5c42883f8491e6abca27ec8c89409df9f59cf"
+  },
+  "datos_sha256_lf": {
+    "data/processed/core_v2/core_annual_wide.csv": "765cc1135484a8be31c6b390de7777d1aa1ce7ce3d77322ff16467604f496326",
+    "data/processed/core_v2/core_catalog.json": "0d0bdfe4b052d3b29dc7b77ed40d1da7d8ef3dd6ad12b90ed95f4d27f3ac323b",
+    "data/processed/exterior_model_v1/annual.csv": "26877418c085780eee4c4b4351cc237e6da3288436279bb032f0681e4ffdc965"
+  },
+  "exterior": {
+    "competitividad_del_anio_inicial": "NRD0",
+    "q_anterior_al_inicial": 0.9823103001095542,
+    "hacia_delante": "competitividad endogena Pd/Pf; precios exteriores por supuesto"
+  },
+  "parametros": {
+    "id": "motor_parametros_v1",
+    "valores": {
+      "g_A": {
+        "value": 0.006,
+        "range": [
+          0.002,
+          0.01
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "u_n": {
+        "value": 10.0,
+        "range": [
+          8.0,
+          14.0
+        ],
+        "unit": "%",
+        "kind": "H"
+      },
+      "x_initial": {
+        "value": 0.0,
+        "range": [
+          -0.01,
+          0.02
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "beta_u": {
+        "value": 0.5,
+        "range": [
+          0.28,
+          0.7
+        ],
+        "unit": "pp por pp de crecimiento",
+        "kind": "D"
+      },
+      "kappa": {
+        "value": 0.1,
+        "range": [
+          0.0,
+          0.3
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "alpha_g": {
+        "value": 0.05,
+        "range": [
+          0.0,
+          0.12
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "alpha_p": {
+        "value": 0.25,
+        "range": [
+          0.15,
+          0.35
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "delta_g": {
+        "value": 0.04,
+        "range": [
+          0.03,
+          0.06
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "delta_p": {
+        "value": 0.06,
+        "range": [
+          0.04,
+          0.08
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "capital_scale": {
+        "value": 1.0,
+        "range": [
+          0.7,
+          1.3
+        ],
+        "unit": "factor",
+        "kind": "H"
+      },
+      "eps_l": {
+        "value": 0.1,
+        "range": [
+          0.0,
+          0.5
+        ],
+        "unit": "por pp PIB de IRPF",
+        "kind": "H"
+      },
+      "iota_cit": {
+        "value": 1.5,
+        "range": [
+          0.0,
+          4.0
+        ],
+        "unit": "por pp PIB de Sociedades",
+        "kind": "H"
+      },
+      "iota_y": {
+        "value": 2.0,
+        "range": [
+          1.5,
+          2.5
+        ],
+        "unit": "elasticidad",
+        "kind": "D"
+      },
+      "iota_r": {
+        "value": 1.0,
+        "range": [
+          0.0,
+          2.0
+        ],
+        "unit": "semielasticidad",
+        "kind": "D"
+      },
+      "c_y": {
+        "value": 0.6,
+        "range": [
+          0.4,
+          0.9
+        ],
+        "unit": "elasticidad",
+        "kind": "D"
+      },
+      "c_s": {
+        "value": 0.2,
+        "range": [
+          0.0,
+          0.5
+        ],
+        "unit": "por pp de ahorro operativo",
+        "kind": "H"
+      },
+      "s_ref_offset_pp": {
+        "value": 0.0,
+        "range": [
+          -2.0,
+          2.0
+        ],
+        "unit": "pp",
+        "kind": "H"
+      },
+      "pi_obj": {
+        "value": 2.0,
+        "range": [
+          1.5,
+          3.0
+        ],
+        "unit": "%",
+        "kind": "H"
+      },
+      "iota": {
+        "value": 0.8,
+        "range": [
+          0.5,
+          1.0
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "gamma_u": {
+        "value": 0.2,
+        "range": [
+          0.05,
+          0.35
+        ],
+        "unit": "pp por pp",
+        "kind": "D"
+      },
+      "omega": {
+        "value": 0.5,
+        "range": [
+          0.3,
+          0.7
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "phi": {
+        "value": 0.15,
+        "range": [
+          0.05,
+          0.35
+        ],
+        "unit": "pp por pp de brecha",
+        "kind": "H"
+      },
+      "psi": {
+        "value": 0.2,
+        "range": [
+          0.0,
+          0.3
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "chi": {
+        "value": 0.7,
+        "range": [
+          0.3,
+          1.0
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "sigma_d": {
+        "value": 0.02,
+        "range": [
+          0.0,
+          0.05
+        ],
+        "unit": "pp por pp de deuda/PIB",
+        "kind": "H"
+      },
+      "mu": {
+        "value": 0.15,
+        "range": [
+          0.08,
+          0.25
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "theta_ben": {
+        "value": 0.8,
+        "range": [
+          0.4,
+          1.6
+        ],
+        "unit": "% de BEN por pp de paro",
+        "kind": "H"
+      },
+      "elas_iva": {
+        "value": 1.0,
+        "range": [
+          0.9,
+          1.4
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "elas_irpf": {
+        "value": 1.0,
+        "range": [
+          0.8,
+          1.3
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "elas_is": {
+        "value": 1.0,
+        "range": [
+          0.8,
+          2.0
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "elas_cotiz": {
+        "value": 0.9,
+        "range": [
+          0.8,
+          1.0
+        ],
+        "unit": "elasticidad",
+        "kind": "D"
+      },
+      "elas_resto": {
+        "value": 1.0,
+        "range": [
+          0.8,
+          1.2
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eps_xd": {
+        "value": 1.0,
+        "range": [
+          0.8,
+          1.5
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eta_x": {
+        "value": 0.8,
+        "range": [
+          0.3,
+          1.5
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eps_md": {
+        "value": 1.0,
+        "range": [
+          0.9,
+          1.3
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eta_m": {
+        "value": 0.5,
+        "range": [
+          0.2,
+          1.2
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "import_rel_g": {
+        "value": 0.3,
+        "range": [
+          0.15,
+          0.6
+        ],
+        "unit": "intensidad relativa al consumo de hogares",
+        "kind": "H"
+      },
+      "import_rel_i": {
+        "value": 1.3,
+        "range": [
+          1.0,
+          1.8
+        ],
+        "unit": "intensidad relativa al consumo de hogares",
+        "kind": "H"
+      },
+      "import_rel_x": {
+        "value": 1.2,
+        "range": [
+          0.9,
+          1.5
+        ],
+        "unit": "intensidad relativa al consumo de hogares",
+        "kind": "H"
+      },
+      "eps_uw": {
+        "value": 0.2,
+        "range": [
+          0.0,
+          0.5
+        ],
+        "unit": "pp de paro por pp",
+        "kind": "H"
+      },
+      "iota_cf": {
+        "value": 1.5,
+        "range": [
+          0.0,
+          4.0
+        ],
+        "unit": "por pp PIB de margen retenido perdido por IVA",
+        "kind": "H"
+      },
+      "margin_household_share_offset": {
+        "value": 0.0,
+        "range": [
+          -0.2,
+          0.3
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "elas_lr": {
+        "value": 1.0,
+        "range": [
+          0.95,
+          1.05
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eps_xd_lr": {
+        "value": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eta_x_lr": {
+        "value": 0.8,
+        "range": [
+          0.8,
+          0.8
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eps_md_lr": {
+        "value": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eta_m_lr": {
+        "value": 0.5,
+        "range": [
+          0.5,
+          0.5
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "lambda_x": {
+        "value": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "lambda_m": {
+        "value": 0.0,
+        "range": [
+          0.0,
+          0.0
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      }
+    },
+    "fuera_de_rango": []
+  },
+  "exogenos": {
+    "labour_force_ths": {
+      "tipo": "supuesto",
+      "regla": "values",
+      "cantidad": null,
+      "valores": [
+        25019.710634731222,
+        25227.455454626972,
+        25422.676787869743,
+        25593.454031108362,
+        25734.844903751917,
+        25852.67579167308,
+        25938.674826187256,
+        25992.954636290528,
+        26019.52466089416,
+        26020.560776954073,
+        25999.250848786287,
+        25955.073497838115,
+        25888.34458161582,
+        25804.01557847419,
+        25707.455172765738,
+        25602.971325536317,
+        25495.864145048872,
+        25386.532962703932,
+        25279.851887898276,
+        25180.937408284048,
+        25090.78148535496,
+        25011.370882047777
+      ],
+      "justificacion": "CALCULO PROPIO, no es una proyeccion oficial de activos: poblacion proyectada (central) x tasas EPA de [2025] mas los cambios declarados, anclado a los activos observados en 2025. Continuidad: tasas EPA 2025 por sexo y edad y horas por ocupado de 2025.",
+      "fuente": null
+    },
+    "hours_per_worker": {
+      "tipo": "supuesto",
+      "regla": "values",
+      "cantidad": null,
+      "valores": [
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6,
+        1632.6
+      ],
+      "justificacion": "Horas observadas 2025 con 0.0000 % anual desde 2027. Continuidad: tasas EPA 2025 por sexo y edad y horas por ocupado de 2025.",
+      "fuente": null
+    },
+    "foreign_demand_growth_pct": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.6,
+      "valores": [],
+      "justificacion": "SUPUESTO TECNICO: demanda exterior al ritmo de g_A central (0,6 %), el potencial con activos constantes. No es una prevision.",
+      "fuente": null
+    },
+    "foreign_inflation_pct": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 2.0,
+      "valores": [],
+      "justificacion": "SUPUESTO TECNICO: inflacion EXTERIOR del 2 %. Es una entrada independiente del objetivo interior pi_obj; se fija en el mismo valor para que el escenario base tenga anclas coherentes. No es una prevision.",
+      "fuente": null
+    },
+    "external_rate_change_pp": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.0,
+      "valores": [],
+      "justificacion": "Tipos externos como en 2025. Decision de escenario.",
+      "fuente": null
+    },
+    "sfa_pct_gdp": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.0,
+      "valores": [],
+      "justificacion": "Central 0. En 2025 el ajuste observado fue positivo; media historica +0,42 % del PIB.",
+      "fuente": null
+    },
+    "extraordinary_spending_pct_gdp": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.0,
+      "valores": [],
+      "justificacion": "Sin gasto extraordinario declarado.",
+      "fuente": null
+    },
+    "population_ths": {
+      "tipo": "proyeccion_oficial",
+      "regla": "values",
+      "cantidad": null,
+      "valores": [
+        49834.4335223225,
+        50316.349329046,
+        50777.5555506845,
+        51206.602815334496,
+        51597.235815427,
+        51947.248566621995,
+        52257.482049575,
+        52530.837087296,
+        52771.4522808595,
+        52984.042477639,
+        53173.378854274,
+        53343.9348496385,
+        53499.5659226765,
+        53643.275794091,
+        53776.8610169755,
+        53901.336939949,
+        54017.2275094395,
+        54124.2818989515,
+        54221.9898310975,
+        54309.6870655005,
+        54386.451324701,
+        54451.3295410145
+      ],
+      "justificacion": "Media de dos 1 de enero de la proyeccion oficial (central).",
+      "fuente": {
+        "organismo": "INE",
+        "url": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36643.csv",
+        "fecha_publicacion": "2026-06-17"
+      }
+    }
+  },
+  "anclas_inflacion": {
+    "domestic_target_pct": 2.0,
+    "foreign_inflation_pct": 2.0,
+    "difference_pp": 0.0,
+    "coherent": true,
+    "inflation_pct": 2.0,
+    "output_gap_pct": 6.645701203742136e-16,
+    "unemployment_gap_pp": 2.4921379514033002e-15,
+    "real_wage_drift_pp": 1.231653667943533e-14,
+    "steady_state": true,
+    "note": "Anclas coherentes: a largo plazo, inflacion en el objetivo y brecha y u - u_n nulas. Valido solo con cunas de IVA y energia constantes, sin shocks, y con la demanda exterior creciendo de forma compatible con el potencial; si no, Pd/Pf tiene que seguir cambiando."
+  },
+  "shocks": {},
+  "politica": {
+    "etiqueta": "neutral",
+    "cambios": []
+  },
+  "periodos": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037",
+    "2038",
+    "2039",
+    "2040",
+    "2041",
+    "2042",
+    "2043",
+    "2044",
+    "2045",
+    "2046"
+  ],
+  "seed": null,
+  "bloque_laboral": {
+    "supuestos": {
+      "basis": "Continuidad: tasas EPA 2025 por sexo y edad y horas por ocupado de 2025.",
+      "population_scenario": "central",
+      "base_years": [
+        2025
+      ],
+      "participation": [],
+      "hours_growth_pct": 0.0,
+      "hours_trend_years": null,
+      "hours_start_year": 2027,
+      "foreign_demand_efficiency_growth": null,
+      "retirement": null
+    },
+    "datos_sha256_lf": {
+      "data/processed/demografia_v1/manifest.json": "3802c7b4159965db86b5d1366231fde66e511fd61977aeec67c1b9b29e8d64f2",
+      "data/processed/demografia_v1/population.csv": "e2050abd2ac68d11a619501abd159928415bf88f0878a46e2545fa0fa1563263",
+      "data/processed/demografia_v1/labour_force_survey.csv": "6de8b9fac063fbc54553bc9186c5ae5383bf4a7ad9698c49ffe1afe756fed208",
+      "data/processed/demografia_v1/hours_national_accounts.csv": "bf283d9c59fff8f844114cd468c18cd1cf81ac38e7913599ca5fabcae4bfd9fc"
+    }
+  },
+  "bloque_pensiones": {
+    "supuestos": {
+      "basis": "Cobertura por sexo y edad constante; revalorizacion con la inflacion de consumo del anio anterior (suelo 0); efecto composicion desde la estimacion observada 2024-2026 hasta 0,6 % en 2036, igual a la eficiencia g_A (en estado estacionario, la pension media real crece como el salario real).",
+      "composition_start_pct": null,
+      "composition_long_run_pct": 0.6,
+      "composition_convergence_year": 2036,
+      "revaluation_extra_pp": 0.0,
+      "revaluation_fixed_pct": null,
+      "revaluation_floor_pct": 0.0,
+      "retirement_coverage_change_pct": 0.0,
+      "passive_coverage_change_pct": 0.0,
+      "non_contributive_coverage_change_pct": 0.0,
+      "retirement_age": null,
+      "retirement_age_moves_activity": true,
+      "cohorts": null
+    },
+    "efecto_composicion_inicial_pct": 1.1660314456666667,
+    "datos_sha256_lf": {
+      "data/processed/pensiones_v1/manifest.json": "b11fa869e6eb8df870b9c488f0f4017c621afa67d44000919593829048be98b2",
+      "data/processed/pensiones_v1/base_2025.json": "816834d6c413025df694980d35dd8fdab684cdc7ad5207163500e280119d9633",
+      "data/processed/pensiones_v1/age_profile_2026_10.csv": "61803d07106d2f43fdab0c675a628c92f02e00aa76b5896aa49262fbc0aa9079",
+      "data/processed/pensiones_v1/composition_samples.csv": "c3074e27da081c024a9ffa9800222a52b4a161ddc8544b981c963f50e4410b9d"
+    }
+  },
+  "bloque_ingresos_legislados": {
+    "hipotesis": {
+      "basis": "Ingresos legislados de ingresos_legislados_v1, contando ademas la cuota patronal que pagan las propias administraciones (peso publico de la remuneracion 2025: cota superior).",
+      "measures": [
+        "mei",
+        "solidaridad",
+        "base_maxima"
+      ],
+      "collection_ratio": 1.0,
+      "excess_mass_scale": 1.0,
+      "mei_calibration_rate_pct": null,
+      "public_employer_cost": true,
+      "public_wage_share": null
+    },
+    "base_mei_2025_meur": 623344.4210526317,
+    "normas": {
+      "mei": {
+        "bloque": "dt-14",
+        "titulo": "Disposición transitoria cuadragésima tercera",
+        "norma": "BOE-A-2023-6967",
+        "publicacion": "20230317",
+        "vigencia": "20230401",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+        "precepto": "LGSS art. 127 bis y DT 43"
+      },
+      "solidaridad": {
+        "bloque": "dt-13",
+        "titulo": "Disposición transitoria cuadragésima segunda",
+        "norma": "BOE-A-2023-6967",
+        "publicacion": "20230317",
+        "vigencia": "20230401",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+        "precepto": "LGSS DT 42"
+      },
+      "tope_maximo": {
+        "bloque": "dt-9",
+        "titulo": "Disposición transitoria trigésima octava",
+        "norma": "BOE-A-2023-6967",
+        "publicacion": "20230317",
+        "vigencia": "20230401",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+        "precepto": "LGSS art. 19.3 y DT 38"
+      },
+      "tipos_generales_2026": "BOE-A-2026-7296 (Orden PJC/297/2026): contingencias comunes, desempleo de contrato indefinido, FOGASA y formacion profesional"
+    },
+    "datos_sha256_lf": {
+      "data/processed/ingresos_pensiones_v1/manifest.json": "b462460e2c16cdf0f9ee172936b0bca809544d086e8b83c00fd1d1f48eb2f742",
+      "data/processed/ingresos_pensiones_v1/parametros_legales.json": "a7096a13b5295ffea44992d0dda8e515264b2740d29a0b34f995fc5c82ee4380",
+      "data/processed/ingresos_pensiones_v1/calibracion_2025.json": "0715e286b167fd676def69b231a99a0d6672fd40298345ce80cc28607d721d1b",
+      "data/processed/ingresos_pensiones_v1/distribucion_salarial_2024.csv": "1caed289907ac650df9c6780b5461a48b9533b6505df7761d1a7d45ac847c7b0"
+    }
+  }
+}

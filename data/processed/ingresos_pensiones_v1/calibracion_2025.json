@@ -1,0 +1,28 @@
+{
+  "mei_recaudacion_2025_meur": 4934.81,
+  "mei_recaudacion_fuente": "IGSS, ejecucion del presupuesto de la Seguridad Social, diciembre 2025 (derechos reconocidos netos); data/processed/pensiones_v1/base_2025.json",
+  "remuneracion_asalariados_meur": {
+    "2024": 762301.0,
+    "2025": 817261.0
+  },
+  "ocupados_miles": {
+    "2024": 21634.0,
+    "2025": 22202.9
+  },
+  "remuneracion_publica_2025_meur": 181502.0,
+  "fuente_panel": "data/processed/core_v2 (Eurostat; fuente primaria INE e IGAE)",
+  "aeat_smi_2024_eur": 15876.0,
+  "aeat_masa_salarial_2024_eur": 515167196684.0,
+  "aeat_cobertura": "Territorio de regimen fiscal comun: excluye Pais Vasco y Navarra",
+  "recaudacion_solidaridad_2025_prensa_meur": {
+    "rango": [
+      418.0,
+      422.41
+    ],
+    "uso": "SOLO contraste; no es entrada del modelo ni fuente oficial primaria",
+    "urls": [
+      "https://www.eleconomista.es/economia/noticias/13896898/04/26/el-gobierno-recauda-422-millones-por-la-cotizacion-extra-de-los-sueldos-mas-altos-que-se-destina-a-pagar-las-pensiones.html",
+      "https://www.vozpopuli.com/economia/macroeconomia/la-seguridad-social-recauda-un-73-mas-por-las-cotizaciones-de-los-salarios-mas-altos.html"
+    ]
+  }
+}

@@ -1,0 +1,661 @@
+periodo,variable,valor,unidad,naturaleza
+2025,poblacion_total_miles,49359.198,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2025,poblacion_0_14_miles,6287.9985,miles,proyeccion oficial
+2025,poblacion_15_64_miles,32762.44,miles (edad de trabajar),proyeccion oficial
+2025,poblacion_20_64_miles,30043.0575,miles,proyeccion oficial
+2025,poblacion_15_74_miles,37985.0285,miles (potencialmente activa en el modelo),proyeccion oficial
+2025,poblacion_65_mas_miles,10308.7595,miles,proyeccion oficial
+2025,poblacion_80_mas_miles,3077.296,miles,proyeccion oficial
+2025,peso_55_74_en_15_74_pct,32.342378,%,derivado de proyeccion oficial
+2025,dependencia_mayores_pct,31.46517628,"65+ / 15-64, %",derivado de proyeccion oficial
+2025,dependencia_total_pct,50.6578814,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2025,tasa_actividad_modelo_15_74_pct,65.31757637,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2025,activos_vs_2025_tamanio_log100,0,100 x log,derivado: tamanio de la poblacion 15-74
+2025,activos_vs_2025_composicion_log100,0,100 x log,derivado: estructura por sexo y edad
+2025,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2025,activos_exogenos_miles,24810.9,"miles, antes del IRPF",supuesto
+2025,activos_miles,24810.9,miles,simulado
+2025,ocupados_miles,22202.9,miles (EPA),simulado
+2025,parados_miles,2608,miles,simulado
+2025,paro_pct,10.51150905,% de activos,simulado
+2025,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2025,horas_totales_modelo_millones,36248.45454,"ocupados EPA x horas CN, millones",simulado
+2025,horas_totales_base_cn_millones,37063.069,"indice anclado a horas CN observadas 2025, millones",simulado
+2025,horas_potenciales_millones,36455.64781,activos x (1-u_n) x horas,simulado
+2025,crecimiento_potencial_log100,,100 x diferencia log,simulado
+2025,aportacion_eficiencia_log100,,g_A y shocks de productividad,simulado
+2025,aportacion_activos_log100,,100 x diferencia log,simulado
+2025,aportacion_horas_log100,,100 x diferencia log,simulado
+2025,aportacion_capital_log100,,100 x diferencia log,simulado
+2025,pib_por_habitante_eur_2025,34239.04902,EUR de 2025,simulado
+2025,pib_por_persona_15_64_eur_2025,51583.82587,EUR de 2025,simulado
+2026,poblacion_total_miles,49834.43352,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2026,poblacion_0_14_miles,6188.473793,miles,proyeccion oficial
+2026,poblacion_15_64_miles,33078.85537,miles (edad de trabajar),proyeccion oficial
+2026,poblacion_20_64_miles,30327.93268,miles,proyeccion oficial
+2026,poblacion_15_74_miles,38461.34282,miles (potencialmente activa en el modelo),proyeccion oficial
+2026,poblacion_65_mas_miles,10567.10436,miles,proyeccion oficial
+2026,poblacion_80_mas_miles,3161.162305,miles,proyeccion oficial
+2026,peso_55_74_en_15_74_pct,32.68776492,%,derivado de proyeccion oficial
+2026,dependencia_mayores_pct,31.94519353,"65+ / 15-64, %",derivado de proyeccion oficial
+2026,dependencia_total_pct,50.65344001,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2026,tasa_actividad_modelo_15_74_pct,65.05157854,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2026,activos_vs_2025_tamanio_log100,1.246155911,100 x log,derivado: tamanio de la poblacion 15-74
+2026,activos_vs_2025_composicion_log100,-0.4080692239,100 x log,derivado: estructura por sexo y edad
+2026,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2026,activos_exogenos_miles,25019.71063,"miles, antes del IRPF",supuesto
+2026,activos_miles,25019.71063,miles,simulado
+2026,ocupados_miles,22186.08097,miles (EPA),simulado
+2026,parados_miles,2833.629662,miles,simulado
+2026,paro_pct,11.32558927,% de activos,simulado
+2026,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2026,horas_totales_modelo_millones,36220.9958,"ocupados EPA x horas CN, millones",simulado
+2026,horas_totales_base_cn_millones,37034.99317,"indice anclado a horas CN observadas 2025, millones",simulado
+2026,horas_potenciales_millones,36762.46162,activos x (1-u_n) x horas,simulado
+2026,crecimiento_potencial_log100,1.438086687,100 x diferencia log,simulado
+2026,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2026,aportacion_activos_log100,0.8380866872,100 x diferencia log,simulado
+2026,aportacion_horas_log100,0,100 x diferencia log,simulado
+2026,aportacion_capital_log100,-9.670042544e-14,100 x diferencia log,simulado
+2026,pib_por_habitante_eur_2025,33908.32158,EUR de 2025,simulado
+2026,pib_por_persona_15_64_eur_2025,51084.0529,EUR de 2025,simulado
+2027,poblacion_total_miles,50316.34933,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2027,poblacion_0_14_miles,6104.61346,miles,proyeccion oficial
+2027,poblacion_15_64_miles,33383.681,miles (edad de trabajar),proyeccion oficial
+2027,poblacion_20_64_miles,30620.29714,miles,proyeccion oficial
+2027,poblacion_15_74_miles,38913.56602,miles (potencialmente activa en el modelo),proyeccion oficial
+2027,poblacion_65_mas_miles,10828.05487,miles,proyeccion oficial
+2027,poblacion_80_mas_miles,3241.872682,miles,proyeccion oficial
+2027,peso_55_74_en_15_74_pct,33.02992109,%,derivado de proyeccion oficial
+2027,dependencia_mayores_pct,32.43517355,"65+ / 15-64, %",derivado de proyeccion oficial
+2027,dependencia_total_pct,50.72139387,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2027,tasa_actividad_modelo_15_74_pct,64.82946189,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2027,activos_vs_2025_tamanio_log100,2.415083556,100 x log,derivado: tamanio de la poblacion 15-74
+2027,activos_vs_2025_composicion_log100,-0.7501004689,100 x log,derivado: estructura por sexo y edad
+2027,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2027,activos_exogenos_miles,25227.45545,"miles, antes del IRPF",supuesto
+2027,activos_miles,25227.45545,miles,simulado
+2027,ocupados_miles,22324.40111,miles (EPA),simulado
+2027,parados_miles,2903.054346,miles,simulado
+2027,paro_pct,11.50751946,% de activos,simulado
+2027,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2027,horas_totales_modelo_millones,36446.81725,"ocupados EPA x horas CN, millones",simulado
+2027,horas_totales_base_cn_millones,37265.88953,"indice anclado a horas CN observadas 2025, millones",simulado
+2027,horas_potenciales_millones,37067.7094,activos x (1-u_n) x horas,simulado
+2027,crecimiento_potencial_log100,1.373391526,100 x diferencia log,simulado
+2027,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2027,aportacion_activos_log100,0.8268963995,100 x diferencia log,simulado
+2027,aportacion_horas_log100,0,100 x diferencia log,simulado
+2027,aportacion_capital_log100,-0.05350487302,100 x diferencia log,simulado
+2027,pib_por_habitante_eur_2025,33807.50999,EUR de 2025,simulado
+2027,pib_por_persona_15_64_eur_2025,50955.15029,EUR de 2025,simulado
+2028,poblacion_total_miles,50777.55555,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2028,poblacion_0_14_miles,6033.890234,miles,proyeccion oficial
+2028,poblacion_15_64_miles,33642.88308,miles (edad de trabajar),proyeccion oficial
+2028,poblacion_20_64_miles,30896.18784,miles,proyeccion oficial
+2028,poblacion_15_74_miles,39322.47748,miles (potencialmente activa en el modelo),proyeccion oficial
+2028,poblacion_65_mas_miles,11100.78224,miles,proyeccion oficial
+2028,poblacion_80_mas_miles,3342.547812,miles,proyeccion oficial
+2028,peso_55_74_en_15_74_pct,33.38406329,%,derivado de proyeccion oficial
+2028,dependencia_mayores_pct,32.99593027,"65+ / 15-64, %",derivado de proyeccion oficial
+2028,dependencia_total_pct,50.93104665,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2028,tasa_actividad_modelo_15_74_pct,64.65176768,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2028,activos_vs_2025_tamanio_log100,3.460420624,100 x log,derivado: tamanio de la poblacion 15-74
+2028,activos_vs_2025_composicion_log100,-1.024571633,100 x log,derivado: estructura por sexo y edad
+2028,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2028,activos_exogenos_miles,25422.67679,"miles, antes del IRPF",supuesto
+2028,activos_miles,25422.67679,miles,simulado
+2028,ocupados_miles,22487.9045,miles (EPA),simulado
+2028,parados_miles,2934.772283,miles,simulado
+2028,paro_pct,11.54391533,% de activos,simulado
+2028,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2028,horas_totales_modelo_millones,36713.75289,"ocupados EPA x horas CN, millones",simulado
+2028,horas_totales_base_cn_millones,37538.82404,"indice anclado a horas CN observadas 2025, millones",simulado
+2028,horas_potenciales_millones,37354.55591,activos x (1-u_n) x horas,simulado
+2028,crecimiento_potencial_log100,1.288568588,100 x diferencia log,simulado
+2028,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2028,aportacion_activos_log100,0.7708659043,100 x diferencia log,simulado
+2028,aportacion_horas_log100,0,100 x diferencia log,simulado
+2028,aportacion_capital_log100,-0.08229731649,100 x diferencia log,simulado
+2028,pib_por_habitante_eur_2025,33829.63411,EUR de 2025,simulado
+2028,pib_por_persona_15_64_eur_2025,51059.42084,EUR de 2025,simulado
+2029,poblacion_total_miles,51206.60282,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2029,poblacion_0_14_miles,5968.222828,miles,proyeccion oficial
+2029,poblacion_15_64_miles,33844.76941,miles (edad de trabajar),proyeccion oficial
+2029,poblacion_20_64_miles,31128.41651,miles,proyeccion oficial
+2029,poblacion_15_74_miles,39698.85275,miles (potencialmente activa en el modelo),proyeccion oficial
+2029,poblacion_65_mas_miles,11393.61058,miles,proyeccion oficial
+2029,poblacion_80_mas_miles,3445.957466,miles,proyeccion oficial
+2029,peso_55_74_en_15_74_pct,33.78411761,%,derivado de proyeccion oficial
+2029,dependencia_mayores_pct,33.66431736,"65+ / 15-64, %",derivado de proyeccion oficial
+2029,dependencia_total_pct,51.29842429,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2029,tasa_actividad_modelo_15_74_pct,64.46900164,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2029,activos_vs_2025_tamanio_log100,4.413019407,100 x log,derivado: tamanio de la poblacion 15-74
+2029,activos_vs_2025_composicion_log100,-1.307664993,100 x log,derivado: estructura por sexo y edad
+2029,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2029,activos_exogenos_miles,25593.45403,"miles, antes del IRPF",supuesto
+2029,activos_miles,25593.45403,miles,simulado
+2029,ocupados_miles,22674.38292,miles (EPA),simulado
+2029,parados_miles,2919.071108,miles,simulado
+2029,paro_pct,11.40553793,% de activos,simulado
+2029,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2029,horas_totales_modelo_millones,37018.19756,"ocupados EPA x horas CN, millones",simulado
+2029,horas_totales_base_cn_millones,37850.11052,"indice anclado a horas CN observadas 2025, millones",simulado
+2029,horas_potenciales_millones,37605.48575,activos x (1-u_n) x horas,simulado
+2029,crecimiento_potencial_log100,1.176015148,100 x diferencia log,simulado
+2029,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2029,aportacion_activos_log100,0.6695054227,100 x diferencia log,simulado
+2029,aportacion_horas_log100,0,100 x diferencia log,simulado
+2029,aportacion_capital_log100,-0.09349027509,100 x diferencia log,simulado
+2029,pib_por_habitante_eur_2025,33937.77969,EUR de 2025,simulado
+2029,pib_por_persona_15_64_eur_2025,51347.32592,EUR de 2025,simulado
+2030,poblacion_total_miles,51597.23582,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2030,poblacion_0_14_miles,5898.654015,miles,proyeccion oficial
+2030,poblacion_15_64_miles,34007.62376,miles (edad de trabajar),proyeccion oficial
+2030,poblacion_20_64_miles,31315.14378,miles,proyeccion oficial
+2030,poblacion_15_74_miles,40035.85556,miles (potencialmente activa en el modelo),proyeccion oficial
+2030,poblacion_65_mas_miles,11690.95804,miles,proyeccion oficial
+2030,poblacion_80_mas_miles,3528.073987,miles,proyeccion oficial
+2030,peso_55_74_en_15_74_pct,34.21217684,%,derivado de proyeccion oficial
+2030,dependencia_mayores_pct,34.3774623,"65+ / 15-64, %",derivado de proyeccion oficial
+2030,dependencia_total_pct,51.72255543,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2030,tasa_actividad_modelo_15_74_pct,64.27949282,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2030,activos_vs_2025_tamanio_log100,5.258334644,100 x log,derivado: tamanio de la poblacion 15-74
+2030,activos_vs_2025_composicion_log100,-1.602051276,100 x log,derivado: estructura por sexo y edad
+2030,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2030,activos_exogenos_miles,25734.8449,"miles, antes del IRPF",supuesto
+2030,activos_miles,25734.8449,miles,simulado
+2030,ocupados_miles,22867.26392,miles (EPA),simulado
+2030,parados_miles,2867.580981,miles,simulado
+2030,paro_pct,11.14279488,% de activos,simulado
+2030,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2030,horas_totales_modelo_millones,37333.09508,"ocupados EPA x horas CN, millones",simulado
+2030,horas_totales_base_cn_millones,38172.08475,"indice anclado a horas CN observadas 2025, millones",simulado
+2030,horas_potenciales_millones,37813.23701,activos x (1-u_n) x horas,simulado
+2030,crecimiento_potencial_log100,1.057633904,100 x diferencia log,simulado
+2030,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2030,aportacion_activos_log100,0.5509289542,100 x diferencia log,simulado
+2030,aportacion_horas_log100,0,100 x diferencia log,simulado
+2030,aportacion_capital_log100,-0.09329505003,100 x diferencia log,simulado
+2030,pib_por_habitante_eur_2025,34125.5761,EUR de 2025,simulado
+2030,pib_por_persona_15_64_eur_2025,51776.19612,EUR de 2025,simulado
+2031,poblacion_total_miles,51947.24857,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2031,poblacion_0_14_miles,5833.22213,miles,proyeccion oficial
+2031,poblacion_15_64_miles,34135.17002,miles (edad de trabajar),proyeccion oficial
+2031,poblacion_20_64_miles,31471.5453,miles,proyeccion oficial
+2031,poblacion_15_74_miles,40316.16744,miles (potencialmente activa en el modelo),proyeccion oficial
+2031,poblacion_65_mas_miles,11978.85642,miles,proyeccion oficial
+2031,poblacion_80_mas_miles,3602.704462,miles,proyeccion oficial
+2031,peso_55_74_en_15_74_pct,34.64904678,%,derivado de proyeccion oficial
+2031,dependencia_mayores_pct,35.09241763,"65+ / 15-64, %",derivado de proyeccion oficial
+2031,dependencia_total_pct,52.18101607,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2031,tasa_actividad_modelo_15_74_pct,64.12483486,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2031,activos_vs_2025_tamanio_log100,5.956047045,100 x log,derivado: tamanio de la poblacion 15-74
+2031,activos_vs_2025_composicion_log100,-1.842943534,100 x log,derivado: estructura por sexo y edad
+2031,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2031,activos_exogenos_miles,25852.67579,"miles, antes del IRPF",supuesto
+2031,activos_miles,25852.67579,miles,simulado
+2031,ocupados_miles,23055.44739,miles (EPA),simulado
+2031,parados_miles,2797.228406,miles,simulado
+2031,paro_pct,10.81987965,% de activos,simulado
+2031,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2031,horas_totales_modelo_millones,37640.3234,"ocupados EPA x horas CN, millones",simulado
+2031,horas_totales_base_cn_millones,38486.21744,"indice anclado a horas CN observadas 2025, millones",simulado
+2031,horas_potenciales_millones,37986.37065,activos x (1-u_n) x horas,simulado
+2031,crecimiento_potencial_log100,0.9742802784,100 x diferencia log,simulado
+2031,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2031,aportacion_activos_log100,0.4568201427,100 x diferencia log,simulado
+2031,aportacion_horas_log100,0,100 x diferencia log,simulado
+2031,aportacion_capital_log100,-0.08253986433,100 x diferencia log,simulado
+2031,pib_por_habitante_eur_2025,34369.34016,EUR de 2025,simulado
+2031,pib_por_persona_15_64_eur_2025,52303.61108,EUR de 2025,simulado
+2032,poblacion_total_miles,52257.48205,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2032,poblacion_0_14_miles,5779.263984,miles,proyeccion oficial
+2032,poblacion_15_64_miles,34208.21789,miles (edad de trabajar),proyeccion oficial
+2032,poblacion_20_64_miles,31582.27163,miles,proyeccion oficial
+2032,poblacion_15_74_miles,40527.22525,miles (potencialmente activa en el modelo),proyeccion oficial
+2032,poblacion_65_mas_miles,12270.00018,miles,proyeccion oficial
+2032,poblacion_80_mas_miles,3688.641672,miles,proyeccion oficial
+2032,peso_55_74_en_15_74_pct,35.06903179,%,derivado de proyeccion oficial
+2032,dependencia_mayores_pct,35.86857466,"65+ / 15-64, %",derivado de proyeccion oficial
+2032,dependencia_total_pct,52.76294783,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2032,tasa_actividad_modelo_15_74_pct,64.00308599,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2032,activos_vs_2025_tamanio_log100,6.478188148,100 x log,derivado: tamanio de la poblacion 15-74
+2032,activos_vs_2025_composicion_log100,-2.032986275,100 x log,derivado: estructura por sexo y edad
+2032,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2032,activos_exogenos_miles,25938.67483,"miles, antes del IRPF",supuesto
+2032,activos_miles,25938.67483,miles,simulado
+2032,ocupados_miles,23223.24612,miles (EPA),simulado
+2032,parados_miles,2715.428707,miles,simulado
+2032,paro_pct,10.46864855,% de activos,simulado
+2032,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2032,horas_totales_modelo_millones,37914.27161,"ocupados EPA x horas CN, millones",simulado
+2032,horas_totales_base_cn_millones,38766.32212,"indice anclado a horas CN observadas 2025, millones",simulado
+2032,horas_potenciales_millones,38112.73247,activos x (1-u_n) x horas,simulado
+2032,crecimiento_potencial_log100,0.8666135368,100 x diferencia log,simulado
+2032,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2032,aportacion_activos_log100,0.3320983621,100 x diferencia log,simulado
+2032,aportacion_horas_log100,0,100 x diferencia log,simulado
+2032,aportacion_capital_log100,-0.06548482533,100 x diferencia log,simulado
+2032,pib_por_habitante_eur_2025,34645.03563,EUR de 2025,simulado
+2032,pib_por_persona_15_64_eur_2025,52924.77771,EUR de 2025,simulado
+2033,poblacion_total_miles,52530.83709,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2033,poblacion_0_14_miles,5744.079677,miles,proyeccion oficial
+2033,poblacion_15_64_miles,34227.58592,miles (edad de trabajar),proyeccion oficial
+2033,poblacion_20_64_miles,31646.08476,miles,proyeccion oficial
+2033,poblacion_15_74_miles,40666.05088,miles (potencialmente activa en el modelo),proyeccion oficial
+2033,poblacion_65_mas_miles,12559.17149,miles,proyeccion oficial
+2033,poblacion_80_mas_miles,3781.825313,miles,proyeccion oficial
+2033,peso_55_74_en_15_74_pct,35.46083891,%,derivado de proyeccion oficial
+2033,dependencia_mayores_pct,36.69312675,"65+ / 15-64, %",derivado de proyeccion oficial
+2033,dependencia_total_pct,53.47514489,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2033,tasa_actividad_modelo_15_74_pct,63.91806942,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2033,activos_vs_2025_tamanio_log100,6.82015185,100 x log,derivado: tamanio de la poblacion 15-74
+2033,activos_vs_2025_composicion_log100,-2.165906547,100 x log,derivado: estructura por sexo y edad
+2033,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2033,activos_exogenos_miles,25992.95464,"miles, antes del IRPF",supuesto
+2033,activos_miles,25992.95464,miles,simulado
+2033,ocupados_miles,23361.4957,miles (EPA),simulado
+2033,parados_miles,2631.458937,miles,simulado
+2033,paro_pct,10.1237392,% de activos,simulado
+2033,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2033,horas_totales_modelo_millones,38139.97788,"ocupados EPA x horas CN, millones",simulado
+2033,horas_totales_base_cn_millones,38997.1007,"indice anclado a horas CN observadas 2025, millones",simulado
+2033,horas_potenciales_millones,38192.48797,activos x (1-u_n) x horas,simulado
+2033,crecimiento_potencial_log100,0.7650404895,100 x diferencia log,simulado
+2033,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2033,aportacion_activos_log100,0.2090434305,100 x diferencia log,simulado
+2033,aportacion_horas_log100,0,100 x diferencia log,simulado
+2033,aportacion_capital_log100,-0.044002941,100 x diferencia log,simulado
+2033,pib_por_habitante_eur_2025,34931.14232,EUR de 2025,simulado
+2033,pib_por_persona_15_64_eur_2025,53610.62129,EUR de 2025,simulado
+2034,poblacion_total_miles,52771.45228,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2034,poblacion_0_14_miles,5726.661096,miles,proyeccion oficial
+2034,poblacion_15_64_miles,34203.17459,miles (edad de trabajar),proyeccion oficial
+2034,poblacion_20_64_miles,31677.56329,miles,proyeccion oficial
+2034,poblacion_15_74_miles,40749.5353,miles (potencialmente activa en el modelo),proyeccion oficial
+2034,poblacion_65_mas_miles,12841.6166,miles,proyeccion oficial
+2034,poblacion_80_mas_miles,3869.824177,miles,proyeccion oficial
+2034,peso_55_74_en_15_74_pct,35.81938928,%,derivado de proyeccion oficial
+2034,dependencia_mayores_pct,37.54510145,"65+ / 15-64, %",derivado de proyeccion oficial
+2034,dependencia_total_pct,54.28817038,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2034,tasa_actividad_modelo_15_74_pct,63.85232242,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2034,activos_vs_2025_tamanio_log100,7.025234058,100 x log,derivado: tamanio de la poblacion 15-74
+2034,activos_vs_2025_composicion_log100,-2.268820863,100 x log,derivado: estructura por sexo y edad
+2034,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2034,activos_exogenos_miles,26019.52466,"miles, antes del IRPF",supuesto
+2034,activos_miles,26019.52466,miles,simulado
+2034,ocupados_miles,23465.65489,miles (EPA),simulado
+2034,parados_miles,2553.869772,miles,simulado
+2034,paro_pct,9.815205333,% de activos,simulado
+2034,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2034,horas_totales_modelo_millones,38310.02817,"ocupados EPA x horas CN, millones",simulado
+2034,horas_totales_base_cn_millones,39170.97254,"indice anclado a horas CN observadas 2025, millones",simulado
+2034,horas_potenciales_millones,38231.52837,activos x (1-u_n) x horas,simulado
+2034,crecimiento_potencial_log100,0.6814630242,100 x diferencia log,simulado
+2034,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2034,aportacion_activos_log100,0.1021678923,100 x diferencia log,simulado
+2034,aportacion_horas_log100,0,100 x diferencia log,simulado
+2034,aportacion_capital_log100,-0.02070486806,100 x diferencia log,simulado
+2034,pib_por_habitante_eur_2025,35210.35165,EUR de 2025,simulado
+2034,pib_por_persona_15_64_eur_2025,54325.40735,EUR de 2025,simulado
+2035,poblacion_total_miles,52984.04248,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2035,poblacion_0_14_miles,5725.432196,miles,proyeccion oficial
+2035,poblacion_15_64_miles,34135.14111,miles (edad de trabajar),proyeccion oficial
+2035,poblacion_20_64_miles,31682.55681,miles,proyeccion oficial
+2035,poblacion_15_74_miles,40783.47505,miles (potencialmente activa en el modelo),proyeccion oficial
+2035,poblacion_65_mas_miles,13123.46917,miles,proyeccion oficial
+2035,poblacion_80_mas_miles,3960.999474,miles,proyeccion oficial
+2035,peso_55_74_en_15_74_pct,36.12979235,%,derivado de proyeccion oficial
+2035,dependencia_mayores_pct,38.4456274,"65+ / 15-64, %",derivado de proyeccion oficial
+2035,dependencia_total_pct,55.21846621,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2035,tasa_actividad_modelo_15_74_pct,63.80172544,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2035,activos_vs_2025_tamanio_log100,7.10848809,100 x log,derivado: tamanio de la poblacion 15-74
+2035,activos_vs_2025_composicion_log100,-2.348092902,100 x log,derivado: estructura por sexo y edad
+2035,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2035,activos_exogenos_miles,26020.56078,"miles, antes del IRPF",supuesto
+2035,activos_miles,26020.56078,miles,simulado
+2035,ocupados_miles,23532.91769,miles (EPA),simulado
+2035,parados_miles,2487.643084,miles,simulado
+2035,paro_pct,9.560297741,% de activos,simulado
+2035,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2035,horas_totales_modelo_millones,38419.84143,"ocupados EPA x horas CN, millones",simulado
+2035,horas_totales_base_cn_millones,39283.25364,"indice anclado a horas CN observadas 2025, millones",simulado
+2035,horas_potenciales_millones,38233.05077,activos x (1-u_n) x horas,simulado
+2035,crecimiento_potencial_log100,0.6059259756,100 x diferencia log,simulado
+2035,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2035,aportacion_activos_log100,0.003981992156,100 x diferencia log,simulado
+2035,aportacion_horas_log100,0,100 x diferencia log,simulado
+2035,aportacion_capital_log100,0.001943983467,100 x diferencia log,simulado
+2035,pib_por_habitante_eur_2025,35467.78502,EUR de 2025,simulado
+2035,pib_por_persona_15_64_eur_2025,55052.55192,EUR de 2025,simulado
+2036,poblacion_total_miles,53173.37885,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2036,poblacion_0_14_miles,5735.779713,miles,proyeccion oficial
+2036,poblacion_15_64_miles,34031.03517,miles (edad de trabajar),proyeccion oficial
+2036,poblacion_20_64_miles,31655.38583,miles,proyeccion oficial
+2036,poblacion_15_74_miles,40784.25861,miles (potencialmente activa en el modelo),proyeccion oficial
+2036,poblacion_65_mas_miles,13406.56398,miles,proyeccion oficial
+2036,poblacion_80_mas_miles,4061.59601,miles,proyeccion oficial
+2036,peso_55_74_en_15_74_pct,36.3984504,%,derivado de proyeccion oficial
+2036,dependencia_mayores_pct,39.3951107,"65+ / 15-64, %",derivado de proyeccion oficial
+2036,dependencia_total_pct,56.24966621,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2036,tasa_actividad_modelo_15_74_pct,63.7482493,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2036,activos_vs_2025_tamanio_log100,7.110409321,100 x log,derivado: tamanio de la poblacion 15-74
+2036,activos_vs_2025_composicion_log100,-2.431944185,100 x log,derivado: estructura por sexo y edad
+2036,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2036,activos_exogenos_miles,25999.25085,"miles, antes del IRPF",supuesto
+2036,activos_miles,25999.25085,miles,simulado
+2036,ocupados_miles,23563.30067,miles (EPA),simulado
+2036,parados_miles,2435.950176,miles,simulado
+2036,paro_pct,9.369309101,% de activos,simulado
+2036,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2036,horas_totales_modelo_millones,38469.44468,"ocupados EPA x horas CN, millones",simulado
+2036,horas_totales_base_cn_millones,39333.97163,"indice anclado a horas CN observadas 2025, millones",simulado
+2036,horas_potenciales_millones,38201.73924,activos x (1-u_n) x horas,simulado
+2036,crecimiento_potencial_log100,0.5402719687,100 x diferencia log,simulado
+2036,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2036,aportacion_activos_log100,-0.08193005201,100 x diferencia log,simulado
+2036,aportacion_horas_log100,0,100 x diferencia log,simulado
+2036,aportacion_capital_log100,0.0222020207,100 x diferencia log,simulado
+2036,pib_por_habitante_eur_2025,35692.33605,EUR de 2025,simulado
+2036,pib_por_persona_15_64_eur_2025,55769.15594,EUR de 2025,simulado
+2037,poblacion_total_miles,53343.93485,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2037,poblacion_0_14_miles,5752.990769,miles,proyeccion oficial
+2037,poblacion_15_64_miles,33898.2205,miles (edad de trabajar),proyeccion oficial
+2037,poblacion_20_64_miles,31591.26759,miles,proyeccion oficial
+2037,poblacion_15_74_miles,40762.36886,miles (potencialmente activa en el modelo),proyeccion oficial
+2037,poblacion_65_mas_miles,13692.72359,miles,proyeccion oficial
+2037,poblacion_80_mas_miles,4177.07328,miles,proyeccion oficial
+2037,peso_55_74_en_15_74_pct,36.6122288,%,derivado de proyeccion oficial
+2037,dependencia_mayores_pct,40.39363538,"65+ / 15-64, %",derivado de proyeccion oficial
+2037,dependencia_total_pct,57.36500049,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2037,tasa_actividad_modelo_15_74_pct,63.67410488,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2037,activos_vs_2025_tamanio_log100,7.056722868,100 x log,derivado: tamanio de la poblacion 15-74
+2037,activos_vs_2025_composicion_log100,-2.54832004,100 x log,derivado: estructura por sexo y edad
+2037,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2037,activos_exogenos_miles,25955.0735,"miles, antes del IRPF",supuesto
+2037,activos_miles,25955.0735,miles,simulado
+2037,ocupados_miles,23557.36721,miles (EPA),simulado
+2037,parados_miles,2397.706291,miles,simulado
+2037,paro_pct,9.23790985,% de activos,simulado
+2037,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2037,horas_totales_modelo_millones,38459.7577,"ocupados EPA x horas CN, millones",simulado
+2037,horas_totales_base_cn_millones,39324.06696,"indice anclado a horas CN observadas 2025, millones",simulado
+2037,horas_potenciales_millones,38136.82769,activos x (1-u_n) x horas,simulado
+2037,crecimiento_potencial_log100,0.468692334,100 x diferencia log,simulado
+2037,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2037,aportacion_activos_log100,-0.1700623082,100 x diferencia log,simulado
+2037,aportacion_horas_log100,0,100 x diferencia log,simulado
+2037,aportacion_capital_log100,0.03875464216,100 x diferencia log,simulado
+2037,pib_por_habitante_eur_2025,35876.98226,EUR de 2025,simulado
+2037,pib_por_persona_15_64_eur_2025,56457.81331,EUR de 2025,simulado
+2038,poblacion_total_miles,53499.56592,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2038,poblacion_0_14_miles,5782.268919,miles,proyeccion oficial
+2038,poblacion_15_64_miles,33738.58088,miles (edad de trabajar),proyeccion oficial
+2038,poblacion_20_64_miles,31490.33614,miles,proyeccion oficial
+2038,poblacion_15_74_miles,40706.64374,miles (potencialmente activa en el modelo),proyeccion oficial
+2038,poblacion_65_mas_miles,13978.71613,miles,proyeccion oficial
+2038,poblacion_80_mas_miles,4306.195237,miles,proyeccion oficial
+2038,peso_55_74_en_15_74_pct,36.75701998,%,derivado de proyeccion oficial
+2038,dependencia_mayores_pct,41.43243659,"65+ / 15-64, %",derivado de proyeccion oficial
+2038,dependencia_total_pct,58.57088394,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2038,tasa_actividad_modelo_15_74_pct,63.59734481,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2038,activos_vs_2025_tamanio_log100,6.919922084,100 x log,derivado: tamanio de la poblacion 15-74
+2038,activos_vs_2025_composicion_log100,-2.668944232,100 x log,derivado: estructura por sexo y edad
+2038,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2038,activos_exogenos_miles,25888.34458,"miles, antes del IRPF",supuesto
+2038,activos_miles,25888.34458,miles,simulado
+2038,ocupados_miles,23516.79297,miles (EPA),simulado
+2038,parados_miles,2371.551615,miles,simulado
+2038,paro_pct,9.160692403,% de activos,simulado
+2038,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2038,horas_totales_modelo_millones,38393.5162,"ocupados EPA x horas CN, millones",simulado
+2038,horas_totales_base_cn_millones,39256.3368,"indice anclado a horas CN observadas 2025, millones",simulado
+2038,horas_potenciales_millones,38038.78023,activos x (1-u_n) x horas,simulado
+2038,crecimiento_potencial_log100,0.3939622777,100 x diferencia log,simulado
+2038,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2038,aportacion_activos_log100,-0.2574249752,100 x diferencia log,simulado
+2038,aportacion_horas_log100,0,100 x diferencia log,simulado
+2038,aportacion_capital_log100,0.05138725292,100 x diferencia log,simulado
+2038,pib_por_habitante_eur_2025,36016.77864,EUR de 2025,simulado
+2038,pib_por_persona_15_64_eur_2025,57112.12425,EUR de 2025,simulado
+2039,poblacion_total_miles,53643.27579,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2039,poblacion_0_14_miles,5821.358684,miles,proyeccion oficial
+2039,poblacion_15_64_miles,33553.858,miles (edad de trabajar),proyeccion oficial
+2039,poblacion_20_64_miles,31353.64934,miles,proyeccion oficial
+2039,poblacion_15_74_miles,40613.92536,miles (potencialmente activa en el modelo),proyeccion oficial
+2039,poblacion_65_mas_miles,14268.05911,miles,proyeccion oficial
+2039,poblacion_80_mas_miles,4438.605628,miles,proyeccion oficial
+2039,peso_55_74_en_15_74_pct,36.82702209,%,derivado de proyeccion oficial
+2039,dependencia_mayores_pct,42.52285718,"65+ / 15-64, %",derivado de proyeccion oficial
+2039,dependencia_total_pct,59.87215479,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2039,tasa_actividad_modelo_15_74_pct,63.53489684,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2039,activos_vs_2025_tamanio_log100,6.691890172,100 x log,derivado: tamanio de la poblacion 15-74
+2039,activos_vs_2025_composicion_log100,-2.767185207,100 x log,derivado: estructura por sexo y edad
+2039,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2039,activos_exogenos_miles,25804.01558,"miles, antes del IRPF",supuesto
+2039,activos_miles,25804.01558,miles,simulado
+2039,ocupados_miles,23447.50419,miles (EPA),simulado
+2039,parados_miles,2356.511388,miles,simulado
+2039,paro_pct,9.132343688,% de activos,simulado
+2039,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2039,horas_totales_modelo_millones,38280.39534,"ocupados EPA x horas CN, millones",simulado
+2039,horas_totales_base_cn_millones,39140.67377,"indice anclado a horas CN observadas 2025, millones",simulado
+2039,horas_potenciales_millones,37914.87225,activos x (1-u_n) x horas,simulado
+2039,crecimiento_potencial_log100,0.3337738498,100 x diferencia log,simulado
+2039,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2039,aportacion_activos_log100,-0.3262728871,100 x diferencia log,simulado
+2039,aportacion_horas_log100,0,100 x diferencia log,simulado
+2039,aportacion_capital_log100,0.06004673689,100 x diferencia log,simulado
+2039,pib_por_habitante_eur_2025,36114.25349,EUR de 2025,simulado
+2039,pib_por_persona_15_64_eur_2025,57736.63523,EUR de 2025,simulado
+2040,poblacion_total_miles,53776.86102,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2040,poblacion_0_14_miles,5861.934306,miles,proyeccion oficial
+2040,poblacion_15_64_miles,33353.93878,miles (edad de trabajar),proyeccion oficial
+2040,poblacion_20_64_miles,31185.13596,miles,proyeccion oficial
+2040,poblacion_15_74_miles,40508.08354,miles (potencialmente activa en el modelo),proyeccion oficial
+2040,poblacion_65_mas_miles,14560.98793,miles,proyeccion oficial
+2040,poblacion_80_mas_miles,4574.515333,miles,proyeccion oficial
+2040,peso_55_74_en_15_74_pct,36.84841627,%,derivado de proyeccion oficial
+2040,dependencia_mayores_pct,43.65597727,"65+ / 15-64, %",derivado de proyeccion oficial
+2040,dependencia_total_pct,61.23091601,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2040,tasa_actividad_modelo_15_74_pct,63.46253124,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2040,activos_vs_2025_tamanio_log100,6.430945256,100 x log,derivado: tamanio de la poblacion 15-74
+2040,activos_vs_2025_composicion_log100,-2.881149092,100 x log,derivado: estructura por sexo y edad
+2040,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2040,activos_exogenos_miles,25707.45517,"miles, antes del IRPF",supuesto
+2040,activos_miles,25707.45517,miles,simulado
+2040,ocupados_miles,23356.2386,miles (EPA),simulado
+2040,parados_miles,2351.21657,miles,simulado
+2040,paro_pct,9.146049478,% de activos,simulado
+2040,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2040,horas_totales_modelo_millones,38131.39514,"ocupados EPA x horas CN, millones",simulado
+2040,horas_totales_base_cn_millones,38988.32508,"indice anclado a horas CN observadas 2025, millones",simulado
+2040,horas_potenciales_millones,37772.99218,activos x (1-u_n) x horas,simulado
+2040,crecimiento_potencial_log100,0.289913358,100 x diferencia log,simulado
+2040,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2040,aportacion_activos_log100,-0.3749088015,100 x diferencia log,simulado
+2040,aportacion_horas_log100,0,100 x diferencia log,simulado
+2040,aportacion_capital_log100,0.06482215952,100 x diferencia log,simulado
+2040,pib_por_habitante_eur_2025,36175.085,EUR de 2025,simulado
+2040,pib_por_persona_15_64_eur_2025,58325.42091,EUR de 2025,simulado
+2041,poblacion_total_miles,53901.33694,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2041,poblacion_0_14_miles,5903.05698,miles,proyeccion oficial
+2041,poblacion_15_64_miles,33146.61695,miles (edad de trabajar),proyeccion oficial
+2041,poblacion_20_64_miles,30997.46098,miles,proyeccion oficial
+2041,poblacion_15_74_miles,40403.14747,miles (potencialmente activa en el modelo),proyeccion oficial
+2041,poblacion_65_mas_miles,14851.66301,miles,proyeccion oficial
+2041,poblacion_80_mas_miles,4707.849536,miles,proyeccion oficial
+2041,peso_55_74_en_15_74_pct,36.83959892,%,derivado de proyeccion oficial
+2041,dependencia_mayores_pct,44.8059693,"65+ / 15-64, %",derivado de proyeccion oficial
+2041,dependencia_total_pct,62.6148968,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2041,tasa_actividad_modelo_15_74_pct,63.36875449,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2041,activos_vs_2025_tamanio_log100,6.171559425,100 x log,derivado: tamanio de la poblacion 15-74
+2041,activos_vs_2025_composicion_log100,-3.029025484,100 x log,derivado: estructura por sexo y edad
+2041,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2041,activos_exogenos_miles,25602.97133,"miles, antes del IRPF",supuesto
+2041,activos_miles,25602.97133,miles,simulado
+2041,ocupados_miles,23248.75951,miles (EPA),simulado
+2041,parados_miles,2354.211817,miles,simulado
+2041,paro_pct,9.19507266,% de activos,simulado
+2041,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2041,horas_totales_modelo_millones,37955.92477,"ocupados EPA x horas CN, millones",simulado
+2041,horas_totales_base_cn_millones,38808.91135,"indice anclado a horas CN observadas 2025, millones",simulado
+2041,horas_potenciales_millones,37619.46989,activos x (1-u_n) x horas,simulado
+2041,crecimiento_potencial_log100,0.2587647788,100 x diferencia log,simulado
+2041,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2041,aportacion_activos_log100,-0.4072622224,100 x diferencia log,simulado
+2041,aportacion_horas_log100,0,100 x diferencia log,simulado
+2041,aportacion_capital_log100,0.06602700122,100 x diferencia log,simulado
+2041,pib_por_habitante_eur_2025,36204.75222,EUR de 2025,simulado
+2041,pib_por_persona_15_64_eur_2025,58874.32045,EUR de 2025,simulado
+2042,poblacion_total_miles,54017.22751,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2042,poblacion_0_14_miles,5944.536286,miles,proyeccion oficial
+2042,poblacion_15_64_miles,32941.28851,miles (edad de trabajar),proyeccion oficial
+2042,poblacion_20_64_miles,30806.05589,miles,proyeccion oficial
+2042,poblacion_15_74_miles,40288.24862,miles (potencialmente activa en el modelo),proyeccion oficial
+2042,poblacion_65_mas_miles,15131.40271,miles,proyeccion oficial
+2042,poblacion_80_mas_miles,4837.689006,miles,proyeccion oficial
+2042,peso_55_74_en_15_74_pct,36.79234807,%,derivado de proyeccion oficial
+2042,dependencia_mayores_pct,45.93445915,"65+ / 15-64, %",derivado de proyeccion oficial
+2042,dependencia_total_pct,63.9803115,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2042,tasa_actividad_modelo_15_74_pct,63.28362492,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2042,activos_vs_2025_tamanio_log100,5.886773366,100 x log,derivado: tamanio de la poblacion 15-74
+2042,activos_vs_2025_composicion_log100,-3.163455778,100 x log,derivado: estructura por sexo y edad
+2042,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2042,activos_exogenos_miles,25495.86415,"miles, antes del IRPF",supuesto
+2042,activos_miles,25495.86415,miles,simulado
+2042,ocupados_miles,23131.44099,miles (EPA),simulado
+2042,parados_miles,2364.423155,miles,simulado
+2042,paro_pct,9.273751779,% de activos,simulado
+2042,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2042,horas_totales_modelo_millones,37764.39056,"ocupados EPA x horas CN, millones",simulado
+2042,horas_totales_base_cn_millones,38613.07277,"indice anclado a horas CN observadas 2025, millones",simulado
+2042,horas_potenciales_millones,37462.09302,activos x (1-u_n) x horas,simulado
+2042,crecimiento_potencial_log100,0.2448339291,100 x diferencia log,simulado
+2042,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2042,aportacion_activos_log100,-0.4192163534,100 x diferencia log,simulado
+2042,aportacion_horas_log100,0,100 x diferencia log,simulado
+2042,aportacion_capital_log100,0.06405028252,100 x diferencia log,simulado
+2042,pib_por_habitante_eur_2025,36210.55185,EUR de 2025,simulado
+2042,pib_por_persona_15_64_eur_2025,59378.17572,EUR de 2025,simulado
+2043,poblacion_total_miles,54124.2819,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2043,poblacion_0_14_miles,5984.441705,miles,proyeccion oficial
+2043,poblacion_15_64_miles,32747.19802,miles (edad de trabajar),proyeccion oficial
+2043,poblacion_20_64_miles,30614.44753,miles,proyeccion oficial
+2043,poblacion_15_74_miles,40169.91667,miles (potencialmente activa en el modelo),proyeccion oficial
+2043,poblacion_65_mas_miles,15392.64217,miles,proyeccion oficial
+2043,poblacion_80_mas_miles,4972.479356,miles,proyeccion oficial
+2043,peso_55_74_en_15_74_pct,36.72501932,%,derivado de proyeccion oficial
+2043,dependencia_mayores_pct,47.00445565,"65+ / 15-64, %",derivado de proyeccion oficial
+2043,dependencia_total_pct,65.27912361,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2043,tasa_actividad_modelo_15_74_pct,63.19787311,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2043,activos_vs_2025_tamanio_log100,5.59262786,100 x log,derivado: tamanio de la poblacion 15-74
+2043,activos_vs_2025_composicion_log100,-3.299051624,100 x log,derivado: estructura por sexo y edad
+2043,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2043,activos_exogenos_miles,25386.53296,"miles, antes del IRPF",supuesto
+2043,activos_miles,25386.53296,miles,simulado
+2043,ocupados_miles,23007.70552,miles (EPA),simulado
+2043,parados_miles,2378.827442,miles,simulado
+2043,paro_pct,9.370430556,% de activos,simulado
+2043,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2043,horas_totales_modelo_millones,37562.38003,"ocupados EPA x horas CN, millones",simulado
+2043,horas_totales_base_cn_millones,38406.52245,"indice anclado a horas CN observadas 2025, millones",simulado
+2043,horas_potenciales_millones,37301.44834,activos x (1-u_n) x horas,simulado
+2043,crecimiento_potencial_log100,0.2295281484,100 x diferencia log,simulado
+2043,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2043,aportacion_activos_log100,-0.4297413519,100 x diferencia log,simulado
+2043,aportacion_horas_log100,0,100 x diferencia log,simulado
+2043,aportacion_capital_log100,0.05926950025,100 x diferencia log,simulado
+2043,pib_por_habitante_eur_2025,36198.44359,EUR de 2025,simulado
+2043,pib_por_persona_15_64_eur_2025,59828.47032,EUR de 2025,simulado
+2044,poblacion_total_miles,54221.98983,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2044,poblacion_0_14_miles,6021.552124,miles,proyeccion oficial
+2044,poblacion_15_64_miles,32573.11453,miles (edad de trabajar),proyeccion oficial
+2044,poblacion_20_64_miles,30433.45247,miles,proyeccion oficial
+2044,poblacion_15_74_miles,40052.73119,miles (potencialmente activa en el modelo),proyeccion oficial
+2044,poblacion_65_mas_miles,15627.32317,miles,proyeccion oficial
+2044,poblacion_80_mas_miles,5119.8472,miles,proyeccion oficial
+2044,peso_55_74_en_15_74_pct,36.64740023,%,derivado de proyeccion oficial
+2044,dependencia_mayores_pct,47.97614044,"65+ / 15-64, %",derivado de proyeccion oficial
+2044,dependencia_total_pct,66.46240498,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2044,tasa_actividad_modelo_15_74_pct,63.11642461,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2044,activos_vs_2025_tamanio_log100,5.300477053,100 x log,derivado: tamanio de la poblacion 15-74
+2044,activos_vs_2025_composicion_log100,-3.428013288,100 x log,derivado: estructura por sexo y edad
+2044,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2044,activos_exogenos_miles,25279.85189,"miles, antes del IRPF",supuesto
+2044,activos_miles,25279.85189,miles,simulado
+2044,ocupados_miles,22883.12536,miles (EPA),simulado
+2044,parados_miles,2396.726528,miles,simulado
+2044,paro_pct,9.480777571,% de activos,simulado
+2044,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2044,horas_totales_modelo_millones,37358.99046,"ocupados EPA x horas CN, millones",simulado
+2044,horas_totales_base_cn_millones,38198.56209,"indice anclado a horas CN observadas 2025, millones",simulado
+2044,horas_potenciales_millones,37144.69757,activos x (1-u_n) x horas,simulado
+2044,crecimiento_potencial_log100,0.2314209871,100 x diferencia log,simulado
+2044,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2044,aportacion_activos_log100,-0.4211124704,100 x diferencia log,simulado
+2044,aportacion_horas_log100,0,100 x diferencia log,simulado
+2044,aportacion_capital_log100,0.05253345752,100 x diferencia log,simulado
+2044,pib_por_habitante_eur_2025,36176.60312,EUR de 2025,simulado
+2044,pib_por_persona_15_64_eur_2025,60220.44359,EUR de 2025,simulado
+2045,poblacion_total_miles,54309.68707,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2045,poblacion_0_14_miles,6054.692345,miles,proyeccion oficial
+2045,poblacion_15_64_miles,32423.50012,miles (edad de trabajar),proyeccion oficial
+2045,poblacion_20_64_miles,30275.27214,miles,proyeccion oficial
+2045,poblacion_15_74_miles,39931.58591,miles (potencialmente activa en el modelo),proyeccion oficial
+2045,poblacion_65_mas_miles,15831.4946,miles,proyeccion oficial
+2045,poblacion_80_mas_miles,5267.893703,miles,proyeccion oficial
+2045,peso_55_74_en_15_74_pct,36.54841963,%,derivado de proyeccion oficial
+2045,dependencia_mayores_pct,48.82722267,"65+ / 15-64, %",derivado de proyeccion oficial
+2045,dependencia_total_pct,67.50100041,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2045,tasa_actividad_modelo_15_74_pct,63.06019868,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2045,activos_vs_2025_tamanio_log100,4.997554221,100 x log,derivado: tamanio de la poblacion 15-74
+2045,activos_vs_2025_composicion_log100,-3.517135874,100 x log,derivado: estructura por sexo y edad
+2045,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2045,activos_exogenos_miles,25180.93741,"miles, antes del IRPF",supuesto
+2045,activos_miles,25180.93741,miles,simulado
+2045,ocupados_miles,22763.3893,miles (EPA),simulado
+2045,parados_miles,2417.548113,miles,simulado
+2045,paro_pct,9.600707368,% de activos,simulado
+2045,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2045,horas_totales_modelo_millones,37163.50936,"ocupados EPA x horas CN, millones",simulado
+2045,horas_totales_base_cn_millones,37998.68792,"indice anclado a horas CN observadas 2025, millones",simulado
+2045,horas_potenciales_millones,36999.35857,activos x (1-u_n) x horas,simulado
+2045,crecimiento_potencial_log100,0.2521422588,100 x diferencia log,simulado
+2045,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2045,aportacion_activos_log100,-0.3920454186,100 x diferencia log,simulado
+2045,aportacion_horas_log100,0,100 x diferencia log,simulado
+2045,aportacion_capital_log100,0.04418767733,100 x diferencia log,simulado
+2045,pib_por_habitante_eur_2025,36154.33328,EUR de 2025,simulado
+2045,pib_por_persona_15_64_eur_2025,60558.86994,EUR de 2025,simulado
+2046,poblacion_total_miles,54386.45132,"miles, media anual",proyeccion oficial (2025: observado y proyeccion)
+2046,poblacion_0_14_miles,6082.766816,miles,proyeccion oficial
+2046,poblacion_15_64_miles,32297.22208,miles (edad de trabajar),proyeccion oficial
+2046,poblacion_20_64_miles,30138.91894,miles,proyeccion oficial
+2046,poblacion_15_74_miles,39804.86171,miles (potencialmente activa en el modelo),proyeccion oficial
+2046,poblacion_65_mas_miles,16006.46243,miles,proyeccion oficial
+2046,poblacion_80_mas_miles,5405.874381,miles,proyeccion oficial
+2046,peso_55_74_en_15_74_pct,36.42816888,%,derivado de proyeccion oficial
+2046,dependencia_mayores_pct,49.55987356,"65+ / 15-64, %",derivado de proyeccion oficial
+2046,dependencia_total_pct,68.39358873,"(0-14 y 65+) / 15-64, %",derivado de proyeccion oficial
+2046,tasa_actividad_modelo_15_74_pct,63.03446465,"activos / residentes 15-74, % (no es la tasa EPA)",simulado
+2046,activos_vs_2025_tamanio_log100,4.679696312,100 x log,derivado: tamanio de la poblacion 15-74
+2046,activos_vs_2025_composicion_log100,-3.557952868,100 x log,derivado: estructura por sexo y edad
+2046,activos_vs_2025_participacion_log100,0,100 x log,derivado: supuesto de actividad
+2046,activos_exogenos_miles,25090.78149,"miles, antes del IRPF",supuesto
+2046,activos_miles,25090.78149,miles,simulado
+2046,ocupados_miles,22651.74994,miles (EPA),simulado
+2046,parados_miles,2439.031541,miles,simulado
+2046,paro_pct,9.720827318,% de activos,simulado
+2046,horas_por_ocupado,1632.6,horas/anio (Contabilidad Nacional),supuesto
+2046,horas_totales_modelo_millones,36981.24696,"ocupados EPA x horas CN, millones",simulado
+2046,horas_totales_base_cn_millones,37812.32952,"indice anclado a horas CN observadas 2025, millones",simulado
+2046,horas_potenciales_millones,36866.88887,activos x (1-u_n) x horas,simulado
+2046,crecimiento_potencial_log100,0.2759282514,100 x diferencia log,simulado
+2046,aportacion_eficiencia_log100,0.6,g_A y shocks de productividad,simulado
+2046,aportacion_activos_log100,-0.3586749034,100 x diferencia log,simulado
+2046,aportacion_horas_log100,0,100 x diferencia log,simulado
+2046,aportacion_capital_log100,0.03460315476,100 x diferencia log,simulado
+2046,pib_por_habitante_eur_2025,36139.48158,EUR de 2025,simulado
+2046,pib_por_persona_15_64_eur_2025,60856.56998,EUR de 2025,simulado

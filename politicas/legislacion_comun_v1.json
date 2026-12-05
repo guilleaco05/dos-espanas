@@ -1,0 +1,666 @@
+{
+  "id": "legislacion_comun_v1",
+  "fecha_corte": "2026-11-28",
+  "estado": "identificada_sin_cuantificar",
+  "nota": "Se aplica por igual a ambos países y no se atribuye a ningún partido. Ninguna entrada modifica todavía una simulación. coste null no equivale a cero. Los resúmenes de contenido no sustituyen al texto archivado.",
+  "cobertura": {
+    "sistematica": "Todos los reales decretos-ley publicados del 2025-12-01 al 2026-11-28 (data/processed/legislacion_v1/criba_rdl.csv)",
+    "no_sistematica": [
+      "Leyes ordinarias",
+      "Reales decretos y órdenes (solo búsqueda por palabras clave en el título)",
+      "Normas anteriores a diciembre de 2025 con efectos posteriores (solo Ley 7/2024 y las cotizaciones ya modeladas)"
+    ],
+    "excluida": [
+      "Normativa autonómica, foral y local",
+      "Derecho de la UE sin transposición",
+      "Convenios colectivos"
+    ]
+  },
+  "presupuestos": "La búsqueda por título no ha encontrado una ley de Presupuestos Generales del Estado para 2026 ni 2027; el RDL 38/2026 se refiere a una situación de prórroga presupuestaria.",
+  "normas": [
+    {
+      "id": "fis-is-tipos",
+      "norma": "Ley 7/2024, disposición final octava (art. 29 y DT 44.ª LIS)",
+      "boe_ids": [
+        "BOE-A-2024-26694"
+      ],
+      "area": "fiscal",
+      "contenido": "Calendario de rebaja de tipos del Impuesto sobre Sociedades para microempresas y entidades de reducida dimensión (reducida dimensión: 23 % en 2026, 22 % en 2027, 21 % en 2028 y 20 % después).",
+      "estado": "vigente",
+      "efectos_desde": "2025",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "no_aplica",
+      "tratamiento": "requiere_coste",
+      "canal_posible": "is",
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": "Anterior a 2026 con efectos escalonados posteriores. No se ha cribado de forma sistemática otra legislación anterior a diciembre de 2025.",
+      "relevancia": {
+        "tipo": "instrumento",
+        "detalle": "is"
+      }
+    },
+    {
+      "id": "fis-banca-2027",
+      "norma": "RDL 43/2026, art. 1",
+      "boe_ids": [
+        "BOE-A-2026-24701"
+      ],
+      "area": "fiscal",
+      "contenido": "Aplica también a los periodos iniciados en 2027 el impuesto sobre el margen de intereses y comisiones de entidades financieras.",
+      "estado": "aprobada",
+      "efectos_desde": "2027",
+      "efectos_hasta": "2027",
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "pendiente",
+      "tratamiento": "requiere_coste",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": "Impuesto distinto de Sociedades: decidir antes de asignarle canal.",
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "ingresos públicos, sin instrumento propio"
+      }
+    },
+    {
+      "id": "fis-autonomos",
+      "norma": "RDL 43/2026, arts. 2 y 3",
+      "boe_ids": [
+        "BOE-A-2026-24701"
+      ],
+      "area": "fiscal",
+      "contenido": "Pagos fraccionados y otras medidas de autónomos en IRPF; régimen especial de declaración anual de IVA para pequeños empresarios. Incluye una reducción del rendimiento en IRPF para 2026.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "pendiente",
+      "tratamiento": "requiere_coste",
+      "canal_posible": "irpf, iva",
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": "Parte de los cambios son de calendario de ingreso, no de cuota: separarlo al cuantificar.",
+      "relevancia": {
+        "tipo": "instrumento",
+        "detalle": "irpf, iva"
+      }
+    },
+    {
+      "id": "fis-irpf-rentas-bajas",
+      "norma": "RDL 38/2026, art. 5",
+      "boe_ids": [
+        "BOE-A-2026-24120"
+      ],
+      "area": "fiscal",
+      "contenido": "Nueva redacción de la deducción por rendimientos del trabajo (rendimientos inferiores a 23.171,89 EUR; máximo 1.033,58 EUR).",
+      "estado": "aprobada",
+      "efectos_desde": "2027",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "requiere_coste",
+      "canal_posible": "irpf",
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "instrumento",
+        "detalle": "irpf"
+      }
+    },
+    {
+      "id": "fis-vivienda",
+      "norma": "RDL 29/2026, arts. 6 y 7",
+      "boe_ids": [
+        "BOE-A-2026-20823"
+      ],
+      "area": "fiscal",
+      "contenido": "Cambios en IRPF (efectos en 2026, a la entrada en vigor y en 2027) y en IVA de alquileres de corta duración y otras operaciones (desde diciembre de 2026).",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": "Varias fechas de efectos; cuantificar cada una por separado. No se han revisado los demás artículos fiscales de la norma.",
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "requiere_coste",
+      "canal_posible": "irpf, iva",
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "instrumento",
+        "detalle": "irpf, iva"
+      }
+    },
+    {
+      "id": "fis-is-innovacion",
+      "norma": "RDL 40/2026, art. 33",
+      "boe_ids": [
+        "BOE-A-2026-24437"
+      ],
+      "area": "fiscal",
+      "contenido": "Modifica la deducción por innovación tecnológica del Impuesto sobre Sociedades.",
+      "estado": "vigente",
+      "efectos_desde": null,
+      "efectos_hasta": null,
+      "nota_fechas": "Fecha de efectos fiscales y duración no verificadas.",
+      "alcanza_2027": null,
+      "validacion": "convalidado",
+      "tratamiento": "requiere_coste",
+      "canal_posible": "is",
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "instrumento",
+        "detalle": "is"
+      }
+    },
+    {
+      "id": "fis-rdl7-irpf-is",
+      "norma": "RDL 7/2026, arts. 36 y 37",
+      "boe_ids": [
+        "BOE-A-2026-6544"
+      ],
+      "area": "fiscal",
+      "contenido": "Medidas temporales en IRPF (deducciones) y en Sociedades (libertad de amortización) que alcanzan 2026.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": "2026",
+      "nota_fechas": "El efecto de caja y de la amortización anticipada puede alcanzar años posteriores.",
+      "alcanza_2027": null,
+      "validacion": "convalidado",
+      "tratamiento": "requiere_coste",
+      "canal_posible": "irpf, is",
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "instrumento",
+        "detalle": "irpf, is"
+      }
+    },
+    {
+      "id": "fis-energia-temporal",
+      "norma": "RDL 7/2026, 18/2026 y 25/2026",
+      "boe_ids": [
+        "BOE-A-2026-6544",
+        "BOE-A-2026-14112",
+        "BOE-A-2026-20265"
+      ],
+      "area": "fiscal",
+      "contenido": "Rebajas temporales y en parte condicionales de IVA y de impuestos especiales de productos energéticos.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": "2026-12-31",
+      "nota_fechas": null,
+      "alcanza_2027": false,
+      "validacion": "convalidado",
+      "tratamiento": "vence_antes_de_2027",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": null,
+      "nota": null,
+      "relevancia": {
+        "tipo": "instrumento",
+        "detalle": "iva"
+      }
+    },
+    {
+      "id": "pen-revalorizacion-2026",
+      "norma": "RDL 3/2026 y RD 241/2026 (este deroga el RD 39/2026)",
+      "boe_ids": [
+        "BOE-A-2026-2548",
+        "BOE-A-2026-6977"
+      ],
+      "area": "pensiones",
+      "contenido": "Revalorización general del 2,7 % en 2026, límite de pensión inicial y actualización de bases de cotización.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "ya_en_motor",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": null,
+      "nota": "Las variantes de referencia aplican 2,70 % en 2026 (CORRECCION_PENSIONES_0_8_3.md). Mínimas y no contributivas no se modelan según sus normas.",
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "pensiones"
+      }
+    },
+    {
+      "id": "pen-cotizaciones",
+      "norma": "Orden PJC/297/2026 y medidas legisladas anteriores (MEI, solidaridad, base máxima)",
+      "boe_ids": [
+        "BOE-A-2026-7296"
+      ],
+      "area": "pensiones",
+      "contenido": "Cotización de 2026 y calendario legal de MEI, cuota de solidaridad y tope máximo.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "no_aplica",
+      "tratamiento": "ya_en_motor",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": null,
+      "nota": "Cubiertas las tres medidas del bloque 0.8.1, no el resto de la orden.",
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "cotizaciones"
+      }
+    },
+    {
+      "id": "pen-proteccion-ss",
+      "norma": "RDL 31/2026",
+      "boe_ids": [
+        "BOE-A-2026-21872"
+      ],
+      "area": "pensiones",
+      "contenido": "Mejora de la acción protectora de la Seguridad Social y otras normas sociales.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": "Entró en vigor el día de su publicación; no se han revisado los efectos artículo por artículo.",
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "sin_canal",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "transferencias a hogares"
+      }
+    },
+    {
+      "id": "gas-familias",
+      "norma": "RDL 35/2026",
+      "boe_ids": [
+        "BOE-A-2026-23604"
+      ],
+      "area": "gasto",
+      "contenido": "Protección de familias monoparentales y otras medidas de apoyo a familias.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": "El art. 5 y la disposición final primera surten efectos en 2027.",
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "sin_canal",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "transferencias a hogares"
+      }
+    },
+    {
+      "id": "gas-dependencia",
+      "norma": "RDL 17/2026 y 36/2026",
+      "boe_ids": [
+        "BOE-A-2026-13643",
+        "BOE-A-2026-23605"
+      ],
+      "area": "gasto",
+      "contenido": "Cuantías del nivel mínimo de dependencia desde julio de 2026 y en 2027, con suplementos de crédito.",
+      "estado": "vigente",
+      "efectos_desde": "2026-07-01",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "requiere_coste",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": "Antes de asignar canal, separar consumo público en especie de transferencias.",
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "gasto público"
+      }
+    },
+    {
+      "id": "gas-retribuciones-2026",
+      "norma": "RDL 14/2025, art. 2",
+      "boe_ids": [
+        "BOE-A-2025-24445"
+      ],
+      "area": "gasto",
+      "contenido": "Retribuciones del sector público en 2026: +1,5 % y +0,5 % adicional condicionado al IPC.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "sin_canal",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": "El motor fija el consumo público en volumen: una subida de precio no es z_g.",
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "precio del consumo público"
+      }
+    },
+    {
+      "id": "gas-retribuciones-2027",
+      "norma": "RDL 37/2026, art. 1",
+      "boe_ids": [
+        "BOE-A-2026-24119"
+      ],
+      "area": "gasto",
+      "contenido": "Retribuciones del sector público en 2027: incremento máximo del 4,5 %.",
+      "estado": "aprobada",
+      "efectos_desde": "2027",
+      "efectos_hasta": null,
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "sin_canal",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": "Misma limitación que en 2026.",
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "precio del consumo público"
+      }
+    },
+    {
+      "id": "gas-transporte-2027",
+      "norma": "RDL 45/2026",
+      "boe_ids": [
+        "BOE-A-2026-24703"
+      ],
+      "area": "gasto",
+      "contenido": "Bonificación de abonos de transporte en 2027 y medidas de renovación de flota.",
+      "estado": "aprobada",
+      "efectos_desde": "2027",
+      "efectos_hasta": null,
+      "nota_fechas": "La bonificación es de 2027; no se ha revisado la duración de las medidas financieras.",
+      "alcanza_2027": true,
+      "validacion": "pendiente",
+      "tratamiento": "sin_canal",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "gasto público"
+      }
+    },
+    {
+      "id": "gas-farmacia",
+      "norma": "RDL 11/2026",
+      "boe_ids": [
+        "BOE-A-2026-10324"
+      ],
+      "area": "gasto",
+      "contenido": "Cambia la aportación de los usuarios en la prestación farmacéutica ambulatoria.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": null,
+      "nota_fechas": "Calendario interno no revisado.",
+      "alcanza_2027": true,
+      "validacion": "convalidado",
+      "tratamiento": "requiere_coste",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "gasto público"
+      }
+    },
+    {
+      "id": "lab-smi-2026",
+      "norma": "RD 126/2026",
+      "boe_ids": [
+        "BOE-A-2026-3815"
+      ],
+      "area": "laboral",
+      "contenido": "SMI 2026: 1.221 EUR al mes.",
+      "estado": "vigente",
+      "efectos_desde": "2026",
+      "efectos_hasta": "2026",
+      "nota_fechas": null,
+      "alcanza_2027": false,
+      "validacion": "no_aplica",
+      "tratamiento": "vence_antes_de_2027",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": null,
+      "nota": null,
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "salarios"
+      }
+    },
+    {
+      "id": "lab-smi-2027",
+      "norma": "RD 1013/2026",
+      "boe_ids": [
+        "BOE-A-2026-24189"
+      ],
+      "area": "laboral",
+      "contenido": "SMI 2027: 1.286 EUR al mes.",
+      "estado": "aprobada",
+      "efectos_desde": "2027",
+      "efectos_hasta": "2027",
+      "nota_fechas": null,
+      "alcanza_2027": true,
+      "validacion": "no_aplica",
+      "tratamiento": "sin_canal",
+      "canal_posible": null,
+      "coste": null,
+      "motivo_sin_coste": "pendiente: no se ha buscado ni verificado una estimación de coste E1-E4",
+      "nota": null,
+      "relevancia": {
+        "tipo": "mecanismo",
+        "detalle": "salarios"
+      }
+    }
+  ],
+  "rdl_no_seleccionados": [
+    {
+      "numero": "1/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": null
+    },
+    {
+      "numero": "5/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": "Incluye beneficios fiscales y una deducción de IRPF para 2026 que el RDL 38/2026 redacta de nuevo desde 2027."
+    },
+    {
+      "numero": "10/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": "Contiene exenciones fiscales de ayudas."
+    },
+    {
+      "numero": "20/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": null
+    },
+    {
+      "numero": "22/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": null
+    },
+    {
+      "numero": "23/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": "Incluye una deducción territorial de IRPF plurianual, sin cuantificar."
+    },
+    {
+      "numero": "24/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": null
+    },
+    {
+      "numero": "30/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": null
+    },
+    {
+      "numero": "32/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": null
+    },
+    {
+      "numero": "33/2026",
+      "motivo": "ayudas ante emergencias y accidentes, en general temporales",
+      "nota": "Contiene beneficios fiscales."
+    },
+    {
+      "numero": "15/2025",
+      "motivo": "financiación y reglas entre administraciones públicas",
+      "nota": "El destino de superávits puede afectar a la inversión de entidades locales y comunidades: no evaluado."
+    },
+    {
+      "numero": "13/2026",
+      "motivo": "financiación y reglas entre administraciones públicas",
+      "nota": null
+    },
+    {
+      "numero": "17/2025",
+      "motivo": "bonificaciones y ayudas al transporte limitadas a 2026",
+      "nota": null
+    },
+    {
+      "numero": "9/2026",
+      "motivo": "bonificaciones y ayudas al transporte limitadas a 2026",
+      "nota": null
+    },
+    {
+      "numero": "14/2026",
+      "motivo": "bonificaciones y ayudas al transporte limitadas a 2026",
+      "nota": null
+    },
+    {
+      "numero": "6/2026",
+      "motivo": "regulación sectorial o institucional sin medida fiscal, de pensiones o de gasto general identificada en el título",
+      "nota": null
+    },
+    {
+      "numero": "12/2026",
+      "motivo": "regulación sectorial o institucional sin medida fiscal, de pensiones o de gasto general identificada en el título",
+      "nota": "Declara acontecimientos de excepcional interés público, que suelen llevar beneficios fiscales: no evaluado."
+    },
+    {
+      "numero": "19/2026",
+      "motivo": "regulación sectorial o institucional sin medida fiscal, de pensiones o de gasto general identificada en el título",
+      "nota": "Jubilación parcial del personal laboral público y complemento de insularidad: efecto menor no evaluado."
+    },
+    {
+      "numero": "34/2026",
+      "motivo": "regulación sectorial o institucional sin medida fiscal, de pensiones o de gasto general identificada en el título",
+      "nota": null
+    },
+    {
+      "numero": "41/2026",
+      "motivo": "regulación sectorial o institucional sin medida fiscal, de pensiones o de gasto general identificada en el título",
+      "nota": null
+    },
+    {
+      "numero": "44/2026",
+      "motivo": "fuera del alcance 1.1: crédito al consumo, sin instrumento ni mecanismo modelado",
+      "nota": null
+    },
+    {
+      "numero": "39/2026",
+      "motivo": "fuera del alcance 1.1: obligaciones de transparencia retributiva sin instrumento ni mecanismo modelado",
+      "nota": "Modificaciones del Estatuto de los Trabajadores y transparencia retributiva."
+    },
+    {
+      "numero": "42/2026",
+      "motivo": "fuera del alcance 1.1: permisos laborales; las horas trabajadas son un supuesto, no un mecanismo de política",
+      "nota": "Amplía permisos laborales y del empleo público, entre ellos el de fallecimiento."
+    }
+  ],
+  "seguimiento_rdl_pendientes": [
+    {
+      "numero": "42/2026",
+      "boe_id": "BOE-A-2026-24700",
+      "fecha_disposicion": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "entrada_en_vigor": "2026-11-26 (día siguiente al de su publicación)",
+      "efectos": [
+        "Sin fecha de efectos distinta identificada; no se ha revisado el régimen transitorio completo."
+      ],
+      "situacion_parlamentaria": "Sin acuerdo de convalidación o derogación publicado al corte (28-11-2026). Plazo de 30 días desde la promulgación (art. 86.2 CE), contado desde el 24-11-2026. No se ha consultado nada posterior al corte.",
+      "en_base_comun": false,
+      "tratamiento": "Fuera de alcance: jornada, permisos y prestaciones conexas sin mecanismo modelado."
+    },
+    {
+      "numero": "43/2026",
+      "boe_id": "BOE-A-2026-24701",
+      "fecha_disposicion": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "entrada_en_vigor": "2026-11-26 (día siguiente al de su publicación), sin perjuicio de los efectos de cada artículo",
+      "efectos": [
+        "IRPF: pagos fraccionados con efectos desde el 1-1-2027.",
+        "IRPF: reducción del rendimiento neto y límites de estimación objetiva con efectos desde el 1-1-2026.",
+        "IVA: régimen especial de declaración anual con efectos desde el 1-1-2027; límites transitorios desde el 1-1-2026.",
+        "Impuesto sobre el margen de intereses: aplicable a periodos iniciados en 2027.",
+        "Ley General Tributaria: modificación del art. 65.2.f) desde el 1-1-2027."
+      ],
+      "situacion_parlamentaria": "Sin acuerdo de convalidación o derogación publicado al corte (28-11-2026). Plazo de 30 días desde la promulgación (art. 86.2 CE), contado desde el 24-11-2026. No se ha consultado nada posterior al corte.",
+      "en_base_comun": true,
+      "tratamiento": "Entradas fis-banca-2027 y fis-autonomos. Resto de la norma no evaluado."
+    },
+    {
+      "numero": "44/2026",
+      "boe_id": "BOE-A-2026-24702",
+      "fecha_disposicion": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "entrada_en_vigor": "2027-01-25 con carácter general (dos meses desde su publicación)",
+      "efectos": [
+        "A los tres meses: parte del régimen de crédito de alto coste y límites de coste.",
+        "A los seis meses: determinadas normas de actuación y la disposición final tercera.",
+        "A los tres años: apartado dos de la disposición final octava.",
+        "Algunos artículos dependen de un desarrollo reglamentario."
+      ],
+      "situacion_parlamentaria": "Sin acuerdo de convalidación o derogación publicado al corte (28-11-2026). Plazo de 30 días desde la promulgación (art. 86.2 CE), contado desde el 24-11-2026. No se ha consultado nada posterior al corte.",
+      "en_base_comun": false,
+      "tratamiento": "Fuera de alcance: crédito al consumo."
+    },
+    {
+      "numero": "45/2026",
+      "boe_id": "BOE-A-2026-24703",
+      "fecha_disposicion": "2026-11-24",
+      "fecha_publicacion": "2026-11-25",
+      "entrada_en_vigor": "2026-11-26 (día siguiente al de su publicación)",
+      "efectos": [
+        "Bonificación de abonos y títulos de transporte en 2027; duración de las medidas financieras no revisada."
+      ],
+      "situacion_parlamentaria": "Sin acuerdo de convalidación o derogación publicado al corte (28-11-2026). Plazo de 30 días desde la promulgación (art. 86.2 CE), contado desde el 24-11-2026. No se ha consultado nada posterior al corte.",
+      "en_base_comun": true,
+      "tratamiento": "Entrada gas-transporte-2027."
+    }
+  ],
+  "convocatoria_electoral": {
+    "norma": "Real Decreto 806/2026",
+    "boe_id": "BOE-A-2026-20742",
+    "uso": "Solo identifica la convocatoria de los programas; no es legislación económica."
+  },
+  "alcance": "Protocolo 1.1: normas que afectan a un instrumento o a un mecanismo modelado."
+}

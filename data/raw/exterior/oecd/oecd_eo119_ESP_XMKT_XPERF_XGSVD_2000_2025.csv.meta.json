@@ -1,0 +1,21 @@
+{
+  "id": "oecd_eo119_demanda_exterior",
+  "grupo": "sector exterior",
+  "tipo": "datos",
+  "organismo": "OCDE",
+  "fichero": "data/raw/exterior/oecd/oecd_eo119_ESP_XMKT_XPERF_XGSVD_2000_2025.csv",
+  "url_peticion": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,1.5/ESP.XMKT+XPERF+XGSVD.A?startPeriod=2000&endPeriod=2025&format=csvfilewithlabels",
+  "url_final": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,1.5/ESP.XMKT+XPERF+XGSVD.A?startPeriod=2000&endPeriod=2025&format=csvfilewithlabels",
+  "http_status": 200,
+  "http_last_modified": "2023-11-14",
+  "fecha_descarga_utc": "2026-11-28T13:25:29Z",
+  "tamano_bytes": 21352,
+  "sha256": "d517f33c7cc52baa5de704cc313bc7b48db5489c9c71396b0cc6bca6354fb474",
+  "motivo": "Mercado de exportacion de Espana (bienes y servicios) y control XPERF.",
+  "edicion": "Economic Outlook 119",
+  "valores_por_codigo": {
+    "XPERF": 26,
+    "XMKT": 26,
+    "XGSVD": 26
+  }
+}

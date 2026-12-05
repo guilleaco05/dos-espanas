@@ -1,0 +1,112 @@
+{
+    "piloto":  "P0.1.1",
+    "generado_utc":  "2026-11-27T18:00:54Z",
+    "script":  "scripts/pilot_descarga.ps1",
+    "nota":  "Los ficheros de data/raw/pilot son respuestas originales sin modificar. Los sidecar *.meta.json son metadatos generados, no datos.",
+    "descargas":  [
+                      {
+                          "id":  "ine_gdp_nominal_q",
+                          "organismo":  "INE",
+                          "codigo_oficial":  "CNTR6548 (tabla INE 67823, operacion 237)",
+                          "fichero":  "data/raw/pilot/ine/ine_CNTR6548_pib_nominal_trimestral.json",
+                          "sha256":  "d289a98fd48a0c2199031a88657403a6ad26d42f63d3d1c800bd630375d1ae8b",
+                          "tamano_bytes":  14082,
+                          "numero_observaciones":  127,
+                          "primera_observacion":  "1995-01-01",
+                          "ultima_observacion":  "2026-07-01",
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:53Z"
+                      },
+                      {
+                          "id":  "ine_tabla_67823_series",
+                          "organismo":  "INE",
+                          "codigo_oficial":  "tabla INE 67823 - PIB pm Demanda (Precios corrientes)",
+                          "fichero":  "data/raw/pilot/ine/ine_tabla_67823_metadatos_series.json",
+                          "sha256":  "aa77d6e5d7f8f9f1a823adb3a40f95ee1ba357319b41dbbf0aa1b5dfee1a7e0c",
+                          "tamano_bytes":  77135,
+                          "numero_observaciones":  234,
+                          "primera_observacion":  null,
+                          "ultima_observacion":  null,
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:53Z"
+                      },
+                      {
+                          "id":  "ine_catalogo_unidades",
+                          "organismo":  "INE",
+                          "codigo_oficial":  "UNIDADES",
+                          "fichero":  "data/raw/pilot/ine/ine_catalogo_unidades.json",
+                          "sha256":  "ae6988892bad98952e75c5c959d95ffba74030687ebd1acbd501881235cb06a4",
+                          "tamano_bytes":  19819,
+                          "numero_observaciones":  null,
+                          "primera_observacion":  null,
+                          "ultima_observacion":  null,
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:54Z"
+                      },
+                      {
+                          "id":  "ine_catalogo_escalas",
+                          "organismo":  "INE",
+                          "codigo_oficial":  "ESCALAS",
+                          "fichero":  "data/raw/pilot/ine/ine_catalogo_escalas.json",
+                          "sha256":  "e7e560879f7c220c210f6055f12832d4ae3e7dab8e37c126377c168074beb830",
+                          "tamano_bytes":  2757,
+                          "numero_observaciones":  null,
+                          "primera_observacion":  null,
+                          "ultima_observacion":  null,
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:54Z"
+                      },
+                      {
+                          "id":  "bde_debt_pde_annual",
+                          "organismo":  "Banco de Espana",
+                          "codigo_oficial":  "DANPDE2010_P00000_PS_APU",
+                          "fichero":  "data/raw/pilot/bde/bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json",
+                          "sha256":  "1616bc2eda2ff6e1b8dcd6c64d810b0bbfe26417a11b9cefef89aec3c65c6bcc",
+                          "tamano_bytes":  2782,
+                          "numero_observaciones":  31,
+                          "primera_observacion":  "1995-01-01",
+                          "ultima_observacion":  "2025-01-01",
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:54Z"
+                      },
+                      {
+                          "id":  "bde_debt_pde_quarterly",
+                          "organismo":  "Banco de Espana",
+                          "codigo_oficial":  "DTNPDE2010_P00000_PS_APU",
+                          "fichero":  "data/raw/pilot/bde/bde_DTNPDE2010_P00000_PS_APU_deuda_pde_trimestral.json",
+                          "sha256":  "16d6b221c8021d63aedebc33b17a9507c5b8aef3e6ba53c31c4e57db203a353a",
+                          "tamano_bytes":  7010,
+                          "numero_observaciones":  127,
+                          "primera_observacion":  "1994-10-01",
+                          "ultima_observacion":  "2026-04-01",
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:54Z"
+                      },
+                      {
+                          "id":  "eurostat_gdp_nominal_q",
+                          "organismo":  "Eurostat",
+                          "codigo_oficial":  "namq_10_gdp",
+                          "fichero":  "data/raw/pilot/eurostat/eurostat_namq_10_gdp_ES_B1GQ_CP_MEUR_NSA.json",
+                          "sha256":  "f25be11a635590ab792699e78c4687e34dec43fe92ca585975af397c451b526c",
+                          "tamano_bytes":  8236,
+                          "numero_observaciones":  107,
+                          "primera_observacion":  "2000-Q1",
+                          "ultima_observacion":  "2026-Q3",
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:54Z"
+                      },
+                      {
+                          "id":  "eurostat_debt_pde_annual",
+                          "organismo":  "Eurostat",
+                          "codigo_oficial":  "gov_10dd_edpt1",
+                          "fichero":  "data/raw/pilot/eurostat/eurostat_gov_10dd_edpt1_ES_S13_GD_MIO_EUR.json",
+                          "sha256":  "33c429faf146ca392cd31d311c9a757c82265f8e37b675e91935475f32e015bf",
+                          "tamano_bytes":  3684,
+                          "numero_observaciones":  26,
+                          "primera_observacion":  "2000",
+                          "ultima_observacion":  "2025",
+                          "http_status":  200,
+                          "fecha_descarga_utc":  "2026-11-27T18:00:54Z"
+                      }
+                  ]
+}

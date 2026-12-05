@@ -1,0 +1,19 @@
+{
+  "combinaciones": 1000,
+  "ejecutables": 874,
+  "clasificacion": {
+    "ejecutable con avisos": 26,
+    "ejecutable sin avisos": 802,
+    "ejecutable, senda de deuda explosiva sin reaccion fiscal": 46,
+    "inviable: paro fuera de 0-100 %": 1,
+    "inviable: sin solucion anual estable": 1,
+    "inviable: tipo implicito negativo (fuera del dominio)": 3,
+    "rechazada: parametros fuera de la condicion de estabilidad": 121
+  },
+  "deuda_pib_final_ejecutables": {
+    "minimo": 5.398107304956571,
+    "mediana": 118.37484108008918,
+    "maximo": 345.7733303934193
+  },
+  "nota": "recuento sobre esquinas elegidas por hash; no son frecuencias ni probabilidades"
+}

@@ -1,0 +1,200 @@
+# id|area|concrecion(e,d,a)|codigo de representabilidad|[inicio::fin]   (ver CRITERIOS.md)
+# X|motivo|puntos fuera de las areas    R|repetido>primero
+# N|puntos que el programa no publica
+# P|id|area|concrecion|codigo|pagina|[inicio::fin]   (anuncios fuera de los puntos numerados)
+N|83,109,132,164,167,173,200,210
+1|gas|e|mar
+2|inv|d|ig
+3|gas|d|mix
+4|gas|e|mar
+5|gas|e|mar
+6|gas|d|g
+X|adm|7,8,9
+10|pro|e|reg
+11|oim|e|reg
+12|gas|e|mar
+13|gas|d|mix
+14|gas|e|ter
+15|gas|d|mix
+X|ins|16
+X|jus|17
+18|pen|e|pen
+19|gas|d|mix
+X|jus|20,21,22,23,24,25,26
+27|gas|d|mix
+28|gas|d|g
+X|jus|29,30,31
+32|gas|d|g
+33|gas|e|g
+X|jus|34
+X|migr|35
+36|gas|d|mix
+X|migr|37,38,39,40,41
+42b|pro|e|reg|[El empadronamiento, por sí solo::]
+X|migr|43,44
+45|gas|d|mix
+46|gas|d|g|[Resolveremos en un máximo de 72 horas::medios de la Fiscalía.]
+47|inv|d|mix
+48|inv|d|ig
+49|gas|d|mix
+50|gas|d|mix
+51|gas|e|tra
+52|def|e|mix
+53|def|d|g
+54|def|d|mix
+55|def|d|mix
+X|ins|56,57,59,60,61,62,63,64,65,66,67,68,69,70,71,72
+58|gas|d|g
+73|gas|d|g
+X|ins|74,75,76,77,78,79,80,81,82,84,85,86,87,88,89,90,91
+X|civ|92
+93|san|e|reg
+X|ind|94
+95|edu|e|reg
+96|edu|e|reg
+X|civ|97
+98|pro|e|reg
+99|gas|d|mix
+100|gas|e|ter
+X|terr|101,104
+102|gas|d|fin
+103|gas|e|ter
+105|gas|e|ter
+106|inv|d|mix
+107|gas|a|-
+108a|pen|e|pen|[::también mantendrán su poder adquisitivo.]
+108b|irpf|e|irpf|[Incentivaremos la jubilación activa::deducciones en el IRPF.]
+110|pro|d|g
+X|civ|111
+112a|pro|d|mix|[::la accesibilidad universal.]
+112b|pen|e|pen|[Haremos compatibles las pensiones::el empleo con apoyo.]
+112c|pen|e|pen|[Ampliaremos el acceso a la jubilación anticipada::personas con síndrome de Down]
+113|pro|d|mix
+114a|pro|e|ter|[::coste público del sistema.]
+114b|irpf|e|irpf|[Las familias se deducirán::mayor dependiente]
+114c|cot|e|cot|[el Estado cotizará por quien deje de trabajar::]
+X|civ|115
+116|inv|d|ig
+117|inv|e|mix
+118|inv|d|ig
+119|inv|d|ig
+120|inv|d|ig
+121|inv|d|ig
+122|inv|d|ig
+123|inv|d|mix
+124|inv|d|ig
+125|inv|d|ig
+126|inv|e|mix
+X|civ|127,128,129,130,131
+X|civ|133
+X|cul|134,136,137,138
+135|oim|e|fis
+139|gas|d|mix
+X|migr|140,141,142,143
+144a|viv|d|viv|[::las entidades locales.]
+144b|viv|e|viv|[Aprobaremos una nueva Ley del Suelo::]
+145|viv|e|viv
+146|viv|e|viv
+147|viv|e|viv
+148a|iva|e|iva|[La rehabilitación de vivienda habitual::del 4%]
+148b|viv|d|fin|[contará con ayudas, financiación pública::]
+149|viv|d|viv
+150|viv|e|fin
+151|viv|e|ter
+152|edu|d|g
+153a|iva|e|iva|[::al ritmo de la hipoteca.]
+153b|oim|d|imp|[Acordaremos con las Comunidades Autónomas un Impuesto::fraccionadamente.]
+153c|irpf|e|irpf|[Ampliaremos a cuatro años::]
+154|viv|e|fin
+155|irpf|e|irpf
+156a|irpf|e|irpf|[::para quien menos gana.]
+156b|irpf|e|irpf|[El propietario particular::compense ese esfuerzo.]
+157|viv|e|viv
+158|irpf|e|irpf
+159a|fam|e|reg|[El concebido no nacido::a la familia.]
+159b|fam|d|mix|[Ofreceremos orientación e información::]
+160|fam|d|lab
+161a|emp|e|lab|[::durante sus permisos.]
+161b|cot|e|cot|[Los autónomos que vuelvan::]
+162|emp|d|lab
+163|edu|e|g
+165|fam|e|reg
+166|pro|d|mix
+X|dig|168
+169|emp|e|lab
+170|cot|e|cot|[::no llegan al salario mínimo.]
+171a|iva|e|iva|[::también los de vivienda y vehículo.]
+171b|cot|e|cot|[Contratar dejará de ser un salto al vacío::]
+172a|cot|e|cot|[::primer día de baja.]
+172b|pro|e|tra|[Ampliaremos los supuestos que dan derecho::hoy la deniega.]
+174|cot|e|cot
+175a|pro|e|tra|[::de la base reguladora.]
+175b|emp|d|lab|[En el marco del diálogo social::]
+176|emp|d|lab
+177a|irpf|e|irpf|[::y de las familias.]
+177b|irpf|e|irpf|[Quien cobre el salario mínimo::]
+178|irpf|e|irpf
+179|irpf|e|irpf
+180|iva|e|iva
+181|soc|e|is
+182|oim|e|reg
+183|oim|d|fis
+184|irpf|d|irpf
+185|oim|d|ter
+X|ind|186,190,193,194
+187|oim|d|fis
+188a|irpf|e|irpf|[Y los profesionales que vengan::]
+188b|gas|d|mix|[::incluida la transferencia a las empresas.]
+189a|soc|e|is|[::mayor seguridad jurídica.]
+191|oim|e|fis
+192|gas|d|fin
+195|gas|d|mix
+196a|oim|d|fis|[::producen en el medio rural.]
+196b|oim|e|fis|[Los jóvenes no pagarán impuestos::municipios despoblados.]
+196c|oim|e|fis|[Permitiremos repartir entre varios años::para los malos.]
+X|ext|197
+X|agr|198,201,202,204,207
+199|inv|d|mix
+203|oim|d|fis
+205|gas|d|tra
+206|oim|d|fis
+208|oim|d|fis
+209|edu|e|g
+211|edu|d|g
+212|edu|e|mix
+213|edu|e|reg
+214|edu|e|reg
+215|edu|e|reg
+216a|edu|d|g|[::como los de la construcción.]
+216b|oim|e|fis|[la formación se diseñará con cada sector::incentivos fiscales.]
+217|edu|e|reg
+218|edu|e|tra
+219|san|d|g
+220a|san|e|g|[::al menos 4.500 médicos más.]
+220b|san|d|g|[Aumentaremos la oferta de formación sanitaria especializada::]
+221a|san|d|reg|[::información clara y suficiente.]
+221b|emp|d|lab|[Aumentaremos la protección laboral::]
+222|san|d|g
+223|san|e|g
+224a|san|d|reg|[::a los de los países de nuestro entorno.]
+224b|san|e|mix|[Crearemos un Fondo Estatal::]
+225a|irpf|e|irpf|[::del tratamiento y los cuidados.]
+225b|pro|e|tra|[Mantendremos la prestación CUME::las mejoras de protección.]
+225c|irpf|e|irpf|[Por ley, las personas celíacas::]
+226|san|e|g
+227|san|e|g
+228|ene|e|ene
+229a|oim|e|imp|[::carga fiscal del recibo.]
+229b|ene|d|ene|[Aplicaremos un plan de choque::en los últimos años.]
+229c|pro|e|tra|[Los hogares más vulnerables::de luz y gas.]
+229d|ene|e|ene|[Para el conjunto de los consumidores::]
+230|ene|d|ene
+231|ene|e|ene
+232|ene|d|ene
+X|amb|233
+X|ext|234,236,237,238,239,241,242,243,244,245,246,248
+235|def|d|int|[Por eso, trabajaremos para que la Unión::tecnología propia.]
+240|def|d|mix
+247|gas|d|tra
+249|gas|d|g
+P|p51|edu|a|-|51|[ESPAÑA TENDRÁ SU MEJOR RESULTADO EN PISA EN CUATRO AÑOS::CUATRO AÑOS]

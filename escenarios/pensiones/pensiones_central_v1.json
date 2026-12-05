@@ -1,0 +1,20 @@
+{
+  "id": "pensiones_central_v1",
+  "extends": "../laboral/laboral_central_v1.json",
+  "label": "SUPUESTO: pensiones, caso central. NO es una prevision ni una politica de ningun partido",
+  "description": "pensiones, caso central",
+  "pension_block": {
+    "basis": "Cobertura por sexo y edad constante; revalorizacion con la inflacion de consumo del anio anterior (suelo 0); efecto composicion desde la estimacion observada 2024-2026 hasta 0,6 % en 2036, igual a la eficiencia g_A (en estado estacionario, la pension media real crece como el salario real).",
+    "composition": {
+      "long_run_pct": 0.6,
+      "convergence_year": 2036
+    },
+    "revaluation": {
+      "extra_pp": 0.0,
+      "floor_pct": 0.0
+    },
+    "coverage": {
+      "retirement_change_pct": 0.0
+    }
+  }
+}

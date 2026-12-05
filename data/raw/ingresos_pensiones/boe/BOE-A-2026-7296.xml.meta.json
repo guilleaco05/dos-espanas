@@ -1,0 +1,18 @@
+{
+  "id": "boe_orden_cotizacion_2026",
+  "grupo": "ingresos legislados de pensiones",
+  "organismo": "Boletin Oficial del Estado",
+  "fichero": "data/raw/ingresos_pensiones/boe/BOE-A-2026-7296.xml",
+  "url_peticion": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-7296",
+  "url_final": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-7296",
+  "cabecera_accept": null,
+  "http_status": 200,
+  "fecha_descarga_utc": "2026-11-28T18:32:22Z",
+  "tamano_bytes": 197674,
+  "sha256": "ec4de765d771b2e9d6aaf87e9a77d7511dd33d3d8a08130f39d8172c219997cd",
+  "motivo": "Tipos de cotizacion vigentes en 2026.",
+  "titulo": "Orden PJC/297/2026, de 30 de marzo, por la que se desarrollan las normas legales de cotización a la Seguridad Social, desempleo, protección por cese de actividad, Fondo de Garantía Salarial y formación profesional para el ejercicio 2026.",
+  "fecha_publicacion": "20260331",
+  "fecha_vigencia": "20260401",
+  "estatus_derogacion": "N"
+}

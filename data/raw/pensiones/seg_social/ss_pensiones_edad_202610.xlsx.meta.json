@@ -1,0 +1,16 @@
+{
+  "id": "ss_pensiones_edad_202610",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Seguridad Social (INSS)",
+  "fichero": "data/raw/pensiones/seg_social/ss_pensiones_edad_202610.xlsx",
+  "url_peticion": "https://www.seg-social.es/wps/wcm/connect/wss/9a130d7f-83d3-4009-aece-d56ab3b81aa0/ED202610.xlsx?MOD=AJPERES",
+  "url_final": "https://www.seg-social.es/wps/wcm/connect/wss/9a130d7f-83d3-4009-aece-d56ab3b81aa0/ED202610.xlsx?MOD=AJPERES",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:23Z",
+  "tamano_bytes": 111734,
+  "sha256": "f7ec7f2afa7b1aff64d71e7c467c4e01db754c3e50097c8b1d008fe6e3591ddd",
+  "motivo": "Pensiones por clase, sexo y edad (perfil de cobertura).",
+  "hoja_exigida": "Edades_Total sistema"
+}

@@ -1,0 +1,1444 @@
+{
+  "gdp_nominal_meur": {
+    "definicion": "PIB a precios corrientes",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP na_item=B1GQ",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&na_item=D1&unit=CP_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286"
+    }
+  },
+  "gdp_real_meur_clv20": {
+    "definicion": "PIB en volumen",
+    "unidad": "millones EUR (volumen encadenado, ref. 2020)",
+    "codigo": "NAMA_10_GDP na_item=B1GQ",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&unit=CLV20_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "80ebece500262b15a9e24e1611ad0889409ee5fb937951613d5f94aebb04ba1f"
+    }
+  },
+  "gdp_deflator_index_2020": {
+    "definicion": "Deflactor del PIB",
+    "unidad": "indice 2020=100",
+    "codigo": "NAMA_10_GDP na_item=B1GQ",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_PD20_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&unit=PD20_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "835cc04341989ad64d244c2f06808ed282b48de1a24c3f48444613524612ba22"
+    }
+  },
+  "household_consumption_nominal_meur": {
+    "definicion": "Consumo final hogares e ISFLSH",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP na_item=P31_S14_S15",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&na_item=D1&unit=CP_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286"
+    }
+  },
+  "household_consumption_real_meur_clv20": {
+    "definicion": "Consumo final hogares e ISFLSH, volumen",
+    "unidad": "millones EUR (volumen encadenado, ref. 2020)",
+    "codigo": "NAMA_10_GDP na_item=P31_S14_S15",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&unit=CLV20_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "80ebece500262b15a9e24e1611ad0889409ee5fb937951613d5f94aebb04ba1f"
+    }
+  },
+  "final_consumption_nominal_meur": {
+    "definicion": "Consumo final total",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP na_item=P3",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&na_item=D1&unit=CP_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286"
+    }
+  },
+  "gov_consumption_nominal_meur": {
+    "definicion": "Consumo final de las AAPP",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP unit=CP_MEUR na_item=P3_S13",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&unit=CP_MEUR&unit=CLV20_MEUR&na_item=P3_S13&na_item=P5G&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:05Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "942d451cceb08b844b4cdb8a763ba3a03d502a945f14aa2c362fa25f81c9917b"
+    }
+  },
+  "gov_consumption_real_meur_clv20": {
+    "definicion": "Consumo final de las AAPP, volumen",
+    "unidad": "millones EUR (volumen encadenado, ref. 2020)",
+    "codigo": "NAMA_10_GDP unit=CLV20_MEUR na_item=P3_S13",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&unit=CP_MEUR&unit=CLV20_MEUR&na_item=P3_S13&na_item=P5G&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:05Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "942d451cceb08b844b4cdb8a763ba3a03d502a945f14aa2c362fa25f81c9917b"
+    }
+  },
+  "gfcf_nominal_meur": {
+    "definicion": "Formacion bruta de capital fijo",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP na_item=P51G",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&na_item=D1&unit=CP_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286"
+    }
+  },
+  "gfcf_real_meur_clv20": {
+    "definicion": "Formacion bruta de capital fijo, volumen",
+    "unidad": "millones EUR (volumen encadenado, ref. 2020)",
+    "codigo": "NAMA_10_GDP na_item=P51G",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&unit=CLV20_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "80ebece500262b15a9e24e1611ad0889409ee5fb937951613d5f94aebb04ba1f"
+    }
+  },
+  "gross_capital_formation_nominal_meur": {
+    "definicion": "Formacion bruta de capital",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP unit=CP_MEUR na_item=P5G",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&unit=CP_MEUR&unit=CLV20_MEUR&na_item=P3_S13&na_item=P5G&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:05Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "942d451cceb08b844b4cdb8a763ba3a03d502a945f14aa2c362fa25f81c9917b"
+    }
+  },
+  "exports_nominal_meur": {
+    "definicion": "Exportaciones",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP na_item=P6",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&na_item=D1&unit=CP_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286"
+    }
+  },
+  "imports_nominal_meur": {
+    "definicion": "Importaciones",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP na_item=P7",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&na_item=D1&unit=CP_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286"
+    }
+  },
+  "exports_real_meur_clv20": {
+    "definicion": "Exportaciones, volumen",
+    "unidad": "millones EUR (volumen encadenado, ref. 2020)",
+    "codigo": "NAMA_10_GDP na_item=P6",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&unit=CLV20_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "80ebece500262b15a9e24e1611ad0889409ee5fb937951613d5f94aebb04ba1f"
+    }
+  },
+  "imports_real_meur_clv20": {
+    "definicion": "Importaciones, volumen",
+    "unidad": "millones EUR (volumen encadenado, ref. 2020)",
+    "codigo": "NAMA_10_GDP na_item=P7",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&unit=CLV20_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "80ebece500262b15a9e24e1611ad0889409ee5fb937951613d5f94aebb04ba1f"
+    }
+  },
+  "compensation_employees_meur": {
+    "definicion": "Remuneracion de asalariados",
+    "unidad": "millones EUR",
+    "codigo": "NAMA_10_GDP na_item=D1",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&na_item=B1GQ&na_item=P3&na_item=P31_S14_S15&na_item=P51G&na_item=P6&na_item=P7&na_item=D1&unit=CP_MEUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286"
+    }
+  },
+  "employment_ths": {
+    "definicion": "Ocupados LFS 15-74",
+    "unidad": "miles de personas",
+    "codigo": "LFSA_EGAN serie unica del fichero",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2001": "b",
+      "2005": "b",
+      "2006": "b",
+      "2021": "bd",
+      "2022": "d",
+      "2023": "d",
+      "2024": "d",
+      "2025": "d"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_lfsa_egan_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egan?format=JSON&lang=EN&geo=ES&sex=T&age=Y15-74&citizen=TOTAL&unit=THS_PER&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-30T11:00:00+0100",
+      "sha256": "85381b6165ac97c21034b2364e0b4122dd860059e3195e40322c8a2a1e5635bf"
+    }
+  },
+  "unemployment_ths": {
+    "definicion": "Parados LFS 15-74",
+    "unidad": "miles de personas",
+    "codigo": "UNE_RT_A unit=THS_PER",
+    "origen": "observado",
+    "primer_anio": 2009,
+    "ultimo_anio": 2025,
+    "n": 17,
+    "marcas_por_anio": {
+      "2021": "d",
+      "2022": "d",
+      "2023": "d",
+      "2024": "d",
+      "2025": "d"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_une_rt_a_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&lang=EN&geo=ES&age=Y15-74&sex=T&unit=PC_ACT&unit=THS_PER&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-11-06T23:00:00+0100",
+      "sha256": "4e9df4fa20bf4c9fc3bf0114dcac9625f03d0706a42e4e14bcaf0ae883210bb0"
+    }
+  },
+  "unemployment_rate_pct": {
+    "definicion": "Tasa de paro LFS 15-74",
+    "unidad": "% poblacion activa",
+    "codigo": "UNE_RT_A unit=PC_ACT",
+    "origen": "observado",
+    "primer_anio": 2009,
+    "ultimo_anio": 2025,
+    "n": 17,
+    "marcas_por_anio": {
+      "2021": "d",
+      "2022": "d",
+      "2023": "d",
+      "2024": "d",
+      "2025": "d"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_une_rt_a_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_a?format=JSON&lang=EN&geo=ES&age=Y15-74&sex=T&unit=PC_ACT&unit=THS_PER&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-11-06T23:00:00+0100",
+      "sha256": "4e9df4fa20bf4c9fc3bf0114dcac9625f03d0706a42e4e14bcaf0ae883210bb0"
+    }
+  },
+  "compensation_per_employee_eur": {
+    "definicion": "Remuneracion por asalariado",
+    "unidad": "EUR",
+    "codigo": "NAMA_10_LP_ULC unit=EUR na_item=D1_SAL_PER",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_lp_ulc_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?format=JSON&lang=EN&geo=ES&na_item=RLPR_HW&na_item=RLPR_PER&na_item=D1_SAL_PER&na_item=D1_SAL_HW&na_item=HW_EMP&na_item=HW_HAB&na_item=EMP_HAB&na_item=NULC_HW&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "df91e7da99493b788cd7c89aa2286bf430d97d1c02dce045686e0cac23c59806"
+    }
+  },
+  "hours_per_worker": {
+    "definicion": "Horas por ocupado (concepto Contabilidad Nacional)",
+    "unidad": "horas/anio",
+    "codigo": "NAMA_10_LP_ULC unit=HW na_item=HW_EMP",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_lp_ulc_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?format=JSON&lang=EN&geo=ES&na_item=RLPR_HW&na_item=RLPR_PER&na_item=D1_SAL_PER&na_item=D1_SAL_HW&na_item=HW_EMP&na_item=HW_HAB&na_item=EMP_HAB&na_item=NULC_HW&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "df91e7da99493b788cd7c89aa2286bf430d97d1c02dce045686e0cac23c59806"
+    }
+  },
+  "productivity_per_hour_index_2020": {
+    "definicion": "Productividad real por hora",
+    "unidad": "indice 2020=100",
+    "codigo": "NAMA_10_LP_ULC unit=I20 na_item=RLPR_HW",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2024": "p",
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_lp_ulc_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_lp_ulc?format=JSON&lang=EN&geo=ES&na_item=RLPR_HW&na_item=RLPR_PER&na_item=D1_SAL_PER&na_item=D1_SAL_HW&na_item=HW_EMP&na_item=HW_HAB&na_item=EMP_HAB&na_item=NULC_HW&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "actualizacion_fuente": "2026-11-27T23:00:00+0100",
+      "sha256": "df91e7da99493b788cd7c89aa2286bf430d97d1c02dce045686e0cac23c59806"
+    }
+  },
+  "hicp_headline_pct": {
+    "definicion": "IAPC general, media anual",
+    "unidad": "% anual",
+    "codigo": "PRC_HICP_AIND coicop=CP00",
+    "origen": "observado",
+    "primer_anio": 1996,
+    "ultimo_anio": 2025,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hicp_aind_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&geo=ES&unit=RCH_A_AVG&coicop=CP00&coicop=TOT_X_NRG_FOOD_NP&coicop=CP041&sinceTimePeriod=1996",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-02-06T23:00:00+0100",
+      "sha256": "381ce82101b5f38e7bfbf9e8c9d1c76c73e70916a2800b1dbf74c3867a1d57c7"
+    }
+  },
+  "hicp_core_pct": {
+    "definicion": "IAPC sin energia ni alimentos no elaborados",
+    "unidad": "% anual",
+    "codigo": "PRC_HICP_AIND coicop=TOT_X_NRG_FOOD_NP",
+    "origen": "observado",
+    "primer_anio": 2002,
+    "ultimo_anio": 2025,
+    "n": 24,
+    "marcas_por_anio": {
+      "2017": "b"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hicp_aind_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&geo=ES&unit=RCH_A_AVG&coicop=CP00&coicop=TOT_X_NRG_FOOD_NP&coicop=CP041&sinceTimePeriod=1996",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-02-06T23:00:00+0100",
+      "sha256": "381ce82101b5f38e7bfbf9e8c9d1c76c73e70916a2800b1dbf74c3867a1d57c7"
+    }
+  },
+  "hicp_rent_pct": {
+    "definicion": "IAPC alquileres efectivos",
+    "unidad": "% anual",
+    "codigo": "PRC_HICP_AIND coicop=CP041",
+    "origen": "observado",
+    "primer_anio": 1996,
+    "ultimo_anio": 2025,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hicp_aind_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_aind?format=JSON&lang=EN&geo=ES&unit=RCH_A_AVG&coicop=CP00&coicop=TOT_X_NRG_FOOD_NP&coicop=CP041&sinceTimePeriod=1996",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-02-06T23:00:00+0100",
+      "sha256": "381ce82101b5f38e7bfbf9e8c9d1c76c73e70916a2800b1dbf74c3867a1d57c7"
+    }
+  },
+  "long_rate_10y_pct": {
+    "definicion": "Rendimiento deuda 10 anios (criterio convergencia)",
+    "unidad": "%",
+    "codigo": "IRT_LT_MCBY_A serie unica del fichero",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_irt_lt_mcby_a_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/irt_lt_mcby_a?format=JSON&lang=EN&geo=ES&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "actualizacion_fuente": "2026-02-25T23:00:00+0100",
+      "sha256": "e33e084d3cbc58020c9fc23f40fe62aa2dbd4d626a7f351b34d3e2408aa26b0b"
+    }
+  },
+  "gov_revenue_meur": {
+    "definicion": "Ingresos totales AAPP",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=TR",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_expenditure_meur": {
+    "definicion": "Gastos totales AAPP",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=TE",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_net_lending_meur": {
+    "definicion": "Capacidad(+)/necesidad(-) de financiacion",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=B9",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_interest_meur": {
+    "definicion": "Intereses pagados AAPP",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=D41PAY",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_vat_meur": {
+    "definicion": "Impuestos tipo IVA",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_TAXAG na_item=D211",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=D211&na_item=D51A_C1&na_item=D51B_C2&na_item=D61&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-11-05T23:00:00+0100",
+      "sha256": "964305d295e0ea7df57f54ba556e2e1f81633669fd6fd175b6fb3c22d2fefe72"
+    }
+  },
+  "gov_pit_meur": {
+    "definicion": "Impuesto sobre la renta de personas/hogares",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_TAXAG na_item=D51A_C1",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=D211&na_item=D51A_C1&na_item=D51B_C2&na_item=D61&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-11-05T23:00:00+0100",
+      "sha256": "964305d295e0ea7df57f54ba556e2e1f81633669fd6fd175b6fb3c22d2fefe72"
+    }
+  },
+  "gov_cit_meur": {
+    "definicion": "Impuesto sobre la renta de sociedades",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_TAXAG na_item=D51B_C2",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=D211&na_item=D51A_C1&na_item=D51B_C2&na_item=D61&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-11-05T23:00:00+0100",
+      "sha256": "964305d295e0ea7df57f54ba556e2e1f81633669fd6fd175b6fb3c22d2fefe72"
+    }
+  },
+  "gov_social_contributions_meur": {
+    "definicion": "Cotizaciones sociales netas",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=D61REC",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_social_benefits_meur": {
+    "definicion": "Prestaciones sociales no en especie",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=D62PAY",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_compensation_meur": {
+    "definicion": "Remuneracion de asalariados publicos",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=D1PAY",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_final_consumption_main_meur": {
+    "definicion": "P3 en gov_10a_main (consumo final AAPP; contraste)",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=P3",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_subsidies_meur": {
+    "definicion": "Subvenciones pagadas",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=D3PAY",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "gov_investment_meur": {
+    "definicion": "Formacion bruta de capital fijo AAPP",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_MAIN na_item=P51G",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&sector=S13&na_item=B9&na_item=D41PAY&na_item=TR&na_item=TE&na_item=D211REC&na_item=D2REC&na_item=D5REC&na_item=D51A_C1REC&na_item=D51B_C2REC&na_item=D61REC&na_item=D1PAY&na_item=P3&na_item=D3PAY&na_item=D62PAY&na_item=P51G&unit=MIO_EUR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "actualizacion_fuente": "2026-10-21T11:00:00+0200",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53"
+    }
+  },
+  "cofog_total_meur": {
+    "definicion": "Gasto COFOG total",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_EXP cofog99=TOTAL",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {
+      "2024": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-10-21T23:00:00+0200",
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1"
+    }
+  },
+  "cofog_defence_meur": {
+    "definicion": "Gasto COFOG defensa (GF02)",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_EXP cofog99=GF02",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {
+      "2024": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-10-21T23:00:00+0200",
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1"
+    }
+  },
+  "cofog_health_meur": {
+    "definicion": "Gasto COFOG salud (GF07)",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_EXP cofog99=GF07",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {
+      "2024": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-10-21T23:00:00+0200",
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1"
+    }
+  },
+  "cofog_education_meur": {
+    "definicion": "Gasto COFOG educacion (GF09)",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_EXP cofog99=GF09",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {
+      "2024": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-10-21T23:00:00+0200",
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1"
+    }
+  },
+  "cofog_social_protection_meur": {
+    "definicion": "Gasto COFOG proteccion social (GF10)",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_EXP cofog99=GF10",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {
+      "2024": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-10-21T23:00:00+0200",
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1"
+    }
+  },
+  "cofog_old_age_meur": {
+    "definicion": "Gasto COFOG vejez (GF1002; no equivale a nomina de pensiones)",
+    "unidad": "millones EUR",
+    "codigo": "GOV_10A_EXP cofog99=GF1002",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {
+      "2024": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizacion_fuente": "2026-10-21T23:00:00+0200",
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1"
+    }
+  },
+  "household_disposable_income_meur": {
+    "definicion": "Renta disponible bruta de hogares (S14)",
+    "unidad": "millones EUR",
+    "codigo": "NASA_10_NF_TR na_item=B6G",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nasa_10_nf_tr_ES_S14.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?format=JSON&lang=EN&geo=ES&sector=S14&unit=CP_MEUR&na_item=B6G&na_item=B8G&direct=RECV&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-16T23:00:00+0100",
+      "sha256": "0915ff8abab2cdd910d760719cf23705e1b069b71fa32a0f817590e6908d19b9"
+    }
+  },
+  "household_saving_meur": {
+    "definicion": "Ahorro bruto de hogares (S14)",
+    "unidad": "millones EUR",
+    "codigo": "NASA_10_NF_TR na_item=B8G",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_nasa_10_nf_tr_ES_S14.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?format=JSON&lang=EN&geo=ES&sector=S14&unit=CP_MEUR&na_item=B6G&na_item=B8G&direct=RECV&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-16T23:00:00+0100",
+      "sha256": "0915ff8abab2cdd910d760719cf23705e1b069b71fa32a0f817590e6908d19b9"
+    }
+  },
+  "population_jan": {
+    "definicion": "Poblacion a 1 de enero",
+    "unidad": "personas",
+    "codigo": "DEMO_GIND indic_de=JAN",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2026,
+    "n": 32,
+    "marcas_por_anio": {
+      "2026": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&geo=ES&indic_de=JAN&indic_de=LBIRTH&indic_de=DEATH&indic_de=CNMIGRAT&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "86087b1cc987a49568a5ac19400be643c3c2fa993acfbd3b3349857ab9344eca"
+    }
+  },
+  "births": {
+    "definicion": "Nacimientos",
+    "unidad": "personas",
+    "codigo": "DEMO_GIND indic_de=LBIRTH",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&geo=ES&indic_de=JAN&indic_de=LBIRTH&indic_de=DEATH&indic_de=CNMIGRAT&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "86087b1cc987a49568a5ac19400be643c3c2fa993acfbd3b3349857ab9344eca"
+    }
+  },
+  "deaths": {
+    "definicion": "Defunciones",
+    "unidad": "personas",
+    "codigo": "DEMO_GIND indic_de=DEATH",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&geo=ES&indic_de=JAN&indic_de=LBIRTH&indic_de=DEATH&indic_de=CNMIGRAT&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "86087b1cc987a49568a5ac19400be643c3c2fa993acfbd3b3349857ab9344eca"
+    }
+  },
+  "net_migration": {
+    "definicion": "Saldo migratorio y ajuste estadistico",
+    "unidad": "personas",
+    "codigo": "DEMO_GIND indic_de=CNMIGRAT",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {
+      "2025": "p"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?format=JSON&lang=EN&geo=ES&indic_de=JAN&indic_de=LBIRTH&indic_de=DEATH&indic_de=CNMIGRAT&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "86087b1cc987a49568a5ac19400be643c3c2fa993acfbd3b3349857ab9344eca"
+    }
+  },
+  "households_lfs_ths": {
+    "definicion": "Hogares (EPA)",
+    "unidad": "miles de hogares",
+    "codigo": "LFST_HHNHTYCH serie unica del fichero",
+    "origen": "observado",
+    "primer_anio": 2010,
+    "ultimo_anio": 2025,
+    "n": 16,
+    "marcas_por_anio": {
+      "2021": "b"
+    },
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_lfst_hhnhtych_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfst_hhnhtych?format=JSON&lang=EN&geo=ES&phhcomp=TOTAL&n_child=TOTAL&agechild=TOTAL&unit=THS_HH&sinceTimePeriod=2010",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-09-10T23:00:00+0200",
+      "sha256": "3ae376ba987cc6fe27c0e91929c592c83499499313b970a9ea6f3a94677eb3d7"
+    }
+  },
+  "house_price_index_2015": {
+    "definicion": "Indice de precios de vivienda",
+    "unidad": "indice 2015=100",
+    "codigo": "PRC_HPI_A unit=I15_A_AVG",
+    "origen": "observado",
+    "primer_anio": 2006,
+    "ultimo_anio": 2025,
+    "n": 20,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hpi_a_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_a?format=JSON&lang=EN&geo=ES&purchase=TOTAL&unit=I15_A_AVG&unit=I25_A_AVG&unit=RCH_A_AVG&sinceTimePeriod=2005",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-10-01T11:00:00+0200",
+      "sha256": "7a2b563af439a61a0c9a2d45efeaa1c58631d65d5f9a46621937fcca717f06d6"
+    }
+  },
+  "house_price_growth_pct": {
+    "definicion": "Precio de vivienda, variacion media anual",
+    "unidad": "% anual",
+    "codigo": "PRC_HPI_A unit=RCH_A_AVG",
+    "origen": "observado",
+    "primer_anio": 2007,
+    "ultimo_anio": 2025,
+    "n": 19,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hpi_a_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_a?format=JSON&lang=EN&geo=ES&purchase=TOTAL&unit=I15_A_AVG&unit=I25_A_AVG&unit=RCH_A_AVG&sinceTimePeriod=2005",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-10-01T11:00:00+0200",
+      "sha256": "7a2b563af439a61a0c9a2d45efeaa1c58631d65d5f9a46621937fcca717f06d6"
+    }
+  },
+  "housing_permits_ths": {
+    "definicion": "Viviendas en licencias de obra",
+    "unidad": "miles de viviendas",
+    "codigo": "STS_COBP_A serie unica del fichero",
+    "origen": "observado",
+    "primer_anio": 2005,
+    "ultimo_anio": 2025,
+    "n": 21,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_sts_cobp_a_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_cobp_a?format=JSON&lang=EN&geo=ES&indic_bt=BPRM_DW&cpa2_1=CPA_F41001_X_410014&unit=THS&s_adj=NSA&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-21T11:00:00+0100",
+      "sha256": "2dafb8f74b5e8daf4eb64328f0fe2efebe72d4d9293ab4943e787e404fe86ef4"
+    }
+  },
+  "gov_debt_meur": {
+    "definicion": "Deuda PDE de las AAPP",
+    "unidad": "millones EUR",
+    "codigo": "DANPDE2010_P00000_PS_APU",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/pilot/bde/bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json",
+      "organismo": "Banco de Espana",
+      "url": "https://app.bde.es/bierest/resources/srdatosapp/listaSeries?idioma=es&series=DANPDE2010_P00000_PS_APU&rango=MAX",
+      "fecha_descarga_utc": "2026-11-27T18:00:54Z",
+      "actualizacion_fuente": null,
+      "sha256": "1616bc2eda2ff6e1b8dcd6c64d810b0bbfe26417a11b9cefef89aec3c65c6bcc"
+    }
+  },
+  "rent_index_ipva": {
+    "definicion": "IPVA, indice general (estadistica experimental)",
+    "unidad": "indice 2015=100",
+    "codigo": "IPVA4962",
+    "origen": "observado",
+    "primer_anio": 2011,
+    "ultimo_anio": 2024,
+    "n": 14,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/ine/ine_IPVA4962_indice_alquiler.json",
+      "organismo": "INE",
+      "url": "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPVA4962?nult=500",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "actualizacion_fuente": null,
+      "sha256": "e80610653b12753f8fc2027c3c702be49c4d6c5125d73e31040673dab3198de4"
+    }
+  },
+  "population_total_pjan": {
+    "definicion": "Poblacion total (demo_pjan)",
+    "unidad": "personas",
+    "codigo": "demo_pjan age=TOTAL",
+    "origen": "observado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_pjan_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&sex=T&unit=NR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "bafa2e92690e64eedf50ea386f6e01869773ff88624fd18c54247835f5fc1bcf"
+    }
+  },
+  "population_0_14": {
+    "definicion": "Grupo de edad population_0_14",
+    "unidad": "personas",
+    "codigo": "demo_pjan suma de edades",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_pjan_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&sex=T&unit=NR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "bafa2e92690e64eedf50ea386f6e01869773ff88624fd18c54247835f5fc1bcf"
+    }
+  },
+  "population_15_64": {
+    "definicion": "Grupo de edad population_15_64",
+    "unidad": "personas",
+    "codigo": "demo_pjan suma de edades",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_pjan_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&sex=T&unit=NR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "bafa2e92690e64eedf50ea386f6e01869773ff88624fd18c54247835f5fc1bcf"
+    }
+  },
+  "population_65_plus": {
+    "definicion": "Grupo de edad population_65_plus",
+    "unidad": "personas",
+    "codigo": "demo_pjan suma de edades",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_pjan_ES.json",
+      "organismo": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&sex=T&unit=NR&sinceTimePeriod=1995",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "actualizacion_fuente": "2026-11-26T11:00:00+0100",
+      "sha256": "bafa2e92690e64eedf50ea386f6e01869773ff88624fd18c54247835f5fc1bcf"
+    }
+  },
+  "gdp_real_growth_pct": {
+    "definicion": "crecimiento de gdp_real",
+    "unidad": "% anual",
+    "codigo": "crecimiento de gdp_real",
+    "origen": "derivado",
+    "primer_anio": 1996,
+    "ultimo_anio": 2025,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gdp_deflator_growth_pct": {
+    "definicion": "crecimiento del deflactor",
+    "unidad": "% anual",
+    "codigo": "crecimiento del deflactor",
+    "origen": "derivado",
+    "primer_anio": 1996,
+    "ultimo_anio": 2025,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "labour_force_ths": {
+    "definicion": "ocupados + parados",
+    "unidad": "miles de personas",
+    "codigo": "ocupados + parados",
+    "origen": "derivado",
+    "primer_anio": 2009,
+    "ultimo_anio": 2025,
+    "n": 17,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_primary_balance_meur": {
+    "definicion": "B9 + D41PAY",
+    "unidad": "millones EUR",
+    "codigo": "B9 + D41PAY",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "household_saving_rate_pct": {
+    "definicion": "B8G / B6G",
+    "unidad": "%",
+    "codigo": "B8G / B6G",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "implicit_interest_rate_pct": {
+    "definicion": "intereses_t / deuda_t-1",
+    "unidad": "%",
+    "codigo": "intereses_t / deuda_t-1",
+    "origen": "derivado",
+    "primer_anio": 1996,
+    "ultimo_anio": 2025,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "debt_stock_flow_adjustment_meur": {
+    "definicion": "deuda_t - deuda_t-1 + B9_t",
+    "unidad": "millones EUR",
+    "codigo": "deuda_t - deuda_t-1 + B9_t",
+    "origen": "derivado",
+    "primer_anio": 1996,
+    "ultimo_anio": 2025,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "vat_over_household_consumption_pct": {
+    "definicion": "D211 / consumo hogares (proxy, no es tipo legal)",
+    "unidad": "%",
+    "codigo": "D211 / consumo hogares (proxy, no es tipo legal)",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "contributions_over_compensation_pct": {
+    "definicion": "D61 / D1 (proxy)",
+    "unidad": "%",
+    "codigo": "D61 / D1 (proxy)",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_debt_gdp_pct": {
+    "definicion": "gov_debt / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_debt / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_balance_gdp_pct": {
+    "definicion": "gov_balance / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_balance / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_primary_balance_gdp_pct": {
+    "definicion": "gov_primary_balance / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_primary_balance / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_revenue_gdp_pct": {
+    "definicion": "gov_revenue / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_revenue / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_expenditure_gdp_pct": {
+    "definicion": "gov_expenditure / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_expenditure / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_vat_gdp_pct": {
+    "definicion": "gov_vat / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_vat / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_pit_gdp_pct": {
+    "definicion": "gov_pit / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_pit / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_cit_gdp_pct": {
+    "definicion": "gov_cit / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_cit / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_investment_gdp_pct": {
+    "definicion": "gov_investment / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_investment / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_consumption_gdp_pct": {
+    "definicion": "gov_consumption / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_consumption / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "gov_social_benefits_gdp_pct": {
+    "definicion": "gov_social_benefits / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "gov_social_benefits / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2025,
+    "n": 31,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "cofog_defence_gdp_pct": {
+    "definicion": "cofog_defence / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "cofog_defence / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": null
+  },
+  "cofog_old_age_gdp_pct": {
+    "definicion": "cofog_old_age / PIB nominal",
+    "unidad": "% del PIB",
+    "codigo": "cofog_old_age / PIB nominal",
+    "origen": "derivado",
+    "primer_anio": 1995,
+    "ultimo_anio": 2024,
+    "n": 30,
+    "marcas_por_anio": {},
+    "procedencia": null
+  }
+}

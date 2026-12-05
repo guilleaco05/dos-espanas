@@ -1,0 +1,12 @@
+{
+  "id": "ingresos_legislados_v1",
+  "extends": "../pensiones/pensiones_central_v1.json",
+  "label": "SUPUESTO: pensiones centrales con ingresos legislados. NO es una prevision ni una politica de ningun partido",
+  "description": "pensiones, caso central, con MEI, cuota de solidaridad y subida legal del tope maximo",
+  "contribution_block": {
+    "basis": "Normas vigentes a 28-11-2026. Hipotesis: se recauda todo el incremento legal (sin respuesta de las bases); la forma de la distribucion salarial de la AEAT 2024 se mantiene respecto del salario medio.",
+    "measures": ["mei", "solidaridad", "base_maxima"],
+    "collection_ratio": 1.0,
+    "excess_mass_scale": 1.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "oecd_dataflow_eo",
+  "grupo": "sector exterior",
+  "tipo": "soporte",
+  "organismo": "OCDE",
+  "fichero": "data/raw/exterior/oecd/oecd_dataflow_DF_EO_1.5.xml",
+  "url_peticion": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ECO.MAD/DSD_EO@DF_EO/1.5",
+  "url_final": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ECO.MAD/DSD_EO@DF_EO/1.5",
+  "http_status": 200,
+  "http_last_modified": "2026-06-03",
+  "fecha_descarga_utc": "2026-11-28T13:25:29Z",
+  "tamano_bytes": 6502,
+  "sha256": "2146e7042330b0271d979a772fbf2530909cc9b5f184e3a1a9965ea196b35dc6",
+  "motivo": "Nombre de la edicion y enlaces oficiales de documentacion."
+}

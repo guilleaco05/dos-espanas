@@ -1,0 +1,288 @@
+# Protocolo de comparación política
+
+**Versión:** protocolo-1.1 · **Fecha:** 29-11-2026 · **Motor de referencia:** 0.8.3 (`comparacion/referencia_v1.json`)
+
+Fija las reglas **antes** de extraer medidas y de ver resultados. No contiene medidas, no configura países y no usa resultados electorales. La 1.1 acompaña a la autorización de la extracción; no autoriza ejecutar la comparación.
+
+La huella de esta versión se anota en [`politicas/protocolo_registro.json`](../politicas/protocolo_registro.json) antes de leer los programas. La 1.0 se conserva en [historico/](historico/PROTOCOLO_COMPARACION_POLITICA_1.0.md).
+
+### Cambios respecto de la 1.0
+
+Motivo: decisiones del responsable del proyecto en el encargo de la Fase 1.1. **Al redactarlos no se había leído ningún programa ni consultado ningún resultado electoral o de partidos.** Se conocían la referencia neutral y la diferencia entre su PIB nominal y la senda común.
+
+| Apartado | Cambio |
+|---|---|
+| 1 | Documentos fijados a los programas del 29-11-2026; inventario legislativo limitado a lo relevante para el modelo |
+| 3 | Reglas de extracción y áreas temáticas |
+| 4.1 | Solo E1 y E2 estáticos son centrales. E3, E4 y costes de naturaleza no declarada pasan a sensibilidad (en la 1.0, E4 podía ser principal) |
+| 4.2 | Senda común admitida hasta 2046; los euros fijos se conservan y se dividen por el PIB de cada economía; sensibilidad con las sendas neutrales; reglas contra la doble contabilización |
+| 7 y 8 | Batería y etiquetas ajustadas a lo anterior |
+
+Las reglas se aplican igual a los dos partidos. Un cambio posterior exige nueva versión, fecha, motivo e indicación de qué resultados se habían visto; se publican los resultados con la regla anterior y con la nueva.
+
+Complementa [PROTOCOLO_INVESTIGACION_IA.md](../PROTOCOLO_INVESTIGACION_IA.md) y el [catálogo](CATALOGO_POLITICAS.md). Las convenciones marcadas **[S]** son supuestos del experimento, no evidencia.
+
+## 1. Fuentes y corte documental
+
+**Corte:** documentos publicados y normas publicadas a **28-11-2026**. Lo posterior se registra, pero no entra sin una nueva versión.
+
+**Programas:** únicamente los oficiales de las elecciones generales del 29-11-2026, obtenidos de [PSOE](https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf) y [PP](https://programaelectoralpp.com/programa-electoral.pdf). No valen programas de 2023, resúmenes ni copias de terceros. Si una descarga falla, no se sortea la restricción: se pide el fichero obtenido a mano. **No se consultan resultados electorales** ni influyen en ninguna regla, ficha o escenario.
+
+Cada tipo de fuente sirve para una cosa. No son intercambiables.
+
+| Prioridad | Fuente | Sirve para | No sirve para |
+|---|---|---|---|
+| 1 | Legislación vigente (BOE) | Definir la base común y la continuidad legal | Atribuir impactos |
+| 2 | Presupuestos aprobados y prórrogas | Base común, importes y vigencia | Suponer que lo presupuestado se ejecutó |
+| 3 | Programas del 29-N 2026 | Contenido de cada paquete | Probar costes, ejecución o efectos |
+| 4 | Medidas ejecutadas | Comprobar estado, vigencia y gasto efectivo | Rellenar silencios de un programa |
+
+- **El historial de gobierno no añade medidas a ningún paquete.** Los partidos no tienen periodos de gobierno equivalentes.
+- Un programa que no menciona una materia queda como `not_specified`. En el modelo mantiene la base común, y esto **no** significa que el partido la apoye.
+- Ambos programas se archivan con fecha de descarga y huella, y se extraen completos con las mismas áreas y criterios. Si uno no se puede obtener, no se sustituye por prensa o resúmenes: la extracción comparada no empieza.
+
+### Base común legislada
+
+**Alcance del inventario:** normas que afectan a un instrumento (`iva`, `irpf`, `is`, `g`, `ig`) o a un mecanismo modelado (pensiones, cotizaciones, gasto público y sus precios, transferencias a hogares, salarios y empleo). El resto se anota como fuera de alcance, con motivo. Que una norma sea relevante no significa que sea representable.
+
+- Los RDL 42, 43, 44 y 45/2026 se registran siempre, con fecha de publicación, entrada en vigor, efectos y situación parlamentaria, sean o no relevantes.
+- Un RDL publicado y sin convalidar al corte forma parte de la base, marcado como pendiente; si llega a cuantificarse, se ejecuta además una sensibilidad sin él. Una norma publicada con entrada en vigor posterior se registra con su fecha.
+
+- La norma en vigor al corte se aplica a **las dos economías**, la haya aprobado quien la haya aprobado. Una propuesta de mantenerla vale 0 frente a esta base. Derogarla o modificarla se mide como incremento.
+- El motor replica la situación de 2025 más las medidas de cotización ya modeladas. Antes de la extracción se inventarían las demás normas vigentes con efecto posterior a 2025. Las representables se añaden **idénticas a A y B** como capa común; las demás se listan como exclusiones de la base.
+- La **base común** es esa capa sobre cada una de las tres variantes `v2`. `referencia_v1` no se modifica. Se informan A − base, B − base y A − B.
+- El año puente 2026 no admite cambios: la capa común y los paquetes empiezan en 2027. El efecto de 2026 que quede fuera se declara.
+- Los límites de cada instrumento se aplican a la suma de capa común y paquete.
+- Parte de la actuación de quien gobernaba está ya en la base. Se declara así y no se cuenta como diferencia entre paquetes.
+
+## 2. Clasificación de las medidas
+
+| Clase | Criterio | Esquema actual | Tratamiento |
+|---|---|---|---|
+| **C1. Aprobada** | Norma o presupuesto en vigor al corte | `legislacion` o `presupuesto` | Base común |
+| **C2. Promesa cuantificable** | Instrumento y magnitud definidos, con coste utilizable (§4) | `programa`, `specific_commitment`, con `cuantificacion` | Entra en el paquete si es representable |
+| **C3. Promesa sin cuantificar** | Orientación o instrumento sin magnitud o sin coste utilizable | `programa`, `specific_commitment` o `directional_commitment` | Se registra; sin valor numérico |
+| **C4. Declaración general** | Objetivo sin instrumento | `programa`, `aspiration` | Se registra; no entra |
+
+Un anuncio, proyecto de ley o medida sin aprobar no es C1. Un objetivo de resultado («reducir el paro al X %») es C4: nunca se impone como resultado del modelo.
+
+**Representabilidad**, que se evalúa aparte de la clase:
+
+| Estado | Significado |
+|---|---|
+| `representada` | Cabe en `iva`, `irpf`, `is`, `g` o `ig` |
+| `parcial` | Solo se representa un componente separable y documentado; el resto se lista como excluido |
+| `excluida_motor` | No hay palanca que pueda diferir por país |
+| `excluida_sin_cifra` | Hay palanca, pero no una magnitud utilizable |
+| `excluida_rango` | La suma del paquete supera el rango del instrumento |
+
+Toda exclusión se anota como **«efecto no evaluado»**, nunca como cero. El 0 de una trayectoria es una necesidad técnica, no un resultado.
+
+## 3. Ficha obligatoria
+
+Una ficha por medida. Las propuestas compuestas se dividen y conservan un identificador de grupo. Se registran **todas**, también las excluidas. Un dato ausente es `null` con el motivo.
+
+| Campo | Contenido | Clave en `perfil_v1` |
+|---|---|---|
+| Fuente y página | Documento, URL, página o precepto, fecha | `documento_id`, `url`, `pagina_o_precepto`, `fecha_documento` |
+| Contenido exacto | Cita literal breve | `texto` |
+| Clase y representabilidad | §2 | `tipo_evidencia`, `concrecion`; representabilidad: **falta** |
+| Instrumento afectado | Instrumento del motor o «ninguno» | `instrumento`, `cuantificacion.instrumento_motor` |
+| Unidad y magnitud | La original y, aparte, la convertida | `intensidad`, `cuantificacion.trayectoria_pp`, `metodo` |
+| Coste o impacto fiscal | Cifra, signo, año, base de comparación, nivel de evidencia | `cuantificacion.fuente_coste`; nivel: **falta** |
+| Financiación | Texto, importe y estado (§5) | `coste_financiacion`; estado: **falta** |
+| Duración | Tipo, inicio y fin (§6) | `calendario`; tipo y continuidad: **faltan** |
+| Mecanismo económico | El del catálogo; si no existe, «no modelado» | **falta** |
+| Calidad de la evidencia | De la propuesta, del coste y del mecanismo, por separado | **falta** |
+| Limitaciones del motor | `no_modelado` del catálogo más las propias | **falta** |
+
+`perfil_v1` rechaza claves nuevas. **Antes de extraer** hay que ampliarlo a `perfil_v2` con los campos marcados «falta», con pruebas. No se ha cambiado en esta fase. El validador comprueba formato, no veracidad: una segunda revisión coteja cada cita, página y cifra.
+
+### Reglas de extracción
+
+- Los dos programas se leen completos, con los mismos criterios. Áreas: fiscalidad; gasto público; inversión; pensiones; empleo y mercado laboral; salarios; vivienda; energía; defensa; sanidad y educación; protección social; demografía y familia. El resto se inventaría como fuera de las áreas, sin ficha.
+- **Unidad:** cada compromiso que el texto presenta por separado. Un punto con varias acciones independientes puede dividirse y comparte grupo. La repetición de la misma propuesta no crea otra medida: se anota como referencia adicional.
+- Los diagnósticos, las críticas y el balance de lo ya hecho no son medidas. De lo ya aprobado que se propone ampliar o mantener, solo es propuesta lo que se anuncia.
+- `specific_commitment`: acción verificable con instrumento identificable (crear, suprimir, fijar o cambiar algo concreto). `directional_commitment`: acción u orientación sin concretar el qué o el cómo («impulsar», «reforzar», «estudiar»). `aspiration`: objetivo o principio sin instrumento, incluidos los objetivos de resultado.
+- La descripción es el **texto literal** del programa. No se parafrasea para hacer una propuesta más precisa, ni se añaden costes, fechas, porcentajes o mecanismos.
+- «Medida común» exige la misma acción sobre el mismo objeto. Coincidir en el tema no basta. La equivalencia es un juicio documental, se justifica y no implica igual magnitud ni efecto.
+
+## 4. Conversión a variables económicas
+
+### 4.1 Coste utilizable
+
+| Nivel | Origen del coste de la medida | Uso |
+|---|---|---|
+| **E1** | AIReF u otro organismo independiente competente, sobre esa medida y diseño | Central |
+| **E2** | Memoria de impacto o presupuesto oficial de esa medida | Central |
+| **E3** | Organismo oficial sobre una medida comparable | Solo sensibilidad, justificando la equivalencia |
+| **E4** | Cifra declarada por el propio partido | Solo sensibilidad, etiquetada «declarada por el partido» |
+| **E0** | Ninguno | `null`; no se cuantifica |
+
+- Solo una cifra E1 o E2 de naturaleza **estática declarada** puede ser central.
+- Naturaleza **no declarada o ambigua** respecto de los efectos dinámicos: solo sensibilidad, marcada como posible doble contabilización.
+- Coste que **incluye respuestas** de comportamiento o macroeconómicas y no separa el efecto estático: no es entrada del motor, tampoco en sensibilidad.
+- Una magnitud escrita en el programa (euros o % del PIB) es E4.
+- Si varias estimaciones del mismo uso difieren, se ejecutan la más baja y la más alta. No se promedian. Un rango publicado se trata igual.
+- Un cambio de tipo, tramo o deducción **sin estimación no se convierte**: no se usan reglas del tipo «un punto de tipo equivale a X».
+- No se usan fuentes de prensa, de partidos distintos del proponente ni de entidades vinculadas a partidos.
+- El **paquete central** contiene solo cifras centrales. El **paquete de sensibilidad** añade las demás. Ambos se construyen igual para los dos partidos. Un paquete central vacío significa que no hay cifras admisibles, no que el programa no tenga coste.
+
+### 4.2 Reglas de conversión
+
+1. **Efecto estático e incremental** frente a la base común.
+2. **Forma de la propuesta.** Cada cifra se asigna a una de tres formas:
+
+| Forma | Qué es | Entrada principal del motor | Sensibilidad de conversión |
+|---|---|---|---|
+| **Importe fijo** | La propuesta fija euros (dotación, fondo, cuantía total) | Los mismos euros nominales en ambas economías, divididos cada año por el denominador **propio** | Pp fijos calculados con cada una de las tres sendas neutrales del motor y con la senda común y sus variantes |
+| **Intensidad en % del PIB** | La propuesta se expresa en % del PIB | Se conserva la proporción | No requiere conversión |
+| **Cambio paramétrico con coste estimado [S]** | Tipo, tramo, deducción o regla cuyo coste en euros se estima para un año | Proporción sobre el PIB de ese año (el de la fuente; si no lo da, la senda común), constante en pp | La misma proporción con las sendas neutrales del motor para el año de la estimación; y el importe tratado como euros fijos |
+
+La forma no cambia el nivel de evidencia: una cifra de sensibilidad sigue siéndolo.
+
+3. **Denominador propio.** `iva`, `irpf`, `is`: PIB sin cuña de IVA de esa economía. `g`, `ig`: PIB potencial nominal de esa economía (potencial por deflactor), porque así está definido el instrumento. Con ambos se conservan los euros ex ante. Un % del PIB usado en `g` o `ig` es una aproximación al % del potencial, que se anota.
+4. **Circularidad.** El PIB propio depende de la política. Se resuelve fuera del motor por iteración: se parte de la senda común, se simula, se recalculan los pp con el denominador obtenido y se repite hasta que ningún pp cambie más de 0,000001, con un máximo de 50 iteraciones. Sin convergencia, la ejecución es inviable. Los retardos del motor pueden desplazar euros entre años; se informa la diferencia.
+5. **Senda común** (`pib_nominal_v1`): referencia para expresar y comparar cifras fuera del motor y punto de partida de la iteración. 2025 es **observado**; 2026–2028, **cálculo propio sobre previsiones oficiales**; 2029–2046, **extensión propia**. No sustituye al PIB propio ni se presenta como proyección oficial. Su diferencia con las sendas neutrales del motor se publica.
+6. **Importe fijo recurrente [S].** Una cuantía anual sin regla de actualización se mantiene en los mismos euros nominales; sensibilidad actualizada con el deflactor de la senda común. Sin año o base de precios declarados, solo sensibilidad, leyendo la cifra como euros corrientes de cada año.
+7. **Unidades del motor.** `iva`, `irpf`, `is`: positivo = recaudar más. `g`, `ig`: positivo = gastar más.
+8. **Naturaleza económica, no nombre.** El gasto va a `ig` solo si es formación bruta de capital según SEC 2010, y a `g` solo si es consumo público. «Invertir en educación» no basta. `ig` eleva el potencial y `g` no.
+9. Transferencias, subvenciones, préstamos y participaciones de capital **no se meten en `g` ni en `ig`**. Una deducción o beneficio fiscal solo va al impuesto correspondiente si hay estimación de su recaudación. Un gasto mixto sin desglose documentado queda excluido.
+10. **Sin doble contabilización.** No son entrada: recaudación atribuida a más actividad, empleo o consumo; ahorros por menores prestaciones debidos a esos efectos; intereses y efectos de segunda ronda, que calcula el motor; ni cifras ya incluidas en la base común. No se suman estimaciones alternativas de una medida, ni un total y sus componentes. Cada euro va a un solo instrumento.
+11. **Sin doble retardo.** La trayectoria es el nivel **decidido**; el motor aplica sus retardos.
+12. **Agregación.** Se suman con su signo las medidas de un instrumento y se conservan los componentes. Si se solapan y no hay estimación conjunta, la interacción se declara no evaluada.
+13. **Sin recortes al rango.** Si la suma supera el rango, no se trunca ni se eligen medidas para que quepa. El instrumento completo pasa a `excluida_rango` en ese paquete y la comparación queda marcada como no concluyente.
+14. **Palancas compartidas.** Cotizaciones, pensiones, transferencias extraordinarias y series laborales no pueden diferir por país. Las propuestas sobre ellas son `excluida_motor`, y no se aproximan con otro instrumento ni con exógenos o parámetros.
+
+La conversión de importes fijos (puntos 3 y 4) está **especificada, no implementada**.
+
+### 4.3 Calendario
+
+- Se usa el calendario de la fuente.
+- Sin fecha de inicio: nivel completo desde 2027, con sensibilidad desde 2028 **[S]**.
+- Objetivo con año final sin senda: rampa lineal desde 2027 **[S]**, con sensibilidad de aplicación completa en el año final.
+- Importe total de legislatura sin reparto: partes iguales en 2027–2030 **[S]**, con sensibilidad concentrada en 2029–2030 (mitad cada año). No se prolonga después de 2030.
+
+## 5. Financiación
+
+| Estado | Criterio | Tratamiento |
+|---|---|---|
+| `identificada_representada` | Fuente de fondos concreta, cuantificada y representable | Se incorpora como medida con su propia ficha y las reglas de §4 |
+| `identificada_no_representable` | Concreta y cuantificada, sin palanca | Se registra el importe; no entra |
+| `declarada_sin_cuantificar` | Se nombra sin cifra utilizable | `null`; no entra |
+| `no_especificada` | No se indica | `null` |
+
+- No se supone autofinanciación por crecimiento. Ingresos por lucha contra el fraude, «eficiencias» o recortes sin partidas solo entran con estimación E1 o E2; con E4 se muestran únicamente en sensibilidad.
+- Los ahorros siguen las mismas exigencias que los costes.
+- Los fondos europeos o externos se registran aparte y no se suman sin norma que los asigne y mecanismo en el motor.
+
+Para cada paquete se publica un balance anual: coste representado, financiación representada, **saldo representado sin financiación identificada**, importes excluidos y número de medidas con coste `null`. Ese saldo solo describe la parte cuantificada.
+
+Se ejecutan tres escenarios, aplicando el mismo a A y a B. Ninguno es el central:
+
+| Escenario | Saldo representado sin financiación |
+|---|---|
+| **F0. Tal como consta** | Va a déficit y deuda; el motor no tiene reacción fiscal |
+| **F1. Compensación por gasto [S]** | Se compensa ex ante con `g` |
+| **F2. Compensación por ingresos [S]** | Se compensa ex ante con `irpf` |
+
+La compensación es anual y funciona en los dos sentidos: un superávit representado reduce IRPF o aumenta `g`. Se calcula sobre los niveles decididos: los retardos del motor pueden dejar desfases anuales, que se informan. No garantiza equilibrio ex post. Si no cabe en el rango, ese escenario se declara inviable, sin recortarlo. F1 y F2 no son propuestas de ningún partido.
+
+## 6. Duración y modalidades
+
+| Tipo | Criterio |
+|---|---|
+| `permanente` | Cambio estructural sin fecha final |
+| `temporal` | Fecha final, número de años o dotación cerrada |
+| `ligada_a_mandato` | El texto la limita a la legislatura |
+| `no_determinada` | No se puede saber; se ejecutan las lecturas temporal (hasta 2030) y permanente |
+
+### Modalidad A: experimento de régimen (2027–2046)
+
+Supone **[S]** que cada paquete se aprueba y ejecuta según su calendario y que el régimen se mantiene.
+
+- Lo permanente se mantiene hasta 2046.
+- Lo temporal vence cuando dice la fuente y **no se renueva**. Las dotaciones cerradas se agotan.
+- Lo `ligada_a_mandato` termina en 2030. No se extiende por tratarse de la modalidad A.
+
+Responde a «qué ocurre si estas reglas se mantienen», no a lo que ocurrirá.
+
+### Modalidad B: experimento por mandatos
+
+Solo hay un periodo de decisión documentado: **2027–2030** **[S]** (ejercicios presupuestarios completos de una legislatura ordinaria). No se inventan elecciones, gobiernos, reelecciones, disoluciones ni paquetes posteriores.
+
+- Desde 2031 no se adoptan decisiones nuevas.
+- Continúa lo que se implantaría mediante una norma sin fecha final. Vence lo temporal y lo ligado a mandato.
+- El gasto que dependa de cada presupuesto anual y no tenga continuidad legal clara se ejecuta de dos formas: se mantiene o termina en 2030.
+- Una rampa se detiene en el nivel alcanzado en 2030. Los tramos prometidos para después no se ejecutan.
+- Como al corte ninguna promesa está ejecutada, cada una lleva estado propio:
+  - **B1, cumplimiento programado [S]:** se ejecuta dentro del mandato según su calendario.
+  - **B0, sin ejecución:** solo base común. Es el contrafactual, igual para ambos.
+- No se asignan probabilidades de cumplimiento ni se usa el historial para aplicar descuentos distintos.
+- Las promesas fuera de la ventana de B1 se listan en un anexo separado de **promesas no ejecutadas**, con importe si consta.
+
+La continuidad legal en B es una hipótesis sobre la forma que tendría la norma; cada ficha la justifica. Si no puede justificarse, se ejecutan las dos lecturas.
+
+## 7. Ejecución
+
+- A y B comparten estado inicial, parámetros, exógenos y shocks en un mismo `Environment`. `differences` rechaza entornos distintos.
+- **El motor solo recibe instrumentos.** Las etiquetas son `A` y `B`; la correspondencia con los partidos queda en un registro externo. Intercambiar paquetes entre etiquetas debe intercambiar exactamente los resultados.
+- Esto no es una revisión ciega: la simetría de la extracción depende de la ficha y de la segunda revisión.
+- Los paquetes, sus alternativas y la batería se **congelan con huella antes de la primera ejecución**. Una corrección posterior se documenta según la regla inicial.
+
+**Orden:** (1) ampliar el esquema y las pruebas; (2) fijar senda nominal y alcance de la base común; (3) archivar ambos programas; (4) extraer todas las medidas de ambos; (5) buscar costes con el mismo procedimiento y registrar cada búsqueda sin resultado; (6) segunda revisión; (7) informe de cobertura; (8) congelar; (9) ejecutar. Cada paso requiere que su fase esté autorizada.
+
+### Informe de cobertura, previo a los resultados
+
+Por partido y área: número de medidas por clase y representabilidad; importes documentados representados y excluidos, con costes e ingresos separados y sin compensarlos; y medidas sin coste. Los recuentos no miden importancia, y no se calcula un porcentaje de cobertura monetaria como si los importes desconocidos fueran cero.
+
+Además, una matriz **medida excluida × indicador** marca `canal_plausible`, `sin_canal_identificado` o `desconocido`, con justificación y sin asignar magnitud. En caso de duda se marca `desconocido`.
+
+### Batería de robustez mínima
+
+| Dimensión | Ejecuciones |
+|---|---|
+| Pensiones | Las tres variantes `v2`, todas; demanda coherente como sensibilidad |
+| Financiación | F0, F1, F2 |
+| Modalidad | A; B1 y B0 |
+| Paquetes | Central y de sensibilidad (§4.1); costes alternativos, duración y calendario (§4–§6) |
+| Conversión | Denominador propio como principal; sendas neutrales del motor y senda común con sus variantes (§4.2) |
+| Parámetros | `v1` (referencia de desarrollo) y `v3` (experimental) |
+| Mecanismos asimétricos | `alpha_g`, `iota_cit`, `eps_l` y `chi`, de uno en uno: extremos de su rango declarado, y 0 en los tres primeros |
+| Otros | Variantes estructurales de `motor/sensitivity.py` que apliquen; entornos con tipos externos y demanda exterior alternativos |
+
+Las tres primeras dimensiones y los parámetros `v1`/`v3` se cruzan por completo. Las alternativas de paquetes, mecanismos y otros se ejecutan de una en una sobre ese cruce, además de un caso conjunto con todos los extremos bajos de coste y otro con todos los altos, cada uno aplicado a ambos. Esto no explora todas las interacciones, y se declara. Cada A − B usa el mismo entorno para los dos. No es un intervalo de probabilidad ni un Monte Carlo.
+
+## 8. Reglas de conclusión
+
+**No hay ganador global, puntuación ni índice.** Los indicadores y años se presentan desglosados; B0 es el control y no cuenta para los signos.
+
+Para cada indicador, horizonte (2030, 2035, 2046) y modalidad se asigna la **primera** etiqueta que corresponda:
+
+| Etiqueta | Condición | Qué puede decirse |
+|---|---|---|
+| **No evaluable** | El indicador depende de un bloque ausente (vivienda, distribución, calidad de servicios, emisiones…) o ningún paquete tiene un canal representado hacia él | Nada comparativo |
+| **No concluyente por cobertura** | Una exclusión de cualquiera de los dos tiene canal `canal_plausible` o `desconocido`, o hay un instrumento `excluida_rango` | Solo la diferencia de los **subpaquetes representados** |
+| **No concluyente por sensibilidad** | El signo cambia, la diferencia es cero en parte de las ejecuciones o falta una ejecución requerida | El rango completo y qué supuesto lo cambia |
+| **Exploratorio** | La diferencia solo aparece con el paquete de sensibilidad | El rango, diciendo que depende de cifras no centrales |
+| **Condicional** | El paquete central produce la diferencia y el signo se mantiene en toda la batería | «En este modelo experimental y con estos supuestos, A − B es positivo/negativo en …» |
+
+- No se descarta una exclusión alegando que es pequeña sin una estimación documentada.
+- Si la diferencia depende de un mecanismo hipotético, aunque mantenga el signo, se nombra junto al resultado. Que sobreviva a la batería no lo valida.
+- Déficit, deuda y sostenibilidad nunca pasan de lectura contable de los subpaquetes: faltan reacción fiscal y gasto por envejecimiento en sanidad y cuidados.
+- «Positivo» no significa «mejor». «Condicional» no demuestra causalidad.
+- Se presenta siempre el mínimo y el máximo de las ejecuciones, sin elegir una central, junto con la cobertura, las exclusiones y el estado `experimental_no_validado`.
+
+### Desigualdades conocidas del motor
+
+Se publican junto a cualquier resultado: `ig` tiene efecto de oferta y `g` no; IRPF afecta a la oferta de trabajo, y Sociedades e IVA absorbido por márgenes a la inversión; las cotizaciones y siete áreas del catálogo no tienen palanca por país; y no se ven efectos de calidad ni distributivos. Hasta completar la cobertura no se sabe a qué paquete favorece cada omisión.
+
+## 9. Lista de control antes de ejecutar
+
+- [ ] Autorización expresa de la comparación y de su etiquetado.
+- [ ] `perfil_v2` probado; senda nominal y base común fijadas; conversión de importes fijos implementada y probada.
+- [ ] Ambos programas archivados con huella; las 12 áreas revisadas y el resto del texto inventariado.
+- [ ] Todas las medidas con ficha; ninguna cifra sin fuente; segunda revisión hecha.
+- [ ] Balances de financiación, anexo de no ejecutadas, informe de cobertura y matriz de canales.
+- [ ] Paquetes y batería congelados con huella.
+- [ ] Pruebas de integridad, simetría e intercambio de etiquetas superadas.

@@ -1,0 +1,62 @@
+{
+  "anio": 2025,
+  "gasto_meur": {
+    "contributivas_ss": 191244.24000000002,
+    "clases_pasivas": 23507.970028,
+    "no_contributivas": 3751.10055272
+  },
+  "numero_pensiones": {
+    "contributivas_ss": 10434856.0,
+    "clases_pasivas": 736075.0,
+    "no_contributivas": 462568.0
+  },
+  "numero_contributivas_por_clase_dic_2025": {
+    "jubilacion": 6646331.0,
+    "incapacidad": 1054935.0,
+    "viudedad": 2349623.0,
+    "orfandad": 337183.0,
+    "familiares": 46784.0
+  },
+  "nomina_mensual_dic_2025_por_clase_meur": {
+    "jubilacion": 10054.124689649996,
+    "incapacidad": 1278.65844699,
+    "viudedad": 2202.9150171500005,
+    "orfandad": 177.6722110000001,
+    "familiares": 36.723177270000015
+  },
+  "pensionistas_contributivos_dic_2025": 9438579.0,
+  "pensiones_por_pensionista_dic_2025": 1.1055537067603078,
+  "ejecucion_ss": {
+    "cotizaciones_sistema_meur": 176918.38,
+    "cotizaciones_mei_meur": 4934.81,
+    "pensiones_contributivas_meur": 182526.29,
+    "complementos_a_minimos_meur": 8717.95,
+    "pensiones_contributivas_por_clase_meur": {
+      "incapacidad": 17194.9,
+      "jubilacion": 134549.31,
+      "viudedad": 28171.73,
+      "orfandad": 2138.94,
+      "familiares": 470.05
+    },
+    "pnc_en_presupuesto_ss_meur": 3568.9700000000003
+  },
+  "no_contributivas": {
+    "importe_meur": 3751.10055272,
+    "numero": 462568.0,
+    "jubilacion": {
+      "importe_meur": 2295.7377773,
+      "numero": 296498.0
+    },
+    "incapacidad": {
+      "importe_meur": 1455.3627754200002,
+      "numero": 166070.0
+    }
+  },
+  "control_ejecucion_sobre_nomina_diciembre_x14": 0.9934698127949106,
+  "definiciones": {
+    "contributivas_ss": "Obligaciones reconocidas 2025 en pensiones del nivel contributivo MAS complementos a minimos de pensiones contributivas. Numero: pensiones en vigor a 1-12-2025.",
+    "clases_pasivas": "Suma de las 12 nominas mensuales de 2025 (incluye pagas extra). Numero: diciembre.",
+    "no_contributivas": "IMSERSO, nominas 2025 de todo el Estado. Numero: media del anio segun la fuente.",
+    "cotizaciones_sistema": "Derechos reconocidos por cotizaciones del Sistema de la Seguridad Social; financian tambien otras prestaciones. No es el D61 de Contabilidad Nacional."
+  }
+}

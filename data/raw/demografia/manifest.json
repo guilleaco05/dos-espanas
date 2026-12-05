@@ -1,0 +1,241 @@
+{
+  "grupo": "demografia y mercado laboral",
+  "script": "scripts/demografia_descarga.py",
+  "descargas": [
+    {
+      "id": "eurostat_demo_pjan_sexo_edad",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_demo_pjan_ES_sexo_edad_2000.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&unit=NR&sex=M&sex=F&sex=T&sinceTimePeriod=2000",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&unit=NR&sex=M&sex=F&sex=T&sinceTimePeriod=2000",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:48Z",
+      "tamano_bytes": 115515,
+      "sha256": "318d1ad9760eb2cafd3f7fb1d4b16c714f9aeda3e33e225c0e8deb392a42f6e3",
+      "motivo": "Poblacion historica a 1 de enero por edad simple y sexo.",
+      "actualizado_fuente": "2026-11-26T11:00:00+0100",
+      "numero_valores": 8034,
+      "periodos": [
+        "2000",
+        "2025"
+      ],
+      "etiqueta_dataset": "Population on 1 January by age and sex"
+    },
+    {
+      "id": "eurostat_lfsa_agan",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_lfsa_agan_ES_sexo_edad.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_agan?format=JSON&lang=EN&geo=ES&unit=THS_PER&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_agan?format=JSON&lang=EN&geo=ES&unit=THS_PER&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:52Z",
+      "tamano_bytes": 51651,
+      "sha256": "d247cbe8b0ea9a312b9b819e83df568c6741d41f6e61d75aef13ff0ee164364a",
+      "motivo": "Activos EPA por sexo y edad.",
+      "actualizado_fuente": "2026-10-30T11:00:00+0100",
+      "numero_valores": 2727,
+      "periodos": [
+        "2000",
+        "2025"
+      ],
+      "etiqueta_dataset": "Labour force by citizenship"
+    },
+    {
+      "id": "eurostat_lfsa_argan",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_lfsa_argan_ES_sexo_edad.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_argan?format=JSON&lang=EN&geo=ES&unit=PC&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_argan?format=JSON&lang=EN&geo=ES&unit=PC&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:51Z",
+      "tamano_bytes": 49909,
+      "sha256": "9f231b69beb446a9a55a457c8093a966b543e6699f9f7e58335831c1e211fee0",
+      "motivo": "Tasas de actividad EPA por sexo y edad.",
+      "actualizado_fuente": "2026-10-30T11:00:00+0100",
+      "numero_valores": 2961,
+      "periodos": [
+        "2000",
+        "2025"
+      ],
+      "etiqueta_dataset": "Labour force participation rates by citizenship"
+    },
+    {
+      "id": "eurostat_lfsa_egan",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_lfsa_egan_ES_sexo_edad.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egan?format=JSON&lang=EN&geo=ES&unit=THS_PER&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_egan?format=JSON&lang=EN&geo=ES&unit=THS_PER&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:53Z",
+      "tamano_bytes": 51282,
+      "sha256": "1f226ef5d61fde133a28c692a4d1296bd77da65c7318dfd18725318fc8742c25",
+      "motivo": "Ocupados EPA por sexo y edad.",
+      "actualizado_fuente": "2026-10-30T11:00:00+0100",
+      "numero_valores": 2727,
+      "periodos": [
+        "2000",
+        "2025"
+      ],
+      "etiqueta_dataset": "Employed persons by citizenship"
+    },
+    {
+      "id": "eurostat_lfsa_ewhan2",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_lfsa_ewhan2_ES_horas_semanales.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ewhan2?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&wstatus=EMP&worktime=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2008&untilTimePeriod=2025",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ewhan2?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&wstatus=EMP&worktime=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2008&untilTimePeriod=2025",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:56Z",
+      "tamano_bytes": 12126,
+      "sha256": "98e78e8697099dbc9fa69fb4073ddb86ebc25c2a1a4e97fc4f8ce89fa928e803",
+      "motivo": "Horas semanales efectivas EPA por sexo y edad (contexto; no la usa el motor).",
+      "actualizado_fuente": "2026-10-30T11:00:00+0100",
+      "numero_valores": 540,
+      "periodos": [
+        "2008",
+        "2025"
+      ],
+      "etiqueta_dataset": "Average actual weekly hours worked in the main job of persons who worked in this job during the reference week by professional status, full-time/part-time employment and economic activity (NACE Rev. 2) (2008-2026)"
+    },
+    {
+      "id": "eurostat_lfsa_ugan",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_lfsa_ugan_ES_sexo_edad.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ugan?format=JSON&lang=EN&geo=ES&unit=THS_PER&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ugan?format=JSON&lang=EN&geo=ES&unit=THS_PER&citizen=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2000",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:54Z",
+      "tamano_bytes": 42717,
+      "sha256": "f52ed5a435d90aae7e89476fa68637094a0b1c16280e6b7c1c7ec958e4d40733",
+      "motivo": "Parados EPA por sexo y edad.",
+      "actualizado_fuente": "2026-10-30T23:00:00+0100",
+      "numero_valores": 2235,
+      "periodos": [
+        "2000",
+        "2025"
+      ],
+      "etiqueta_dataset": "Unemployed persons by citizenship"
+    },
+    {
+      "id": "eurostat_nama_10_a10_e",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_nama_10_a10_e_ES_horas.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&na_item=EMP_DC&na_item=SAL_DC&unit=THS_HW&unit=THS_PER&sinceTimePeriod=2000",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&na_item=EMP_DC&na_item=SAL_DC&unit=THS_HW&unit=THS_PER&sinceTimePeriod=2000",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:55Z",
+      "tamano_bytes": 5323,
+      "sha256": "65404aef1d7d666ef300eafec2d17abe051d1413cae288756f4c354f57a782ab",
+      "motivo": "Horas totales y ocupados de Contabilidad Nacional.",
+      "actualizado_fuente": "2026-11-27T23:00:00+0100",
+      "numero_valores": 104,
+      "periodos": [
+        "2000",
+        "2025"
+      ],
+      "etiqueta_dataset": "Employment by main industry (NACE Rev.2) - national accounts - annual data"
+    },
+    {
+      "id": "eurostat_proj_25np",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "Eurostat",
+      "fichero": "data/raw/demografia/eurostat/eurostat_proj_25np_ES_BSL_2048.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/proj_25np?format=JSON&lang=EN&geo=ES&projection=BSL&sex=M&sex=F&sex=T&sinceTimePeriod=2025&untilTimePeriod=2048",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/proj_25np?format=JSON&lang=EN&geo=ES&projection=BSL&sex=M&sex=F&sex=T&sinceTimePeriod=2025&untilTimePeriod=2048",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:50Z",
+      "tamano_bytes": 116417,
+      "sha256": "176b16b7bd395eb60333ee60405871014501307318f6faf94095fc2a65869d2f",
+      "motivo": "Contraste con la proyeccion europea (no la usa el motor).",
+      "actualizado_fuente": "2026-06-11T23:00:00+0200",
+      "numero_valores": 7920,
+      "periodos": [
+        "2025",
+        "2048"
+      ],
+      "etiqueta_dataset": "Population on 1st January by age, sex and type of projection"
+    },
+    {
+      "id": "ine_prop_36643",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "INE",
+      "fichero": "data/raw/demografia/ine/ine_prop_36643_poblacion_sexo_edad.csv",
+      "url_peticion": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36643.csv",
+      "url_final": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36643.csv",
+      "http_status": 200,
+      "http_last_modified": "Wed, 17 Jun 2026 09:39:57 GMT",
+      "fecha_descarga_utc": "2026-11-28T17:19:45Z",
+      "tamano_bytes": 578792,
+      "sha256": "a9d5023d58b6616d3f8aa432f74a3147673cda9e61955a2aa08f7be6f75b5ac7",
+      "motivo": "Proyecciones de Poblacion 2026-2076, escenario central.",
+      "filas": 15606,
+      "periodos": [
+        "2026",
+        "2076"
+      ]
+    },
+    {
+      "id": "ine_prop_36652",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "datos",
+      "organismo": "INE",
+      "fichero": "data/raw/demografia/ine/ine_prop_36652_sensibilidad.csv",
+      "url_peticion": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36652.csv",
+      "url_final": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36652.csv",
+      "http_status": 200,
+      "http_last_modified": "Wed, 17 Jun 2026 09:39:57 GMT",
+      "fecha_descarga_utc": "2026-11-28T17:19:47Z",
+      "tamano_bytes": 7407818,
+      "sha256": "16e05343657d5629f9b549154408e0d2833a454c0d28ba46f8b9b2c33bd763b5",
+      "motivo": "Analisis de sensibilidad de las Proyecciones de Poblacion.",
+      "filas": 124848,
+      "periodos": [
+        "2026",
+        "2076"
+      ]
+    },
+    {
+      "id": "ine_prop_catalogo",
+      "grupo": "demografia y mercado laboral",
+      "tipo": "soporte",
+      "organismo": "INE",
+      "fichero": "data/raw/demografia/ine/ine_tablas_operacion_PROP.json",
+      "url_peticion": "https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PROP",
+      "url_final": "https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PROP",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T17:19:45Z",
+      "tamano_bytes": 41337,
+      "sha256": "948b1a39a3bbec4c901dc5568dbf6633c393f22cb83dbbbed2d5f8a27303f428",
+      "motivo": "Fecha de ultima modificacion de las tablas de proyecciones.",
+      "ultima_modificacion": {
+        "36643": "Wed Jun 17 11:00:00 CEST 2026",
+        "36652": "Wed Jun 17 11:00:00 CEST 2026"
+      }
+    }
+  ]
+}

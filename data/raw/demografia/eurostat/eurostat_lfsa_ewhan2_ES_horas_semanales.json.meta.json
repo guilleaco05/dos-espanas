@@ -1,0 +1,22 @@
+{
+  "id": "eurostat_lfsa_ewhan2",
+  "grupo": "demografia y mercado laboral",
+  "tipo": "datos",
+  "organismo": "Eurostat",
+  "fichero": "data/raw/demografia/eurostat/eurostat_lfsa_ewhan2_ES_horas_semanales.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ewhan2?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&wstatus=EMP&worktime=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2008&untilTimePeriod=2025",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ewhan2?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&wstatus=EMP&worktime=TOTAL&sex=T&sex=M&sex=F&sinceTimePeriod=2008&untilTimePeriod=2025",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:19:56Z",
+  "tamano_bytes": 12126,
+  "sha256": "98e78e8697099dbc9fa69fb4073ddb86ebc25c2a1a4e97fc4f8ce89fa928e803",
+  "motivo": "Horas semanales efectivas EPA por sexo y edad (contexto; no la usa el motor).",
+  "actualizado_fuente": "2026-10-30T11:00:00+0100",
+  "numero_valores": 540,
+  "periodos": [
+    "2008",
+    "2025"
+  ],
+  "etiqueta_dataset": "Average actual weekly hours worked in the main job of persons who worked in this job during the reference week by professional status, full-time/part-time employment and economic activity (NACE Rev. 2) (2008-2026)"
+}

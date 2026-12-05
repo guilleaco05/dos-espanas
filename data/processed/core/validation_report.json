@@ -1,0 +1,589 @@
+{
+  "producto": "Validacion del nucleo P0.2",
+  "fecha": "2026-11-28",
+  "checks": [
+    {
+      "check": "gdp_nominal_2025_coincide_baseline",
+      "passed": true,
+      "detail": {
+        "valor": 1690012.0,
+        "baseline": 1690012
+      }
+    },
+    {
+      "check": "population_2026_dentro_0_5pct_del_censo",
+      "passed": true,
+      "detail": {
+        "valor": 49590099.0,
+        "baseline_censo": 49618622,
+        "dif_rel_pct": -0.0575
+      }
+    },
+    {
+      "check": "hogares_ecp_ultimo_coincide_baseline",
+      "passed": true,
+      "detail": {
+        "ultimo": {
+          "year": 2026,
+          "quarter": 4,
+          "value": 19953529.0,
+          "status": "provisional"
+        }
+      }
+    },
+    {
+      "check": "censo_viviendas_2011",
+      "passed": true,
+      "detail": {
+        "valor": 25218536.0
+      }
+    },
+    {
+      "check": "grupos_edad_suman_poblacion_total_2025",
+      "passed": true,
+      "detail": {
+        "total": 49128297.0,
+        "suma_grupos": 49128297.0,
+        "diferencia": 0.0
+      }
+    },
+    {
+      "check": "tasa_desempleo_derivada_coincide_con_oficial",
+      "passed": true,
+      "detail": {
+        "derivada_15_74": 10.511509054488148,
+        "oficial_15_74": 10.5,
+        "diferencia_pp": 0.0115,
+        "nota": "La tasa oficial se publica redondeada a un decimal; la derivada usa niveles sin redondear."
+      }
+    },
+    {
+      "check": "residuo_demanda_2025_menor_1pct_pib",
+      "passed": true,
+      "detail": {
+        "residuo_meur": 13118.0,
+        "residuo_pct_pib": 0.7762,
+        "nota": "Incluye variacion de existencias; no es un error contable."
+      }
+    },
+    {
+      "check": "cobertura_anual_completa_1995_2025",
+      "passed": true,
+      "detail": {
+        "gdp_nominal_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gdp_real_meur_clv20": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gdp_deflator_index_2020": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "final_consumption_nominal_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "household_consumption_nominal_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "household_consumption_real_meur_clv20": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gfcf_nominal_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gfcf_real_meur_clv20": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "exports_nominal_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "imports_nominal_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "compensation_employees_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "employment_ths": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "employment_15_64_ths": {
+          "primer_anio": 2009,
+          "ultimo_anio": 2025,
+          "n": 17
+        },
+        "unemployment_rate_official_pct": {
+          "primer_anio": 2009,
+          "ultimo_anio": 2025,
+          "n": 17
+        },
+        "unemployment_official_ths": {
+          "primer_anio": 2009,
+          "ultimo_anio": 2025,
+          "n": 17
+        },
+        "compensation_per_employee_eur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "hours_per_worker": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "labour_productivity_per_hour_index_2020": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "unit_labour_cost_index_2020": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "cpi_headline_pct": {
+          "primer_anio": 1996,
+          "ultimo_anio": 2025,
+          "n": 30
+        },
+        "cpi_core_pct": {
+          "primer_anio": 2002,
+          "ultimo_anio": 2025,
+          "n": 24
+        },
+        "rent_price_growth_hicp_pct": {
+          "primer_anio": 1996,
+          "ultimo_anio": 2025,
+          "n": 30
+        },
+        "gov_revenue_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_expenditure_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_net_lending_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_interest_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "population_jan": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2026,
+          "n": 32
+        },
+        "births": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "deaths": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "net_migration": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "households_lfs_ths": {
+          "primer_anio": 2010,
+          "ultimo_anio": 2025,
+          "n": 16
+        },
+        "house_price_index_2015": {
+          "primer_anio": 2006,
+          "ultimo_anio": 2025,
+          "n": 20
+        },
+        "house_price_growth_pct": {
+          "primer_anio": 2007,
+          "ultimo_anio": 2025,
+          "n": 19
+        },
+        "housing_permits_dwellings_ths": {
+          "primer_anio": 2005,
+          "ultimo_anio": 2025,
+          "n": 21
+        },
+        "long_term_interest_rate_pct": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_debt_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "population_0_14": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "population_15_64": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "population_65_plus": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "population_total_pjan": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gdp_real_growth_pct": {
+          "primer_anio": 1996,
+          "ultimo_anio": 2025,
+          "n": 30
+        },
+        "gdp_deflator_growth_pct": {
+          "primer_anio": 1996,
+          "ultimo_anio": 2025,
+          "n": 30
+        },
+        "labour_force_ths": {
+          "primer_anio": 2009,
+          "ultimo_anio": 2025,
+          "n": 17
+        },
+        "unemployment_derived_ths": {
+          "primer_anio": 2009,
+          "ultimo_anio": 2025,
+          "n": 17
+        },
+        "unemployment_rate_derived_pct": {
+          "primer_anio": 2009,
+          "ultimo_anio": 2025,
+          "n": 17
+        },
+        "gov_primary_balance_meur": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_debt_gdp_pct": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_deficit_gdp_pct": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_primary_balance_gdp_pct": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_revenue_gdp_pct": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        },
+        "gov_expenditure_gdp_pct": {
+          "primer_anio": 1995,
+          "ultimo_anio": 2025,
+          "n": 31
+        }
+      }
+    }
+  ],
+  "resultado": "superada",
+  "cobertura": {
+    "gdp_nominal_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gdp_real_meur_clv20": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gdp_deflator_index_2020": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "final_consumption_nominal_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "household_consumption_nominal_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "household_consumption_real_meur_clv20": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gfcf_nominal_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gfcf_real_meur_clv20": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "exports_nominal_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "imports_nominal_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "compensation_employees_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "employment_ths": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "employment_15_64_ths": {
+      "primer_anio": 2009,
+      "ultimo_anio": 2025,
+      "n": 17
+    },
+    "unemployment_rate_official_pct": {
+      "primer_anio": 2009,
+      "ultimo_anio": 2025,
+      "n": 17
+    },
+    "unemployment_official_ths": {
+      "primer_anio": 2009,
+      "ultimo_anio": 2025,
+      "n": 17
+    },
+    "compensation_per_employee_eur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "hours_per_worker": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "labour_productivity_per_hour_index_2020": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "unit_labour_cost_index_2020": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "cpi_headline_pct": {
+      "primer_anio": 1996,
+      "ultimo_anio": 2025,
+      "n": 30
+    },
+    "cpi_core_pct": {
+      "primer_anio": 2002,
+      "ultimo_anio": 2025,
+      "n": 24
+    },
+    "rent_price_growth_hicp_pct": {
+      "primer_anio": 1996,
+      "ultimo_anio": 2025,
+      "n": 30
+    },
+    "gov_revenue_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_expenditure_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_net_lending_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_interest_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "population_jan": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2026,
+      "n": 32
+    },
+    "births": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "deaths": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "net_migration": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "households_lfs_ths": {
+      "primer_anio": 2010,
+      "ultimo_anio": 2025,
+      "n": 16
+    },
+    "house_price_index_2015": {
+      "primer_anio": 2006,
+      "ultimo_anio": 2025,
+      "n": 20
+    },
+    "house_price_growth_pct": {
+      "primer_anio": 2007,
+      "ultimo_anio": 2025,
+      "n": 19
+    },
+    "housing_permits_dwellings_ths": {
+      "primer_anio": 2005,
+      "ultimo_anio": 2025,
+      "n": 21
+    },
+    "long_term_interest_rate_pct": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_debt_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "population_0_14": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "population_15_64": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "population_65_plus": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "population_total_pjan": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gdp_real_growth_pct": {
+      "primer_anio": 1996,
+      "ultimo_anio": 2025,
+      "n": 30
+    },
+    "gdp_deflator_growth_pct": {
+      "primer_anio": 1996,
+      "ultimo_anio": 2025,
+      "n": 30
+    },
+    "labour_force_ths": {
+      "primer_anio": 2009,
+      "ultimo_anio": 2025,
+      "n": 17
+    },
+    "unemployment_derived_ths": {
+      "primer_anio": 2009,
+      "ultimo_anio": 2025,
+      "n": 17
+    },
+    "unemployment_rate_derived_pct": {
+      "primer_anio": 2009,
+      "ultimo_anio": 2025,
+      "n": 17
+    },
+    "gov_primary_balance_meur": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_debt_gdp_pct": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_deficit_gdp_pct": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_primary_balance_gdp_pct": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_revenue_gdp_pct": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    },
+    "gov_expenditure_gdp_pct": {
+      "primer_anio": 1995,
+      "ultimo_anio": 2025,
+      "n": 31
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "boe_orden_cotizacion_2025",
+  "grupo": "ingresos legislados de pensiones",
+  "organismo": "Boletin Oficial del Estado",
+  "fichero": "data/raw/ingresos_pensiones/boe/BOE-A-2025-3780.xml",
+  "url_peticion": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-3780",
+  "url_final": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-3780",
+  "cabecera_accept": null,
+  "http_status": 200,
+  "fecha_descarga_utc": "2026-11-28T18:32:21Z",
+  "tamano_bytes": 199367,
+  "sha256": "161ec17ce640f1377f8f64fd4e222cca96ef1f5aacdccc71b55e9d406b0281b8",
+  "motivo": "Tipos y topes de 2025 (anio base).",
+  "titulo": "Orden PJC/178/2025, de 25 de febrero, por la que se desarrollan las normas legales de cotización a la Seguridad Social, desempleo, protección por cese de actividad, Fondo de Garantía Salarial y formación profesional para el ejercicio 2025.",
+  "fecha_publicacion": "20250226",
+  "fecha_vigencia": "20250227",
+  "estatus_derogacion": "N"
+}

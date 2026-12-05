@@ -1,0 +1,14 @@
+{
+  "extends": "tecnico_constante_v1.json",
+  "id": "horas_decrecientes_v1",
+  "label": "SUPUESTO ALTERNATIVO: horas por ocupado -0,25 % anual",
+  "description": "Variante ilustrativa sobre el escenario tecnico. No es una prevision.",
+  "series": {
+    "hours_per_worker": {
+      "type": "supuesto",
+      "rule": "growth_from_initial",
+      "basis": "Hipotesis ilustrativa, no es proyeccion oficial.",
+      "amount": -0.25
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "tecnico_constante_v1.json",
+  "id": "activos_decrecientes_v1",
+  "label": "SUPUESTO ALTERNATIVO: activos -0,5 % anual",
+  "description": "Variante ilustrativa sobre el escenario tecnico. No es una prevision.",
+  "series": {
+    "labour_force_ths": {
+      "type": "supuesto",
+      "rule": "growth_from_initial",
+      "basis": "Hipotesis ilustrativa, no es proyeccion oficial.",
+      "amount": -0.5
+    }
+  }
+}

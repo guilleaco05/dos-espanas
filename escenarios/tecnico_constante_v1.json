@@ -1,0 +1,49 @@
+{
+  "id": "tecnico_constante_v1",
+  "mode": "experimental",
+  "label": "SUPUESTO TECNICO: poblacion activa y horas constantes. NO es una prevision de Espana",
+  "description": "Referencia tecnica sin cambios de politica. Exogenos fijados para aislar la dinamica del modelo. No usa proyecciones oficiales.",
+  "series": {
+    "labour_force_ths": {
+      "type": "supuesto",
+      "rule": "hold_initial",
+      "basis": "SUPUESTO TECNICO: activos congelados en la media 2025. No es una expectativa (D-3)."
+    },
+    "hours_per_worker": {
+      "type": "supuesto",
+      "rule": "hold_initial",
+      "basis": "SUPUESTO TECNICO: horas por ocupado congeladas en 2025."
+    },
+    "foreign_demand_growth_pct": {
+      "type": "supuesto",
+      "rule": "constant",
+      "basis": "SUPUESTO TECNICO: demanda exterior al ritmo de g_A central (0,6 %), el potencial con activos constantes. No es una prevision.",
+      "amount": 0.6
+    },
+    "foreign_inflation_pct": {
+      "type": "supuesto",
+      "rule": "constant",
+      "basis": "SUPUESTO TECNICO: inflacion EXTERIOR del 2 %. Es una entrada independiente del objetivo interior pi_obj; se fija en el mismo valor para que el escenario base tenga anclas coherentes. No es una prevision.",
+      "amount": 2.0
+    },
+    "external_rate_change_pp": {
+      "type": "supuesto",
+      "rule": "constant",
+      "basis": "Tipos externos como en 2025. Decision de escenario.",
+      "amount": 0.0
+    },
+    "sfa_pct_gdp": {
+      "type": "supuesto",
+      "rule": "constant",
+      "basis": "Central 0. En 2025 el ajuste observado fue positivo; media historica +0,42 % del PIB.",
+      "amount": 0.0
+    },
+    "extraordinary_spending_pct_gdp": {
+      "type": "supuesto",
+      "rule": "constant",
+      "basis": "Sin gasto extraordinario declarado.",
+      "amount": 0.0
+    }
+  },
+  "shocks": {}
+}

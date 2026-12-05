@@ -1,0 +1,145 @@
+{
+  "grupo": "P0.2 core_ext",
+  "script": "scripts/p0_2_ext_descarga.py",
+  "descargas": [
+    {
+      "id": "eurostat_gov_10a_exp",
+      "grupo": "P0.2 core_ext",
+      "organismo": "Eurostat",
+      "codigo_oficial": "gov_10a_exp",
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=TE&cofog99=TOTAL&cofog99=GF02&cofog99=GF07&cofog99=GF09&cofog99=GF10&cofog99=GF1002&sinceTimePeriod=1995",
+      "http_status": 200,
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizado_fuente": "2026-10-21T23:00:00+0200",
+      "tamano_bytes": 6314,
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1",
+      "frecuencia": "anual",
+      "periodos_solicitados": [
+        "1995",
+        "2025"
+      ],
+      "valores_por_codigo": {
+        "TOTAL": 30,
+        "GF02": 30,
+        "GF07": 30,
+        "GF09": 30,
+        "GF10": 30,
+        "GF1002": 30
+      },
+      "etiquetas": {
+        "freq": {
+          "A": "Annual"
+        },
+        "unit": {
+          "MIO_EUR": "Million euro"
+        },
+        "sector": {
+          "S13": "General government"
+        },
+        "cofog99": {
+          "TOTAL": "Total",
+          "GF02": "Defence",
+          "GF07": "Health",
+          "GF09": "Education",
+          "GF10": "Social protection",
+          "GF1002": "Old age"
+        },
+        "na_item": {
+          "TE": "Total general government expenditure"
+        },
+        "geo": {
+          "ES": "Spain"
+        }
+      },
+      "motivo": "Gasto por funcion (defensa, sanidad, educacion, proteccion social, vejez)."
+    },
+    {
+      "id": "eurostat_gov_10a_taxag",
+      "grupo": "P0.2 core_ext",
+      "organismo": "Eurostat",
+      "codigo_oficial": "gov_10a_taxag",
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=D211&na_item=D51A_C1&na_item=D51B_C2&na_item=D61&sinceTimePeriod=1995",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=D211&na_item=D51A_C1&na_item=D51B_C2&na_item=D61&sinceTimePeriod=1995",
+      "http_status": 200,
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "actualizado_fuente": "2026-11-05T23:00:00+0100",
+      "tamano_bytes": 5306,
+      "sha256": "964305d295e0ea7df57f54ba556e2e1f81633669fd6fd175b6fb3c22d2fefe72",
+      "frecuencia": "anual",
+      "periodos_solicitados": [
+        "1995",
+        "2025"
+      ],
+      "valores_por_codigo": {
+        "D211": 31,
+        "D51A_C1": 31,
+        "D51B_C2": 31,
+        "D61": 31
+      },
+      "etiquetas": {
+        "freq": {
+          "A": "Annual"
+        },
+        "unit": {
+          "MIO_EUR": "Million euro"
+        },
+        "sector": {
+          "S13": "General government"
+        },
+        "na_item": {
+          "D211": "Value added type taxes (VAT)",
+          "D51A_C1": "Taxes on individual or household income including holding gains",
+          "D51B_C2": "Taxes on the income or profits of corporations including holding gains",
+          "D61": "Net social contributions"
+        },
+        "geo": {
+          "ES": "Spain"
+        }
+      },
+      "motivo": "IRPF y Sociedades: gov_10a_main no devolvio valores para estos conceptos."
+    },
+    {
+      "id": "eurostat_nama_10_gdp_ext",
+      "grupo": "P0.2 core_ext",
+      "organismo": "Eurostat",
+      "codigo_oficial": "nama_10_gdp",
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&unit=CP_MEUR&unit=CLV20_MEUR&na_item=P3_S13&na_item=P5G&sinceTimePeriod=1995",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_gdp?format=JSON&lang=EN&geo=ES&unit=CP_MEUR&unit=CLV20_MEUR&na_item=P3_S13&na_item=P5G&sinceTimePeriod=1995",
+      "http_status": 200,
+      "fecha_descarga_utc": "2026-11-28T11:14:05Z",
+      "actualizado_fuente": "2026-11-27T23:00:00+0100",
+      "tamano_bytes": 5606,
+      "sha256": "942d451cceb08b844b4cdb8a763ba3a03d502a945f14aa2c362fa25f81c9917b",
+      "frecuencia": "anual",
+      "periodos_solicitados": [
+        "1995",
+        "2025"
+      ],
+      "valores_por_codigo": {
+        "P3_S13": 62,
+        "P5G": 62
+      },
+      "etiquetas": {
+        "freq": {
+          "A": "Annual"
+        },
+        "unit": {
+          "CP_MEUR": "Current prices, million euro",
+          "CLV20_MEUR": "Chain linked volumes (2020), million euro"
+        },
+        "na_item": {
+          "P3_S13": "Final consumption expenditure of general government",
+          "P5G": "Gross capital formation"
+        },
+        "geo": {
+          "ES": "Spain"
+        }
+      },
+      "motivo": "Consumo publico real y formacion bruta de capital (incluye existencias)."
+    }
+  ]
+}

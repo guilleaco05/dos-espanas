@@ -1,0 +1,16 @@
+{
+  "id": "ss_libro_pensiones_202610",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Seguridad Social (INSS)",
+  "fichero": "data/raw/pensiones/seg_social/ss_libro_pensiones_202610.xlsx",
+  "url_peticion": "https://www.seg-social.es/wps/wcm/connect/wss/65ab91bc-4ba2-4a30-b968-9b6ec69d68d1/202610_LIBRO+DE+PENSIONES+octubre.xlsx?MOD=AJPERES",
+  "url_final": "https://www.seg-social.es/wps/wcm/connect/wss/65ab91bc-4ba2-4a30-b968-9b6ec69d68d1/202610_LIBRO+DE+PENSIONES+octubre.xlsx?MOD=AJPERES",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:23Z",
+  "tamano_bytes": 1100063,
+  "sha256": "4f3bacb5c032654113515dc9bd692a9b1d2b4d17f6e490c94518833b95e880e8",
+  "motivo": "Pensionistas/pensiones, pension media 2022-2026 y edad de altas.",
+  "hoja_exigida": "S_Total"
+}

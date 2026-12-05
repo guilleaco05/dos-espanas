@@ -1,26 +1,44 @@
 # Registro de fuentes oficiales P0.1
 
-**Corte:** 27-11-2026. El registro legible se deriva de [`data/source_registry.json`](../data/source_registry.json), que es el artefacto estructurado de referencia. Una entrada `resource_verified` significa que se comprobó que la URL oficial describe el recurso indicado; no significa que se haya descargado ni que sus observaciones estén normalizadas.
+**Corte:** 27-11-2026. El registro legible se deriva de [`data/source_registry.json`](../data/source_registry.json), que es el artefacto estructurado de referencia. Una entrada `resource_verified` significa que se comprobó que la URL oficial describe el recurso indicado; no significa que se haya descargado ni que sus observaciones estén normalizadas. Las descargas efectivas de P0.1.1 se detallan en la sección «Descargas verificadas en P0.1.1».
 
 ## Resultado de la comprobación
 
 | Organismo | Recursos localizados | Formato o acceso comprobado | Estado para `data/raw/` |
 |---|---:|---|---|
-| INE | 10 | INEbase, tablas, notas con anexos y metodología | Sin descarga: DNS de terminal bloqueado. |
-| Banco de España | 2 | Catálogo de CSV/ZIP, Boletín Estadístico y nota PDE | Sin descarga: binario no recuperable desde entorno. |
-| IGAE | 2 | Página de operaciones SEC y XLS mensuales | Sin descarga: binario no recuperable desde entorno. |
-| AEAT | 1 | Informe anual y anexos | Sin descarga: binario no recuperable desde entorno. |
+| INE | 10 | INEbase, tablas, notas con anexos y metodología | 1 serie descargada (`CNTR6548`, 127 obs) + 3 recursos de soporte; 9 fichas sin descarga. |
+| Banco de España | 2 | Catálogo de CSV/ZIP, Boletín Estadístico y nota PDE | 2 series PDE descargadas vía API (31 y 127 obs); ZIP/catálogo no descargado. |
+| IGAE | 2 | Página de operaciones SEC y XLS mensuales | Sin descarga en P0.1.1. |
+| AEAT | 1 | Informe anual y anexos | Sin descarga en P0.1.1. |
 | AIReF | 1 | Datalab / observatorios | Localizado; separar estimación de observación. |
-| Eurostat | 2 | Data Browser, códigos `nama_10_gdp` y `gov_10dd_edpt1` | Localizado; exportación pendiente. |
+| Eurostat | 3 | Data Browser y API; `namq_10_gdp`, `gov_10dd_edpt1` y `nama_10_gdp` | 2 series descargadas vía API (`namq_10_gdp`, `gov_10dd_edpt1`); `nama_10_gdp` anual sin descarga. |
 | Seguridad Social | 2 | PX-Web y XLS históricos | Localizado; descarga pendiente. |
 | MITECO | 2 | Balance e inventario GEI | Localizado; balance no ofrece base online según metodología. |
 | Vivienda | 1 | Portal del Observatorio de Vivienda y Suelo | Pendiente de confirmar tabla concreta. |
 | Economía/Comercio | 1 | DataComex/DataInvex | Localizado; consulta/exportación pendiente. |
-| Sanidad | 2 | Portal EGSP y PDF SISLE | PDF directo identificado; descarga fallida por DNS. |
+| Sanidad | 2 | Portal EGSP y PDF SISLE | PDF directo identificado; sin descarga en P0.1.1. |
 | Educación | 2 | Portales de gasto y profesorado | Localizado; XLS pendiente. |
 | OCDE | 1 | Data Explorer, `DSD_PDB@DF_PDB` | Localizado; exportación pendiente. |
 | FMI | 1 | WEO octubre 2026 | Localizado; historia y previsión deben segregarse. |
-| Comisión Europea | 1 | página país y PDF de previsión | PDF directo identificado; descarga fallida por DNS. |
+| Comisión Europea | 1 | página país y PDF de previsión | PDF directo identificado; sin descarga en P0.1.1. |
+
+## Descargas verificadas en P0.1.1 (27-11-2026)
+
+Ocho ficheros originales, todos HTTP 200, sin redirecciones, con SHA-256 y sidecar `*.meta.json`. El detalle completo está en [`data/raw/pilot/manifest.json`](../data/raw/pilot/manifest.json) y en el [informe de adquisición](INFORME_ADQUISICION_PILOTO.md).
+
+| Indicador | Organismo | Código oficial | Fichero | Obs. | Periodo |
+|---|---|---|---:|---:|---|
+| `gdp_nominal` | INE | `CNTR6548` | `ine_CNTR6548_pib_nominal_trimestral.json` | 127 | 1995-Q1–2026-Q3 |
+| `general_government_debt_pde_nominal` | Banco de España | `DANPDE2010_P00000_PS_APU` | `bde_DANPDE..._anual.json` | 31 | 1995–2025 |
+| `general_government_debt_pde_nominal` | Banco de España | `DTNPDE2010_P00000_PS_APU` | `bde_DTNPDE..._trimestral.json` | 127 | 1994-Q4–2026-Q2 |
+| `gdp_nominal` (contraste) | Eurostat | `namq_10_gdp` | `eurostat_namq_10_gdp_...json` | 107 | 2000-Q1–2026-Q3 |
+| `general_government_debt_pde_nominal` (contraste) | Eurostat | `gov_10dd_edpt1` | `eurostat_gov_10dd_edpt1_...json` | 26 | 2000–2025 |
+
+Recursos de soporte del INE: metadatos de la tabla 67823 (234 series), catálogo de unidades (`UNIDADES`) y catálogo de escalas (`ESCALAS`).
+
+La auditoría cruzada del PIB está en [`REVISION_VALIDACION_PIB.md`](REVISION_VALIDACION_PIB.md): 107/107 trimestres idénticos. Esa coincidencia no constituye una validación estadística independiente.
+
+**Estado P0.1.1:** las filas de INE CNTR, BdE y Eurostat deuda ya tienen observaciones descargadas. La fila de PIB anual de Eurostat no se descargó: el piloto usó la serie trimestral `namq_10_gdp`.
 
 ## Recursos prioritarios y reproducibilidad
 
@@ -41,7 +59,7 @@
 
 ## Restricciones y decisiones
 
-1. La terminal no resolvió `servicios.ine.es` ni el endpoint de Firecrawl. Por tanto, no se ha escrito ningún fichero de datos original ficticio ni se ha calculado hash alguno.
+1. En P0.1.1 se verificó que DNS y HTTPS funcionan para INE, Banco de España y Eurostat. Se descargaron 8 recursos originales con SHA-256; no se ha escrito ningún fichero ficticio. La limitación de DNS de la fase anterior quedó descartada.
 2. Las URLs de páginas con enlaces a XLS/ZIP no se presentan como URL directa de fichero: el binario permanece `null` hasta capturarlo desde la descarga real.
 3. AIReF, FMI y Comisión Europea contienen previsiones y/o nowcasts. Se catalogan para documentación y puente temporal, nunca como observaciones sin marcar su tipo.
-4. Los códigos Eurostat y OCDE incluidos se verificaron en los propios recursos. Los códigos de BdE, INE, IGAE y otros no se inventarán: se extraerán del catálogo o tabla que acompañe a la descarga.
+4. Los códigos Eurostat y OCDE incluidos se verificaron en los propios recursos. En P0.1.1, el código del INE se obtuvo de la tabla 67823 y los del BdE del catálogo oficial de series; no se inventó ningún identificador. Los códigos de IGAE y otros siguen pendientes de extracción.

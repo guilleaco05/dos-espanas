@@ -2,11 +2,15 @@
 
 Este directorio está reservado exclusivamente para ficheros originales, sin editar, descargados desde recursos oficiales identificados en [`../source_registry.json`](../source_registry.json).
 
-## Estado P0.1
+## Estado P0.1.1 (2026-11-27)
 
-- Ficheros originales descargados: **0**.
-- Motivo: el entorno no resolvió DNS para descargas HTTP (`curl` a `servicios.ine.es` falló con “Could not resolve host”). El servicio Firecrawl tampoco resolvió su endpoint.
-- No se ha creado un CSV, XLS, PDF ni copia manual como sustituto. Así se evita presentar datos no descargados como originales.
+- Ficheros originales descargados: **8** (5 recursos de datos y 3 de soporte).
+- Todos con HTTP 200, sin redirecciones, SHA-256 y sidecar `*.meta.json`.
+- Organismos: INE, Banco de España y Eurostat.
+- Contenido: PIB nominal trimestral (INE y Eurostat), deuda PDE anual y trimestral (BdE), deuda PDE anual (Eurostat), metadatos de la tabla 67823 y catálogos de unidades y escalas del INE.
+- Ubicación: `data/raw/pilot/`. Índice: `data/raw/pilot/manifest.json`.
+- Informe: `docs/INFORME_ADQUISICION_PILOTO.md`. Auditoría del PIB: `docs/REVISION_VALIDACION_PIB.md`.
+- Los productos derivados (CSV de comparación) viven en `data/validation/`, no en `data/raw/`.
 
 ## Procedimiento de incorporación posterior
 

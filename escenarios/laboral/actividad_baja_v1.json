@@ -1,0 +1,64 @@
+{
+  "id": "actividad_baja_v1",
+  "extends": "laboral_central_v1.json",
+  "label": "SUPUESTO: menor participacion laboral. Poblacion oficial INE; actividad y horas son hipotesis propias. NO es una prevision",
+  "description": "menor participacion laboral",
+  "labour_block": {
+    "basis": "Hipotesis ilustrativa, simetrica de actividad_alta: -2 pp (20-54), -6 pp (55-64) y -4 pp (65-69). No estimada.",
+    "population_scenario": "central",
+    "participation": {
+      "base_years": [
+        2025
+      ],
+      "changes": [
+        {
+          "sexes": [
+            "M",
+            "F"
+          ],
+          "ages": [
+            "Y20-24",
+            "Y25-29",
+            "Y30-34",
+            "Y35-39",
+            "Y40-44",
+            "Y45-49",
+            "Y50-54"
+          ],
+          "delta_pp": -2.0,
+          "start_year": 2027,
+          "end_year": 2040
+        },
+        {
+          "sexes": [
+            "M",
+            "F"
+          ],
+          "ages": [
+            "Y55-59",
+            "Y60-64"
+          ],
+          "delta_pp": -6.0,
+          "start_year": 2027,
+          "end_year": 2040
+        },
+        {
+          "sexes": [
+            "M",
+            "F"
+          ],
+          "ages": [
+            "Y65-69"
+          ],
+          "delta_pp": -4.0,
+          "start_year": 2027,
+          "end_year": 2040
+        }
+      ]
+    },
+    "hours": {
+      "annual_growth_pct": 0.0,
+      "start_year": 2027
+    }
+  }
+}

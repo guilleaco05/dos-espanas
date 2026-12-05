@@ -1,0 +1,581 @@
+{
+  "definicion_sha256": "703774a520d08108c8f702f3318def795345a6057f04010d6fcc676e79425b76",
+  "estado": "experimental_no_validado",
+  "aviso": "Salida SIMULADA y EXPERIMENTAL. No es una prevision ni una proyeccion validada de Espana. La mayoria de parametros de comportamiento son hipotesis; el backtest es condicional y no valida el modelo. Sin vivienda ni politica de pensiones: la sostenibilidad fiscal a largo plazo no es interpretable.",
+  "escenario": "tecnico_constante_v1",
+  "modo": "experimental",
+  "etiqueta_escenario": "SUPUESTO TECNICO: poblacion activa y horas constantes. NO es una prevision de Espana",
+  "descripcion": "Referencia tecnica sin cambios de politica. Exogenos fijados para aislar la dinamica del modelo. No usa proyecciones oficiales.",
+  "version_motor": "0.5.0",
+  "version_especificacion": "spec-0.2",
+  "codigo_sha256_lf": {
+    "motor/__init__.py": "ef19e1a8bc876fee922afaebf58af265fb024c78f845d704bebf8570eed63499",
+    "motor/__main__.py": "4b45d92f96df850e0cdcc1df510a31eaa519b8b7d604cc63198bc05d219c401b",
+    "motor/backtest.py": "eb3d2e9bdb599c99552f5041651922ed80d4f7fba15e1a6885e647a9bcb3cdf3",
+    "motor/checks.py": "9a4b7e3eb1ca1ea4403b82cc5f6b068dc81b9ccc167e3d423944cff3535cb72b",
+    "motor/demand.py": "59473d4c249b118ac618ce9ec4e4956ac278e52feb46544f7dad660757044ca4",
+    "motor/engine.py": "e7b1b070e3fe17484acc4a8738d91ffbf668e9acb6e0d9d5be73ef74aa5802bb",
+    "motor/exterior.py": "7e7653a538d759e83711f2e1e7c54b2e0ca5c447ae7eb2f034791bd87e7eaedb",
+    "motor/incidence.py": "d406d1eed51ac530bf740b4b10846d65afa8bd21e5fb6327800ec3347a08c898",
+    "motor/inputs.py": "2ce2169e17bd17628844b7e3974106d1527d8f1987d875fb4ec9f6315dd7208b",
+    "motor/labour.py": "5a74b620a12f43d79ef7b071f647b1cb791308bae1a3ebe397fa95b07c495099",
+    "motor/outputs.py": "ae7e0022b48b043e7b6760114463ea35e39683176e92f032c29878178957eb9b",
+    "motor/prices.py": "169ad91aae0f3c0e57e33de4922dcbc7b2dc935367a7d259ecb138d3c82c3f8a",
+    "motor/public_sector.py": "bf4f791a8de9b5351545f7b32b1fec1c4009a9c76ff94b22fabb396a04fc6e82",
+    "motor/sensitivity.py": "bff4903f08197fa7ef622f5f6e12a451eb68485acd26a526150755fa42a1b896",
+    "motor/state.py": "1ea58fb5fc3ba3c089f7b879a1e9fc52269fe714033c137d5f4ae7f4f7bfe652",
+    "motor/supply.py": "263999a1556c72c1796a31b13cd4fdbd7937de00488fa800b2ebec51c4b2854e",
+    "nucleo_contable/__init__.py": "3a2e0c06abc3b8588852f976db9fba04d09160c08c53d565a36d93695ae6ed34",
+    "nucleo_contable/__main__.py": "47aa6aebefbcc406f5c43a2969673e1005fadedfbff8bd620b6df1ce9118def2",
+    "nucleo_contable/accounts.py": "be5fd57b71d1dcfe0ac84a554ad0b8af1e451298779f05a0bdebe6d8a1c9a5f2",
+    "nucleo_contable/checks.py": "92b70fa0e05f31c8af763c2c8caef85934adb1bd73cfa430dff1a2de2611583a",
+    "nucleo_contable/debt.py": "62e29c1cd2c4f86337548449cb3fd375e07f224197eb0c22ca6e2e9ffe79aabb",
+    "nucleo_contable/fiscal.py": "b7687a17d41dda9f5df014425b7c0c2a9909f97c89f25f47c6515d2b261b1726",
+    "nucleo_contable/init_state.py": "34ca81433d054b7cb39adbba4d6f0734352ea2294d78f97e1c8dd95e1898aee0",
+    "nucleo_contable/schema.py": "db34a55ffda44ea5f60fee86e2e5c42883f8491e6abca27ec8c89409df9f59cf"
+  },
+  "datos_sha256_lf": {
+    "data/processed/core_v2/core_annual_wide.csv": "765cc1135484a8be31c6b390de7777d1aa1ce7ce3d77322ff16467604f496326",
+    "data/processed/core_v2/core_catalog.json": "0d0bdfe4b052d3b29dc7b77ed40d1da7d8ef3dd6ad12b90ed95f4d27f3ac323b",
+    "data/processed/exterior_model_v1/annual.csv": "26877418c085780eee4c4b4351cc237e6da3288436279bb032f0681e4ffdc965"
+  },
+  "exterior": {
+    "competitividad_del_anio_inicial": "NRD0",
+    "q_anterior_al_inicial": 0.9823103001095542,
+    "hacia_delante": "competitividad endogena Pd/Pf; precios exteriores por supuesto"
+  },
+  "parametros": {
+    "id": "motor_parametros_v3",
+    "valores": {
+      "g_A": {
+        "value": 0.006,
+        "range": [
+          0.002,
+          0.01
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "u_n": {
+        "value": 10.0,
+        "range": [
+          8.0,
+          14.0
+        ],
+        "unit": "%",
+        "kind": "H"
+      },
+      "x_initial": {
+        "value": 0.0,
+        "range": [
+          -0.01,
+          0.02
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "beta_u": {
+        "value": 0.5,
+        "range": [
+          0.28,
+          0.7
+        ],
+        "unit": "pp por pp de crecimiento",
+        "kind": "D"
+      },
+      "kappa": {
+        "value": 0.1,
+        "range": [
+          0.0,
+          0.3
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "alpha_g": {
+        "value": 0.05,
+        "range": [
+          0.0,
+          0.12
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "alpha_p": {
+        "value": 0.25,
+        "range": [
+          0.15,
+          0.35
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "delta_g": {
+        "value": 0.04,
+        "range": [
+          0.03,
+          0.06
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "delta_p": {
+        "value": 0.06,
+        "range": [
+          0.04,
+          0.08
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "capital_scale": {
+        "value": 1.0,
+        "range": [
+          0.7,
+          1.3
+        ],
+        "unit": "factor",
+        "kind": "H"
+      },
+      "eps_l": {
+        "value": 0.1,
+        "range": [
+          0.0,
+          0.5
+        ],
+        "unit": "por pp PIB de IRPF",
+        "kind": "H"
+      },
+      "iota_cit": {
+        "value": 1.5,
+        "range": [
+          0.0,
+          4.0
+        ],
+        "unit": "por pp PIB de Sociedades",
+        "kind": "H"
+      },
+      "iota_y": {
+        "value": 2.0,
+        "range": [
+          1.5,
+          2.5
+        ],
+        "unit": "elasticidad",
+        "kind": "D"
+      },
+      "iota_r": {
+        "value": 1.0,
+        "range": [
+          0.0,
+          2.0
+        ],
+        "unit": "semielasticidad",
+        "kind": "D"
+      },
+      "c_y": {
+        "value": 0.6,
+        "range": [
+          0.4,
+          0.9
+        ],
+        "unit": "elasticidad",
+        "kind": "D"
+      },
+      "c_s": {
+        "value": 0.2,
+        "range": [
+          0.0,
+          0.5
+        ],
+        "unit": "por pp de ahorro operativo",
+        "kind": "H"
+      },
+      "s_ref_offset_pp": {
+        "value": 0.0,
+        "range": [
+          -2.0,
+          2.0
+        ],
+        "unit": "pp",
+        "kind": "H"
+      },
+      "pi_obj": {
+        "value": 2.0,
+        "range": [
+          1.5,
+          3.0
+        ],
+        "unit": "%",
+        "kind": "H"
+      },
+      "iota": {
+        "value": 0.8,
+        "range": [
+          0.5,
+          1.0
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "gamma_u": {
+        "value": 0.2,
+        "range": [
+          0.05,
+          0.35
+        ],
+        "unit": "pp por pp",
+        "kind": "D"
+      },
+      "omega": {
+        "value": 0.5,
+        "range": [
+          0.3,
+          0.7
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "phi": {
+        "value": 0.15,
+        "range": [
+          0.05,
+          0.35
+        ],
+        "unit": "pp por pp de brecha",
+        "kind": "H"
+      },
+      "psi": {
+        "value": 0.2,
+        "range": [
+          0.0,
+          0.3
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "chi": {
+        "value": 0.7,
+        "range": [
+          0.3,
+          1.0
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "sigma_d": {
+        "value": 0.02,
+        "range": [
+          0.0,
+          0.05
+        ],
+        "unit": "pp por pp de deuda/PIB",
+        "kind": "H"
+      },
+      "mu": {
+        "value": 0.15,
+        "range": [
+          0.08,
+          0.25
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "theta_ben": {
+        "value": 0.8,
+        "range": [
+          0.4,
+          1.6
+        ],
+        "unit": "% de BEN por pp de paro",
+        "kind": "H"
+      },
+      "elas_iva": {
+        "value": 1.0,
+        "range": [
+          0.9,
+          1.4
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "elas_irpf": {
+        "value": 1.0,
+        "range": [
+          0.8,
+          1.3
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "elas_is": {
+        "value": 1.0,
+        "range": [
+          0.8,
+          2.0
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "elas_cotiz": {
+        "value": 0.9,
+        "range": [
+          0.8,
+          1.0
+        ],
+        "unit": "elasticidad",
+        "kind": "D"
+      },
+      "elas_resto": {
+        "value": 1.0,
+        "range": [
+          0.8,
+          1.2
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eps_xd": {
+        "value": 1.3,
+        "range": [
+          0.71,
+          1.89
+        ],
+        "unit": "elasticidad",
+        "kind": "E"
+      },
+      "eta_x": {
+        "value": 0.45,
+        "range": [
+          0.16,
+          0.73
+        ],
+        "unit": "elasticidad",
+        "kind": "E"
+      },
+      "eps_md": {
+        "value": 1.48,
+        "range": [
+          0.99,
+          1.97
+        ],
+        "unit": "elasticidad",
+        "kind": "E"
+      },
+      "eta_m": {
+        "value": 0.5,
+        "range": [
+          0.0,
+          1.2
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "import_rel_g": {
+        "value": 0.3,
+        "range": [
+          0.15,
+          0.6
+        ],
+        "unit": "intensidad relativa al consumo de hogares",
+        "kind": "H"
+      },
+      "import_rel_i": {
+        "value": 1.3,
+        "range": [
+          1.0,
+          1.8
+        ],
+        "unit": "intensidad relativa al consumo de hogares",
+        "kind": "H"
+      },
+      "import_rel_x": {
+        "value": 1.2,
+        "range": [
+          0.9,
+          1.5
+        ],
+        "unit": "intensidad relativa al consumo de hogares",
+        "kind": "H"
+      },
+      "eps_uw": {
+        "value": 0.2,
+        "range": [
+          0.0,
+          0.5
+        ],
+        "unit": "pp de paro por pp",
+        "kind": "H"
+      },
+      "iota_cf": {
+        "value": 1.5,
+        "range": [
+          0.0,
+          4.0
+        ],
+        "unit": "por pp PIB de margen retenido perdido por IVA",
+        "kind": "H"
+      },
+      "margin_household_share_offset": {
+        "value": 0.0,
+        "range": [
+          -0.2,
+          0.3
+        ],
+        "unit": "fraccion",
+        "kind": "H"
+      },
+      "elas_lr": {
+        "value": 1.0,
+        "range": [
+          0.95,
+          1.05
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eps_xd_lr": {
+        "value": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eps_md_lr": {
+        "value": 1.0,
+        "range": [
+          1.0,
+          1.0
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eta_x_lr": {
+        "value": 0.8,
+        "range": [
+          0.3,
+          1.5
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "eta_m_lr": {
+        "value": 0.5,
+        "range": [
+          0.2,
+          1.2
+        ],
+        "unit": "elasticidad",
+        "kind": "H"
+      },
+      "lambda_x": {
+        "value": 0.3,
+        "range": [
+          0.1,
+          1.0
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      },
+      "lambda_m": {
+        "value": 0.3,
+        "range": [
+          0.1,
+          1.0
+        ],
+        "unit": "fraccion anual",
+        "kind": "H"
+      }
+    },
+    "fuera_de_rango": []
+  },
+  "exogenos": {
+    "labour_force_ths": {
+      "tipo": "supuesto",
+      "regla": "hold_initial",
+      "cantidad": null,
+      "valores": [],
+      "justificacion": "SUPUESTO TECNICO: activos congelados en la media 2025. No es una expectativa (D-3).",
+      "fuente": null
+    },
+    "hours_per_worker": {
+      "tipo": "supuesto",
+      "regla": "hold_initial",
+      "cantidad": null,
+      "valores": [],
+      "justificacion": "SUPUESTO TECNICO: horas por ocupado congeladas en 2025.",
+      "fuente": null
+    },
+    "foreign_demand_growth_pct": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.6,
+      "valores": [],
+      "justificacion": "SUPUESTO TECNICO: demanda exterior al ritmo de g_A central (0,6 %), el potencial con activos constantes. No es una prevision.",
+      "fuente": null
+    },
+    "foreign_inflation_pct": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 2.0,
+      "valores": [],
+      "justificacion": "SUPUESTO TECNICO: precios de competidores al ritmo del ancla pi_obj (2 %). No hay serie exterior en el repositorio.",
+      "fuente": null
+    },
+    "external_rate_change_pp": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.0,
+      "valores": [],
+      "justificacion": "Tipos externos como en 2025. Decision de escenario.",
+      "fuente": null
+    },
+    "sfa_pct_gdp": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.0,
+      "valores": [],
+      "justificacion": "Central 0. En 2025 el ajuste observado fue positivo; media historica +0,42 % del PIB.",
+      "fuente": null
+    },
+    "extraordinary_spending_pct_gdp": {
+      "tipo": "supuesto",
+      "regla": "constant",
+      "cantidad": 0.0,
+      "valores": [],
+      "justificacion": "Sin gasto extraordinario declarado.",
+      "fuente": null
+    }
+  },
+  "shocks": {},
+  "politica": {
+    "etiqueta": "neutral",
+    "cambios": []
+  },
+  "periodos": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030",
+    "2031",
+    "2032",
+    "2033",
+    "2034",
+    "2035",
+    "2036",
+    "2037",
+    "2038",
+    "2039",
+    "2040",
+    "2041",
+    "2042",
+    "2043",
+    "2044",
+    "2045",
+    "2046"
+  ],
+  "seed": null
+}

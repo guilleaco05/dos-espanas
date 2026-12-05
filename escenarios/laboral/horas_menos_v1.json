@@ -1,0 +1,20 @@
+{
+  "id": "horas_menos_v1",
+  "extends": "laboral_central_v1.json",
+  "label": "SUPUESTO: horas por ocupado decrecientes. Poblacion oficial INE; actividad y horas son hipotesis propias. NO es una prevision",
+  "description": "horas por ocupado decrecientes",
+  "labour_block": {
+    "basis": "Hipotesis ilustrativa: -0,3 % anual desde 2027.",
+    "population_scenario": "central",
+    "participation": {
+      "base_years": [
+        2025
+      ],
+      "changes": []
+    },
+    "hours": {
+      "annual_growth_pct": -0.3,
+      "start_year": 2027
+    }
+  }
+}

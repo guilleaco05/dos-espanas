@@ -1,0 +1,15 @@
+{
+  "id": "eurostat_ert_eff_metadatos",
+  "grupo": "sector exterior",
+  "tipo": "soporte",
+  "organismo": "Eurostat",
+  "fichero": "data/raw/exterior/eurostat/ert_eff_esms.html",
+  "url_peticion": "https://ec.europa.eu/eurostat/cache/metadata/en/ert_eff_esms.htm",
+  "url_final": "https://ec.europa.eu/eurostat/cache/metadata/en/ert_eff_esms.htm",
+  "http_status": 200,
+  "http_last_modified": "Mon, 16 Nov 2026 12:00:36 GMT",
+  "fecha_descarga_utc": "2026-11-28T13:25:50Z",
+  "tamano_bytes": 181802,
+  "sha256": "9b2724ae883ee66b52f10a8998af08c06424f6fc12f72afdae5fce08aae89d7a",
+  "motivo": "Metadatos ESMS de los tipos de cambio efectivos."
+}

@@ -1,0 +1,285 @@
+{
+  "tipo": "backtest condicional",
+  "parametros": "motor_parametros_v2",
+  "datos_exteriores_sha256_lf": "26877418c085780eee4c4b4351cc237e6da3288436279bb032f0681e4ffdc965",
+  "ejecuciones_exteriores": [
+    {
+      "ventana": "2010-2013",
+      "variante": "q_observado_solo_importaciones",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2010-2013",
+      "variante": "exterior_NRD0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2010-2013",
+      "variante": "exterior_NRD0_parametros_anteriores",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 1.0,
+        "eta_x": 0.8,
+        "eps_md": 1.0,
+        "eta_m": 0.5
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2010-2013",
+      "variante": "exterior_NRD0_sin_excepcionales",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 0.7169077365,
+        "eta_x": 0.3707559981,
+        "eps_md": 1.529877347,
+        "eta_m": 0.178837438
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2010-2013",
+      "variante": "exterior_NRC0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2010-2013",
+      "variante": "exterior_NRC0_coeficientes_NRC0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 1.284533949,
+        "eta_x": 0.4137549266,
+        "eps_md": 1.495985856,
+        "eta_m": 0.04272743884
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "variante": "q_observado_solo_importaciones",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "variante": "exterior_NRD0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "variante": "exterior_NRD0_parametros_anteriores",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 1.0,
+        "eta_x": 0.8,
+        "eps_md": 1.0,
+        "eta_m": 0.5
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "variante": "exterior_NRD0_sin_excepcionales",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 0.7169077365,
+        "eta_x": 0.3707559981,
+        "eps_md": 1.529877347,
+        "eta_m": 0.178837438
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "variante": "exterior_NRC0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "variante": "exterior_NRC0_coeficientes_NRC0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 1.284533949,
+        "eta_x": 0.4137549266,
+        "eps_md": 1.495985856,
+        "eta_m": 0.04272743884
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "variante": "q_observado_solo_importaciones",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "variante": "exterior_NRD0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "variante": "exterior_NRD0_parametros_anteriores",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 1.0,
+        "eta_x": 0.8,
+        "eps_md": 1.0,
+        "eta_m": 0.5
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "variante": "exterior_NRD0_sin_excepcionales",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 0.7169077365,
+        "eta_x": 0.3707559981,
+        "eps_md": 1.529877347,
+        "eta_m": 0.178837438
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "variante": "exterior_NRC0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "variante": "exterior_NRC0_coeficientes_NRC0",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eps_xd": 1.284533949,
+        "eta_x": 0.4137549266,
+        "eps_md": 1.495985856,
+        "eta_m": 0.04272743884
+      },
+      "avisos": 0,
+      "error": ""
+    }
+  ],
+  "ejecuciones": [
+    {
+      "ventana": "2010-2013",
+      "papel": "estres: crisis de deuda",
+      "variante": "central",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2010-2013",
+      "papel": "estres: crisis de deuda",
+      "variante": "recalibrada_previa",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0,
+        "g_A": 0.003557983690738369,
+        "u_n": 17.870586666322502
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "papel": "desarrollo",
+      "variante": "central",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "papel": "desarrollo",
+      "variante": "recalibrada_previa",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0,
+        "g_A": 0.006854949832222654,
+        "u_n": 22.01153481558577
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "papel": "prueba reservada, imperfecta",
+      "variante": "central",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "papel": "prueba reservada, imperfecta",
+      "variante": "recalibrada_previa",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0,
+        "g_A": 0.0056239685306101505,
+        "u_n": 19.484042394592944
+      },
+      "avisos": 0,
+      "error": ""
+    }
+  ]
+}

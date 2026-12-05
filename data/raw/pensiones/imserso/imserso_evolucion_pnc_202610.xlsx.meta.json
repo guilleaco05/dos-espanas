@@ -1,0 +1,16 @@
+{
+  "id": "imserso_evolucion_pnc",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "IMSERSO",
+  "fichero": "data/raw/pensiones/imserso/imserso_evolucion_pnc_202610.xlsx",
+  "url_peticion": "https://imserso.es/documents/20123/121856/evolpncs.xlsx/706b8f90-698b-6b77-941d-8f7f6d3938c6",
+  "url_final": "https://imserso.es/documents/20123/121856/evolpncs.xlsx/706b8f90-698b-6b77-941d-8f7f6d3938c6",
+  "http_status": 200,
+  "http_last_modified": "Tue, 10 Nov 2026 12:01:57 GMT",
+  "fecha_descarga_utc": "2026-11-28T17:48:30Z",
+  "tamano_bytes": 16389,
+  "sha256": "4f3f3464f16d463347e72f8179f93b89c845b18ac0c80ea6f56dededa09df035",
+  "motivo": "Pensiones no contributivas: numero e importe de las nominas.",
+  "hoja_exigida": "NÓMINA ACUM. 2026 A1"
+}

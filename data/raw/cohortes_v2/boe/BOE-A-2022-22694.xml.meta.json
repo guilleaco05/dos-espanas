@@ -1,0 +1,14 @@
+{
+  "id": "boe_revalorizacion_2023",
+  "grupo": "cohortes_v2",
+  "organismo": "BOE",
+  "fichero": "data/raw/cohortes_v2/boe/BOE-A-2022-22694.xml",
+  "url_peticion": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-22694",
+  "url_final": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-22694",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T19:36:47Z",
+  "tamano_bytes": 135781,
+  "sha256": "fccd87ee2cd6ae9a1f1aeb3baf15d6eaff0e9828d322036b1c5327580ab4df7c",
+  "motivo": "Revalorizacion general de 2023 (RD 1058/2022)."
+}

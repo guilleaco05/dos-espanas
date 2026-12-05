@@ -1,0 +1,22 @@
+{
+  "id": "eurostat_nama_10_pe",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Eurostat",
+  "fichero": "data/raw/pensiones/eurostat/eurostat_nama_10_pe_ES.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?format=JSON&lang=EN&geo=ES&unit=THS_PER&na_item=POP_NC&na_item=EMP_NC&na_item=EMP_DC&sinceTimePeriod=2000",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?format=JSON&lang=EN&geo=ES&unit=THS_PER&na_item=POP_NC&na_item=EMP_NC&na_item=EMP_DC&sinceTimePeriod=2000",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:32Z",
+  "tamano_bytes": 4708,
+  "sha256": "ca07a9756a967fba22976398ad5efbc8eadd98e3f425f70db44abc8854bc186e",
+  "motivo": "Ocupados concepto nacional e interior (diagnostico de horas).",
+  "actualizado_fuente": "2026-11-27T23:00:00+0100",
+  "numero_valores": 78,
+  "periodos": [
+    "2000",
+    "2025"
+  ],
+  "etiqueta_dataset": "Population and employment - national accounts - annual data"
+}

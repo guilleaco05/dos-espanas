@@ -1,0 +1,22 @@
+{
+  "id": "eurostat_spr_exp_pens",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Eurostat (ESSPROS)",
+  "fichero": "data/raw/pensiones/eurostat/eurostat_spr_exp_pens_ES.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/spr_exp_pens?format=JSON&lang=EN&geo=ES&unit=MIO_EUR&spdepm=TOTAL&sinceTimePeriod=2000",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/spr_exp_pens?format=JSON&lang=EN&geo=ES&unit=MIO_EUR&spdepm=TOTAL&sinceTimePeriod=2000",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:31Z",
+  "tamano_bytes": 7107,
+  "sha256": "801fa551cfa84510cbd4327839bdfedf667665a718f06d80299f159f5713a8c8",
+  "motivo": "Gasto en pensiones ESSPROS (contraste; no lo usa el motor).",
+  "actualizado_fuente": "2026-10-26T23:00:00+0100",
+  "numero_valores": 186,
+  "periodos": [
+    "2000",
+    "2024"
+  ],
+  "etiqueta_dataset": "Expenditure on pensions by type of pension and means-testing"
+}

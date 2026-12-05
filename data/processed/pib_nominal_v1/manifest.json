@@ -1,0 +1,37 @@
+{
+  "id": "pib_nominal_v1",
+  "script": "scripts/pib_nominal_construye.py",
+  "estado": "propuesta_pendiente_de_aprobacion",
+  "unidad": "millones EUR corrientes",
+  "uso": "Solo como denominador para convertir importes a % del PIB. No es una proyeccion oficial ni una salida del motor.",
+  "ficheros_sha256": {
+    "senda_pib_nominal.csv": "55ba74254735c0b2e1776090bca10394f3292e74a0c6a7bf288bfbf8460ae7f7"
+  },
+  "insumos_sha256": {
+    "data/raw/pib_nominal/comision_europea/ec_ageing_report_2027_country_fiches.xlsx": "89eb8f14530bce85e4b5c49fe9d324ace070c7c14b9d0713568552fe326ba65c",
+    "data/raw/pib_nominal/comision_europea/ec_ip348_prevision_otonio_2026.pdf": "ace376b76d1c6ee64a387230ec97615dd73131e90b5b385bdbbc83d32cb8bee0",
+    "data/raw/pensiones/comision_europea/ec_ageing_report_2024_country_fiches.xlsx": "8453dfda8db0ad253d3965cd85490c30e4b5d0598eb6c2ffa4adbf23ab45bb7f"
+  },
+  "transcrito_a_mano": {
+    "documento": "ec_ip348_prevision_otonio_2026.pdf",
+    "pagina_pdf": 137,
+    "tabla": "III.7.1 Spain",
+    "pib_real_pct": {
+      "2026": 2.6,
+      "2027": 2.1,
+      "2028": 1.9
+    },
+    "deflactor_pct": {
+      "2026": 3.0,
+      "2027": 3.1,
+      "2028": 2.4
+    }
+  },
+  "supuestos_propios": [
+    "Niveles desde 2026: encadenamiento de tasas publicadas con un decimal (2026-2028).",
+    "2029-2046: el PIB potencial se usa como PIB real.",
+    "2029-2046: el deflactor del PIB se iguala al IPCA supuesto en el Ageing Report 2027.",
+    "Empalme sobre el nivel de 2028 de la prevision de otonio de tasas calculadas sobre la de primavera.",
+    "Sensibilidad del deflactor: +/-0.5 pp, amplitud elegida sin fuente."
+  ]
+}

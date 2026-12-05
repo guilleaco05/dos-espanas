@@ -1,0 +1,21 @@
+{
+  "dataset": "ingresos_pensiones_v1",
+  "script": "scripts/ingresos_normaliza.py",
+  "ficheros_sha256": {
+    "parametros_legales.json": "a7096a13b5295ffea44992d0dda8e515264b2740d29a0b34f995fc5c82ee4380",
+    "distribucion_salarial_2024.csv": "1caed289907ac650df9c6780b5461a48b9533b6505df7761d1a7d45ac847c7b0",
+    "calibracion_2025.json": "0715e286b167fd676def69b231a99a0d6672fd40298345ce80cc28607d721d1b"
+  },
+  "originales": {
+    "data/raw/ingresos_pensiones/aeat/aeat_mtp_2024_metodologia.pdf": "90b1f74e41be19a88a8a19c603811e1e0a56ad0201a0cf0ca16d338d51a40ce1",
+    "data/raw/ingresos_pensiones/aeat/aeat_mtp_2024_tramos_salario.html": "1683b9827bc3fc67124d66d1cec5f6f9d958ad1f96abfabb03d2bb97d5e91f40",
+    "data/raw/ingresos_pensiones/airef/airef_estudio_regla_gasto_pensiones_2026.pdf": "a41ffe179cb55e31fed1dba5ac28c83b521eb0f74fe0655d0ed3141c42727787",
+    "data/raw/ingresos_pensiones/airef/airef_regla_gasto_pensiones_2025_resumen.pdf": "85fb81d288b42d23e3f6293a7bb75769c4c181d208027cd2bc7e3b8ef7a50509",
+    "data/raw/ingresos_pensiones/boe/BOE-A-2015-11724_consolidado.xml": "24bcf0191e7c27fdcddbaea171c80c7643eaacf19ed46ae4b4d41a80b16ad249",
+    "data/raw/ingresos_pensiones/boe/BOE-A-2022-12482.xml": "4e5cd6e751ec3a7f631901cdd8a74ecd6177179dc4971aeb6aed74e606fb07dc",
+    "data/raw/ingresos_pensiones/boe/BOE-A-2023-6967.xml": "44706775f0e474eedab09443f40210bf84063bf9e45019af0246afd72209b09f",
+    "data/raw/ingresos_pensiones/boe/BOE-A-2025-3780.xml": "161ec17ce640f1377f8f64fd4e222cca96ef1f5aacdccc71b55e9d406b0281b8",
+    "data/raw/ingresos_pensiones/boe/BOE-A-2026-2548.xml": "11073bf9128afac96f5d35eb45e28e894e8e3a2ccd8c6393c06516845aa6f76b",
+    "data/raw/ingresos_pensiones/boe/BOE-A-2026-7296.xml": "ec4de765d771b2e9d6aaf87e9a77d7511dd33d3d8a08130f39d8172c219997cd"
+  }
+}

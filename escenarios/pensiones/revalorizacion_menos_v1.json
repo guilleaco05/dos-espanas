@@ -1,0 +1,20 @@
+{
+  "id": "revalorizacion_menos_v1",
+  "extends": "pensiones_central_v1.json",
+  "label": "SUPUESTO: revalorizacion 0,5 pp por debajo de la inflacion. NO es una prevision ni una politica de ningun partido",
+  "description": "revalorizacion 0,5 pp por debajo de la inflacion",
+  "pension_block": {
+    "basis": "Hipotesis ilustrativa: inflacion - 0,5 pp.",
+    "composition": {
+      "long_run_pct": 0.6,
+      "convergence_year": 2036
+    },
+    "revaluation": {
+      "extra_pp": -0.5,
+      "floor_pct": 0.0
+    },
+    "coverage": {
+      "retirement_change_pct": 0.0
+    }
+  }
+}

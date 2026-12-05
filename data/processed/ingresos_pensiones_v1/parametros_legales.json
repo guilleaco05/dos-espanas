@@ -1,0 +1,341 @@
+{
+  "unidades": "tipos en porcentaje; tope en euros al mes",
+  "naturaleza": "parametros LEGALES vigentes; no son hipotesis",
+  "consultado": "2026-11-28T18:32:21Z",
+  "mei": {
+    "fuente": {
+      "bloque": "dt-14",
+      "titulo": "Disposición transitoria cuadragésima tercera",
+      "norma": "BOE-A-2023-6967",
+      "publicacion": "20230317",
+      "vigencia": "20230401",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "precepto": "LGSS art. 127 bis y DT 43"
+    },
+    "ultimo_anio": 2050,
+    "por_anio": {
+      "2023": {
+        "total": 0.6,
+        "empresa": 0.5,
+        "trabajador": 0.1
+      },
+      "2024": {
+        "total": 0.7,
+        "empresa": 0.58,
+        "trabajador": 0.12
+      },
+      "2025": {
+        "total": 0.8,
+        "empresa": 0.67,
+        "trabajador": 0.13
+      },
+      "2026": {
+        "total": 0.9,
+        "empresa": 0.75,
+        "trabajador": 0.15
+      },
+      "2027": {
+        "total": 1.0,
+        "empresa": 0.83,
+        "trabajador": 0.17
+      },
+      "2028": {
+        "total": 1.1,
+        "empresa": 0.92,
+        "trabajador": 0.18
+      },
+      "2029": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2030": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2031": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2032": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2033": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2034": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2035": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2036": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2037": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2038": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2039": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2040": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2041": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2042": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2043": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2044": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2045": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2046": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2047": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2048": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2049": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      },
+      "2050": {
+        "total": 1.2,
+        "empresa": 1.0,
+        "trabajador": 0.2
+      }
+    }
+  },
+  "solidaridad": {
+    "fuente": {
+      "bloque": "dt-13",
+      "titulo": "Disposición transitoria cuadragésima segunda",
+      "norma": "BOE-A-2023-6967",
+      "publicacion": "20230317",
+      "vigencia": "20230401",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "precepto": "LGSS DT 42"
+    },
+    "fuente_definitiva": {
+      "bloque": "a1-4",
+      "titulo": "Artículo 19 bis",
+      "norma": "BOE-A-2023-6967",
+      "publicacion": "20230317",
+      "vigencia": "20250101",
+      "precepto": "LGSS art. 19 bis"
+    },
+    "tramos_sobre_tope": [
+      0.0,
+      0.1,
+      0.5
+    ],
+    "por_anio": {
+      "2025": [
+        0.92,
+        1.0,
+        1.17
+      ],
+      "2026": [
+        1.15,
+        1.25,
+        1.46
+      ],
+      "2027": [
+        1.38,
+        1.5,
+        1.75
+      ],
+      "2028": [
+        1.6,
+        1.75,
+        2.04
+      ],
+      "2029": [
+        1.83,
+        2.0,
+        2.33
+      ],
+      "2030": [
+        2.06,
+        2.25,
+        2.63
+      ],
+      "2031": [
+        2.29,
+        2.5,
+        2.92
+      ],
+      "2032": [
+        2.52,
+        2.75,
+        3.21
+      ],
+      "2033": [
+        2.75,
+        3.0,
+        3.5
+      ],
+      "2034": [
+        2.98,
+        3.25,
+        3.79
+      ],
+      "2035": [
+        3.21,
+        3.5,
+        4.08
+      ],
+      "2036": [
+        3.44,
+        3.75,
+        4.38
+      ],
+      "2037": [
+        3.67,
+        4.0,
+        4.67
+      ],
+      "2038": [
+        3.9,
+        4.25,
+        4.96
+      ],
+      "2039": [
+        4.13,
+        4.5,
+        5.25
+      ],
+      "2040": [
+        4.35,
+        4.75,
+        5.54
+      ],
+      "2041": [
+        4.58,
+        5.0,
+        5.83
+      ],
+      "2042": [
+        4.81,
+        5.25,
+        6.13
+      ],
+      "2043": [
+        5.04,
+        5.5,
+        6.42
+      ],
+      "2044": [
+        5.27,
+        5.75,
+        6.71
+      ],
+      "2045": [
+        5.5,
+        6.0,
+        7.0
+      ]
+    },
+    "desde_2046": [
+      5.5,
+      6.0,
+      7.0
+    ]
+  },
+  "tope_maximo": {
+    "fuente": {
+      "bloque": "dt-9",
+      "titulo": "Disposición transitoria trigésima octava",
+      "norma": "BOE-A-2023-6967",
+      "publicacion": "20230317",
+      "vigencia": "20230401",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+      "precepto": "LGSS art. 19.3 y DT 38"
+    },
+    "fuente_art_19": {
+      "bloque": "a19",
+      "titulo": "Artículo 19",
+      "norma": "BOE-A-2023-6967",
+      "publicacion": "20230317",
+      "vigencia": "20240101"
+    },
+    "fuente_art_58": {
+      "bloque": "a58",
+      "titulo": "Artículo 58",
+      "norma": "BOE-A-2023-6967",
+      "publicacion": "20230317",
+      "vigencia": "20250101",
+      "precepto": "LGSS art. 58.2-3"
+    },
+    "mensual_publicado_eur": {
+      "2025": 4909.5,
+      "2026": 5101.2
+    },
+    "norma_2025": "BOE-A-2025-3780 (Orden PJC/178/2025)",
+    "norma_2026": "BOE-A-2026-2548 (RDL 3/2026, art. 3.1) y BOE-A-2026-7296 (Orden PJC/297/2026)",
+    "puntos_adicionales_anuales": 1.2,
+    "desde": 2024,
+    "hasta": 2050,
+    "suelo_revalorizacion_pct": 0.0
+  },
+  "tipos_generales_2026": {
+    "fuente": "BOE-A-2026-7296 (Orden PJC/297/2026): contingencias comunes, desempleo de contrato indefinido, FOGASA y formacion profesional",
+    "pct": {
+      "contingencias_comunes": 28.3,
+      "desempleo": 7.05,
+      "fogasa": 0.2,
+      "formacion_profesional": 0.7
+    },
+    "excluido": "accidentes de trabajo y enfermedades profesionales: tarifa distinta por actividad"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "producto": "Validacion del nucleo P0.2 v2",
+  "hashes_raw_verificados": 32,
+  "variables": 83,
+  "variables_observadas": 58,
+  "checks": [
+    {
+      "check": "identidad_demanda_nominal_meur",
+      "passed": true,
+      "max_abs": 0.09999999997671694,
+      "tolerancia": 3.0,
+      "anios": 31
+    },
+    {
+      "check": "consumo_total_igual_hogares_mas_aapp_meur",
+      "passed": true,
+      "max_abs": 0.10000000002037268,
+      "tolerancia": 2.0,
+      "anios": 31
+    },
+    {
+      "check": "p3_gov_main_es_consumo_final_aapp_meur",
+      "passed": true,
+      "max_abs": 0.10000000000582077,
+      "tolerancia": 2.0,
+      "anios": 31
+    },
+    {
+      "check": "saldo_igual_ingresos_menos_gastos_meur",
+      "passed": true,
+      "max_abs": 1.8189894035458565e-11,
+      "tolerancia": 2.0,
+      "anios": 31
+    },
+    {
+      "check": "poblacion_grupos_igual_total_personas",
+      "passed": true,
+      "max_abs": 0.0,
+      "tolerancia": 0.5,
+      "anios": 31
+    },
+    {
+      "check": "tasa_paro_derivada_vs_oficial_pp",
+      "passed": true,
+      "max_abs": 0.04745798172815441,
+      "tolerancia": 0.1,
+      "anios": 17
+    },
+    {
+      "check": "cofog_total_vs_gasto_total_meur",
+      "passed": true,
+      "max_abs": 121.0,
+      "tolerancia": 2000.0,
+      "anios": 30
+    }
+  ],
+  "resultado": "superada"
+}

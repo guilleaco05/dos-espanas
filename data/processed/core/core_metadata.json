@@ -1,0 +1,467 @@
+{
+  "producto": "Nucleo de datos P0.2",
+  "generado_por": "scripts/p0_2_core_normaliza.py",
+  "fuente": "data/raw/core y data/raw/pilot (originales sin modificar)",
+  "periodo_anual": "1995-2025",
+  "variables": {
+    "gdp_nominal_meur": {
+      "definicion": "PIB a precios de mercado, precios corrientes",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "codigo_origen": "B1GQ / CP_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gdp_real_meur_clv20": {
+      "definicion": "PIB en volumen encadenado, referencia 2020",
+      "unidad": "millones EUR (volumen encadenado)",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "codigo_origen": "B1GQ / CLV20_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gdp_deflator_index_2020": {
+      "definicion": "Deflactor implicito del PIB",
+      "unidad": "indice 2020=100",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_PD20_EUR.json",
+      "codigo_origen": "B1GQ / PD20_EUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gdp_real_growth_pct": {
+      "definicion": "Crecimiento real del PIB",
+      "unidad": "% anual",
+      "fichero_origen": "-",
+      "codigo_origen": "derivada de gdp_real_meur_clv20",
+      "origen": "derivada",
+      "primer_anio": 1996,
+      "ultimo_anio": 2025
+    },
+    "gdp_deflator_growth_pct": {
+      "definicion": "Inflacion implicita del PIB",
+      "unidad": "% anual",
+      "fichero_origen": "-",
+      "codigo_origen": "derivada de gdp_deflator_index_2020",
+      "origen": "derivada",
+      "primer_anio": 1996,
+      "ultimo_anio": 2025
+    },
+    "final_consumption_nominal_meur": {
+      "definicion": "Gasto en consumo final",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "codigo_origen": "P3 / CP_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "household_consumption_nominal_meur": {
+      "definicion": "Consumo final de hogares e ISFLSH",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "codigo_origen": "P31_S14_S15 / CP_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "household_consumption_real_meur_clv20": {
+      "definicion": "Consumo final de hogares e ISFLSH en volumen",
+      "unidad": "millones EUR (volumen encadenado)",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "codigo_origen": "P31_S14_S15 / CLV20_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gfcf_nominal_meur": {
+      "definicion": "Formacion bruta de capital fijo",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "codigo_origen": "P51G / CP_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gfcf_real_meur_clv20": {
+      "definicion": "Formacion bruta de capital fijo en volumen",
+      "unidad": "millones EUR (volumen encadenado)",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "codigo_origen": "P51G / CLV20_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "exports_nominal_meur": {
+      "definicion": "Exportaciones de bienes y servicios",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "codigo_origen": "P6 / CP_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "imports_nominal_meur": {
+      "definicion": "Importaciones de bienes y servicios",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "codigo_origen": "P7 / CP_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "compensation_employees_meur": {
+      "definicion": "Remuneracion de los asalariados",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "codigo_origen": "D1 / CP_MEUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "employment_ths": {
+      "definicion": "Ocupados EPA armonizada, 15-74",
+      "unidad": "miles de personas",
+      "fichero_origen": "eurostat_lfsa_egan_ES.json",
+      "codigo_origen": "EMP / Y15-74 / THS_PER",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "employment_15_64_ths": {
+      "definicion": "Ocupados EPA armonizada, 15-64 (contraste)",
+      "unidad": "miles de personas",
+      "fichero_origen": "eurostat_lfsi_emp_a_ES.json",
+      "codigo_origen": "EMP_LFS / Y15-64 / THS_PER",
+      "origen": "dato original",
+      "primer_anio": 2009,
+      "ultimo_anio": 2025
+    },
+    "labour_force_ths": {
+      "definicion": "Poblacion activa, 15-74",
+      "unidad": "miles de personas",
+      "fichero_origen": "-",
+      "codigo_origen": "empleo + desempleo oficial",
+      "origen": "derivada",
+      "primer_anio": 2009,
+      "ultimo_anio": 2025
+    },
+    "unemployment_derived_ths": {
+      "definicion": "Desempleo, 15-74",
+      "unidad": "miles de personas",
+      "fichero_origen": "-",
+      "codigo_origen": "poblacion activa - empleo",
+      "origen": "derivada",
+      "primer_anio": 2009,
+      "ultimo_anio": 2025
+    },
+    "unemployment_rate_derived_pct": {
+      "definicion": "Tasa de desempleo derivada, 15-74",
+      "unidad": "% de la poblacion activa",
+      "fichero_origen": "-",
+      "codigo_origen": "desempleo / poblacion activa",
+      "origen": "derivada",
+      "primer_anio": 2009,
+      "ultimo_anio": 2025
+    },
+    "unemployment_rate_official_pct": {
+      "definicion": "Tasa de desempleo oficial armonizada, 15-74",
+      "unidad": "% de la poblacion activa",
+      "fichero_origen": "eurostat_une_rt_a_ES.json",
+      "codigo_origen": "PC_ACT / Y15-74",
+      "origen": "dato original",
+      "primer_anio": 2009,
+      "ultimo_anio": 2025
+    },
+    "unemployment_official_ths": {
+      "definicion": "Desempleo oficial armonizado, 15-74",
+      "unidad": "miles de personas",
+      "fichero_origen": "eurostat_une_rt_a_ES.json",
+      "codigo_origen": "THS_PER / Y15-74",
+      "origen": "dato original",
+      "primer_anio": 2009,
+      "ultimo_anio": 2025
+    },
+    "compensation_per_employee_eur": {
+      "definicion": "Remuneracion por asalariado",
+      "unidad": "EUR por asalariado",
+      "fichero_origen": "eurostat_nama_10_lp_ulc_ES.json",
+      "codigo_origen": "D1_SAL_PER / EUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "hours_per_worker": {
+      "definicion": "Horas trabajadas por ocupado",
+      "unidad": "horas por ocupado",
+      "fichero_origen": "eurostat_nama_10_lp_ulc_ES.json",
+      "codigo_origen": "HW_EMP / HW",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "labour_productivity_per_hour_index_2020": {
+      "definicion": "Productividad real por hora trabajada",
+      "unidad": "indice 2020=100",
+      "fichero_origen": "eurostat_nama_10_lp_ulc_ES.json",
+      "codigo_origen": "RLPR_HW / I20",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "unit_labour_cost_index_2020": {
+      "definicion": "Coste laboral unitario nominal por hora",
+      "unidad": "indice 2020=100",
+      "fichero_origen": "eurostat_nama_10_lp_ulc_ES.json",
+      "codigo_origen": "NULC_HW / I20",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "cpi_headline_pct": {
+      "definicion": "Inflacion general IPCA",
+      "unidad": "% anual",
+      "fichero_origen": "eurostat_prc_hicp_aind_ES.json",
+      "codigo_origen": "CP00 / RCH_A_AVG",
+      "origen": "dato original",
+      "primer_anio": 1996,
+      "ultimo_anio": 2025
+    },
+    "cpi_core_pct": {
+      "definicion": "Inflacion subyacente IPCA (sin energia ni alimentos no elaborados)",
+      "unidad": "% anual",
+      "fichero_origen": "eurostat_prc_hicp_aind_ES.json",
+      "codigo_origen": "TOT_X_NRG_FOOD_NP / RCH_A_AVG",
+      "origen": "dato original",
+      "primer_anio": 2002,
+      "ultimo_anio": 2025
+    },
+    "rent_price_growth_hicp_pct": {
+      "definicion": "Variacion anual de alquileres efectivos IPCA",
+      "unidad": "% anual",
+      "fichero_origen": "eurostat_prc_hicp_aind_ES.json",
+      "codigo_origen": "CP041 / RCH_A_AVG",
+      "origen": "dato original",
+      "primer_anio": 1996,
+      "ultimo_anio": 2025
+    },
+    "gov_revenue_meur": {
+      "definicion": "Recursos totales de las AAPP",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "codigo_origen": "TR / S13 / MIO_EUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_expenditure_meur": {
+      "definicion": "Empleos totales de las AAPP",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "codigo_origen": "TE / S13 / MIO_EUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_net_lending_meur": {
+      "definicion": "Capacidad (+) / necesidad (-) de financiacion de las AAPP",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "codigo_origen": "B9 / S13 / MIO_EUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_interest_meur": {
+      "definicion": "Intereses devengados de las AAPP",
+      "unidad": "millones EUR",
+      "fichero_origen": "eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "codigo_origen": "D41PAY / S13 / MIO_EUR",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_primary_balance_meur": {
+      "definicion": "Saldo primario de las AAPP",
+      "unidad": "millones EUR",
+      "fichero_origen": "-",
+      "codigo_origen": "B9 + D41PAY",
+      "origen": "derivada",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_debt_meur": {
+      "definicion": "Deuda bruta consolidada PDE de las AAPP",
+      "unidad": "millones EUR",
+      "fichero_origen": "bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json",
+      "codigo_origen": "DANPDE2010_P00000_PS_APU",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_debt_gdp_pct": {
+      "definicion": "Deuda PDE sobre PIB nominal",
+      "unidad": "% del PIB",
+      "fichero_origen": "-",
+      "codigo_origen": "gov_debt_meur / gdp_nominal_meur",
+      "origen": "derivada",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_deficit_gdp_pct": {
+      "definicion": "Saldo AAPP sobre PIB nominal",
+      "unidad": "% del PIB",
+      "fichero_origen": "-",
+      "codigo_origen": "B9 / PIB",
+      "origen": "derivada",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_primary_balance_gdp_pct": {
+      "definicion": "Saldo primario sobre PIB nominal",
+      "unidad": "% del PIB",
+      "fichero_origen": "-",
+      "codigo_origen": "(B9 + D41PAY) / PIB",
+      "origen": "derivada",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_revenue_gdp_pct": {
+      "definicion": "Recursos AAPP sobre PIB nominal",
+      "unidad": "% del PIB",
+      "fichero_origen": "-",
+      "codigo_origen": "TR / PIB",
+      "origen": "derivada",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "gov_expenditure_gdp_pct": {
+      "definicion": "Empleos AAPP sobre PIB nominal",
+      "unidad": "% del PIB",
+      "fichero_origen": "-",
+      "codigo_origen": "TE / PIB",
+      "origen": "derivada",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "population_jan": {
+      "definicion": "Poblacion a 1 de enero",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_gind_ES.json",
+      "codigo_origen": "JAN",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2026
+    },
+    "births": {
+      "definicion": "Nacimientos",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_gind_ES.json",
+      "codigo_origen": "LBIRTH",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "deaths": {
+      "definicion": "Defunciones",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_gind_ES.json",
+      "codigo_origen": "DEATH",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "net_migration": {
+      "definicion": "Saldo migratorio mas ajuste estadistico",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_gind_ES.json",
+      "codigo_origen": "CNMIGRAT",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "population_0_14": {
+      "definicion": "Poblacion de 0 a 14 anos",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_pjan_ES.json",
+      "codigo_origen": "suma de Y_LT1 y Y1..Y14",
+      "origen": "derivada por agregacion",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "population_15_64": {
+      "definicion": "Poblacion de 15 a 64 anos",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_pjan_ES.json",
+      "codigo_origen": "suma de Y15..Y64",
+      "origen": "derivada por agregacion",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "population_65_plus": {
+      "definicion": "Poblacion de 65 y mas anos",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_pjan_ES.json",
+      "codigo_origen": "suma de Y65..Y99 y Y_OPEN",
+      "origen": "derivada por agregacion",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "population_total_pjan": {
+      "definicion": "Poblacion total a 1 de enero (demo_pjan)",
+      "unidad": "personas",
+      "fichero_origen": "eurostat_demo_pjan_ES.json",
+      "codigo_origen": "TOTAL",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    },
+    "households_lfs_ths": {
+      "definicion": "Hogares segun EPA",
+      "unidad": "miles de hogares",
+      "fichero_origen": "eurostat_lfst_hhnhtych_ES.json",
+      "codigo_origen": "TOTAL / THS_HH",
+      "origen": "dato original",
+      "primer_anio": 2010,
+      "ultimo_anio": 2025
+    },
+    "house_price_index_2015": {
+      "definicion": "Indice de precios de vivienda",
+      "unidad": "indice 2015=100",
+      "fichero_origen": "eurostat_prc_hpi_a_ES.json",
+      "codigo_origen": "TOTAL / I15_A_AVG",
+      "origen": "dato original",
+      "primer_anio": 2006,
+      "ultimo_anio": 2025
+    },
+    "house_price_growth_pct": {
+      "definicion": "Variacion anual de precios de vivienda",
+      "unidad": "% anual",
+      "fichero_origen": "eurostat_prc_hpi_a_ES.json",
+      "codigo_origen": "TOTAL / RCH_A_AVG",
+      "origen": "dato original",
+      "primer_anio": 2007,
+      "ultimo_anio": 2025
+    },
+    "housing_permits_dwellings_ths": {
+      "definicion": "Licencias de obra, viviendas",
+      "unidad": "miles de viviendas",
+      "fichero_origen": "eurostat_sts_cobp_a_ES.json",
+      "codigo_origen": "BPRM_DW / CPA_F41001_X_410014 / THS",
+      "origen": "dato original",
+      "primer_anio": 2005,
+      "ultimo_anio": 2025
+    },
+    "long_term_interest_rate_pct": {
+      "definicion": "Tipo de interes a 10 anos (criterio de convergencia)",
+      "unidad": "%",
+      "fichero_origen": "eurostat_irt_lt_mcby_a_ES.json",
+      "codigo_origen": "MCBY",
+      "origen": "dato original",
+      "primer_anio": 1995,
+      "ultimo_anio": 2025
+    }
+  }
+}

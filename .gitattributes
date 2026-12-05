@@ -1,0 +1,7 @@
+# Los originales de data/raw se verifican por SHA-256 byte a byte: Git no debe
+# convertir sus finales de linea, sea cual sea core.autocrlf.
+data/raw/** -text
+
+# Excepcion: la documentacion sigue el tratamiento normal de texto. Sin ella,
+# data/raw/README.md (versionado con LF, en disco con CRLF) apareceria reescrito.
+data/raw/**/*.md !text

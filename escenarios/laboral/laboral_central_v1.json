@@ -1,0 +1,20 @@
+{
+  "id": "laboral_central_v1",
+  "extends": "../tecnico_constante_v1.json",
+  "label": "SUPUESTO: tasas de actividad de 2025 y horas constantes sobre la poblacion central del INE. NO es una prevision",
+  "description": "Poblacion proyectada INE 2026 (central) con continuidad de las tasas EPA 2025 y de las horas 2025.",
+  "labour_block": {
+    "basis": "Continuidad: tasas EPA 2025 por sexo y edad y horas por ocupado de 2025.",
+    "population_scenario": "central",
+    "participation": {
+      "base_years": [
+        2025
+      ],
+      "changes": []
+    },
+    "hours": {
+      "annual_growth_pct": 0.0,
+      "start_year": 2027
+    }
+  }
+}

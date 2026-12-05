@@ -1,0 +1,9 @@
+{
+  "referencia": "core_v2",
+  "aprobada_para": "Fase 1 (decision D-9)",
+  "nota": "SHA-256 con finales de linea normalizados a LF. Solo se actualiza con aprobacion explicita.",
+  "files_sha256_lf": {
+    "data/processed/core_v2/core_annual_wide.csv": "765cc1135484a8be31c6b390de7777d1aa1ce7ce3d77322ff16467604f496326",
+    "data/processed/core_v2/core_catalog.json": "0d0bdfe4b052d3b29dc7b77ed40d1da7d8ef3dd6ad12b90ed95f4d27f3ac323b"
+  }
+}

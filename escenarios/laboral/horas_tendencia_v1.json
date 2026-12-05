@@ -1,0 +1,23 @@
+{
+  "id": "horas_tendencia_v1",
+  "extends": "laboral_central_v1.json",
+  "label": "SUPUESTO: horas con la tendencia observada 2000-2019. Poblacion oficial INE; actividad y horas son hipotesis propias. NO es una prevision",
+  "description": "horas con la tendencia observada 2000-2019",
+  "labour_block": {
+    "basis": "Hipotesis de continuidad: crecimiento medio observado 2000-2019 (sin pandemia) desde 2027.",
+    "population_scenario": "central",
+    "participation": {
+      "base_years": [
+        2025
+      ],
+      "changes": []
+    },
+    "hours": {
+      "trend_years": [
+        2000,
+        2019
+      ],
+      "start_year": 2027
+    }
+  }
+}

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v10.11.8.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF8560</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-11-28T14:25:29.6388691+01:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Dataflows>
+      <structure:Dataflow id="DSD_EO@DF_EO" agencyID="OECD.ECO.MAD" version="1.5" isFinal="true">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA,COMBINED_UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW_SECTION</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>DECIMALS</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_NOTE</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>UNIT_MULT=0,METHODOLOGY=_Z,FREQ=A</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>MEASURE=GDPV_ANNPCT,FREQ=A</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>UNIT_MEASURE,UNIT_MULT,PRICE_BASE,ADJUSTMENT,METHODOLOGY,BASE_PER,CURRENCY</common:AnnotationTitle>
+            <common:AnnotationType>UNIT_MEASURE_CONCEPTS</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>COMBINED_UNIT_MEASURE:UNIT_MEASURE,UNIT_MULT,PRICE_BASE,ADJUSTMENT,METHODOLOGY,BASE_PER,CURRENCY</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">COMBINED_UNIT_MEASURE:Combined unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">COMBINED_UNIT_MEASURE:Unité de mesure combinée</common:AnnotationText>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">Economic Outlook 119</common:Name>
+        <common:Name xml:lang="fr">Perspectives Economiques 119</common:Name>
+        <common:Description xml:lang="en">&lt;div&gt;
+The OECD Economic Outlook presents the OECD’s analysis of the major global economic trends and prospects for the next two years. The Outlook puts forward a consistent set of projections for output, employment, government spending, prices and current balances based on a review of each member country and of the induced effect on each of them on international developments. &lt;br /&gt;
+OECD (2026), OECD Economic Outlook No 119 (Edition 2026/1)
+&lt;/div&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://webfs-eco.oecd.org/files/.Stat/EO119/EO119_Database_documentation.pdf"&gt;EO119 Database documentation&lt;/a&gt;
+&lt;li&gt;&lt;a href="https://webfs-eco.oecd.org/files/.Stat/EO119/Last_Historical_observation_EO_119.xlsx"&gt;EO119 Last historical points&lt;/a&gt;
+&lt;/ul&gt;
+&lt;div style='visibility:hidden'&gt;gdp inflation cpi population unemployment real gdp gdp per capita employment&lt;/div&gt;
+&lt;div&gt;
+OECD Economic Outlook website: &lt;a href="https://www.oecd.org/economic-outlook/"&gt;https://www.oecd.org/economic-outlook/&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;&lt;i&gt;Contact&lt;/i&gt;&lt;/b&gt;: &lt;a href="mailto:eco.outlook@oecd.org"&gt;eco.outlook@oecd.org&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;&lt;i&gt;Keywords&lt;/i&gt;&lt;/b&gt;: Outlook, forecasts, forecast, GDP
+&lt;/div&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;div&gt;
+Les Perspectives économiques de l’OCDE présentent l'analyse de l'OCDE sur les principales tendances économiques mondiales et les prévisions pour les deux prochaines années. Il propose un ensemble cohérent de projections pour la production, l'emploi, les dépenses gouvernementales, les prix et les balances courantes, basées sur un examen de chaque pays membre et de l'effet induit sur chacun d'eux dans le cadre des évolutions internationales.&lt;br /&gt;
+OCDE (2026), Perspectives économiques de l'OCDE No 119 (Edition 2026/2)
+&lt;/div&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://webfs-eco.oecd.org/files/.Stat/EO119/EO119_Database_documentation.pdf"&gt;Documentation de la base de données EO119&lt;/a&gt; (en anglais uniquement)
+&lt;li&gt;&lt;a href="https://webfs-eco.oecd.org/files/.Stat/EO119/Last_Historical_observation_EO_119.xlsx"&gt;Derniers points historiques EO119&lt;/a&gt;
+&lt;/ul&gt;
+
+&lt;div&gt;
+Site internet des Perspectives économiques de l’OCDE: &lt;a href="https://www.oecd.org/fr/themes/perspectives-economiques.html"&gt;https://www.oecd.org/fr/themes/perspectives-economiques.html&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;&lt;i&gt;Contact&lt;/i&gt;&lt;/b&gt;: &lt;a href="mailto:eco.outlook@oecd.org"&gt;eco.outlook@oecd.org&lt;/a&gt;&lt;br /&gt;
+&lt;b&gt;&lt;i&gt;Keywords&lt;/i&gt;&lt;/b&gt;: Perspectives, prévisions, projections, PIB
+&lt;/div&gt;</common:Description>
+        <structure:Structure>
+          <Ref id="DSD_EO" version="1.5" agencyID="OECD.ECO.MAD" package="datastructure" class="DataStructure" />
+        </structure:Structure>
+      </structure:Dataflow>
+    </structure:Dataflows>
+  </message:Structures>
+</message:Structure>

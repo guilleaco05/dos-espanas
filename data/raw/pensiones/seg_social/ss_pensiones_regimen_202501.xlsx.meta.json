@@ -1,0 +1,16 @@
+{
+  "id": "ss_pensiones_regimen_202501",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Seguridad Social (INSS)",
+  "fichero": "data/raw/pensiones/seg_social/ss_pensiones_regimen_202501.xlsx",
+  "url_peticion": "https://www.seg-social.es/wps/wcm/connect/wss/25531ab0-5016-4c58-8d9d-9a2093984083/REG202501.xlsx?MOD=AJPERES",
+  "url_final": "https://www.seg-social.es/wps/wcm/connect/wss/25531ab0-5016-4c58-8d9d-9a2093984083/REG202501.xlsx?MOD=AJPERES",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:24Z",
+  "tamano_bytes": 88789,
+  "sha256": "1b6022c71cb4b7c5f235df9653790cf1be00c37aa82b079db193175d7e108de0",
+  "motivo": "Pensiones en vigor por clase: base 2025 y efecto composicion intranual.",
+  "hoja_exigida": "Régimen_clase"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "experimental_base_v0",
+  "mode": "experimental",
+  "description": "Escenario neutral de referencia: sin cambios de politica y con exogenos congelados por supuesto. NO es una proyeccion de Espana ni usa proyecciones oficiales.",
+  "series": {
+    "labour_force_ths": {
+      "type": "supuesto",
+      "rule": "hold_initial",
+      "basis": "Activos congelados en la media 2025. No hay proyeccion de poblacion 15-74 ni de actividad en el repositorio (D-3). No es una expectativa."
+    },
+    "hours_per_worker": {
+      "type": "supuesto",
+      "rule": "hold_initial",
+      "basis": "Horas por ocupado congeladas en 2025."
+    },
+    "export_growth_pct": {
+      "type": "supuesto",
+      "rule": "constant",
+      "amount": 0.6,
+      "basis": "Cierre de P1-D: igual a g_A central para que X/Y no derive con activos y horas constantes. No es una prevision de demanda exterior."
+    },
+    "export_growth_ref_pct": {
+      "type": "supuesto",
+      "rule": "constant",
+      "amount": 0.6,
+      "basis": "Igual al crecimiento exterior supuesto: la demanda exterior no impulsa la brecha en la base."
+    },
+    "external_rate_change_pp": {
+      "type": "supuesto",
+      "rule": "constant",
+      "amount": 0.0,
+      "basis": "Condiciones externas de tipos iguales a 2025. Decision de escenario, no prevision."
+    },
+    "sfa_pct_gdp": {
+      "type": "supuesto",
+      "rule": "constant",
+      "amount": 0.0,
+      "basis": "spec 3.10, central 0. En 2025 el ajuste observado fue positivo y la media historica es +0,42 % del PIB."
+    },
+    "extraordinary_spending_pct_gdp": {
+      "type": "supuesto",
+      "rule": "constant",
+      "amount": 0.0,
+      "basis": "Sin gasto extraordinario declarado."
+    }
+  },
+  "shocks": {}
+}

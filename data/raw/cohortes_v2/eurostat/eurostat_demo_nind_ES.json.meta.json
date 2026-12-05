@@ -1,0 +1,14 @@
+{
+  "id": "eurostat_demo_nind_matrimonio",
+  "grupo": "cohortes_v2",
+  "organismo": "Eurostat (fuente: INE)",
+  "fichero": "data/raw/cohortes_v2/eurostat/eurostat_demo_nind_ES.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_nind?format=JSON&lang=EN&geo=ES",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_nind?format=JSON&lang=EN&geo=ES",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T19:36:46Z",
+  "tamano_bytes": 8718,
+  "sha256": "1ff17eef751645fe70467c1a2cd83c06c296465dacaf34ff08aa244133551e20",
+  "motivo": "Diferencia de edad entre conyuges (edad media al primer matrimonio por sexo)."
+}

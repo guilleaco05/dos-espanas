@@ -1,0 +1,20 @@
+{
+  "id": "ine_prop_36643",
+  "grupo": "demografia y mercado laboral",
+  "tipo": "datos",
+  "organismo": "INE",
+  "fichero": "data/raw/demografia/ine/ine_prop_36643_poblacion_sexo_edad.csv",
+  "url_peticion": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36643.csv",
+  "url_final": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36643.csv",
+  "http_status": 200,
+  "http_last_modified": "Wed, 17 Jun 2026 09:39:57 GMT",
+  "fecha_descarga_utc": "2026-11-28T17:19:45Z",
+  "tamano_bytes": 578792,
+  "sha256": "a9d5023d58b6616d3f8aa432f74a3147673cda9e61955a2aa08f7be6f75b5ac7",
+  "motivo": "Proyecciones de Poblacion 2026-2076, escenario central.",
+  "filas": 15606,
+  "periodos": [
+    "2026",
+    "2076"
+  ]
+}

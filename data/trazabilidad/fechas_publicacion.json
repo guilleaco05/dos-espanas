@@ -1,0 +1,941 @@
+{
+  "descripcion": "Fechas de publicacion verificables y desconocidas. No sustituye ni modifica originales ni panel.",
+  "generado_por": "scripts/trazabilidad_fechas.py",
+  "comunicados": {
+    "ine_ecp_3t26": {
+      "organismo": "INE",
+      "url": "https://www.ine.es/dyngs/Prensa/es/ECP3T26.htm",
+      "fecha_publicacion": "2026-11-12",
+      "texto_de_la_fecha": "12 de noviembre de 2026",
+      "observacion_del_comunicado": "Datos provisionales a 1 de octubre de 2026",
+      "consultado": "2026-11-28",
+      "metodo": "lectura automatizada de la pagina oficial; la pagina no se ha archivado"
+    },
+    "ine_ipva_2024": {
+      "organismo": "INE",
+      "url": "https://www.ine.es/dyngs/Prensa/IPVA2024.htm",
+      "fecha_publicacion": "2026-05-11",
+      "texto_de_la_fecha": "11 de mayo de 2026",
+      "observacion_del_comunicado": "Estadistica experimental; variacion anual 2024: 3,5%",
+      "consultado": "2026-11-28",
+      "metodo": "lectura automatizada de la pagina oficial; la pagina no se ha archivado"
+    },
+    "ine_cna_2025": {
+      "organismo": "INE",
+      "url": "https://www.ine.es/dyngs/Prensa/CNA2025.htm",
+      "fecha_publicacion": "2026-09-18",
+      "texto_de_la_fecha": "18 de septiembre de 2026",
+      "observacion_del_comunicado": "PIB 2025 de 1.690.012 M EUR, estimacion avance",
+      "consultado": "2026-11-28",
+      "metodo": "lectura automatizada de la pagina oficial; la pagina no se ha archivado"
+    }
+  },
+  "observaciones_con_comunicado": [
+    {
+      "serie": "ECP355533",
+      "fichero": "data/raw/core/ine/ine_ECP355533_hogares_trimestral.json",
+      "periodo": "2026-10-01",
+      "valor_comprobado_en_original": 19953529.0,
+      "estado": "verificada",
+      "fecha_publicacion": "2026-11-12",
+      "fecha_del_comunicado": "2026-11-12",
+      "comunicado": "ine_ecp_3t26",
+      "motivo": "mismo organismo, operacion, fecha de referencia y cifra"
+    },
+    {
+      "serie": "ECP320",
+      "fichero": "data/raw/core/ine/ine_ECP320_poblacion_trimestral.json",
+      "periodo": "2026-10-01",
+      "valor_comprobado_en_original": 49935642.0,
+      "estado": "verificada",
+      "fecha_publicacion": "2026-11-12",
+      "fecha_del_comunicado": "2026-11-12",
+      "comunicado": "ine_ecp_3t26",
+      "motivo": "mismo organismo, operacion, fecha de referencia y cifra"
+    },
+    {
+      "serie": "IPVA5016",
+      "fichero": "data/raw/core/ine/ine_IPVA5016_variacion_anual_alquiler.json",
+      "periodo": "2024",
+      "valor_comprobado_en_original": 3.5,
+      "estado": "verificada",
+      "fecha_publicacion": "2026-05-11",
+      "fecha_del_comunicado": "2026-05-11",
+      "comunicado": "ine_ipva_2024",
+      "motivo": "mismo organismo, operacion, anio y cifra"
+    },
+    {
+      "serie": "IPVA4962",
+      "fichero": "data/raw/core/ine/ine_IPVA4962_indice_alquiler.json",
+      "periodo": "2024",
+      "valor_comprobado_en_original": 122.92,
+      "estado": "comunicado_relacionado",
+      "fecha_publicacion": null,
+      "fecha_del_comunicado": "2026-05-11",
+      "comunicado": "ine_ipva_2024",
+      "motivo": "el comunicado cita la variacion anual, no el nivel del indice"
+    },
+    {
+      "serie": "core_v2:gdp_nominal_meur",
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "periodo": "2025",
+      "valor_comprobado_en_original": 1690012.0,
+      "estado": "comunicado_relacionado",
+      "fecha_publicacion": null,
+      "fecha_del_comunicado": "2026-09-18",
+      "comunicado": "ine_cna_2025",
+      "motivo": "misma cifra publicada por el INE; la observacion usada procede de Eurostat, otro canal"
+    }
+  ],
+  "candidatas_no_verificadas": [
+    {
+      "serie": "DTNPDE2010_P00000_PS_APU",
+      "periodo": "2026-Q2",
+      "estado": "no_verificada",
+      "fecha_publicacion": null,
+      "fecha_candidata": "2026-09-30",
+      "url": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-banco-espana/deuda-aapp-2026t2.html",
+      "motivo": "la fecha solo aparecio en un resumen automatico, no en el texto literal; la cifra exacta 1.762.936 no figura (el resumen cita 1.763 miles de millones)"
+    }
+  ],
+  "resumen": {
+    "ficheros_originales": 32,
+    "con_difusion_de_conjunto_verificada": 21,
+    "observaciones_con_fecha_publicacion_verificada": 3,
+    "series_observadas_core_v2": 58,
+    "observaciones_core_v2": 1691,
+    "observaciones_core_v2_con_fecha_publicacion_verificada": 0
+  },
+  "originales": [
+    {
+      "fichero": "data/raw/pilot/ine/ine_CNTR6548_pib_nominal_trimestral.json",
+      "organismo": "INE",
+      "sha256": "d289a98fd48a0c2199031a88657403a6ad26d42f63d3d1c800bd630375d1ae8b",
+      "fecha_descarga_utc": "2026-11-27T18:00:53Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/pilot/ine/ine_tabla_67823_metadatos_series.json",
+      "organismo": "INE",
+      "sha256": "aa77d6e5d7f8f9f1a823adb3a40f95ee1ba357319b41dbbf0aa1b5dfee1a7e0c",
+      "fecha_descarga_utc": "2026-11-27T18:00:53Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/pilot/ine/ine_catalogo_unidades.json",
+      "organismo": "INE",
+      "sha256": "ae6988892bad98952e75c5c959d95ffba74030687ebd1acbd501881235cb06a4",
+      "fecha_descarga_utc": "2026-11-27T18:00:54Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/pilot/ine/ine_catalogo_escalas.json",
+      "organismo": "INE",
+      "sha256": "e7e560879f7c220c210f6055f12832d4ae3e7dab8e37c126377c168074beb830",
+      "fecha_descarga_utc": "2026-11-27T18:00:54Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/pilot/bde/bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json",
+      "organismo": "Banco de Espana",
+      "sha256": "1616bc2eda2ff6e1b8dcd6c64d810b0bbfe26417a11b9cefef89aec3c65c6bcc",
+      "fecha_descarga_utc": "2026-11-27T18:00:54Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/pilot/bde/bde_DTNPDE2010_P00000_PS_APU_deuda_pde_trimestral.json",
+      "organismo": "Banco de Espana",
+      "sha256": "16d6b221c8021d63aedebc33b17a9507c5b8aef3e6ba53c31c4e57db203a353a",
+      "fecha_descarga_utc": "2026-11-27T18:00:54Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/pilot/eurostat/eurostat_namq_10_gdp_ES_B1GQ_CP_MEUR_NSA.json",
+      "organismo": "Eurostat",
+      "sha256": "f25be11a635590ab792699e78c4687e34dec43fe92ca585975af397c451b526c",
+      "fecha_descarga_utc": "2026-11-27T18:00:54Z",
+      "difusion_conjunto": "2026-11-25T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-25T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/pilot/eurostat/eurostat_gov_10dd_edpt1_ES_S13_GD_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "sha256": "33c429faf146ca392cd31d311c9a757c82265f8e37b675e91935475f32e015bf",
+      "fecha_descarga_utc": "2026-11-27T18:00:54Z",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-10-21T11:00:00+0200",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "organismo": "Eurostat",
+      "sha256": "063875113f1273d1aed15290fbeee54a3081c4f9a0d354cfdd4c2492cfb5a286",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-27T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "organismo": "Eurostat",
+      "sha256": "80ebece500262b15a9e24e1611ad0889409ee5fb937951613d5f94aebb04ba1f",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-27T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_PD20_EUR.json",
+      "organismo": "Eurostat",
+      "sha256": "835cc04341989ad64d244c2f06808ed282b48de1a24c3f48444613524612ba22",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-27T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_lp_ulc_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "df91e7da99493b788cd7c89aa2286bf430d97d1c02dce045686e0cac23c59806",
+      "fecha_descarga_utc": "2026-11-28T11:04:40Z",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-27T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_lfsi_emp_a_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "574bbc57155781580d55e2df0f619206488d2a8b2094a0bad5aef33f55b0652a",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "difusion_conjunto": "2026-11-06T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-06T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_lfsa_egan_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "85381b6165ac97c21034b2364e0b4122dd860059e3195e40322c8a2a1e5635bf",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "difusion_conjunto": "2026-10-30T11:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-10-30T11:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_une_rt_a_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "4e9df4fa20bf4c9fc3bf0114dcac9625f03d0706a42e4e14bcaf0ae883210bb0",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "difusion_conjunto": "2026-11-06T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-06T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hicp_aind_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "381ce82101b5f38e7bfbf9e8c9d1c76c73e70916a2800b1dbf74c3867a1d57c7",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "difusion_conjunto": "2026-02-06T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-02-06T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "sha256": "524aff31ccbd8786863646c297ac12677851e0a145ed60e099ef9a62558f9d53",
+      "fecha_descarga_utc": "2026-11-28T11:04:41Z",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-10-21T11:00:00+0200",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_nasa_10_nf_tr_ES_S14.json",
+      "organismo": "Eurostat",
+      "sha256": "0915ff8abab2cdd910d760719cf23705e1b069b71fa32a0f817590e6908d19b9",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "difusion_conjunto": "2026-11-16T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-16T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_pjan_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "bafa2e92690e64eedf50ea386f6e01869773ff88624fd18c54247835f5fc1bcf",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "difusion_conjunto": "2026-11-26T11:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-26T11:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "86087b1cc987a49568a5ac19400be643c3c2fa993acfbd3b3349857ab9344eca",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "difusion_conjunto": "2026-11-26T11:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-26T11:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_lfst_hhnhtych_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "3ae376ba987cc6fe27c0e91929c592c83499499313b970a9ea6f3a94677eb3d7",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "difusion_conjunto": "2026-09-10T23:00:00+0200",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-09-10T23:00:00+0200",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hpi_a_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "7a2b563af439a61a0c9a2d45efeaa1c58631d65d5f9a46621937fcca717f06d6",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "difusion_conjunto": "2026-10-01T11:00:00+0200",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-10-01T11:00:00+0200",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_sts_cobp_a_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "2dafb8f74b5e8daf4eb64328f0fe2efebe72d4d9293ab4943e787e404fe86ef4",
+      "fecha_descarga_utc": "2026-11-28T11:04:42Z",
+      "difusion_conjunto": "2026-11-21T11:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-21T11:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/eurostat/eurostat_irt_lt_mcby_a_ES.json",
+      "organismo": "Eurostat",
+      "sha256": "e33e084d3cbc58020c9fc23f40fe62aa2dbd4d626a7f351b34d3e2408aa26b0b",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "difusion_conjunto": "2026-02-25T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-02-25T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/ine/ine_ECP355533_hogares_trimestral.json",
+      "organismo": "INE",
+      "sha256": "fae5690b3b17ec058e3755ab2b049be7a95f51d82cdd969b1b1d220c1a7d20b1",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/ine/ine_ECP320_poblacion_trimestral.json",
+      "organismo": "INE",
+      "sha256": "4f39910737006ce6c7e32584572335711f0e6b7787e9d4b3b5e94506690f1251",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/ine/ine_IPVA4962_indice_alquiler.json",
+      "organismo": "INE",
+      "sha256": "e80610653b12753f8fc2027c3c702be49c4d6c5125d73e31040673dab3198de4",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/ine/ine_IPVA5016_variacion_anual_alquiler.json",
+      "organismo": "INE",
+      "sha256": "e29ea2eb34453eb98151e362097a5fde7b5b7811424575a3db832afd8dd83b07",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core/ine/ine_CENSO1527219_viviendas_censo_2011.json",
+      "organismo": "INE",
+      "sha256": "dd95f7ead48f12f05652d80518a0654ff245f0c3f140e2aea44beae6072e2e51",
+      "fecha_descarga_utc": "2026-11-28T11:04:43Z",
+      "difusion_conjunto": null,
+      "estado_difusion_conjunto": "desconocida",
+      "evidencia_difusion_conjunto": null,
+      "campo_updated": null,
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "sha256": "8911cee0a42d4d099bffcbe3b224f050e2ca31bf7000ac082739d20014a158e1",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "difusion_conjunto": "2026-10-21T13:00:00+0200",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-10-21T23:00:00+0200",
+      "updated_difiere_de_la_difusion": true
+    },
+    {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "organismo": "Eurostat",
+      "sha256": "964305d295e0ea7df57f54ba556e2e1f81633669fd6fd175b6fb3c22d2fefe72",
+      "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+      "difusion_conjunto": "2026-11-05T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-05T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    },
+    {
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "organismo": "Eurostat",
+      "sha256": "942d451cceb08b844b4cdb8a763ba3a03d502a945f14aa2c362fa25f81c9917b",
+      "fecha_descarga_utc": "2026-11-28T11:14:05Z",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "estado_difusion_conjunto": "verificada",
+      "evidencia_difusion_conjunto": "extension.annotation DISSEMINATION_TIMESTAMP_DATA del original",
+      "campo_updated": "2026-11-27T23:00:00+0100",
+      "updated_difiere_de_la_difusion": false
+    }
+  ],
+  "core_v2": {
+    "gdp_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": [
+        {
+          "periodo": "2025",
+          "comunicado": "ine_cna_2025",
+          "fecha_del_comunicado": "2026-09-18"
+        }
+      ]
+    },
+    "gdp_real_meur_clv20": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gdp_deflator_index_2020": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_PD20_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "household_consumption_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "household_consumption_real_meur_clv20": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "final_consumption_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gov_consumption_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gov_consumption_real_meur_clv20": {
+      "observaciones": 31,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gfcf_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gfcf_real_meur_clv20": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gross_capital_formation_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_nama_10_gdp_ES_P3S13_P5G.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "exports_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "imports_nominal_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "exports_real_meur_clv20": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "imports_real_meur_clv20": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CLV20_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "compensation_employees_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_gdp_ES_CP_MEUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "employment_ths": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_lfsa_egan_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-30T11:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "unemployment_ths": {
+      "observaciones": 17,
+      "fichero": "data/raw/core/eurostat/eurostat_une_rt_a_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-06T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "unemployment_rate_pct": {
+      "observaciones": 17,
+      "fichero": "data/raw/core/eurostat/eurostat_une_rt_a_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-06T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "compensation_per_employee_eur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_lp_ulc_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "hours_per_worker": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_lp_ulc_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "productivity_per_hour_index_2020": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nama_10_lp_ulc_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-27T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "hicp_headline_pct": {
+      "observaciones": 30,
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hicp_aind_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-02-06T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "hicp_core_pct": {
+      "observaciones": 24,
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hicp_aind_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-02-06T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "hicp_rent_pct": {
+      "observaciones": 30,
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hicp_aind_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-02-06T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "long_rate_10y_pct": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_irt_lt_mcby_a_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-02-25T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gov_revenue_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_expenditure_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_net_lending_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_interest_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_vat_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-05T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gov_pit_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-05T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gov_cit_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-05T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gov_social_contributions_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_social_benefits_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_compensation_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_final_consumption_main_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_subsidies_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "gov_investment_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_gov_10a_main_ES_S13_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "cofog_total_meur": {
+      "observaciones": 30,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T13:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "cofog_defence_meur": {
+      "observaciones": 30,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T13:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "cofog_health_meur": {
+      "observaciones": 30,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T13:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "cofog_education_meur": {
+      "observaciones": 30,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T13:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "cofog_social_protection_meur": {
+      "observaciones": 30,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T13:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "cofog_old_age_meur": {
+      "observaciones": 30,
+      "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-21T13:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "household_disposable_income_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nasa_10_nf_tr_ES_S14.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-16T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "household_saving_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_nasa_10_nf_tr_ES_S14.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-16T23:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "population_jan": {
+      "observaciones": 32,
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-26T11:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "births": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-26T11:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "deaths": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-26T11:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "net_migration": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_demo_gind_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-26T11:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "households_lfs_ths": {
+      "observaciones": 16,
+      "fichero": "data/raw/core/eurostat/eurostat_lfst_hhnhtych_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-09-10T23:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "house_price_index_2015": {
+      "observaciones": 20,
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hpi_a_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-01T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "house_price_growth_pct": {
+      "observaciones": 19,
+      "fichero": "data/raw/core/eurostat/eurostat_prc_hpi_a_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-10-01T11:00:00+0200",
+      "comunicados_relacionados": []
+    },
+    "housing_permits_ths": {
+      "observaciones": 21,
+      "fichero": "data/raw/core/eurostat/eurostat_sts_cobp_a_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-21T11:00:00+0100",
+      "comunicados_relacionados": []
+    },
+    "gov_debt_meur": {
+      "observaciones": 31,
+      "fichero": "data/raw/pilot/bde/bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": null,
+      "comunicados_relacionados": []
+    },
+    "rent_index_ipva": {
+      "observaciones": 14,
+      "fichero": "data/raw/core/ine/ine_IPVA4962_indice_alquiler.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": null,
+      "comunicados_relacionados": [
+        {
+          "periodo": "2024",
+          "comunicado": "ine_ipva_2024",
+          "fecha_del_comunicado": "2026-05-11"
+        }
+      ]
+    },
+    "population_total_pjan": {
+      "observaciones": 31,
+      "fichero": "data/raw/core/eurostat/eurostat_demo_pjan_ES.json",
+      "fecha_publicacion_por_observacion": null,
+      "estado_fecha_publicacion": "desconocida",
+      "difusion_conjunto": "2026-11-26T11:00:00+0100",
+      "comunicados_relacionados": []
+    }
+  }
+}

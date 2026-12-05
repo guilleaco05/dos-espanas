@@ -1,0 +1,16 @@
+{
+  "id": "ec_ageing_report_2024_fichas",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Comision Europea (DG ECFIN y Ageing Working Group)",
+  "fichero": "data/raw/pensiones/comision_europea/ec_ageing_report_2024_country_fiches.xlsx",
+  "url_peticion": "https://economy-finance.ec.europa.eu/document/download/e248db46-f876-4e72-8821-efae678e81ea_en?filename=2024_Ageing_Report-Statistical_annex_all_countryfiches.xlsx",
+  "url_final": "https://economy-finance.ec.europa.eu/document/download/e248db46-f876-4e72-8821-efae678e81ea_en?filename=2024_Ageing_Report-Statistical_annex_all_countryfiches.xlsx",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:30Z",
+  "tamano_bytes": 11840707,
+  "sha256": "8453dfda8db0ad253d3965cd85490c30e4b5d0598eb6c2ffa4adbf23ab45bb7f",
+  "motivo": "Proyeccion oficial de gasto en pensiones (referencia).",
+  "hoja_exigida": "ESb"
+}

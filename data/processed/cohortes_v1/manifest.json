@@ -1,0 +1,22 @@
+{
+  "dataset": "cohortes_v1",
+  "script": "scripts/cohortes_normaliza.py",
+  "ficheros_sha256": {
+    "mortalidad_ine.csv": "770b6a81312a1fbea2691a42490a8f67c79cb23aee1a51182a4d764a830759af",
+    "movimientos_anuales.csv": "b9509ea4f2b39d1fb15de84064360c428acb44d432fd75429218abcdb38694d0",
+    "plantilla_anual.csv": "5acd00d7cbcb894600732208796bcfd66e0406a42c887e84a3ba40c619ff7b0a",
+    "altas_sexo_2026_09.csv": "33b49f5cc4a6a61fc6f3d6cf6b7e29b910ae147a3e1a74351981a8187574f7e7",
+    "salarios_precios.csv": "8bb7fa39e593169b747692891bacdf777082d57abc75d5903981a866358faf8c",
+    "ageing_report_nuevas.csv": "fc13d3e9a9c9703d58c0e8b5165594854b79795777d8b4cb2e587761e6b61ff5",
+    "descomposicion_observada.csv": "728b48272dc2ab6e1699f8b6cc55de89264541a09f653348f58bf5e955db41c6"
+  },
+  "originales": {
+    "data/raw/cohortes/ine/ine_prop_36774_mortalidad_proyectada.csv": "594b3100b8102e0a4d8bcda5fd27de0702ced8aa9c8311d00af30ded3854a823",
+    "data/raw/pensiones/seg_social/ss_libro_pensiones_202610.xlsx": "4f3bacb5c032654113515dc9bd692a9b1d2b4d17f6e490c94518833b95e880e8",
+    "data/raw/pensiones/comision_europea/ec_ageing_report_2024_country_fiches.xlsx": "8453dfda8db0ad253d3965cd85490c30e4b5d0598eb6c2ffa4adbf23ab45bb7f"
+  },
+  "otras_entradas": [
+    "data/processed/core_v2 (salarios y precios)",
+    "data/processed/pensiones_v1/composition_samples.csv"
+  ]
+}

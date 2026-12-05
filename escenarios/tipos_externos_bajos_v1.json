@@ -1,0 +1,14 @@
+{
+  "extends": "tecnico_constante_v1.json",
+  "id": "tipos_externos_bajos_v1",
+  "label": "SUPUESTO ALTERNATIVO: tipos externos -1 pp",
+  "description": "Variante ilustrativa sobre el escenario tecnico. No es una prevision.",
+  "series": {
+    "external_rate_change_pp": {
+      "type": "supuesto",
+      "rule": "constant",
+      "basis": "Hipotesis ilustrativa, no es proyeccion oficial.",
+      "amount": -1.0
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ine_prop_36652",
+  "grupo": "demografia y mercado laboral",
+  "tipo": "datos",
+  "organismo": "INE",
+  "fichero": "data/raw/demografia/ine/ine_prop_36652_sensibilidad.csv",
+  "url_peticion": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36652.csv",
+  "url_final": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36652.csv",
+  "http_status": 200,
+  "http_last_modified": "Wed, 17 Jun 2026 09:39:57 GMT",
+  "fecha_descarga_utc": "2026-11-28T17:19:47Z",
+  "tamano_bytes": 7407818,
+  "sha256": "16e05343657d5629f9b549154408e0d2833a454c0d28ba46f8b9b2c33bd763b5",
+  "motivo": "Analisis de sensibilidad de las Proyecciones de Poblacion.",
+  "filas": 124848,
+  "periodos": [
+    "2026",
+    "2076"
+  ]
+}

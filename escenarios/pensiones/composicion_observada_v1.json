@@ -1,0 +1,20 @@
+{
+  "id": "composicion_observada_v1",
+  "extends": "pensiones_central_v1.json",
+  "label": "SUPUESTO: efecto composicion observado mantenido. NO es una prevision ni una politica de ningun partido",
+  "description": "efecto composicion observado mantenido",
+  "pension_block": {
+    "basis": "El efecto composicion estimado 2024-2026 se mantiene hasta 2046.",
+    "composition": {
+      "long_run_pct": 1.166,
+      "convergence_year": 2036
+    },
+    "revaluation": {
+      "extra_pp": 0.0,
+      "floor_pct": 0.0
+    },
+    "coverage": {
+      "retirement_change_pct": 0.0
+    }
+  }
+}

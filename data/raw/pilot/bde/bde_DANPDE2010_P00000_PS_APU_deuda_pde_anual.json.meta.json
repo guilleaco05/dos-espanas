@@ -1,0 +1,67 @@
+{
+    "piloto":  "P0.1.1",
+    "organismo":  "Banco de Espana",
+    "indicador":  "general_government_debt_pde_nominal",
+    "codigo_oficial":  "DANPDE2010_P00000_PS_APU",
+    "fichero":  "data/raw/pilot/bde/bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json",
+    "url_peticion":  "https://app.bde.es/bierest/resources/srdatosapp/listaSeries?idioma=es\u0026series=DANPDE2010_P00000_PS_APU\u0026rango=MAX",
+    "url_final":  "https://app.bde.es/bierest/resources/srdatosapp/listaSeries?idioma=es\u0026series=DANPDE2010_P00000_PS_APU\u0026rango=MAX",
+    "redirecciones":  "no",
+    "fecha_descarga_utc":  "2026-11-27T18:00:54Z",
+    "latencia_ms":  112,
+    "http_status":  200,
+    "tipo_contenido":  "application/json;charset=UTF-8",
+    "content_encoding":  "gzip",
+    "last_modified":  "",
+    "etag":  "",
+    "tamano_bytes":  2782,
+    "sha256":  "1616bc2eda2ff6e1b8dcd6c64d810b0bbfe26417a11b9cefef89aec3c65c6bcc",
+    "frecuencia":  "anual",
+    "unidad":  "millones de euros (exponente 6)",
+    "estado":  "Sin flag de estado por observacion en la respuesta JSON. El catalogo oficial de series declara la serie como FINAL.",
+    "notas":  "PDE (SEC 2010). AAPP. Deuda PDE. Total. Serie anual BE_2_9.2. Codigo localizado en el catalogo oficial catalogo_be.csv (columna \"Nombre de la serie \"), no inferido.",
+    "primera_observacion":  "1995-01-01",
+    "ultima_observacion":  "2025-01-01",
+    "numero_observaciones":  31,
+    "codificacion_declarada":  null,
+    "codificacion_real":  "UTF-8",
+    "metadatos_api":  [
+                          {
+                              "titulo":  "Nombre",
+                              "descripcion":  "PDE (SEC 2010). AAPP. Deuda PDE. Total"
+                          },
+                          {
+                              "titulo":  "Descripción",
+                              "descripcion":  "PDE2010.ADMINISTRACIONES PUBLICAS ADMINISTRACIONES PUBLICAS DEUDA SEGUN PROTOCOLO DE DEFICIT EXCESIVO"
+                          },
+                          {
+                              "titulo":  "Unidades",
+                              "descripcion":  "Millones de euros"
+                          },
+                          {
+                              "titulo":  "Decimales",
+                              "descripcion":  "0"
+                          },
+                          {
+                              "titulo":  "Número de observaciones",
+                              "descripcion":  "31"
+                          },
+                          {
+                              "titulo":  "Primer valor",
+                              "descripcion":  "[1995] 283.457M  EUR"
+                          },
+                          {
+                              "titulo":  "Último valor",
+                              "descripcion":  "[2025] 1.698.355M  EUR"
+                          },
+                          {
+                              "titulo":  "Valor mínimo",
+                              "descripcion":  "[1995] 283.457M  EUR"
+                          },
+                          {
+                              "titulo":  "Valor máximo",
+                              "descripcion":  "[2025] 1.698.355M  EUR"
+                          }
+                      ],
+    "unidad_declarada_api":  "Millones de euros"
+}

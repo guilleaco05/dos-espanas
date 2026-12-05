@@ -1,0 +1,1439 @@
+﻿year,variable_id,value,unit,source_file,source_code,origin
+1995,gdp_nominal_meur,469819.9,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+1995,gdp_real_meur_clv20,763631,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+1995,gdp_deflator_index_2020,61.524,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+1995,final_consumption_nominal_meur,369179.9,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+1995,household_consumption_nominal_meur,286609.5,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+1995,household_consumption_real_meur_clv20,463089,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+1995,gfcf_nominal_meur,102875.5,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+1995,gfcf_real_meur_clv20,149526,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+1995,exports_nominal_meur,102731.6,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+1995,imports_nominal_meur,107891.6,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+1995,compensation_employees_meur,224356.7,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+1995,employment_ths,12482.5,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+1995,compensation_per_employee_eur,20264,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+1995,hours_per_worker,1735.9,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+1995,labour_productivity_per_hour_index_2020,85.955,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+1995,unit_labour_cost_index_2020,62.322,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+1995,gov_revenue_meur,175363.7,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+1995,gov_expenditure_meur,207280.2,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+1995,gov_net_lending_meur,-31916.5,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+1995,gov_interest_meur,23212.4,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+1995,gov_primary_balance_meur,-8704.1,millones EUR,-,B9 + D41PAY,derivada
+1995,gov_debt_meur,283457,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+1995,gov_debt_gdp_pct,60.33311914,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+1995,gov_deficit_gdp_pct,-6.793347834,% del PIB,-,B9 / PIB,derivada
+1995,gov_primary_balance_gdp_pct,-1.852646088,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+1995,gov_revenue_gdp_pct,37.32572843,% del PIB,-,TR / PIB,derivada
+1995,gov_expenditure_gdp_pct,44.11907627,% del PIB,-,TE / PIB,derivada
+1995,population_jan,39639726,personas,eurostat_demo_gind_ES.json,JAN,dato original
+1995,births,363469,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+1995,deaths,346227,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+1995,net_migration,151406,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+1995,population_0_14,6685842,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+1995,population_15_64,27017523,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+1995,population_65_plus,5936361,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+1995,population_total_pjan,39639726,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+1995,long_term_interest_rate_pct,11.27,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+1996,gdp_nominal_meur,506096.6,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+1996,gdp_real_meur_clv20,783542,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+1996,gdp_deflator_index_2020,64.591,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+1996,gdp_real_growth_pct,2.607411171,% anual,-,derivada de gdp_real_meur_clv20,derivada
+1996,gdp_deflator_growth_pct,4.985046486,% anual,-,derivada de gdp_deflator_index_2020,derivada
+1996,final_consumption_nominal_meur,394328,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+1996,household_consumption_nominal_meur,306075.3,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+1996,household_consumption_real_meur_clv20,474568,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+1996,gfcf_nominal_meur,109803,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+1996,gfcf_real_meur_clv20,153265,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+1996,exports_nominal_meur,116772.2,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+1996,imports_nominal_meur,117539.2,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+1996,compensation_employees_meur,240546.6,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+1996,employment_ths,12778.6,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+1996,compensation_per_employee_eur,21344.7,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+1996,hours_per_worker,1740.4,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+1996,labour_productivity_per_hour_index_2020,86.714,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+1996,unit_labour_cost_index_2020,63.583,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+1996,cpi_headline_pct,3.6,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+1996,rent_price_growth_hicp_pct,8,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+1996,gov_revenue_meur,187242.3,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+1996,gov_expenditure_meur,216929.3,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+1996,gov_net_lending_meur,-29687,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+1996,gov_interest_meur,25462.9,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+1996,gov_primary_balance_meur,-4224.1,millones EUR,-,B9 + D41PAY,derivada
+1996,gov_debt_meur,319976,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+1996,gov_debt_gdp_pct,63.22429354,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+1996,gov_deficit_gdp_pct,-5.865876198,% del PIB,-,B9 / PIB,derivada
+1996,gov_primary_balance_gdp_pct,-0.8346430306,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+1996,gov_revenue_gdp_pct,36.99734399,% del PIB,-,TR / PIB,derivada
+1996,gov_expenditure_gdp_pct,42.86322018,% del PIB,-,TE / PIB,derivada
+1996,population_jan,39808374,personas,eurostat_demo_gind_ES.json,JAN,dato original
+1996,births,362626,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+1996,deaths,351449,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+1996,net_migration,151778,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+1996,population_0_14,6493245,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+1996,population_15_64,27214618,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+1996,population_65_plus,6100511,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+1996,population_total_pjan,39808374,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+1996,long_term_interest_rate_pct,8.74,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+1997,gdp_nominal_meur,520533.1,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+1997,gdp_real_meur_clv20,811650,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+1997,gdp_deflator_index_2020,64.133,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+1997,gdp_real_growth_pct,3.587299724,% anual,-,derivada de gdp_real_meur_clv20,derivada
+1997,gdp_deflator_growth_pct,-0.709077116,% anual,-,derivada de gdp_deflator_index_2020,derivada
+1997,final_consumption_nominal_meur,401729.6,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+1997,household_consumption_nominal_meur,313502.8,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+1997,household_consumption_real_meur_clv20,488076,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+1997,gfcf_nominal_meur,115238.8,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+1997,gfcf_real_meur_clv20,161732,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+1997,exports_nominal_meur,133860.7,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+1997,imports_nominal_meur,132793.5,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+1997,compensation_employees_meur,252465.7,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+1997,employment_ths,13268,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+1997,compensation_per_employee_eur,21251.5,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+1997,hours_per_worker,1743.2,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+1997,labour_productivity_per_hour_index_2020,86.449,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+1997,unit_labour_cost_index_2020,65.212,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+1997,cpi_headline_pct,1.9,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+1997,rent_price_growth_hicp_pct,6.5,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+1997,gov_revenue_meur,195858.8,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+1997,gov_expenditure_meur,215947.1,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+1997,gov_net_lending_meur,-20088.3,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+1997,gov_interest_meur,23613.9,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+1997,gov_primary_balance_meur,3525.6,millones EUR,-,B9 + D41PAY,derivada
+1997,gov_debt_meur,333627,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+1997,gov_debt_gdp_pct,64.09333047,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+1997,gov_deficit_gdp_pct,-3.859178216,% del PIB,-,B9 / PIB,derivada
+1997,gov_primary_balance_gdp_pct,0.6773056315,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+1997,gov_revenue_gdp_pct,37.62657937,% del PIB,-,TR / PIB,derivada
+1997,gov_expenditure_gdp_pct,41.48575758,% del PIB,-,TE / PIB,derivada
+1997,population_jan,39971329,personas,eurostat_demo_gind_ES.json,JAN,dato original
+1997,births,369035,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+1997,deaths,349521,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+1997,net_migration,152606,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+1997,population_0_14,6325077,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+1997,population_15_64,27397060,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+1997,population_65_plus,6249192,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+1997,population_total_pjan,39971329,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+1997,long_term_interest_rate_pct,6.4,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+1998,gdp_nominal_meur,552906.5,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+1998,gdp_real_meur_clv20,846567,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+1998,gdp_deflator_index_2020,65.312,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+1998,gdp_real_growth_pct,4.301977453,% anual,-,derivada de gdp_real_meur_clv20,derivada
+1998,gdp_deflator_growth_pct,1.838367143,% anual,-,derivada de gdp_deflator_index_2020,derivada
+1998,final_consumption_nominal_meur,422952.9,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+1998,household_consumption_nominal_meur,330134.2,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+1998,household_consumption_real_meur_clv20,509677,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+1998,gfcf_nominal_meur,128735.4,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+1998,gfcf_real_meur_clv20,179141,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+1998,exports_nominal_meur,144584.4,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+1998,imports_nominal_meur,146965,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+1998,compensation_employees_meur,269163.7,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+1998,employment_ths,13806.2,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+1998,compensation_per_employee_eur,21595.8,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+1998,hours_per_worker,1752.4,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+1998,labour_productivity_per_hour_index_2020,85.93,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+1998,unit_labour_cost_index_2020,66.805,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+1998,cpi_headline_pct,1.8,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+1998,rent_price_growth_hicp_pct,5.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+1998,gov_revenue_meur,211986.1,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+1998,gov_expenditure_meur,226510.4,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+1998,gov_net_lending_meur,-14524.3,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+1998,gov_interest_meur,22481.2,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+1998,gov_primary_balance_meur,7956.9,millones EUR,-,B9 + D41PAY,derivada
+1998,gov_debt_meur,346417,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+1998,gov_debt_gdp_pct,62.65381217,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+1998,gov_deficit_gdp_pct,-2.626899847,% del PIB,-,B9 / PIB,derivada
+1998,gov_primary_balance_gdp_pct,1.43910408,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+1998,gov_revenue_gdp_pct,38.34031613,% del PIB,-,TR / PIB,derivada
+1998,gov_expenditure_gdp_pct,40.96721598,% del PIB,-,TE / PIB,derivada
+1998,population_jan,40143449,personas,eurostat_demo_gind_ES.json,JAN,dato original
+1998,births,365193,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+1998,deaths,360511,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+1998,net_migration,155437,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+1998,population_0_14,6185207,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+1998,population_15_64,27545673,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+1998,population_65_plus,6412569,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+1998,population_total_pjan,40143449,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+1998,long_term_interest_rate_pct,4.83,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+1999,gdp_nominal_meur,595242,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+1999,gdp_real_meur_clv20,883891,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+1999,gdp_deflator_index_2020,67.343,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+1999,gdp_real_growth_pct,4.408865453,% anual,-,derivada de gdp_real_meur_clv20,derivada
+1999,gdp_deflator_growth_pct,3.109688878,% anual,-,derivada de gdp_deflator_index_2020,derivada
+1999,final_consumption_nominal_meur,454586,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+1999,household_consumption_nominal_meur,355029,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+1999,household_consumption_real_meur_clv20,534193,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+1999,gfcf_nominal_meur,147267,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+1999,gfcf_real_meur_clv20,196894,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+1999,exports_nominal_meur,157083,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+1999,imports_nominal_meur,168496,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+1999,compensation_employees_meur,290388,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+1999,employment_ths,14619.8,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+1999,compensation_per_employee_eur,22106.3,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+1999,hours_per_worker,1758.4,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+1999,labour_productivity_per_hour_index_2020,85.522,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+1999,unit_labour_cost_index_2020,68.01,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+1999,cpi_headline_pct,2.2,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+1999,rent_price_growth_hicp_pct,3.6,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+1999,gov_revenue_meur,230397,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+1999,gov_expenditure_meur,237779,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+1999,gov_net_lending_meur,-7382,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+1999,gov_interest_meur,20307,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+1999,gov_primary_balance_meur,12925,millones EUR,-,B9 + D41PAY,derivada
+1999,gov_debt_meur,362223,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+1999,gov_debt_gdp_pct,60.8530648,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+1999,gov_deficit_gdp_pct,-1.240167864,% del PIB,-,B9 / PIB,derivada
+1999,gov_primary_balance_gdp_pct,2.171385756,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+1999,gov_revenue_gdp_pct,38.70644209,% del PIB,-,TR / PIB,derivada
+1999,gov_expenditure_gdp_pct,39.94660995,% del PIB,-,TE / PIB,derivada
+1999,population_jan,40303568,personas,eurostat_demo_gind_ES.json,JAN,dato original
+1999,births,380130,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+1999,deaths,371102,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+1999,net_migration,157586,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+1999,population_0_14,6073149,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+1999,population_15_64,27664650,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+1999,population_65_plus,6565769,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+1999,population_total_pjan,40303568,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+1999,long_term_interest_rate_pct,4.73,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2000,gdp_nominal_meur,647569,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2000,gdp_real_meur_clv20,929859,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2000,gdp_deflator_index_2020,69.642,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2000,gdp_real_growth_pct,5.200641256,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2000,gdp_deflator_growth_pct,3.413866326,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2000,final_consumption_nominal_meur,493910,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2000,household_consumption_nominal_meur,386194,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2000,household_consumption_real_meur_clv20,557936,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2000,gfcf_nominal_meur,168191,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2000,gfcf_real_meur_clv20,211978,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2000,exports_nominal_meur,185133,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2000,imports_nominal_meur,204196,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2000,compensation_employees_meur,316163,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2000,employment_ths,15431.9,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2000,compensation_per_employee_eur,22773.1,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2000,hours_per_worker,1753.1,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2000,labour_productivity_per_hour_index_2020,85.858,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2000,unit_labour_cost_index_2020,69.949,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2000,cpi_headline_pct,3.5,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2000,rent_price_growth_hicp_pct,3.8,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2000,gov_revenue_meur,245747,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2000,gov_expenditure_meur,253267,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2000,gov_net_lending_meur,-7520,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2000,gov_interest_meur,20485,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2000,gov_primary_balance_meur,12965,millones EUR,-,B9 + D41PAY,derivada
+2000,gov_debt_meur,374557,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2000,gov_debt_gdp_pct,57.84047723,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2000,gov_deficit_gdp_pct,-1.161266213,% del PIB,-,B9 / PIB,derivada
+2000,gov_primary_balance_gdp_pct,2.002103251,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2000,gov_revenue_gdp_pct,37.94916063,% del PIB,-,TR / PIB,derivada
+2000,gov_expenditure_gdp_pct,39.11042684,% del PIB,-,TE / PIB,derivada
+2000,population_jan,40470182,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2000,births,397632,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2000,deaths,360391,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2000,net_migration,158122,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2000,population_0_14,5991174,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2000,population_15_64,27787317,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2000,population_65_plus,6691691,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2000,population_total_pjan,40470182,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2000,long_term_interest_rate_pct,5.53,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2001,gdp_nominal_meur,700958,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2001,gdp_real_meur_clv20,966301,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2001,gdp_deflator_index_2020,72.54,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2001,gdp_real_growth_pct,3.919088808,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2001,gdp_deflator_growth_pct,4.161281985,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2001,final_consumption_nominal_meur,531170,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2001,household_consumption_nominal_meur,415688,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2001,household_consumption_real_meur_clv20,579942,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2001,gfcf_nominal_meur,181553,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2001,gfcf_real_meur_clv20,220855,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2001,exports_nominal_meur,195405,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2001,imports_nominal_meur,211248,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2001,compensation_employees_meur,336896,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2001,employment_ths,16070.5,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2001,compensation_per_employee_eur,23406.9,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2001,hours_per_worker,1762.7,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2001,labour_productivity_per_hour_index_2020,85.876,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2001,unit_labour_cost_index_2020,71.451,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2001,cpi_headline_pct,2.8,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2001,rent_price_growth_hicp_pct,4.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2001,gov_revenue_meur,266006,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2001,gov_expenditure_meur,269195,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2001,gov_net_lending_meur,-3189,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2001,gov_interest_meur,20815,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2001,gov_primary_balance_meur,17626,millones EUR,-,B9 + D41PAY,derivada
+2001,gov_debt_meur,378883,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2001,gov_debt_gdp_pct,54.0521686,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2001,gov_deficit_gdp_pct,-0.4549487986,% del PIB,-,B9 / PIB,derivada
+2001,gov_primary_balance_gdp_pct,2.514558647,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2001,gov_revenue_gdp_pct,37.94892133,% del PIB,-,TR / PIB,derivada
+2001,gov_expenditure_gdp_pct,38.40387013,% del PIB,-,TE / PIB,derivada
+2001,population_jan,40665545,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2001,births,405313,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2001,deaths,357580,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2001,net_migration,322000,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2001,population_0_14,5944560,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2001,population_15_64,27894335,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2001,population_65_plus,6826650,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2001,population_total_pjan,40665545,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2001,long_term_interest_rate_pct,5.12,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2002,gdp_nominal_meur,749744,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2002,gdp_real_meur_clv20,992927,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2002,gdp_deflator_index_2020,75.508,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2002,gdp_real_growth_pct,2.755456116,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2002,gdp_deflator_growth_pct,4.091535704,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2002,final_consumption_nominal_meur,564317,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2002,household_consumption_nominal_meur,440229,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2002,household_consumption_real_meur_clv20,597973,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2002,gfcf_nominal_meur,196263,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2002,gfcf_real_meur_clv20,229875,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2002,exports_nominal_meur,199164,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2002,imports_nominal_meur,213961,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2002,compensation_employees_meur,358651,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2002,employment_ths,16758.8,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2002,compensation_per_employee_eur,24211.4,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2002,hours_per_worker,1762.2,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2002,labour_productivity_per_hour_index_2020,86.042,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2002,unit_labour_cost_index_2020,73.655,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2002,cpi_headline_pct,3.6,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2002,cpi_core_pct,3.9,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2002,rent_price_growth_hicp_pct,4.2,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2002,gov_revenue_meur,287171,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2002,gov_expenditure_meur,289527,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2002,gov_net_lending_meur,-2356,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2002,gov_interest_meur,19712,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2002,gov_primary_balance_meur,17356,millones EUR,-,B9 + D41PAY,derivada
+2002,gov_debt_meur,384145,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2002,gov_debt_gdp_pct,51.23682217,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2002,gov_deficit_gdp_pct,-0.3142405941,% del PIB,-,B9 / PIB,derivada
+2002,gov_primary_balance_gdp_pct,2.314923494,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2002,gov_revenue_gdp_pct,38.3025406,% del PIB,-,TR / PIB,derivada
+2002,gov_expenditure_gdp_pct,38.61678119,% del PIB,-,TE / PIB,derivada
+2002,population_jan,41035278,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2002,births,417688,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2002,deaths,366046,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2002,net_migration,740918,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2002,population_0_14,5953040,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2002,population_15_64,28101689,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2002,population_65_plus,6980549,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2002,population_total_pjan,41035278,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2002,long_term_interest_rate_pct,4.96,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2003,gdp_nominal_meur,802683,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2003,gdp_real_meur_clv20,1022112,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2003,gdp_deflator_index_2020,78.532,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2003,gdp_real_growth_pct,2.939289595,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2003,gdp_deflator_growth_pct,4.004873656,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2003,final_consumption_nominal_meur,599412,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2003,household_consumption_nominal_meur,465322,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2003,household_consumption_real_meur_clv20,612421,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2003,gfcf_nominal_meur,217719,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2003,gfcf_real_meur_clv20,244995,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2003,exports_nominal_meur,205612,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2003,imports_nominal_meur,223308,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2003,compensation_employees_meur,380011,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2003,employment_ths,17413.7,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2003,compensation_per_employee_eur,24686.1,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2003,hours_per_worker,1751.3,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2003,labour_productivity_per_hour_index_2020,86.294,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2003,unit_labour_cost_index_2020,75.429,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2003,cpi_headline_pct,3.1,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2003,cpi_core_pct,3,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2003,rent_price_growth_hicp_pct,4.3,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2003,gov_revenue_meur,304787,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2003,gov_expenditure_meur,307796,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2003,gov_net_lending_meur,-3009,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2003,gov_interest_meur,18459,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2003,gov_primary_balance_meur,15450,millones EUR,-,B9 + D41PAY,derivada
+2003,gov_debt_meur,382775,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2003,gov_debt_gdp_pct,47.68694491,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2003,gov_deficit_gdp_pct,-0.3748677872,% del PIB,-,B9 / PIB,derivada
+2003,gov_primary_balance_gdp_pct,1.92479472,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2003,gov_revenue_gdp_pct,37.97102966,% del PIB,-,TR / PIB,derivada
+2003,gov_expenditure_gdp_pct,38.34589745,% del PIB,-,TE / PIB,derivada
+2003,population_jan,41827838,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2003,births,440531,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2003,deaths,382455,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2003,net_migration,661537,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2003,population_0_14,6053218,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2003,population_15_64,28681781,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2003,population_65_plus,7092839,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2003,population_total_pjan,41827838,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2003,long_term_interest_rate_pct,4.12,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2004,gdp_nominal_meur,860059,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2004,gdp_real_meur_clv20,1053946,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2004,gdp_deflator_index_2020,81.604,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2004,gdp_real_growth_pct,3.11453148,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2004,gdp_deflator_growth_pct,3.911781185,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2004,final_consumption_nominal_meur,648486,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2004,household_consumption_nominal_meur,501503,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2004,household_consumption_real_meur_clv20,637665,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2004,gfcf_nominal_meur,239314,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2004,gfcf_real_meur_clv20,256180,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2004,exports_nominal_meur,218354,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2004,imports_nominal_meur,250202,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2004,compensation_employees_meur,405676,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2004,employment_ths,18009.1,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2004,compensation_per_employee_eur,25355.5,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2004,hours_per_worker,1735,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2004,labour_productivity_per_hour_index_2020,86.573,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2004,unit_labour_cost_index_2020,78.006,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2004,cpi_headline_pct,3.1,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2004,cpi_core_pct,2.8,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2004,rent_price_growth_hicp_pct,4.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2004,gov_revenue_meur,332725,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2004,gov_expenditure_meur,333666,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2004,gov_net_lending_meur,-941,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2004,gov_interest_meur,17104,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2004,gov_primary_balance_meur,16163,millones EUR,-,B9 + D41PAY,derivada
+2004,gov_debt_meur,389888,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2004,gov_debt_gdp_pct,45.33270392,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2004,gov_deficit_gdp_pct,-0.1094110985,% del PIB,-,B9 / PIB,derivada
+2004,gov_primary_balance_gdp_pct,1.879289677,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2004,gov_revenue_gdp_pct,38.68629943,% del PIB,-,TR / PIB,derivada
+2004,gov_expenditure_gdp_pct,38.79571053,% del PIB,-,TE / PIB,derivada
+2004,population_jan,42547451,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2004,births,453172,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2004,deaths,369564,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2004,net_migration,665279,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2004,population_0_14,6163698,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2004,population_15_64,29237075,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2004,population_65_plus,7146678,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2004,population_total_pjan,42547451,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2004,long_term_interest_rate_pct,4.1,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2005,gdp_nominal_meur,928122,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2005,gdp_real_meur_clv20,1091374,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2005,gdp_deflator_index_2020,85.042,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2005,gdp_real_growth_pct,3.551225585,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2005,gdp_deflator_growth_pct,4.213028773,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2005,final_consumption_nominal_meur,699933,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2005,household_consumption_nominal_meur,539887,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2005,household_consumption_real_meur_clv20,664430,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2005,gfcf_nominal_meur,269419,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2005,gfcf_real_meur_clv20,274052,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2005,exports_nominal_meur,231479,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2005,imports_nominal_meur,276196,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2005,compensation_employees_meur,435445,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2005,employment_ths,19189.1,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2005,compensation_per_employee_eur,25989.7,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2005,hours_per_worker,1718,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2005,labour_productivity_per_hour_index_2020,86.842,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2005,unit_labour_cost_index_2020,80.542,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2005,cpi_headline_pct,3.4,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2005,cpi_core_pct,2.7,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2005,rent_price_growth_hicp_pct,4.3,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2005,gov_revenue_meur,368206,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2005,gov_expenditure_meur,356785,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2005,gov_net_lending_meur,11421,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2005,gov_interest_meur,16201,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2005,gov_primary_balance_meur,27622,millones EUR,-,B9 + D41PAY,derivada
+2005,gov_debt_meur,393479,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2005,gov_debt_gdp_pct,42.39518081,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2005,gov_deficit_gdp_pct,1.230549432,% del PIB,-,B9 / PIB,derivada
+2005,gov_primary_balance_gdp_pct,2.976117364,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2005,gov_revenue_gdp_pct,39.67215517,% del PIB,-,TR / PIB,derivada
+2005,gov_expenditure_gdp_pct,38.44160574,% del PIB,-,TE / PIB,derivada
+2005,population_jan,43296338,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2005,births,464811,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2005,deaths,385056,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2005,net_migration,633878,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2005,population_0_14,6261703,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2005,population_15_64,29864751,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2005,population_65_plus,7169884,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2005,population_total_pjan,43296338,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2005,housing_permits_dwellings_ths,603.6,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2005,long_term_interest_rate_pct,3.39,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2006,gdp_nominal_meur,1004976,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2006,gdp_real_meur_clv20,1135503,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2006,gdp_deflator_index_2020,88.505,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2006,gdp_real_growth_pct,4.043435156,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2006,gdp_deflator_growth_pct,4.072105548,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2006,final_consumption_nominal_meur,755065,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2006,household_consumption_nominal_meur,581510,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2006,household_consumption_real_meur_clv20,691526,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2006,gfcf_nominal_meur,301950,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2006,gfcf_real_meur_clv20,293947,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2006,exports_nominal_meur,253088,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2006,imports_nominal_meur,310542,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2006,compensation_employees_meur,471958,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2006,employment_ths,19921.6,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2006,compensation_per_employee_eur,26900,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2006,hours_per_worker,1707.1,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2006,labour_productivity_per_hour_index_2020,87.321,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2006,unit_labour_cost_index_2020,83.556,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2006,cpi_headline_pct,3.6,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2006,cpi_core_pct,3,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2006,rent_price_growth_hicp_pct,4.4,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2006,gov_revenue_meur,407079,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2006,gov_expenditure_meur,385757,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2006,gov_net_lending_meur,21322,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2006,gov_interest_meur,16168,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2006,gov_primary_balance_meur,37490,millones EUR,-,B9 + D41PAY,derivada
+2006,gov_debt_meur,392132,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2006,gov_debt_gdp_pct,39.01904125,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2006,gov_deficit_gdp_pct,2.121642706,% del PIB,-,B9 / PIB,derivada
+2006,gov_primary_balance_gdp_pct,3.730437344,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2006,gov_revenue_gdp_pct,40.50634045,% del PIB,-,TR / PIB,derivada
+2006,gov_expenditure_gdp_pct,38.38469774,% del PIB,-,TE / PIB,derivada
+2006,population_jan,44009971,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2006,births,481295,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2006,deaths,369391,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2006,net_migration,662791,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2006,population_0_14,6380271,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2006,population_15_64,30305552,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2006,population_65_plus,7324148,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2006,population_total_pjan,44009971,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2006,house_price_index_2015,135.5,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2006,housing_permits_dwellings_ths,735,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2006,long_term_interest_rate_pct,3.78,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2007,gdp_nominal_meur,1077541,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2007,gdp_real_meur_clv20,1175626,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2007,gdp_deflator_index_2020,91.657,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2007,gdp_real_growth_pct,3.533500132,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2007,gdp_deflator_growth_pct,3.561380713,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2007,final_consumption_nominal_meur,811623,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2007,household_consumption_nominal_meur,621914,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2007,household_consumption_real_meur_clv20,715546,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2007,gfcf_nominal_meur,321924,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2007,gfcf_real_meur_clv20,305691,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2007,exports_nominal_meur,279332,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2007,imports_nominal_meur,341622,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2007,compensation_employees_meur,509107,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2007,employment_ths,20566.3,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2007,compensation_per_employee_eur,27982.6,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2007,hours_per_worker,1694.9,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2007,labour_productivity_per_hour_index_2020,88.194,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2007,unit_labour_cost_index_2020,86.836,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2007,cpi_headline_pct,2.8,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2007,cpi_core_pct,2.7,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2007,rent_price_growth_hicp_pct,4.4,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2007,gov_revenue_meur,442451,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2007,gov_expenditure_meur,422164,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2007,gov_net_lending_meur,20287,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2007,gov_interest_meur,17009,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2007,gov_primary_balance_meur,37296,millones EUR,-,B9 + D41PAY,derivada
+2007,gov_debt_meur,384662,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2007,gov_debt_gdp_pct,35.69813121,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2007,gov_deficit_gdp_pct,1.882712584,% del PIB,-,B9 / PIB,derivada
+2007,gov_primary_balance_gdp_pct,3.461214005,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2007,gov_revenue_gdp_pct,41.0611754,% del PIB,-,TR / PIB,derivada
+2007,gov_expenditure_gdp_pct,39.17846281,% del PIB,-,TE / PIB,derivada
+2007,population_jan,44784666,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2007,births,491138,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2007,deaths,383249,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2007,net_migration,776384,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2007,population_0_14,6525790,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2007,population_15_64,30851715,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2007,population_65_plus,7407161,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2007,population_total_pjan,44784666,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2007,house_price_index_2015,148.79,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2007,house_price_growth_pct,9.8,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2007,housing_permits_dwellings_ths,633.4,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2007,long_term_interest_rate_pct,4.31,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2008,gdp_nominal_meur,1112432,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2008,gdp_real_meur_clv20,1184645,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2008,gdp_deflator_index_2020,93.904,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2008,gdp_real_growth_pct,0.7671657483,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2008,gdp_deflator_growth_pct,2.451531252,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2008,final_consumption_nominal_meur,848268,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2008,household_consumption_nominal_meur,639994,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2008,household_consumption_real_meur_clv20,710994,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2008,gfcf_nominal_meur,309886,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2008,gfcf_real_meur_clv20,292859,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2008,exports_nominal_meur,284202,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2008,imports_nominal_meur,336848,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2008,compensation_employees_meur,545226,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2008,employment_ths,20456.2,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2008,compensation_per_employee_eur,29897,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2008,hours_per_worker,1705.1,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2008,labour_productivity_per_hour_index_2020,88.274,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2008,unit_labour_cost_index_2020,92.434,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2008,cpi_headline_pct,4.1,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2008,cpi_core_pct,3.2,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2008,rent_price_growth_hicp_pct,4.2,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2008,gov_revenue_meur,409082,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2008,gov_expenditure_meur,459813,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2008,gov_net_lending_meur,-50731,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2008,gov_interest_meur,17542,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2008,gov_primary_balance_meur,-33189,millones EUR,-,B9 + D41PAY,derivada
+2008,gov_debt_meur,440621,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2008,gov_debt_gdp_pct,39.60880305,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2008,gov_deficit_gdp_pct,-4.560368634,% del PIB,-,B9 / PIB,derivada
+2008,gov_primary_balance_gdp_pct,-2.983463259,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2008,gov_revenue_gdp_pct,36.77366347,% del PIB,-,TR / PIB,derivada
+2008,gov_expenditure_gdp_pct,41.3340321,% del PIB,-,TE / PIB,derivada
+2008,population_jan,45668939,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2008,births,518503,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2008,deaths,384198,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2008,net_migration,436029,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2008,population_0_14,6682371,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2008,population_15_64,31480274,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2008,population_65_plus,7506294,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2008,population_total_pjan,45668939,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2008,house_price_index_2015,146.66,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2008,house_price_growth_pct,-1.4,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2008,housing_permits_dwellings_ths,267.9,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2008,long_term_interest_rate_pct,4.37,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2009,gdp_nominal_meur,1072990,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2009,gdp_real_meur_clv20,1140006,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2009,gdp_deflator_index_2020,94.121,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2009,gdp_real_growth_pct,-3.768133069,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2009,gdp_deflator_growth_pct,0.2310870676,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2009,final_consumption_nominal_meur,831717,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2009,household_consumption_nominal_meur,611492,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2009,household_consumption_real_meur_clv20,685902,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2009,gfcf_nominal_meur,248528,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2009,gfcf_real_meur_clv20,242697,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2009,exports_nominal_meur,246631,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2009,imports_nominal_meur,255922,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2009,compensation_employees_meur,531653,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2009,employment_ths,19090.9,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2009,employment_15_64_ths,18957,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2009,labour_force_ths,23244.9,miles de personas,-,empleo + desempleo oficial,derivada
+2009,unemployment_derived_ths,4154,miles de personas,-,poblacion activa - empleo,derivada
+2009,unemployment_rate_derived_pct,17.87058667,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2009,unemployment_rate_official_pct,17.9,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2009,unemployment_official_ths,4154,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2009,compensation_per_employee_eur,31094.1,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2009,hours_per_worker,1711.2,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2009,labour_productivity_per_hour_index_2020,90.345,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2009,unit_labour_cost_index_2020,93.647,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2009,cpi_headline_pct,-0.2,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2009,cpi_core_pct,0.9,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2009,rent_price_growth_hicp_pct,3.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2009,gov_revenue_meur,373777,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2009,gov_expenditure_meur,494353,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2009,gov_net_lending_meur,-120576,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2009,gov_interest_meur,18355,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2009,gov_primary_balance_meur,-102221,millones EUR,-,B9 + D41PAY,derivada
+2009,gov_debt_meur,569535,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2009,gov_debt_gdp_pct,53.07924585,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2009,gov_deficit_gdp_pct,-11.23738339,% del PIB,-,B9 / PIB,derivada
+2009,gov_primary_balance_gdp_pct,-9.526743026,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2009,gov_revenue_gdp_pct,34.835087,% del PIB,-,TR / PIB,derivada
+2009,gov_expenditure_gdp_pct,46.07247039,% del PIB,-,TE / PIB,derivada
+2009,population_jan,46239273,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2009,births,493717,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2009,deaths,383209,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2009,net_migration,136838,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2009,population_0_14,6835322,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2009,population_15_64,31745983,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2009,population_65_plus,7657968,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2009,population_total_pjan,46239273,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2009,house_price_index_2015,136.97,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2009,house_price_growth_pct,-6.6,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2009,housing_permits_dwellings_ths,130.4,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2009,long_term_interest_rate_pct,3.98,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2010,gdp_nominal_meur,1077145,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2010,gdp_real_meur_clv20,1141079,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2010,gdp_deflator_index_2020,94.397,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2010,gdp_real_growth_pct,0.09412231164,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2010,gdp_deflator_growth_pct,0.2932395533,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2010,final_consumption_nominal_meur,847055,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2010,household_consumption_nominal_meur,626405,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2010,household_consumption_real_meur_clv20,689149,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2010,gfcf_nominal_meur,235617,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2010,gfcf_real_meur_clv20,230215,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2010,exports_nominal_meur,278203,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2010,imports_nominal_meur,289381,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2010,compensation_employees_meur,528815,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2010,employment_ths,18710,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2010,employment_15_64_ths,18574,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2010,labour_force_ths,23350,miles de personas,-,empleo + desempleo oficial,derivada
+2010,unemployment_derived_ths,4640,miles de personas,-,poblacion activa - empleo,derivada
+2010,unemployment_rate_derived_pct,19.87152034,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2010,unemployment_rate_official_pct,19.9,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2010,unemployment_official_ths,4640,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2010,compensation_per_employee_eur,31478,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2010,hours_per_worker,1703.2,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2010,labour_productivity_per_hour_index_2020,92.529,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2010,unit_labour_cost_index_2020,93.109,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2010,cpi_headline_pct,2,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2010,cpi_core_pct,0.9,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2010,rent_price_growth_hicp_pct,2.2,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2010,gov_revenue_meur,391624,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2010,gov_expenditure_meur,493817,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2010,gov_net_lending_meur,-102193,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2010,gov_interest_meur,20437,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2010,gov_primary_balance_meur,-81756,millones EUR,-,B9 + D41PAY,derivada
+2010,gov_debt_meur,649153,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2010,gov_debt_gdp_pct,60.26607374,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2010,gov_deficit_gdp_pct,-9.487394919,% del PIB,-,B9 / PIB,derivada
+2010,gov_primary_balance_gdp_pct,-7.590064476,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2010,gov_revenue_gdp_pct,36.35759345,% del PIB,-,TR / PIB,derivada
+2010,gov_expenditure_gdp_pct,45.84498837,% del PIB,-,TE / PIB,derivada
+2010,population_jan,46486619,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2010,births,485252,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2010,deaths,380234,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2010,net_migration,75537,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2010,population_0_14,6933793,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2010,population_15_64,31742426,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2010,population_65_plus,7810400,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2010,population_total_pjan,46486619,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2010,households_lfs_ths,17657.7,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2010,house_price_index_2015,134.55,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2010,house_price_growth_pct,-1.8,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2010,housing_permits_dwellings_ths,91.5,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2010,long_term_interest_rate_pct,4.25,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2011,gdp_nominal_meur,1068690,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2011,gdp_real_meur_clv20,1133777,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2011,gdp_deflator_index_2020,94.259,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2011,gdp_real_growth_pct,-0.6399206365,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2011,gdp_deflator_growth_pct,-0.1461910866,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2011,final_consumption_nominal_meur,844494,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2011,household_consumption_nominal_meur,625508,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2011,household_consumption_real_meur_clv20,672498,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2011,gfcf_nominal_meur,215309,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2011,gfcf_real_meur_clv20,213306,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2011,exports_nominal_meur,314071,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2011,imports_nominal_meur,311239,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2011,compensation_employees_meur,515740,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2011,employment_ths,18406.6,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2011,employment_15_64_ths,18271,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2011,labour_force_ths,23419.6,miles de personas,-,empleo + desempleo oficial,derivada
+2011,unemployment_derived_ths,5013,miles de personas,-,poblacion activa - empleo,derivada
+2011,unemployment_rate_derived_pct,21.40514782,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2011,unemployment_rate_official_pct,21.4,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2011,unemployment_official_ths,5013,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2011,compensation_per_employee_eur,31482.1,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2011,hours_per_worker,1708.6,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2011,labour_productivity_per_hour_index_2020,93.926,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2011,unit_labour_cost_index_2020,91.619,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2011,cpi_headline_pct,3,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2011,cpi_core_pct,1.6,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2011,rent_price_growth_hicp_pct,1.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2011,gov_revenue_meur,387333,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2011,gov_expenditure_meur,490908,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2011,gov_net_lending_meur,-103575,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2011,gov_interest_meur,26562,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2011,gov_primary_balance_meur,-77013,millones EUR,-,B9 + D41PAY,derivada
+2011,gov_debt_meur,743043,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2011,gov_debt_gdp_pct,69.52839458,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2011,gov_deficit_gdp_pct,-9.69177217,% del PIB,-,B9 / PIB,derivada
+2011,gov_primary_balance_gdp_pct,-7.206299301,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2011,gov_revenue_gdp_pct,36.24371895,% del PIB,-,TR / PIB,derivada
+2011,gov_expenditure_gdp_pct,45.93549112,% del PIB,-,TE / PIB,derivada
+2011,population_jan,46667174,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2011,births,470553,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2011,deaths,386017,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2011,net_migration,66509,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2011,population_0_14,7013699,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2011,population_15_64,31670480,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2011,population_65_plus,7982995,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2011,population_total_pjan,46667174,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2011,households_lfs_ths,17895,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2011,house_price_index_2015,124.27,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2011,house_price_growth_pct,-7.6,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2011,housing_permits_dwellings_ths,75.9,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2011,long_term_interest_rate_pct,5.44,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2012,gdp_nominal_meur,1035964,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2012,gdp_real_meur_clv20,1101293,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2012,gdp_deflator_index_2020,94.068,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2012,gdp_real_growth_pct,-2.865113686,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2012,gdp_deflator_growth_pct,-0.2026331703,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2012,final_consumption_nominal_meur,822142,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2012,household_consumption_nominal_meur,617155,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2012,household_consumption_real_meur_clv20,650304,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2012,gfcf_nominal_meur,193835,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2012,gfcf_real_meur_clv20,198090,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2012,exports_nominal_meur,324254,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2012,imports_nominal_meur,303064,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2012,compensation_employees_meur,483951,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2012,employment_ths,17617,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2012,employment_15_64_ths,17477,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2012,labour_force_ths,23428,miles de personas,-,empleo + desempleo oficial,derivada
+2012,unemployment_derived_ths,5811,miles de personas,-,poblacion activa - empleo,derivada
+2012,unemployment_rate_derived_pct,24.80365375,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2012,unemployment_rate_official_pct,24.8,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2012,unemployment_official_ths,5811,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2012,compensation_per_employee_eur,31123.1,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2012,hours_per_worker,1699.2,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2012,labour_productivity_per_hour_index_2020,95.85,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2012,unit_labour_cost_index_2020,89.548,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2012,cpi_headline_pct,2.4,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2012,cpi_core_pct,1.6,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2012,rent_price_growth_hicp_pct,0.5,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2012,gov_revenue_meur,390842,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2012,gov_expenditure_meur,509936,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2012,gov_net_lending_meur,-119094,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2012,gov_interest_meur,31353,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2012,gov_primary_balance_meur,-87741,millones EUR,-,B9 + D41PAY,derivada
+2012,gov_debt_meur,927813,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2012,gov_debt_gdp_pct,89.56035152,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2012,gov_deficit_gdp_pct,-11.49595932,% del PIB,-,B9 / PIB,derivada
+2012,gov_primary_balance_gdp_pct,-8.469502801,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2012,gov_revenue_gdp_pct,37.72737277,% del PIB,-,TR / PIB,derivada
+2012,gov_expenditure_gdp_pct,49.22333208,% del PIB,-,TE / PIB,derivada
+2012,population_jan,46818219,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2012,births,453348,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2012,deaths,401122,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2012,net_migration,-142555,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2012,population_0_14,7076940,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2012,population_15_64,31613238,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2012,population_65_plus,8128041,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2012,population_total_pjan,46818219,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2012,households_lfs_ths,18076.6,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2012,house_price_index_2015,105.9,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2012,house_price_growth_pct,-14.8,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2012,housing_permits_dwellings_ths,57.5,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2012,long_term_interest_rate_pct,5.85,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2013,gdp_nominal_meur,1025652,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2013,gdp_real_meur_clv20,1085574,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2013,gdp_deflator_index_2020,94.48,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2013,gdp_real_growth_pct,-1.427322248,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2013,gdp_deflator_growth_pct,0.437981035,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2013,final_consumption_nominal_meur,807655,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2013,household_consumption_nominal_meur,605124,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2013,household_consumption_real_meur_clv20,631638,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2013,gfcf_nominal_meur,180498,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2013,gfcf_real_meur_clv20,191131,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2013,exports_nominal_meur,335957,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2013,imports_nominal_meur,296550,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2013,compensation_employees_meur,470153,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2013,employment_ths,17126.9,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2013,employment_15_64_ths,17002,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2013,labour_force_ths,23177.9,miles de personas,-,empleo + desempleo oficial,derivada
+2013,unemployment_derived_ths,6051,miles de personas,-,poblacion activa - empleo,derivada
+2013,unemployment_rate_derived_pct,26.1067655,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2013,unemployment_rate_official_pct,26.1,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2013,unemployment_official_ths,6051,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2013,compensation_per_employee_eur,31078.9,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2013,hours_per_worker,1688.1,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2013,labour_productivity_per_hour_index_2020,97.243,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2013,unit_labour_cost_index_2020,89.191,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2013,cpi_headline_pct,1.5,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2013,cpi_core_pct,1.5,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2013,rent_price_growth_hicp_pct,-0.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2013,gov_revenue_meur,396593,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2013,gov_expenditure_meur,473398,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2013,gov_net_lending_meur,-76805,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2013,gov_interest_meur,36553,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2013,gov_primary_balance_meur,-40252,millones EUR,-,B9 + D41PAY,derivada
+2013,gov_debt_meur,1025805,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2013,gov_debt_gdp_pct,100.0149173,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2013,gov_deficit_gdp_pct,-7.488407374,% del PIB,-,B9 / PIB,derivada
+2013,gov_primary_balance_gdp_pct,-3.924528008,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2013,gov_revenue_gdp_pct,38.66740376,% del PIB,-,TR / PIB,derivada
+2013,gov_expenditure_gdp_pct,46.15581113,% del PIB,-,TE / PIB,derivada
+2013,population_jan,46712650,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2013,births,424440,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2013,deaths,388600,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2013,net_migration,-252746,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2013,population_0_14,7080510,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2013,population_15_64,31379218,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2013,population_65_plus,8252922,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2013,population_total_pjan,46712650,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2013,households_lfs_ths,18164.8,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2013,house_price_index_2015,96.24,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2013,house_price_growth_pct,-9.1,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2013,housing_permits_dwellings_ths,31.2,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2013,long_term_interest_rate_pct,4.56,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2014,gdp_nominal_meur,1038949,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2014,gdp_real_meur_clv20,1102080,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2014,gdp_deflator_index_2020,94.272,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2014,gdp_real_growth_pct,1.520485936,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2014,gdp_deflator_growth_pct,-0.2201524132,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2014,final_consumption_nominal_meur,818821,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2014,household_consumption_nominal_meur,616417,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2014,household_consumption_real_meur_clv20,642599,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2014,gfcf_nominal_meur,187322,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2014,gfcf_real_meur_clv20,199482,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2014,exports_nominal_meur,345132,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2014,imports_nominal_meur,313554,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2014,compensation_employees_meur,476301,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2014,employment_ths,17332.4,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2014,employment_15_64_ths,17211,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2014,labour_force_ths,22942.4,miles de personas,-,empleo + desempleo oficial,derivada
+2014,unemployment_derived_ths,5610,miles de personas,-,poblacion activa - empleo,derivada
+2014,unemployment_rate_derived_pct,24.45254202,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2014,unemployment_rate_official_pct,24.5,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2014,unemployment_official_ths,5610,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2014,compensation_per_employee_eur,31143.8,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2014,hours_per_worker,1688.1,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2014,labour_productivity_per_hour_index_2020,97.706,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2014,unit_labour_cost_index_2020,89.076,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2014,cpi_headline_pct,-0.2,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2014,cpi_core_pct,-0.1,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2014,rent_price_growth_hicp_pct,-0.6,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2014,gov_revenue_meur,405125,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2014,gov_expenditure_meur,467841,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2014,gov_net_lending_meur,-62716,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2014,gov_interest_meur,36706,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2014,gov_primary_balance_meur,-26010,millones EUR,-,B9 + D41PAY,derivada
+2014,gov_debt_meur,1085165,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2014,gov_debt_gdp_pct,104.4483415,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2014,gov_deficit_gdp_pct,-6.036484948,% del PIB,-,B9 / PIB,derivada
+2014,gov_primary_balance_gdp_pct,-2.503491509,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2014,gov_revenue_gdp_pct,38.99373309,% del PIB,-,TR / PIB,derivada
+2014,gov_expenditure_gdp_pct,45.03021804,% del PIB,-,TE / PIB,derivada
+2014,population_jan,46495744,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2014,births,426076,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2014,deaths,393734,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2014,net_migration,-102364,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2014,population_0_14,7051856,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2014,population_15_64,31021212,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2014,population_65_plus,8422676,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2014,population_total_pjan,46495744,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2014,households_lfs_ths,18287.3,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2014,house_price_index_2015,96.54,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2014,house_price_growth_pct,0.3,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2014,housing_permits_dwellings_ths,33.6,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2014,long_term_interest_rate_pct,2.72,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2015,gdp_nominal_meur,1087112,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2015,gdp_real_meur_clv20,1146834,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2015,gdp_deflator_index_2020,94.792,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2015,gdp_real_growth_pct,4.060866725,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2015,gdp_deflator_growth_pct,0.5515953836,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2015,final_consumption_nominal_meur,843721,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2015,household_consumption_nominal_meur,634404,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2015,household_consumption_real_meur_clv20,661849,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2015,gfcf_nominal_meur,198930,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2015,gfcf_real_meur_clv20,210107,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2015,exports_nominal_meur,361994,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2015,imports_nominal_meur,329214,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2015,compensation_employees_meur,497019,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2015,employment_ths,17856.8,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2015,employment_15_64_ths,17717,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2015,labour_force_ths,22912.8,miles de personas,-,empleo + desempleo oficial,derivada
+2015,unemployment_derived_ths,5056,miles de personas,-,poblacion activa - empleo,derivada
+2015,unemployment_rate_derived_pct,22.06626864,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2015,unemployment_rate_official_pct,22.1,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2015,unemployment_official_ths,5056,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2015,compensation_per_employee_eur,31512.7,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2015,hours_per_worker,1690,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2015,labour_productivity_per_hour_index_2020,98.715,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2015,unit_labour_cost_index_2020,89.001,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2015,cpi_headline_pct,-0.6,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2015,cpi_core_pct,0.4,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2015,rent_price_growth_hicp_pct,-1.3,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2015,gov_revenue_meur,417645,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2015,gov_expenditure_meur,474893,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2015,gov_net_lending_meur,-57248,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2015,gov_interest_meur,33368,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2015,gov_primary_balance_meur,-23880,millones EUR,-,B9 + D41PAY,derivada
+2015,gov_debt_meur,1114129,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2015,gov_debt_gdp_pct,102.4852085,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2015,gov_deficit_gdp_pct,-5.266062742,% del PIB,-,B9 / PIB,derivada
+2015,gov_primary_balance_gdp_pct,-2.196645792,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2015,gov_revenue_gdp_pct,38.41784471,% del PIB,-,TR / PIB,derivada
+2015,gov_expenditure_gdp_pct,43.68390745,% del PIB,-,TE / PIB,derivada
+2015,population_jan,46425722,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2015,births,418432,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2015,deaths,420408,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2015,net_migration,-4862,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2015,population_0_14,7028201,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2015,population_15_64,30832907,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2015,population_65_plus,8564614,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2015,population_total_pjan,46425722,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2015,households_lfs_ths,18351,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2015,house_price_index_2015,100,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2015,house_price_growth_pct,3.6,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2015,housing_permits_dwellings_ths,36.1,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2015,long_term_interest_rate_pct,1.73,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2016,gdp_nominal_meur,1122967,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2016,gdp_real_meur_clv20,1180266,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2016,gdp_deflator_index_2020,95.145,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2016,gdp_real_growth_pct,2.915155986,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2016,gdp_deflator_growth_pct,0.3723942949,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2016,final_consumption_nominal_meur,864387,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2016,household_consumption_nominal_meur,652537,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2016,household_consumption_real_meur_clv20,679435,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2016,gfcf_nominal_meur,204287,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2016,gfcf_real_meur_clv20,214379,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2016,exports_nominal_meur,377059,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2016,imports_nominal_meur,332529,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2016,compensation_employees_meur,508025,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2016,employment_ths,18331.6,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2016,employment_15_64_ths,18183,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2016,labour_force_ths,22812.6,miles de personas,-,empleo + desempleo oficial,derivada
+2016,unemployment_derived_ths,4481,miles de personas,-,poblacion activa - empleo,derivada
+2016,unemployment_rate_derived_pct,19.64265362,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2016,unemployment_rate_official_pct,19.6,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2016,unemployment_official_ths,4481,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2016,compensation_per_employee_eur,31496.4,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2016,hours_per_worker,1696.8,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2016,labour_productivity_per_hour_index_2020,99.063,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2016,unit_labour_cost_index_2020,88.38,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2016,cpi_headline_pct,-0.3,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2016,cpi_core_pct,0.7,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2016,rent_price_growth_hicp_pct,-0.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2016,gov_revenue_meur,425316,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2016,gov_expenditure_meur,472717,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2016,gov_net_lending_meur,-47401,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2016,gov_interest_meur,31226,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2016,gov_primary_balance_meur,-16175,millones EUR,-,B9 + D41PAY,derivada
+2016,gov_debt_meur,1145655,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2016,gov_debt_gdp_pct,102.0203621,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2016,gov_deficit_gdp_pct,-4.221050129,% del PIB,-,B9 / PIB,derivada
+2016,gov_primary_balance_gdp_pct,-1.440380706,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2016,gov_revenue_gdp_pct,37.87430975,% del PIB,-,TR / PIB,derivada
+2016,gov_expenditure_gdp_pct,42.09535988,% del PIB,-,TE / PIB,derivada
+2016,population_jan,46418884,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2016,births,408734,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2016,deaths,408231,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2016,net_migration,78006,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2016,population_0_14,6997514,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2016,population_15_64,30757167,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2016,population_65_plus,8664203,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2016,population_total_pjan,46418884,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2016,households_lfs_ths,18414.3,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2016,house_price_index_2015,104.62,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2016,house_price_growth_pct,4.6,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2016,housing_permits_dwellings_ths,57.2,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2016,long_term_interest_rate_pct,1.39,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2017,gdp_nominal_meur,1170024,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2017,gdp_real_meur_clv20,1214447,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2017,gdp_deflator_index_2020,96.342,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2017,gdp_real_growth_pct,2.896042079,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2017,gdp_deflator_growth_pct,1.258079773,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2017,final_consumption_nominal_meur,898590,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2017,household_consumption_nominal_meur,682792,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2017,household_consumption_real_meur_clv20,700337,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2017,gfcf_nominal_meur,221207,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2017,gfcf_real_meur_clv20,228851,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2017,exports_nominal_meur,408343,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2017,imports_nominal_meur,365832,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2017,compensation_employees_meur,528140,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2017,employment_ths,18815.5,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2017,employment_15_64_ths,18649,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2017,labour_force_ths,22732.5,miles de personas,-,empleo + desempleo oficial,derivada
+2017,unemployment_derived_ths,3917,miles de personas,-,poblacion activa - empleo,derivada
+2017,unemployment_rate_derived_pct,17.23083691,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2017,unemployment_rate_official_pct,17.2,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2017,unemployment_official_ths,3917,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2017,compensation_per_employee_eur,31728.5,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2017,hours_per_worker,1688.8,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2017,labour_productivity_per_hour_index_2020,99.796,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2017,unit_labour_cost_index_2020,88.642,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2017,cpi_headline_pct,2,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2017,cpi_core_pct,1.1,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2017,rent_price_growth_hicp_pct,0.4,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2017,gov_revenue_meur,444005,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2017,gov_expenditure_meur,479908,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2017,gov_net_lending_meur,-35903,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2017,gov_interest_meur,29613,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2017,gov_primary_balance_meur,-6290,millones EUR,-,B9 + D41PAY,derivada
+2017,gov_debt_meur,1184148,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2017,gov_debt_gdp_pct,101.2071547,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2017,gov_deficit_gdp_pct,-3.068569534,% del PIB,-,B9 / PIB,derivada
+2017,gov_primary_balance_gdp_pct,-0.53759581,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2017,gov_revenue_gdp_pct,37.94836687,% del PIB,-,TR / PIB,derivada
+2017,gov_expenditure_gdp_pct,41.0169364,% del PIB,-,TE / PIB,derivada
+2017,population_jan,46497393,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2017,births,391265,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2017,deaths,422037,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2017,net_migration,178449,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2017,population_0_14,6969785,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2017,population_15_64,30743309,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2017,population_65_plus,8784299,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2017,population_total_pjan,46497393,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2017,households_lfs_ths,18482.3,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2017,house_price_index_2015,111.1,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2017,house_price_growth_pct,6.2,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2017,housing_permits_dwellings_ths,63.1,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2017,long_term_interest_rate_pct,1.56,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2018,gdp_nominal_meur,1212276,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2018,gdp_real_meur_clv20,1243538,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2018,gdp_deflator_index_2020,97.486,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2018,gdp_real_growth_pct,2.395411245,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2018,gdp_deflator_growth_pct,1.187436424,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2018,final_consumption_nominal_meur,928041,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2018,household_consumption_nominal_meur,704368,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2018,household_consumption_real_meur_clv20,712479,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2018,gfcf_nominal_meur,238502,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2018,gfcf_real_meur_clv20,243700,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2018,exports_nominal_meur,422779,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2018,imports_nominal_meur,389560,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2018,compensation_employees_meur,550649,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2018,employment_ths,19314.8,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2018,employment_15_64_ths,19136,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2018,labour_force_ths,22793.8,miles de personas,-,empleo + desempleo oficial,derivada
+2018,unemployment_derived_ths,3479,miles de personas,-,poblacion activa - empleo,derivada
+2018,unemployment_rate_derived_pct,15.26292237,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2018,unemployment_rate_official_pct,15.3,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2018,unemployment_official_ths,3479,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2018,compensation_per_employee_eur,32270.6,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2018,hours_per_worker,1693.5,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2018,labour_productivity_per_hour_index_2020,99.725,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2018,unit_labour_cost_index_2020,90.032,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2018,cpi_headline_pct,1.7,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2018,cpi_core_pct,1,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2018,rent_price_growth_hicp_pct,1.3,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2018,gov_revenue_meur,472250,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2018,gov_expenditure_meur,503193,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2018,gov_net_lending_meur,-30943,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2018,gov_interest_meur,29593,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2018,gov_primary_balance_meur,-1350,millones EUR,-,B9 + D41PAY,derivada
+2018,gov_debt_meur,1209742,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2018,gov_debt_gdp_pct,99.79097169,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2018,gov_deficit_gdp_pct,-2.552471549,% del PIB,-,B9 / PIB,derivada
+2018,gov_primary_balance_gdp_pct,-0.1113607792,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2018,gov_revenue_gdp_pct,38.95565036,% del PIB,-,TR / PIB,derivada
+2018,gov_expenditure_gdp_pct,41.50812191,% del PIB,-,TE / PIB,derivada
+2018,population_jan,46645070,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2018,births,370827,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2018,deaths,425153,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2018,net_migration,328207,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2018,population_0_14,6941016,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2018,population_15_64,30785600,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2018,population_65_plus,8918454,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2018,population_total_pjan,46645070,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2018,households_lfs_ths,18588.2,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2018,house_price_index_2015,118.58,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2018,house_price_growth_pct,6.7,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2018,housing_permits_dwellings_ths,84.6,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2018,long_term_interest_rate_pct,1.42,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2019,gdp_nominal_meur,1253710,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2019,gdp_real_meur_clv20,1267926,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2019,gdp_deflator_index_2020,98.879,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2019,gdp_real_growth_pct,1.961178508,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2019,gdp_deflator_growth_pct,1.428923127,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2019,final_consumption_nominal_meur,954152,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2019,household_consumption_nominal_meur,720025,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2019,household_consumption_real_meur_clv20,720612,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2019,gfcf_nominal_meur,254566,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2019,gfcf_real_meur_clv20,255620,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2019,exports_nominal_meur,434731,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2019,imports_nominal_meur,397309,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2019,compensation_employees_meur,585833,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2019,employment_ths,19763.7,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2019,employment_15_64_ths,19568,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2019,labour_force_ths,23011.7,miles de personas,-,empleo + desempleo oficial,derivada
+2019,unemployment_derived_ths,3248,miles de personas,-,poblacion activa - empleo,derivada
+2019,unemployment_rate_derived_pct,14.11455912,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2019,unemployment_rate_official_pct,14.1,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2019,unemployment_official_ths,3248,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2019,compensation_per_employee_eur,33374.3,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2019,hours_per_worker,1678.2,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2019,labour_productivity_per_hour_index_2020,99.955,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2019,unit_labour_cost_index_2020,93.949,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2019,cpi_headline_pct,0.8,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2019,cpi_core_pct,1,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2019,rent_price_growth_hicp_pct,1.5,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2019,gov_revenue_meur,488347,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2019,gov_expenditure_meur,526769,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2019,gov_net_lending_meur,-38422,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2019,gov_interest_meur,28231,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2019,gov_primary_balance_meur,-10191,millones EUR,-,B9 + D41PAY,derivada
+2019,gov_debt_meur,1224364,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2019,gov_debt_gdp_pct,97.65926729,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2019,gov_deficit_gdp_pct,-3.064664077,% del PIB,-,B9 / PIB,derivada
+2019,gov_primary_balance_gdp_pct,-0.8128674095,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2019,gov_revenue_gdp_pct,38.95215002,% del PIB,-,TR / PIB,derivada
+2019,gov_expenditure_gdp_pct,42.0168141,% del PIB,-,TE / PIB,derivada
+2019,population_jan,46918951,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2019,births,358747,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2019,deaths,416102,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2019,net_migration,456454,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2019,population_0_14,6886867,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2019,population_15_64,30975161,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2019,population_65_plus,9056923,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2019,population_total_pjan,46918951,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2019,households_lfs_ths,18765.7,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2019,house_price_index_2015,124.71,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2019,house_price_growth_pct,5.2,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2019,housing_permits_dwellings_ths,85.2,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2019,long_term_interest_rate_pct,0.66,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2020,gdp_nominal_meur,1129214,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2020,gdp_real_meur_clv20,1129214,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2020,gdp_deflator_index_2020,100,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2020,gdp_real_growth_pct,-10.94007064,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2020,gdp_deflator_growth_pct,1.133708877,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2020,final_consumption_nominal_meur,879177,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2020,household_consumption_nominal_meur,633624,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2020,household_consumption_real_meur_clv20,633624,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2020,gfcf_nominal_meur,232798,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2020,gfcf_real_meur_clv20,232798,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2020,exports_nominal_meur,344196,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2020,imports_nominal_meur,327078,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2020,compensation_employees_meur,561866,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2020,employment_ths,19187.2,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2020,employment_15_64_ths,18958,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2020,labour_force_ths,22718.2,miles de personas,-,empleo + desempleo oficial,derivada
+2020,unemployment_derived_ths,3531,miles de personas,-,poblacion activa - empleo,derivada
+2020,unemployment_rate_derived_pct,15.54260461,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2020,unemployment_rate_official_pct,15.5,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2020,unemployment_official_ths,3531,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2020,compensation_per_employee_eur,33626.3,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2020,hours_per_worker,1562.7,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2020,labour_productivity_per_hour_index_2020,100,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2020,unit_labour_cost_index_2020,100,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2020,cpi_headline_pct,-0.3,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2020,cpi_core_pct,0.6,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2020,rent_price_growth_hicp_pct,1.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2020,gov_revenue_meur,468267,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2020,gov_expenditure_meur,580164,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2020,gov_net_lending_meur,-111897,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2020,gov_interest_meur,25127,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2020,gov_primary_balance_meur,-86770,millones EUR,-,B9 + D41PAY,derivada
+2020,gov_debt_meur,1346916,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2020,gov_debt_gdp_pct,119.2790738,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2020,gov_deficit_gdp_pct,-9.909282032,% del PIB,-,B9 / PIB,derivada
+2020,gov_primary_balance_gdp_pct,-7.684105936,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2020,gov_revenue_gdp_pct,41.46840191,% del PIB,-,TR / PIB,derivada
+2020,gov_expenditure_gdp_pct,51.37768395,% del PIB,-,TE / PIB,derivada
+2020,population_jan,47318050,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2020,births,340635,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2020,deaths,492447,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2020,net_migration,234560,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2020,population_0_14,6832364,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2020,population_15_64,31274248,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2020,population_65_plus,9211438,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2020,population_total_pjan,47318050,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2020,households_lfs_ths,18882,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2020,house_price_index_2015,127.5,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2020,house_price_growth_pct,2.2,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2020,housing_permits_dwellings_ths,49.4,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2020,long_term_interest_rate_pct,0.38,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2021,gdp_nominal_meur,1235474,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2021,gdp_real_meur_clv20,1204681,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2021,gdp_deflator_index_2020,102.556,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2021,gdp_real_growth_pct,6.683144205,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2021,gdp_deflator_growth_pct,2.556,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2021,final_consumption_nominal_meur,953000,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2021,household_consumption_nominal_meur,693559,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2021,household_consumption_real_meur_clv20,678645,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2021,gfcf_nominal_meur,249560,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2021,gfcf_real_meur_clv20,238933,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2021,exports_nominal_meur,417060,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2021,imports_nominal_meur,404834,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2021,compensation_employees_meur,604193,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2021,employment_ths,19817.7,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2021,employment_15_64_ths,19546,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2021,labour_force_ths,23293.7,miles de personas,-,empleo + desempleo oficial,derivada
+2021,unemployment_derived_ths,3476,miles de personas,-,poblacion activa - empleo,derivada
+2021,unemployment_rate_derived_pct,14.92248977,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2021,unemployment_rate_official_pct,14.9,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2021,unemployment_official_ths,3476,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2021,compensation_per_employee_eur,35238.5,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2021,hours_per_worker,1633.5,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2021,labour_productivity_per_hour_index_2020,99.489,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2021,unit_labour_cost_index_2020,101.696,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2021,cpi_headline_pct,3,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2021,cpi_core_pct,0.7,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2021,rent_price_growth_hicp_pct,0.6,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2021,gov_revenue_meur,528950,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2021,gov_expenditure_meur,611124,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2021,gov_net_lending_meur,-82174,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2021,gov_interest_meur,26170,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2021,gov_primary_balance_meur,-56004,millones EUR,-,B9 + D41PAY,derivada
+2021,gov_debt_meur,1429404,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2021,gov_debt_gdp_pct,115.6968095,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2021,gov_deficit_gdp_pct,-6.651212409,% del PIB,-,B9 / PIB,derivada
+2021,gov_primary_balance_gdp_pct,-4.532997052,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2021,gov_revenue_gdp_pct,42.81352744,% del PIB,-,TR / PIB,derivada
+2021,gov_expenditure_gdp_pct,49.46473985,% del PIB,-,TE / PIB,derivada
+2021,population_jan,47400798,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2021,births,336823,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2021,deaths,449149,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2021,net_migration,198371,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2021,population_0_14,6714668,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2021,population_15_64,31374646,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2021,population_65_plus,9311484,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2021,population_total_pjan,47400798,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2021,households_lfs_ths,18693.4,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2021,house_price_index_2015,132.19,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2021,house_price_growth_pct,3.7,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2021,housing_permits_dwellings_ths,70.5,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2021,long_term_interest_rate_pct,0.35,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2022,gdp_nominal_meur,1375863,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2022,gdp_real_meur_clv20,1281423,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2022,gdp_deflator_index_2020,107.37,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2022,gdp_real_growth_pct,6.370317121,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2022,gdp_deflator_growth_pct,4.694020828,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2022,final_consumption_nominal_meur,1051610,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2022,household_consumption_nominal_meur,775799,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2022,household_consumption_real_meur_clv20,711958,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2022,gfcf_nominal_meur,281890,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2022,gfcf_real_meur_clv20,249082,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2022,exports_nominal_meur,545828,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2022,imports_nominal_meur,533753,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2022,compensation_employees_meur,656283,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2022,employment_ths,20533.7,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2022,employment_15_64_ths,20235,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2022,labour_force_ths,23612.7,miles de personas,-,empleo + desempleo oficial,derivada
+2022,unemployment_derived_ths,3079,miles de personas,-,poblacion activa - empleo,derivada
+2022,unemployment_rate_derived_pct,13.0395931,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2022,unemployment_rate_official_pct,13,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2022,unemployment_official_ths,3079,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2022,compensation_per_employee_eur,36889.5,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2022,hours_per_worker,1654,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2022,labour_productivity_per_hour_index_2020,100.725,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2022,unit_labour_cost_index_2020,103.471,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2022,cpi_headline_pct,8.3,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2022,cpi_core_pct,5.2,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2022,rent_price_growth_hicp_pct,1.3,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2022,gov_revenue_meur,574012,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2022,gov_expenditure_meur,637117,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2022,gov_net_lending_meur,-63105,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2022,gov_interest_meur,31775,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2022,gov_primary_balance_meur,-31330,millones EUR,-,B9 + D41PAY,derivada
+2022,gov_debt_meur,1504105,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2022,gov_debt_gdp_pct,109.3208408,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2022,gov_deficit_gdp_pct,-4.586575844,% del PIB,-,B9 / PIB,derivada
+2022,gov_primary_balance_gdp_pct,-2.277116254,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2022,gov_revenue_gdp_pct,41.72014219,% del PIB,-,TR / PIB,derivada
+2022,gov_expenditure_gdp_pct,46.30671804,% del PIB,-,TE / PIB,derivada
+2022,population_jan,47486843,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2022,births,328704,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2022,deaths,461954,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2022,net_migration,731768,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2022,population_0_14,6587522,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2022,population_15_64,31417513,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2022,population_65_plus,9481808,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2022,population_total_pjan,47486843,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2022,households_lfs_ths,19055.8,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2022,house_price_index_2015,141.98,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2022,house_price_growth_pct,7.4,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2022,housing_permits_dwellings_ths,117.6,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2022,long_term_interest_rate_pct,2.18,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2023,gdp_nominal_meur,1496277,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2023,gdp_real_meur_clv20,1311664,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2023,gdp_deflator_index_2020,114.075,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2023,gdp_real_growth_pct,2.359954519,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2023,gdp_deflator_growth_pct,6.244761106,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2023,final_consumption_nominal_meur,1124474,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2023,household_consumption_nominal_meur,830560,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2023,household_consumption_real_meur_clv20,725149,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2023,gfcf_nominal_meur,304825,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2023,gfcf_real_meur_clv20,262381,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2023,exports_nominal_meur,566280,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2023,imports_nominal_meur,508984,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2023,compensation_employees_meur,711380,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2023,employment_ths,21163.4,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2023,employment_15_64_ths,20851,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2023,labour_force_ths,24100.4,miles de personas,-,empleo + desempleo oficial,derivada
+2023,unemployment_derived_ths,2937,miles de personas,-,poblacion activa - empleo,derivada
+2023,unemployment_rate_derived_pct,12.18651973,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2023,unemployment_rate_official_pct,12.2,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2023,unemployment_official_ths,2937,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2023,compensation_per_employee_eur,38780,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2023,hours_per_worker,1646.2,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2023,labour_productivity_per_hour_index_2020,100.453,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2023,unit_labour_cost_index_2020,109.427,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2023,cpi_headline_pct,3.4,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2023,cpi_core_pct,5.8,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2023,rent_price_growth_hicp_pct,2.1,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2023,gov_revenue_meur,630198,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2023,gov_expenditure_meur,680225,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2023,gov_net_lending_meur,-50027,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2023,gov_interest_meur,35551,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2023,gov_primary_balance_meur,-14476,millones EUR,-,B9 + D41PAY,derivada
+2023,gov_debt_meur,1575377,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2023,gov_debt_gdp_pct,105.2864543,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2023,gov_deficit_gdp_pct,-3.343431731,% del PIB,-,B9 / PIB,derivada
+2023,gov_primary_balance_gdp_pct,-0.967467922,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2023,gov_revenue_gdp_pct,42.11773622,% del PIB,-,TR / PIB,derivada
+2023,gov_expenditure_gdp_pct,45.46116795,% del PIB,-,TE / PIB,derivada
+2023,population_jan,48085361,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2023,births,319830,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2023,deaths,433420,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2023,net_migration,647924,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2023,population_0_14,6537215,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2023,population_15_64,31860370,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2023,population_65_plus,9687776,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2023,population_total_pjan,48085361,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2023,households_lfs_ths,19362.8,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2023,house_price_index_2015,147.69,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2023,house_price_growth_pct,4,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2023,housing_permits_dwellings_ths,139,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2023,long_term_interest_rate_pct,3.48,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2024,gdp_nominal_meur,1598588,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2024,gdp_real_meur_clv20,1359828,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2024,gdp_deflator_index_2020,117.558,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2024,gdp_real_growth_pct,3.67197697,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2024,gdp_deflator_growth_pct,3.053254438,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2024,final_consumption_nominal_meur,1191907,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2024,household_consumption_nominal_meur,883785,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2024,household_consumption_real_meur_clv20,747918,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2024,gfcf_nominal_meur,327672,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2024,gfcf_real_meur_clv20,275159,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2024,exports_nominal_meur,595050,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2024,imports_nominal_meur,526086,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2024,compensation_employees_meur,762301,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2024,employment_ths,21634,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2024,employment_15_64_ths,21300,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2024,labour_force_ths,24405,miles de personas,-,empleo + desempleo oficial,derivada
+2024,unemployment_derived_ths,2771,miles de personas,-,poblacion activa - empleo,derivada
+2024,unemployment_rate_derived_pct,11.35423069,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2024,unemployment_rate_official_pct,11.4,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2024,unemployment_official_ths,2771,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2024,compensation_per_employee_eur,40213,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2024,hours_per_worker,1642.4,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2024,labour_productivity_per_hour_index_2020,101.336,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2024,unit_labour_cost_index_2020,113.006,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2024,cpi_headline_pct,2.9,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2024,cpi_core_pct,3,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2024,rent_price_growth_hicp_pct,2.2,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2024,gov_revenue_meur,674315,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2024,gov_expenditure_meur,725122,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2024,gov_net_lending_meur,-50807,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2024,gov_interest_meur,38903,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2024,gov_primary_balance_meur,-11904,millones EUR,-,B9 + D41PAY,derivada
+2024,gov_debt_meur,1620578,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2024,gov_debt_gdp_pct,101.375589,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2024,gov_deficit_gdp_pct,-3.178242299,% del PIB,-,B9 / PIB,derivada
+2024,gov_primary_balance_gdp_pct,-0.7446571599,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2024,gov_revenue_gdp_pct,42.18191304,% del PIB,-,TR / PIB,derivada
+2024,gov_expenditure_gdp_pct,45.36015534,% del PIB,-,TE / PIB,derivada
+2024,population_jan,48619695,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2024,births,317255,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2024,deaths,433311,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2024,net_migration,624658,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2024,population_0_14,6430377,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2024,population_15_64,32260950,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2024,population_65_plus,9928368,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2024,population_total_pjan,48619695,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2024,households_lfs_ths,19504.8,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2024,house_price_index_2015,160.25,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2024,house_price_growth_pct,8.5,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2024,housing_permits_dwellings_ths,179.4,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2024,long_term_interest_rate_pct,3.15,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original
+2025,gdp_nominal_meur,1690012,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,B1GQ / CP_MEUR,dato original
+2025,gdp_real_meur_clv20,1395075,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,B1GQ / CLV20_MEUR,dato original
+2025,gdp_deflator_index_2020,121.141,indice 2020=100,eurostat_nama_10_gdp_ES_PD20_EUR.json,B1GQ / PD20_EUR,dato original
+2025,gdp_real_growth_pct,2.592018991,% anual,-,derivada de gdp_real_meur_clv20,derivada
+2025,gdp_deflator_growth_pct,3.047857228,% anual,-,derivada de gdp_deflator_index_2020,derivada
+2025,final_consumption_nominal_meur,1257459,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P3 / CP_MEUR,dato original
+2025,household_consumption_nominal_meur,932945,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P31_S14_S15 / CP_MEUR,dato original
+2025,household_consumption_real_meur_clv20,770902,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P31_S14_S15 / CLV20_MEUR,dato original
+2025,gfcf_nominal_meur,354333,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P51G / CP_MEUR,dato original
+2025,gfcf_real_meur_clv20,290101,millones EUR (volumen encadenado),eurostat_nama_10_gdp_ES_CLV20_MEUR.json,P51G / CLV20_MEUR,dato original
+2025,exports_nominal_meur,616488,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P6 / CP_MEUR,dato original
+2025,imports_nominal_meur,551386,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,P7 / CP_MEUR,dato original
+2025,compensation_employees_meur,817261,millones EUR,eurostat_nama_10_gdp_ES_CP_MEUR.json,D1 / CP_MEUR,dato original
+2025,employment_ths,22202.9,miles de personas,eurostat_lfsa_egan_ES.json,EMP / Y15-74 / THS_PER,dato original
+2025,employment_15_64_ths,21792,miles de personas,eurostat_lfsi_emp_a_ES.json,EMP_LFS / Y15-64 / THS_PER,dato original
+2025,labour_force_ths,24810.9,miles de personas,-,empleo + desempleo oficial,derivada
+2025,unemployment_derived_ths,2608,miles de personas,-,poblacion activa - empleo,derivada
+2025,unemployment_rate_derived_pct,10.51150905,% de la poblacion activa,-,desempleo / poblacion activa,derivada
+2025,unemployment_rate_official_pct,10.5,% de la poblacion activa,eurostat_une_rt_a_ES.json,PC_ACT / Y15-74,dato original
+2025,unemployment_official_ths,2608,miles de personas,eurostat_une_rt_a_ES.json,THS_PER / Y15-74,dato original
+2025,compensation_per_employee_eur,41980.8,EUR por asalariado,eurostat_nama_10_lp_ulc_ES.json,D1_SAL_PER / EUR,dato original
+2025,hours_per_worker,1632.6,horas por ocupado,eurostat_nama_10_lp_ulc_ES.json,HW_EMP / HW,dato original
+2025,labour_productivity_per_hour_index_2020,101.923,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,RLPR_HW / I20,dato original
+2025,unit_labour_cost_index_2020,117.799,indice 2020=100,eurostat_nama_10_lp_ulc_ES.json,NULC_HW / I20,dato original
+2025,cpi_headline_pct,2.7,% anual,eurostat_prc_hicp_aind_ES.json,CP00 / RCH_A_AVG,dato original
+2025,cpi_core_pct,2.4,% anual,eurostat_prc_hicp_aind_ES.json,TOT_X_NRG_FOOD_NP / RCH_A_AVG,dato original
+2025,rent_price_growth_hicp_pct,2.4,% anual,eurostat_prc_hicp_aind_ES.json,CP041 / RCH_A_AVG,dato original
+2025,gov_revenue_meur,725655,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TR / S13 / MIO_EUR,dato original
+2025,gov_expenditure_meur,766296,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,TE / S13 / MIO_EUR,dato original
+2025,gov_net_lending_meur,-40641,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,B9 / S13 / MIO_EUR,dato original
+2025,gov_interest_meur,40432,millones EUR,eurostat_gov_10a_main_ES_S13_MIO_EUR.json,D41PAY / S13 / MIO_EUR,dato original
+2025,gov_primary_balance_meur,-209,millones EUR,-,B9 + D41PAY,derivada
+2025,gov_debt_meur,1698355,millones EUR,bde_DANPDE2010_P00000_PS_APU_deuda_pde_anual.json,DANPDE2010_P00000_PS_APU,dato original
+2025,gov_debt_gdp_pct,100.4936651,% del PIB,-,gov_debt_meur / gdp_nominal_meur,derivada
+2025,gov_deficit_gdp_pct,-2.404775824,% del PIB,-,B9 / PIB,derivada
+2025,gov_primary_balance_gdp_pct,-0.01236677609,% del PIB,-,(B9 + D41PAY) / PIB,derivada
+2025,gov_revenue_gdp_pct,42.9378608,% del PIB,-,TR / PIB,derivada
+2025,gov_expenditure_gdp_pct,45.34263662,% del PIB,-,TE / PIB,derivada
+2025,population_jan,49128297,personas,eurostat_demo_gind_ES.json,JAN,dato original
+2025,births,321442,personas,eurostat_demo_gind_ES.json,LBIRTH,dato original
+2025,deaths,442536,personas,eurostat_demo_gind_ES.json,DEATH,dato original
+2025,net_migration,582896,personas,eurostat_demo_gind_ES.json,CNMIGRAT,dato original
+2025,population_0_14,6344063,personas,eurostat_demo_pjan_ES.json,suma de Y_LT1 y Y1..Y14,derivada por agregacion
+2025,population_15_64,32605609,personas,eurostat_demo_pjan_ES.json,suma de Y15..Y64,derivada por agregacion
+2025,population_65_plus,10178625,personas,eurostat_demo_pjan_ES.json,suma de Y65..Y99 y Y_OPEN,derivada por agregacion
+2025,population_total_pjan,49128297,personas,eurostat_demo_pjan_ES.json,TOTAL,dato original
+2025,households_lfs_ths,19736.5,miles de hogares,eurostat_lfst_hhnhtych_ES.json,TOTAL / THS_HH,dato original
+2025,house_price_index_2015,180.6,indice 2015=100,eurostat_prc_hpi_a_ES.json,TOTAL / I15_A_AVG,dato original
+2025,house_price_growth_pct,12.7,% anual,eurostat_prc_hpi_a_ES.json,TOTAL / RCH_A_AVG,dato original
+2025,housing_permits_dwellings_ths,200,miles de viviendas,eurostat_sts_cobp_a_ES.json,BPRM_DW / CPA_F41001_X_410014 / THS,dato original
+2025,long_term_interest_rate_pct,3.21381,%,eurostat_irt_lt_mcby_a_ES.json,MCBY,dato original

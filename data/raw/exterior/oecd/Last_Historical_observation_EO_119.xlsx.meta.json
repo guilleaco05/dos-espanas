@@ -1,0 +1,15 @@
+{
+  "id": "oecd_eo119_ultimo_historico",
+  "grupo": "sector exterior",
+  "tipo": "soporte",
+  "organismo": "OCDE",
+  "fichero": "data/raw/exterior/oecd/Last_Historical_observation_EO_119.xlsx",
+  "url_peticion": "https://webfs-eco.oecd.org/files/.Stat/EO119/Last_Historical_observation_EO_119.xlsx",
+  "url_final": "https://webfs-eco.oecd.org/files/.Stat/EO119/Last_Historical_observation_EO_119.xlsx",
+  "http_status": 200,
+  "http_last_modified": "Wed, 22 Jul 2026 07:08:25 GMT",
+  "fecha_descarga_utc": "2026-11-28T13:25:30Z",
+  "tamano_bytes": 368527,
+  "sha256": "14d6294b8df59653fe170c525d31de44a6568b998cabc61784f9b89787042c86",
+  "motivo": "Ultimo dato historico por serie: separa historico de proyeccion."
+}

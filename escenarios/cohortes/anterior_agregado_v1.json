@@ -1,0 +1,17 @@
+{
+  "id": "anterior_agregado_v1",
+  "extends": "../ingresos/ingresos_legislados_v1.json",
+  "label": "SUPUESTO: comparacion de mecanismos de pension. NO es una prevision ni una politica de ningun partido",
+  "description": "modelo anterior: pension media agregada (efecto composicion 1,17 -> 0,6 %)",
+  "contribution_block": {
+    "basis": "Ingresos legislados de ingresos_legislados_v1, contando ademas la cuota patronal que pagan las propias administraciones (peso publico de la remuneracion 2025: cota superior).",
+    "measures": [
+      "mei",
+      "solidaridad",
+      "base_maxima"
+    ],
+    "collection_ratio": 1.0,
+    "excess_mass_scale": 1.0,
+    "public_employer_cost": true
+  }
+}

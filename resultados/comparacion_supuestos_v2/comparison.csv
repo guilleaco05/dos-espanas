@@ -1,0 +1,17 @@
+escenario,etiqueta,canal_capital,gdp_real_meur_2025,unemployment_pct,inflation_cpi_pct,exports_gdp_pct,imports_gdp_pct,balance_gdp_pct,debt_gdp_pct,avisos,error,estado
+activos_crecientes_v1,"SUPUESTO ALTERNATIVO: activos +0,5 % anual",con,2065113.2,10.197152,1.1510403,37.429191,33.860304,-4.2388376,129.90853,0,,experimental_no_validado
+activos_crecientes_v1,"SUPUESTO ALTERNATIVO: activos +0,5 % anual",sin,2087984.8,10.17249,1.073423,37.318198,33.632112,-4.7468237,135.78704,0,,experimental_no_validado
+activos_decrecientes_v1,"SUPUESTO ALTERNATIVO: activos -0,5 % anual",con,1744854,9.7734742,2.5006433,40.328019,35.909698,-3.6234394,113.99345,0,,experimental_no_validado
+activos_decrecientes_v1,"SUPUESTO ALTERNATIVO: activos -0,5 % anual",sin,1745327.2,9.7358939,2.5418959,40.337393,35.897864,-3.6056742,114.39791,0,,experimental_no_validado
+demanda_exterior_alta_v1,SUPUESTO ALTERNATIVO: demanda exterior 2 % anual,con,1972485.7,9.6853683,3.0541039,49.693984,45.051462,-2.497642,84.798845,2,,experimental_no_validado
+demanda_exterior_alta_v1,SUPUESTO ALTERNATIVO: demanda exterior 2 % anual,sin,1961352.1,9.6616032,3.1449159,49.799623,45.197512,-2.2789442,82.950952,2,,experimental_no_validado
+demanda_exterior_nula_v1,SUPUESTO ALTERNATIVO: demanda exterior estancada,con,1863961.6,10.171497,1.2241864,35.03668,31.370359,-4.9388225,143.44032,0,,experimental_no_validado
+demanda_exterior_nula_v1,SUPUESTO ALTERNATIVO: demanda exterior estancada,sin,1883274.8,10.153232,1.1464856,34.944189,31.17012,-5.4565828,149.3891,0,,experimental_no_validado
+horas_decrecientes_v1,"SUPUESTO ALTERNATIVO: horas por ocupado -0,25 % anual",con,1824007.1,9.858085,2.2194468,39.358689,35.661438,-2.0706742,102.75668,0,,experimental_no_validado
+horas_decrecientes_v1,"SUPUESTO ALTERNATIVO: horas por ocupado -0,25 % anual",sin,1828416.9,9.8180318,2.240589,39.343863,35.602748,-2.1398275,104.15619,0,,experimental_no_validado
+tecnico_constante_v1,SUPUESTO TECNICO: poblacion activa y horas constantes. NO es una prevision de Espana,con,1898890.4,9.9836512,1.8211652,38.854325,34.847112,-3.921384,121.83114,0,,experimental_no_validado
+tecnico_constante_v1,SUPUESTO TECNICO: poblacion activa y horas constantes. NO es una prevision de Espana,sin,1909653.3,9.9500601,1.804708,38.800977,34.723378,-4.1481527,124.8192,0,,experimental_no_validado
+tipos_externos_altos_v1,SUPUESTO ALTERNATIVO: tipos externos +1 pp,con,1895051.7,9.9813395,1.8310486,38.956036,34.724741,-6.2464713,143.95604,0,,experimental_no_validado
+tipos_externos_altos_v1,SUPUESTO ALTERNATIVO: tipos externos +1 pp,sin,1909406.6,9.948677,1.8007037,38.881493,34.561702,-6.6406781,148.41189,0,,experimental_no_validado
+tipos_externos_bajos_v1,SUPUESTO ALTERNATIVO: tipos externos -1 pp,con,1902629.8,9.9867956,1.810286,38.755688,34.9662,-2.1779248,103.21177,0,,experimental_no_validado
+tipos_externos_bajos_v1,SUPUESTO ALTERNATIVO: tipos externos -1 pp,sin,1909802.7,9.953236,1.8068277,38.723435,34.88162,-2.2857058,105.00775,0,,experimental_no_validado

@@ -1,0 +1,33 @@
+{
+  "id": "eurostat_ert_eff_ic_a",
+  "grupo": "sector exterior",
+  "tipo": "datos",
+  "organismo": "Eurostat (fuente: Comision Europea, DG ECFIN)",
+  "fichero": "data/raw/exterior/eurostat/eurostat_ert_eff_ic_a_ES_2000_2025.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ert_eff_ic_a?format=JSON&lang=EN&geo=ES&sinceTimePeriod=2000&untilTimePeriod=2025",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ert_eff_ic_a?format=JSON&lang=EN&geo=ES&sinceTimePeriod=2000&untilTimePeriod=2025",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T13:25:49Z",
+  "tamano_bytes": 16356,
+  "sha256": "6faa1fe16bc1b75a385dfe540c6ce25c3cc8d6f3bc7ba59bbc5f26dc6b8630fa",
+  "motivo": "Tipos de cambio efectivos nominales y reales de Espana.",
+  "actualizado_fuente": "2026-11-18T11:00:00+0100",
+  "numero_valores": 728,
+  "codigos": [
+    "NEER_EA20",
+    "NEER_EA21",
+    "NEER_EU27_2020",
+    "NEER_IC37",
+    "NEER_IC42",
+    "REER_EA20_CPI",
+    "REER_EA20_ULCT",
+    "REER_EA21_CPI",
+    "REER_EA21_ULCT",
+    "REER_EU27_2020_CPI",
+    "REER_EU27_2020_ULCT",
+    "REER_IC37_CPI",
+    "REER_IC37_ULCT",
+    "REER_IC42_CPI"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "version": "exterior_model_v1",
+  "script": "scripts/exterior_transforma.py",
+  "entrada": {
+    "fichero": "data/processed/exterior_v1/series_long.csv",
+    "sha256_lf": "b86d0a91775bd02cea7493b398ebd8ffce96571bcb18bc11543d0e6cfbdd1f29"
+  },
+  "salida": {
+    "fichero": "annual.csv",
+    "sha256_lf": "26877418c085780eee4c4b4351cc237e6da3288436279bb032f0681e4ffdc965"
+  },
+  "convenciones": {
+    "xmkt": "volumen en USD, referencia OCDE 2021",
+    "reer": "indice 1999T1=100; subida = apreciacion = perdida de competitividad (mismo signo que q=Pd/Pf)",
+    "dln": "diferencia logaritmica anual, en tanto por uno"
+  },
+  "series": {
+    "xmkt": {
+      "series_id": "oecd.XMKT",
+      "codigo_oficial": "EO119 ESP.XMKT.A",
+      "organismo": "OCDE",
+      "unidad": "USD, volumen",
+      "base": "ano de referencia 2021",
+      "naturaleza": "indicador construido por la OCDE",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,1.5/ESP.XMKT+XPERF+XGSVD.A?startPeriod=2000&endPeriod=2025&format=csvfilewithlabels",
+      "fecha_publicacion": "2026-06-03",
+      "verificacion_fecha": "indirecta: resultado de busqueda web que cita la convocatoria oficial de la OCDE; esa pagina no se ha leido ni archivado",
+      "fecha_descarga_utc": "2026-11-28T13:25:29Z",
+      "sha256_original": "d517f33c7cc52baa5de704cc313bc7b48db5489c9c71396b0cc6bca6354fb474"
+    },
+    "reer_nrd0": {
+      "series_id": "ecb.EXR.A.H03.ESP.NRD0.A",
+      "codigo_oficial": "EXR.A.H03.ESP.NRD0.A",
+      "organismo": "BCE",
+      "unidad": "indice",
+      "base": "99Q1=100",
+      "naturaleza": "indicador construido por el BCE",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A..ESP..?startPeriod=2000&endPeriod=2025&format=csvdata",
+      "fecha_publicacion": "",
+      "verificacion_fecha": "no verificada: la API no la declara; la cabecera Last-Modified cambia segun la consulta y no se usa como fecha de publicacion",
+      "fecha_descarga_utc": "2026-11-28T13:25:47Z",
+      "sha256_original": "f170c3206e38ee7bde87ce32b43766ac86091a1b14e43eedca99335182a2c0b3"
+    },
+    "reer_nrc0": {
+      "series_id": "ecb.EXR.A.H03.ESP.NRC0.A",
+      "codigo_oficial": "EXR.A.H03.ESP.NRC0.A",
+      "organismo": "BCE",
+      "unidad": "indice",
+      "base": "99Q1=100",
+      "naturaleza": "indicador construido por el BCE",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A..ESP..?startPeriod=2000&endPeriod=2025&format=csvdata",
+      "fecha_publicacion": "",
+      "verificacion_fecha": "no verificada: la API no la declara; la cabecera Last-Modified cambia segun la consulta y no se usa como fecha de publicacion",
+      "fecha_descarga_utc": "2026-11-28T13:25:47Z",
+      "sha256_original": "f170c3206e38ee7bde87ce32b43766ac86091a1b14e43eedca99335182a2c0b3"
+    }
+  }
+}

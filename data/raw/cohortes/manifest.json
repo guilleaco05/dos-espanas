@@ -1,0 +1,24 @@
+{
+  "grupo": "cohortes",
+  "script": "scripts/cohortes_descarga.py",
+  "descargas": [
+    {
+      "id": "ine_mortalidad_proyectada",
+      "grupo": "cohortes",
+      "organismo": "INE",
+      "fichero": "data/raw/cohortes/ine/ine_prop_36774_mortalidad_proyectada.csv",
+      "url_peticion": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36774.csv",
+      "url_final": "https://www.ine.es/jaxiT3/files/t/es/csv_bdsc/36774.csv",
+      "http_status": 200,
+      "http_last_modified": "Wed, 17 Jun 2026 09:39:57 GMT",
+      "fecha_descarga_utc": "2026-11-28T18:59:59Z",
+      "tamano_bytes": 325316,
+      "sha256": "594b3100b8102e0a4d8bcda5fd27de0702ced8aa9c8311d00af30ded3854a823",
+      "motivo": "Salidas del sistema: mortalidad por edad y sexo (Tablas de mortalidad proyectadas, PROP).",
+      "filas": 10100,
+      "primer_anio": 2026,
+      "ultimo_anio": 2075,
+      "unidad": "riesgo de muerte en tanto por mil"
+    }
+  ]
+}

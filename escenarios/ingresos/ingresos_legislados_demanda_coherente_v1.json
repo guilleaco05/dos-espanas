@@ -1,0 +1,12 @@
+{
+  "id": "ingresos_legislados_demanda_coherente_v1",
+  "extends": "../pensiones/pensiones_demanda_coherente_v1.json",
+  "label": "SUPUESTO: demanda exterior que acompania a la oferta, con ingresos legislados. NO es una prevision",
+  "description": "pensiones con demanda exterior coherente e ingresos legislados",
+  "contribution_block": {
+    "basis": "Mismas hipotesis que ingresos_legislados_v1.",
+    "measures": ["mei", "solidaridad", "base_maxima"],
+    "collection_ratio": 1.0,
+    "excess_mass_scale": 1.0
+  }
+}

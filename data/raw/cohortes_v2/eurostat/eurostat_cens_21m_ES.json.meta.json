@@ -1,0 +1,14 @@
+{
+  "id": "eurostat_cens_21m_estado_civil",
+  "grupo": "cohortes_v2",
+  "organismo": "Eurostat (fuente: INE)",
+  "fichero": "data/raw/cohortes_v2/eurostat/eurostat_cens_21m_ES.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21m?format=JSON&lang=EN&geo=ES&time=2021&sex=M&sex=F&unit=NR",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21m?format=JSON&lang=EN&geo=ES&time=2021&sex=M&sex=F&unit=NR",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T19:36:46Z",
+  "tamano_bytes": 31311,
+  "sha256": "5ddcfd4ce5219efe6de21e75e1007d85118432c25d3137356009fb6e2e4ea249",
+  "motivo": "Proporcion de personas casadas o con pareja registrada por sexo y edad."
+}

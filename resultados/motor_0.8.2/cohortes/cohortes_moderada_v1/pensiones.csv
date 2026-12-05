@@ -1,0 +1,573 @@
+periodo,variable,valor,unidad,naturaleza
+2025,pensiones_contributivas_ss,10434856,numero de pensiones,observado
+2025,pensionistas_contributivos,9438579,personas,observado
+2025,pensiones_contributivas_jubilacion,6646331,numero de pensiones,observado
+2025,pensiones_contributivas_incapacidad,1054935,numero de pensiones,observado
+2025,pensiones_contributivas_viudedad,2349623,numero de pensiones,observado
+2025,pensiones_contributivas_orfandad,337183,numero de pensiones,observado
+2025,pensiones_contributivas_familiares,46784,numero de pensiones,observado
+2025,pensiones_clases_pasivas,736075,numero de pensiones,observado
+2025,pensiones_no_contributivas,462568,numero de pensiones,observado
+2025,revalorizacion_pct,,%,observado
+2025,efecto_composicion_pct,,%,observado
+2025,gasto_contributivas_ss_meur,191244.24,M EUR,observado
+2025,gasto_clases_pasivas_meur,23507.97003,M EUR,observado
+2025,gasto_no_contributivas_meur,3751.100553,M EUR,observado
+2025,gasto_pensiones_meur,218503.3106,M EUR,observado
+2025,gasto_pensiones_pct_pib,12.92909817,% PIB,observado
+2025,otras_prestaciones_meur,67432.68942,M EUR (resto de D62),observado
+2025,prestaciones_totales_meur,285936,M EUR (D62),observado
+2025,pension_media_contributiva_eur_anio,18327.4441,EUR por pension y anio,observado
+2025,pension_media_real_vs_2025,1,"indice, deflactada con precios de consumo",observado
+2025,pension_media_sobre_remuneracion_media,43.65672902,% (no es la ratio de sustitucion),observado
+2025,cotizaciones_sistema_ss_meur,176918.38,M EUR,observado
+2025,cotizaciones_medidas_sistema_meur,0,M EUR,observado
+2025,cotizaciones_d61_meur,223230,M EUR (todas las AAPP),observado
+2025,saldo_cotizaciones_menos_contributivas_meur,-14325.86,M EUR (no es el saldo oficial de la SS),observado
+2025,saldo_cotizaciones_menos_contributivas_pct_pib,-0.8476780047,% PIB,observado
+2026,pensiones_contributivas_ss,10669865.49,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2026,pensionistas_contributivos,9651150.752,personas,pensiones / ratio observada 2025
+2026,pensiones_contributivas_jubilacion,6811553.086,numero de pensiones,supuesto
+2026,pensiones_contributivas_incapacidad,1070121.524,numero de pensiones,supuesto
+2026,pensiones_contributivas_viudedad,2398090.387,numero de pensiones,supuesto
+2026,pensiones_contributivas_orfandad,342347.5705,numero de pensiones,supuesto
+2026,pensiones_contributivas_familiares,47752.92028,numero de pensiones,supuesto
+2026,pensiones_clases_pasivas,754521.5644,numero de pensiones,supuesto
+2026,pensiones_no_contributivas,471602.3337,numero de pensiones,supuesto
+2026,revalorizacion_pct,2.7,%,regla supuesta sobre inflacion simulada
+2026,efecto_composicion_pct,0.9200482454,%,supuesto (inicio estimado)
+2026,gasto_contributivas_ss_meur,202678.9945,M EUR,simulado
+2026,gasto_clases_pasivas_meur,24975.40907,M EUR,simulado
+2026,gasto_no_contributivas_meur,3925.901687,M EUR,simulado
+2026,gasto_pensiones_meur,231580.3052,M EUR,simulado
+2026,gasto_pensiones_pct_pib,13.34853301,% PIB,simulado
+2026,otras_prestaciones_meur,72165.41509,M EUR (resto de D62),simulado
+2026,prestaciones_totales_meur,303745.7203,M EUR (D62),simulado
+2026,pension_media_contributiva_eur_anio,18995.45919,EUR por pension y anio,simulado
+2026,pension_media_real_vs_2025,1.009565376,"indice, deflactada con precios de consumo",simulado
+2026,pension_media_sobre_remuneracion_media,43.89840334,% (no es la ratio de sustitucion),simulado
+2026,cotizaciones_sistema_ss_meur,183388.6395,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2026,cotizaciones_medidas_sistema_meur,962.3065156,M EUR,simulado: incremento legislado sobre reglas 2025
+2026,cotizaciones_d61_meur,231195.2197,M EUR (todas las AAPP),simulado
+2026,saldo_cotizaciones_menos_contributivas_meur,-19290.35497,M EUR (no es el saldo oficial de la SS),simulado
+2026,saldo_cotizaciones_menos_contributivas_pct_pib,-1.111916403,% PIB,simulado
+2027,pensiones_contributivas_ss,10910771.27,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2027,pensionistas_contributivos,9869055.842,personas,pensiones / ratio observada 2025
+2027,pensiones_contributivas_jubilacion,6984756.484,numero de pensiones,supuesto
+2027,pensiones_contributivas_incapacidad,1084337.816,numero de pensiones,supuesto
+2027,pensiones_contributivas_viudedad,2445741.305,numero de pensiones,supuesto
+2027,pensiones_contributivas_orfandad,347217.7292,numero de pensiones,supuesto
+2027,pensiones_contributivas_familiares,48717.93438,numero de pensiones,supuesto
+2027,pensiones_clases_pasivas,773154.179,numero de pensiones,supuesto
+2027,pensiones_no_contributivas,480652.8628,numero de pensiones,supuesto
+2027,revalorizacion_pct,2.662880495,%,regla supuesta sobre inflacion simulada
+2027,efecto_composicion_pct,0.8268764399,%,supuesto (inicio estimado)
+2027,gasto_contributivas_ss_meur,214533.4449,M EUR,simulado
+2027,gasto_clases_pasivas_meur,26490.90651,M EUR,simulado
+2027,gasto_no_contributivas_meur,4105.991956,M EUR,simulado
+2027,gasto_pensiones_meur,245130.3434,M EUR,simulado
+2027,gasto_pensiones_pct_pib,13.74626409,% PIB,simulado
+2027,otras_prestaciones_meur,75147.1069,M EUR (resto de D62),simulado
+2027,prestaciones_totales_meur,320277.4503,M EUR (D62),simulado
+2027,pension_media_contributiva_eur_anio,19662.5371,EUR por pension y anio,simulado
+2027,pension_media_real_vs_2025,1.023487685,"indice, deflactada con precios de consumo",simulado
+2027,pension_media_sobre_remuneracion_media,44.16752477,% (no es la ratio de sustitucion),simulado
+2027,cotizaciones_sistema_ss_meur,190876.3999,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2027,cotizaciones_medidas_sistema_meur,2022.07804,M EUR,simulado: incremento legislado sobre reglas 2025
+2027,cotizaciones_d61_meur,240431.6835,M EUR (todas las AAPP),simulado
+2027,saldo_cotizaciones_menos_contributivas_meur,-23657.04503,M EUR (no es el saldo oficial de la SS),simulado
+2027,saldo_cotizaciones_menos_contributivas_pct_pib,-1.326624783,% PIB,simulado
+2028,pensiones_contributivas_ss,11165081.12,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2028,pensionistas_contributivos,10099085.24,personas,pensiones / ratio observada 2025
+2028,pensiones_contributivas_jubilacion,7166517.661,numero de pensiones,supuesto
+2028,pensiones_contributivas_incapacidad,1096502.176,numero de pensiones,supuesto
+2028,pensiones_contributivas_viudedad,2501378.187,numero de pensiones,supuesto
+2028,pensiones_contributivas_orfandad,351029.5458,numero de pensiones,supuesto
+2028,pensiones_contributivas_familiares,49653.55291,numero de pensiones,supuesto
+2028,pensiones_clases_pasivas,792627.6957,numero de pensiones,supuesto
+2028,pensiones_no_contributivas,489810.8533,numero de pensiones,supuesto
+2028,revalorizacion_pct,2.103724644,%,regla supuesta sobre inflacion simulada
+2028,efecto_composicion_pct,0.7821041159,%,supuesto (inicio estimado)
+2028,gasto_contributivas_ss_meur,225905.3126,M EUR,simulado
+2028,gasto_clases_pasivas_meur,27946.34151,M EUR,simulado
+2028,gasto_no_contributivas_meur,4270.149863,M EUR,simulado
+2028,gasto_pensiones_meur,258121.804,M EUR,simulado
+2028,gasto_pensiones_pct_pib,14.08727439,% PIB,simulado
+2028,otras_prestaciones_meur,77529.31171,M EUR (resto de D62),simulado
+2028,prestaciones_totales_meur,335651.1157,M EUR (D62),simulado
+2028,pension_media_contributiva_eur_anio,20233.1994,EUR por pension y anio,simulado
+2028,pension_media_real_vs_2025,1.0351647,"indice, deflactada con precios de consumo",simulado
+2028,pension_media_sobre_remuneracion_media,44.38643398,% (no es la ratio de sustitucion),simulado
+2028,cotizaciones_sistema_ss_meur,197907.1071,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2028,cotizaciones_medidas_sistema_meur,3121.224187,M EUR,simulado: incremento legislado sobre reglas 2025
+2028,cotizaciones_d61_meur,249079.5057,M EUR (todas las AAPP),simulado
+2028,saldo_cotizaciones_menos_contributivas_meur,-27998.20551,M EUR (no es el saldo oficial de la SS),simulado
+2028,saldo_cotizaciones_menos_contributivas_pct_pib,-1.528032104,% PIB,simulado
+2029,pensiones_contributivas_ss,11430641.35,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2029,pensionistas_contributivos,10339290.87,personas,pensiones / ratio observada 2025
+2029,pensiones_contributivas_jubilacion,7359238.686,numero de pensiones,supuesto
+2029,pensiones_contributivas_incapacidad,1106304.975,numero de pensiones,supuesto
+2029,pensiones_contributivas_viudedad,2560856.718,numero de pensiones,supuesto
+2029,pensiones_contributivas_orfandad,353688.7407,numero de pensiones,supuesto
+2029,pensiones_contributivas_familiares,50552.22618,numero de pensiones,supuesto
+2029,pensiones_clases_pasivas,813536.4793,numero de pensiones,supuesto
+2029,pensiones_no_contributivas,499256.4544,numero de pensiones,supuesto
+2029,revalorizacion_pct,1.741508832,%,regla supuesta sobre inflacion simulada
+2029,efecto_composicion_pct,0.7517694753,%,supuesto (inicio estimado)
+2029,gasto_contributivas_ss_meur,237075.1402,M EUR,simulado
+2029,gasto_clases_pasivas_meur,29402.45585,M EUR,simulado
+2029,gasto_no_contributivas_meur,4425.762872,M EUR,simulado
+2029,gasto_pensiones_meur,270903.3589,M EUR,simulado
+2029,gasto_pensiones_pct_pib,14.40159067,% PIB,simulado
+2029,otras_prestaciones_meur,79218.73502,M EUR (resto de D62),simulado
+2029,prestaciones_totales_meur,350122.0939,M EUR (D62),simulado
+2029,pension_media_contributiva_eur_anio,20740.31832,EUR por pension y anio,simulado
+2029,pension_media_real_vs_2025,1.045806454,"indice, deflactada con precios de consumo",simulado
+2029,pension_media_sobre_remuneracion_media,44.56449795,% (no es la ratio de sustitucion),simulado
+2029,cotizaciones_sistema_ss_meur,204736.5483,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2029,cotizaciones_medidas_sistema_meur,4260.093915,M EUR,simulado: incremento legislado sobre reglas 2025
+2029,cotizaciones_d61_meur,257461.3767,M EUR (todas las AAPP),simulado
+2029,saldo_cotizaciones_menos_contributivas_meur,-32338.59185,M EUR (no es el saldo oficial de la SS),simulado
+2029,saldo_cotizaciones_menos_contributivas_pct_pib,-1.719163485,% PIB,simulado
+2030,pensiones_contributivas_ss,11696941.61,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2030,pensionistas_contributivos,10580165.88,personas,pensiones / ratio observada 2025
+2030,pensiones_contributivas_jubilacion,7555397.604,numero de pensiones,supuesto
+2030,pensiones_contributivas_incapacidad,1114770.277,numero de pensiones,supuesto
+2030,pensiones_contributivas_viudedad,2619915.278,numero de pensiones,supuesto
+2030,pensiones_contributivas_orfandad,355434.4514,numero de pensiones,supuesto
+2030,pensiones_contributivas_familiares,51424.00032,numero de pensiones,supuesto
+2030,pensiones_clases_pasivas,834767.9406,numero de pensiones,supuesto
+2030,pensiones_no_contributivas,508634.1834,numero de pensiones,supuesto
+2030,revalorizacion_pct,1.463302115,%,regla supuesta sobre inflacion simulada
+2030,efecto_composicion_pct,0.7140797204,%,supuesto (inicio estimado)
+2030,gasto_contributivas_ss_meur,247905.933,M EUR,simulado
+2030,gasto_clases_pasivas_meur,30829.85751,M EUR,simulado
+2030,gasto_no_contributivas_meur,4572.153589,M EUR,simulado
+2030,gasto_pensiones_meur,283307.9441,M EUR,simulado
+2030,gasto_pensiones_pct_pib,14.67125797,% PIB,simulado
+2030,otras_prestaciones_meur,80388.56504,M EUR (resto de D62),simulado
+2030,prestaciones_totales_meur,363696.5091,M EUR (D62),simulado
+2030,pension_media_contributiva_eur_anio,21194.08143,EUR por pension y anio,simulado
+2030,pension_media_real_vs_2025,1.054928656,"indice, deflactada con precios de consumo",simulado
+2030,pension_media_sobre_remuneracion_media,44.68955019,% (no es la ratio de sustitucion),simulado
+2030,cotizaciones_sistema_ss_meur,210664.7898,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2030,cotizaciones_medidas_sistema_meur,4703.313834,M EUR,simulado: incremento legislado sobre reglas 2025
+2030,cotizaciones_d61_meur,264884.8664,M EUR (todas las AAPP),simulado
+2030,saldo_cotizaciones_menos_contributivas_meur,-37241.14324,M EUR (no es el saldo oficial de la SS),simulado
+2030,saldo_cotizaciones_menos_contributivas_pct_pib,-1.92855312,% PIB,simulado
+2031,pensiones_contributivas_ss,11956595.69,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2031,pensionistas_contributivos,10815029.26,personas,pensiones / ratio observada 2025
+2031,pensiones_contributivas_jubilacion,7747293.651,numero de pensiones,supuesto
+2031,pensiones_contributivas_incapacidad,1122851.848,numero de pensiones,supuesto
+2031,pensiones_contributivas_viudedad,2677959.383,numero de pensiones,supuesto
+2031,pensiones_contributivas_orfandad,356219.5836,numero de pensiones,supuesto
+2031,pensiones_contributivas_familiares,52271.22369,numero de pensiones,supuesto
+2031,pensiones_clases_pasivas,855324.711,numero de pensiones,supuesto
+2031,pensiones_no_contributivas,517561.1668,numero de pensiones,supuesto
+2031,revalorizacion_pct,1.304190065,%,regla supuesta sobre inflacion simulada
+2031,efecto_composicion_pct,0.6516029579,%,supuesto (inicio estimado)
+2031,gasto_contributivas_ss_meur,258386.7545,M EUR,simulado
+2031,gasto_clases_pasivas_meur,32209.56649,M EUR,simulado
+2031,gasto_no_contributivas_meur,4710.341437,M EUR,simulado
+2031,gasto_pensiones_meur,295306.6625,M EUR,simulado
+2031,gasto_pensiones_pct_pib,14.89362205,% PIB,simulado
+2031,otras_prestaciones_meur,81293.96789,M EUR (resto de D62),simulado
+2031,prestaciones_totales_meur,376600.6303,M EUR (D62),simulado
+2031,pension_media_contributiva_eur_anio,21610.3949,EUR por pension y anio,simulado
+2031,pension_media_real_vs_2025,1.062384614,"indice, deflactada con precios de consumo",simulado
+2031,pension_media_sobre_remuneracion_media,44.74942679,% (no es la ratio de sustitucion),simulado
+2031,cotizaciones_sistema_ss_meur,216509.7111,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2031,cotizaciones_medidas_sistema_meur,5134.112614,M EUR,simulado: incremento legislado sobre reglas 2025
+2031,cotizaciones_d61_meur,272202.672,M EUR (todas las AAPP),simulado
+2031,saldo_cotizaciones_menos_contributivas_meur,-41877.04342,M EUR (no es el saldo oficial de la SS),simulado
+2031,saldo_cotizaciones_menos_contributivas_pct_pib,-2.112044652,% PIB,simulado
+2032,pensiones_contributivas_ss,12217305.63,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2032,pensionistas_contributivos,11050847.7,personas,pensiones / ratio observada 2025
+2032,pensiones_contributivas_jubilacion,7941235.637,numero de pensiones,supuesto
+2032,pensiones_contributivas_incapacidad,1129769.307,numero de pensiones,supuesto
+2032,pensiones_contributivas_viudedad,2737197.57,numero de pensiones,supuesto
+2032,pensiones_contributivas_orfandad,356032.9873,numero de pensiones,supuesto
+2032,pensiones_contributivas_familiares,53070.13245,numero de pensiones,supuesto
+2032,pensiones_clases_pasivas,876113.2102,numero de pensiones,supuesto
+2032,pensiones_no_contributivas,526305.2451,numero de pensiones,supuesto
+2032,revalorizacion_pct,1.248692145,%,regla supuesta sobre inflacion simulada
+2032,efecto_composicion_pct,0.6048851758,%,supuesto (inicio estimado)
+2032,gasto_contributivas_ss_meur,268934.571,M EUR,simulado
+2032,gasto_clases_pasivas_meur,33606.44555,M EUR,simulado
+2032,gasto_no_contributivas_meur,4846.762655,M EUR,simulado
+2032,gasto_pensiones_meur,307387.7792,M EUR,simulado
+2032,gasto_pensiones_pct_pib,15.0917808,% PIB,simulado
+2032,otras_prestaciones_meur,82064.03951,M EUR (resto de D62),simulado
+2032,prestaciones_totales_meur,389451.8187,M EUR (D62),simulado
+2032,pension_media_contributiva_eur_anio,22012.59255,EUR por pension y anio,simulado
+2032,pension_media_real_vs_2025,1.068414715,"indice, deflactada con precios de consumo",simulado
+2032,pension_media_sobre_remuneracion_media,44.75465702,% (no es la ratio de sustitucion),simulado
+2032,cotizaciones_sistema_ss_meur,222329.7559,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2032,cotizaciones_medidas_sistema_meur,5557.216505,M EUR,simulado: incremento legislado sobre reglas 2025
+2032,cotizaciones_d61_meur,279487.5709,M EUR (todas las AAPP),simulado
+2032,saldo_cotizaciones_menos_contributivas_meur,-46604.81507,M EUR (no es el saldo oficial de la SS),simulado
+2032,saldo_cotizaciones_menos_contributivas_pct_pib,-2.288150996,% PIB,simulado
+2033,pensiones_contributivas_ss,12479668.19,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2033,pensionistas_contributivos,11288160.96,personas,pensiones / ratio observada 2025
+2033,pensiones_contributivas_jubilacion,8135497.345,numero de pensiones,supuesto
+2033,pensiones_contributivas_incapacidad,1135130.146,numero de pensiones,supuesto
+2033,pensiones_contributivas_viudedad,2800586.714,numero de pensiones,supuesto
+2033,pensiones_contributivas_orfandad,354644.2167,numero de pensiones,supuesto
+2033,pensiones_contributivas_familiares,53809.76564,numero de pensiones,supuesto
+2033,pensiones_clases_pasivas,896760.8714,numero de pensiones,supuesto
+2033,pensiones_no_contributivas,534720.494,numero de pensiones,supuesto
+2033,revalorizacion_pct,1.286229207,%,regla supuesta sobre inflacion simulada
+2033,efecto_composicion_pct,0.5450300911,%,supuesto (inicio estimado)
+2033,gasto_contributivas_ss_meur,279759.7587,M EUR,simulado
+2033,gasto_clases_pasivas_meur,35030.79665,M EUR,simulado
+2033,gasto_no_contributivas_meur,4984.444717,M EUR,simulado
+2033,gasto_pensiones_meur,319775.0001,M EUR,simulado
+2033,gasto_pensiones_pct_pib,15.27428319,% PIB,simulado
+2033,otras_prestaciones_meur,82854.26811,M EUR (resto de D62),simulado
+2033,prestaciones_totales_meur,402629.2682,M EUR (D62),simulado
+2033,pension_media_contributiva_eur_anio,22417.24335,EUR por pension y anio,simulado
+2033,pension_media_real_vs_2025,1.073059381,"indice, deflactada con precios de consumo",simulado
+2033,pension_media_sobre_remuneracion_media,44.70513316,% (no es la ratio de sustitucion),simulado
+2033,cotizaciones_sistema_ss_meur,228223.0445,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2033,cotizaciones_medidas_sistema_meur,5977.158906,M EUR,simulado: incremento legislado sobre reglas 2025
+2033,cotizaciones_d61_meur,286862.9374,M EUR (todas las AAPP),simulado
+2033,saldo_cotizaciones_menos_contributivas_meur,-51536.71423,M EUR (no es el saldo oficial de la SS),simulado
+2033,saldo_cotizaciones_menos_contributivas_pct_pib,-2.461688273,% PIB,simulado
+2034,pensiones_contributivas_ss,12738929.05,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2034,pensionistas_contributivos,11522668.66,personas,pensiones / ratio observada 2025
+2034,pensiones_contributivas_jubilacion,8328854.468,numero de pensiones,supuesto
+2034,pensiones_contributivas_incapacidad,1138768.086,numero de pensiones,supuesto
+2034,pensiones_contributivas_viudedad,2864265.707,numero de pensiones,supuesto
+2034,pensiones_contributivas_orfandad,352554.3523,numero de pensiones,supuesto
+2034,pensiones_contributivas_familiares,54486.43299,numero de pensiones,supuesto
+2034,pensiones_clases_pasivas,916928.2626,numero de pensiones,supuesto
+2034,pensiones_no_contributivas,542720.3717,numero de pensiones,supuesto
+2034,revalorizacion_pct,1.39746949,%,regla supuesta sobre inflacion simulada
+2034,efecto_composicion_pct,0.4837043352,%,supuesto (inicio estimado)
+2034,gasto_contributivas_ss_meur,290963.0756,M EUR,simulado
+2034,gasto_clases_pasivas_meur,36494.84106,M EUR,simulado
+2034,gasto_no_contributivas_meur,5126.465118,M EUR,simulado
+2034,gasto_pensiones_meur,332584.3818,M EUR,simulado
+2034,gasto_pensiones_pct_pib,15.44468327,% PIB,simulado
+2034,otras_prestaciones_meur,83813.64408,M EUR (resto de D62),simulado
+2034,prestaciones_totales_meur,416398.0258,M EUR (D62),simulado
+2034,pension_media_contributiva_eur_anio,22840.46599,EUR por pension y anio,simulado
+2034,pension_media_real_vs_2025,1.076515458,"indice, deflactada con precios de consumo",simulado
+2034,pension_media_sobre_remuneracion_media,44.6074726,% (no es la ratio de sustitucion),simulado
+2034,cotizaciones_sistema_ss_meur,234289.5313,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2034,cotizaciones_medidas_sistema_meur,6399.805405,M EUR,simulado: incremento legislado sobre reglas 2025
+2034,cotizaciones_d61_meur,294454.4646,M EUR (todas las AAPP),simulado
+2034,saldo_cotizaciones_menos_contributivas_meur,-56673.54427,M EUR (no es el saldo oficial de la SS),simulado
+2034,saldo_cotizaciones_menos_contributivas_pct_pib,-2.631828158,% PIB,simulado
+2035,pensiones_contributivas_ss,12994739.02,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2035,pensionistas_contributivos,11754054.96,personas,pensiones / ratio observada 2025
+2035,pensiones_contributivas_jubilacion,8522976.897,numero de pensiones,supuesto
+2035,pensiones_contributivas_incapacidad,1141022.999,numero de pensiones,supuesto
+2035,pensiones_contributivas_viudedad,2925250.863,numero de pensiones,supuesto
+2035,pensiones_contributivas_orfandad,350389.961,numero de pensiones,supuesto
+2035,pensiones_contributivas_familiares,55098.30472,numero de pensiones,supuesto
+2035,pensiones_clases_pasivas,937053.3445,numero de pensiones,supuesto
+2035,pensiones_no_contributivas,550482.09,numero de pensiones,supuesto
+2035,revalorizacion_pct,1.560829458,%,regla supuesta sobre inflacion simulada
+2035,efecto_composicion_pct,0.4211831142,%,supuesto (inicio estimado)
+2035,gasto_contributivas_ss_meur,302708.1367,M EUR,simulado
+2035,gasto_clases_pasivas_meur,38037.50349,M EUR,simulado
+2035,gasto_no_contributivas_meur,5277.513543,M EUR,simulado
+2035,gasto_pensiones_meur,346023.1538,M EUR,simulado
+2035,gasto_pensiones_pct_pib,15.6119117,% PIB,simulado
+2035,otras_prestaciones_meur,85037.02927,M EUR (resto de D62),simulado
+2035,prestaciones_totales_meur,431060.183,M EUR (D62),simulado
+2035,pension_media_contributiva_eur_anio,23294.66841,EUR por pension y anio,simulado
+2035,pension_media_real_vs_2025,1.078988512,"indice, deflactada con precios de consumo",simulado
+2035,pension_media_sobre_remuneracion_media,44.46934654,% (no es la ratio de sustitucion),simulado
+2035,cotizaciones_sistema_ss_meur,240597.7814,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2035,cotizaciones_medidas_sistema_meur,6831.187508,M EUR,simulado: incremento legislado sobre reglas 2025
+2035,cotizaciones_d61_meur,302348.4037,M EUR (todas las AAPP),simulado
+2035,saldo_cotizaciones_menos_contributivas_meur,-62110.3553,M EUR (no es el saldo oficial de la SS),simulado
+2035,saldo_cotizaciones_menos_contributivas_pct_pib,-2.80230202,% PIB,simulado
+2036,pensiones_contributivas_ss,13247574.25,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2036,pensionistas_contributivos,11982750.52,personas,pensiones / ratio observada 2025
+2036,pensiones_contributivas_jubilacion,8716820.136,numero de pensiones,supuesto
+2036,pensiones_contributivas_incapacidad,1142208.21,numero de pensiones,supuesto
+2036,pensiones_contributivas_viudedad,2984841.016,numero de pensiones,supuesto
+2036,pensiones_contributivas_orfandad,348055.5104,numero de pensiones,supuesto
+2036,pensiones_contributivas_familiares,55649.37785,numero de pensiones,supuesto
+2036,pensiones_clases_pasivas,957267.1259,numero de pensiones,supuesto
+2036,pensiones_no_contributivas,558096.689,numero de pensiones,supuesto
+2036,revalorizacion_pct,1.754827502,%,regla supuesta sobre inflacion simulada
+2036,efecto_composicion_pct,0.3596153862,%,supuesto (inicio estimado)
+2036,gasto_contributivas_ss_meur,315142.4492,M EUR,simulado
+2036,gasto_clases_pasivas_meur,39682.11813,M EUR,simulado
+2036,gasto_no_contributivas_meur,5440.800478,M EUR,simulado
+2036,gasto_pensiones_meur,360265.3678,M EUR,simulado
+2036,gasto_pensiones_pct_pib,15.78345425,% PIB,simulado
+2036,otras_prestaciones_meur,86587.54832,M EUR (resto de D62),simulado
+2036,prestaciones_totales_meur,446852.9161,M EUR (D62),simulado
+2036,pension_media_contributiva_eur_anio,23788.69091,EUR por pension y anio,simulado
+2036,pension_media_real_vs_2025,1.080695504,"indice, deflactada con precios de consumo",simulado
+2036,pension_media_sobre_remuneracion_media,44.29906512,% (no es la ratio de sustitucion),simulado
+2036,cotizaciones_sistema_ss_meur,247203.7835,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2036,cotizaciones_medidas_sistema_meur,7280.204897,M EUR,simulado: incremento legislado sobre reglas 2025
+2036,cotizaciones_d61_meur,310614.4258,M EUR (todas las AAPP),simulado
+2036,saldo_cotizaciones_menos_contributivas_meur,-67938.66571,M EUR (no es el saldo oficial de la SS),simulado
+2036,saldo_cotizaciones_menos_contributivas_pct_pib,-2.976436033,% PIB,simulado
+2037,pensiones_contributivas_ss,13501569.05,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2037,pensionistas_contributivos,12212494.94,personas,pensiones / ratio observada 2025
+2037,pensiones_contributivas_jubilacion,8911889.01,numero de pensiones,supuesto
+2037,pensiones_contributivas_incapacidad,1141528.684,numero de pensiones,supuesto
+2037,pensiones_contributivas_viudedad,3046411.9,numero de pensiones,supuesto
+2037,pensiones_contributivas_orfandad,345611.8076,numero de pensiones,supuesto
+2037,pensiones_contributivas_familiares,56127.65012,numero de pensiones,supuesto
+2037,pensiones_clases_pasivas,977699.743,numero de pensiones,supuesto
+2037,pensiones_no_contributivas,565653.915,numero de pensiones,supuesto
+2037,revalorizacion_pct,1.959450583,%,regla supuesta sobre inflacion simulada
+2037,efecto_composicion_pct,0.3367516107,%,supuesto (inicio estimado)
+2037,gasto_contributivas_ss_meur,328580.8954,M EUR,simulado
+2037,gasto_clases_pasivas_meur,41462.42749,M EUR,simulado
+2037,gasto_no_contributivas_meur,5618.739634,M EUR,simulado
+2037,gasto_pensiones_meur,375662.0625,M EUR,simulado
+2037,gasto_pensiones_pct_pib,15.97427965,% PIB,simulado
+2037,otras_prestaciones_meur,88463.82494,M EUR (resto de D62),simulado
+2037,prestaciones_totales_meur,464125.8875,M EUR (D62),simulado
+2037,pension_media_contributiva_eur_anio,24336.49705,EUR por pension y anio,simulado
+2037,pension_media_real_vs_2025,1.082207732,"indice, deflactada con precios de consumo",simulado
+2037,pension_media_sobre_remuneracion_media,44.12057625,% (no es la ratio de sustitucion),simulado
+2037,cotizaciones_sistema_ss_meur,254113.1683,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2037,cotizaciones_medidas_sistema_meur,7745.360823,M EUR,simulado: incremento legislado sobre reglas 2025
+2037,cotizaciones_d61_meur,319261.2504,M EUR (todas las AAPP),simulado
+2037,saldo_cotizaciones_menos_contributivas_meur,-74467.72703,M EUR (no es el saldo oficial de la SS),simulado
+2037,saldo_cotizaciones_menos_contributivas_pct_pib,-3.166591506,% PIB,simulado
+2038,pensiones_contributivas_ss,13754417.21,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2038,pensionistas_contributivos,12441202.2,personas,pensiones / ratio observada 2025
+2038,pensiones_contributivas_jubilacion,9105942.836,numero de pensiones,supuesto
+2038,pensiones_contributivas_incapacidad,1139182.205,numero de pensiones,supuesto
+2038,pensiones_contributivas_viudedad,3109539.901,numero de pensiones,supuesto
+2038,pensiones_contributivas_orfandad,343220.5095,numero de pensiones,supuesto
+2038,pensiones_contributivas_familiares,56531.75581,numero de pensiones,supuesto
+2038,pensiones_clases_pasivas,998120.4309,numero de pensiones,supuesto
+2038,pensiones_no_contributivas,573070.3625,numero de pensiones,supuesto
+2038,revalorizacion_pct,2.159847383,%,regla supuesta sobre inflacion simulada
+2038,efecto_composicion_pct,0.3220150995,%,supuesto (inicio estimado)
+2038,gasto_contributivas_ss_meur,343065.2605,M EUR,simulado
+2038,gasto_clases_pasivas_meur,43381.90829,M EUR,simulado
+2038,gasto_no_contributivas_meur,5811.417331,M EUR,simulado
+2038,gasto_pensiones_meur,392258.5861,M EUR,simulado
+2038,gasto_pensiones_pct_pib,16.18613793,% PIB,simulado
+2038,otras_prestaciones_meur,90653.22238,M EUR (resto de D62),simulado
+2038,prestaciones_totales_meur,482911.8085,M EUR (D62),simulado
+2038,pension_media_contributiva_eur_anio,24942.18805,EUR por pension y anio,simulado
+2038,pension_media_real_vs_2025,1.083731788,"indice, deflactada con precios de consumo",simulado
+2038,pension_media_sobre_remuneracion_media,43.94240451,% (no es la ratio de sustitucion),simulado
+2038,cotizaciones_sistema_ss_meur,261322.6483,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2038,cotizaciones_medidas_sistema_meur,8232.866007,M EUR,simulado: incremento legislado sobre reglas 2025
+2038,cotizaciones_d61_meur,328284.0753,M EUR (todas las AAPP),simulado
+2038,saldo_cotizaciones_menos_contributivas_meur,-81742.61224,M EUR (no es el saldo oficial de la SS),simulado
+2038,saldo_cotizaciones_menos_contributivas_pct_pib,-3.373022906,% PIB,simulado
+2039,pensiones_contributivas_ss,14004809.25,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2039,pensionistas_contributivos,12667687.84,personas,pensiones / ratio observada 2025
+2039,pensiones_contributivas_jubilacion,9300132.11,numero de pensiones,supuesto
+2039,pensiones_contributivas_incapacidad,1134931.705,numero de pensiones,supuesto
+2039,pensiones_contributivas_viudedad,3172139.235,numero de pensiones,supuesto
+2039,pensiones_contributivas_orfandad,340747.6745,numero de pensiones,supuesto
+2039,pensiones_contributivas_familiares,56858.52848,numero de pensiones,supuesto
+2039,pensiones_clases_pasivas,1018780.35,numero de pensiones,supuesto
+2039,pensiones_no_contributivas,580456.0297,numero de pensiones,supuesto
+2039,revalorizacion_pct,2.344687174,%,regla supuesta sobre inflacion simulada
+2039,efecto_composicion_pct,0.3201877565,%,supuesto (inicio estimado)
+2039,gasto_contributivas_ss_meur,358645.5004,M EUR,simulado
+2039,gasto_clases_pasivas_meur,45463.19,M EUR,simulado
+2039,gasto_no_contributivas_meur,6020.195914,M EUR,simulado
+2039,gasto_pensiones_meur,410128.8863,M EUR,simulado
+2039,gasto_pensiones_pct_pib,16.42034573,% PIB,simulado
+2039,otras_prestaciones_meur,93152.73961,M EUR (resto de D62),simulado
+2039,prestaciones_totales_meur,503281.6259,M EUR (D62),simulado
+2039,pension_media_contributiva_eur_anio,25608.73868,EUR por pension y anio,simulado
+2039,pension_media_real_vs_2025,1.085492088,"indice, deflactada con precios de consumo",simulado
+2039,pension_media_sobre_remuneracion_media,43.77354942,% (no es la ratio de sustitucion),simulado
+2039,cotizaciones_sistema_ss_meur,268848.9126,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2039,cotizaciones_medidas_sistema_meur,8745.934862,M EUR,simulado: incremento legislado sobre reglas 2025
+2039,cotizaciones_d61_meur,337703.955,M EUR (todas las AAPP),simulado
+2039,saldo_cotizaciones_menos_contributivas_meur,-89796.58774,M EUR (no es el saldo oficial de la SS),simulado
+2039,saldo_cotizaciones_menos_contributivas_pct_pib,-3.595189378,% PIB,simulado
+2040,pensiones_contributivas_ss,14253501.24,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2040,pensionistas_contributivos,12892635.74,personas,pensiones / ratio observada 2025
+2040,pensiones_contributivas_jubilacion,9495151.788,numero de pensiones,supuesto
+2040,pensiones_contributivas_incapacidad,1128595.75,numero de pensiones,supuesto
+2040,pensiones_contributivas_viudedad,3234567.271,numero de pensiones,supuesto
+2040,pensiones_contributivas_orfandad,338073.949,numero de pensiones,supuesto
+2040,pensiones_contributivas_familiares,57112.47679,numero de pensiones,supuesto
+2040,pensiones_clases_pasivas,1039696.308,numero de pensiones,supuesto
+2040,pensiones_no_contributivas,587867.8028,numero de pensiones,supuesto
+2040,revalorizacion_pct,2.505882535,%,regla supuesta sobre inflacion simulada
+2040,efecto_composicion_pct,0.3225593338,%,supuesto (inicio estimado)
+2040,gasto_contributivas_ss_meur,375367.9065,M EUR,simulado
+2040,gasto_clases_pasivas_meur,47712.61717,M EUR,simulado
+2040,gasto_no_contributivas_meur,6245.5545,M EUR,simulado
+2040,gasto_pensiones_meur,429326.0781,M EUR,simulado
+2040,gasto_pensiones_pct_pib,16.67700966,% PIB,simulado
+2040,otras_prestaciones_meur,95949.45907,M EUR (resto de D62),simulado
+2040,prestaciones_totales_meur,525275.5372,M EUR (D62),simulado
+2040,pension_media_contributiva_eur_anio,26335.13691,EUR por pension y anio,simulado
+2040,pension_media_real_vs_2025,1.087587661,"indice, deflactada con precios de consumo",simulado
+2040,pension_media_sobre_remuneracion_media,43.61794501,% (no es la ratio de sustitucion),simulado
+2040,cotizaciones_sistema_ss_meur,276703.5257,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2040,cotizaciones_medidas_sistema_meur,9286.212933,M EUR,simulado: incremento legislado sobre reglas 2025
+2040,cotizaciones_d61_meur,347535.7273,M EUR (todas las AAPP),simulado
+2040,saldo_cotizaciones_menos_contributivas_meur,-98664.38074,M EUR (no es el saldo oficial de la SS),simulado
+2040,saldo_cotizaciones_menos_contributivas_pct_pib,-3.832580676,% PIB,simulado
+2041,pensiones_contributivas_ss,14495994.73,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2041,pensionistas_contributivos,13111976.96,personas,pensiones / ratio observada 2025
+2041,pensiones_contributivas_jubilacion,9686475.277,numero de pensiones,supuesto
+2041,pensiones_contributivas_incapacidad,1120549.661,numero de pensiones,supuesto
+2041,pensiones_contributivas_viudedad,3296157.322,numero de pensiones,supuesto
+2041,pensiones_contributivas_orfandad,335508.8752,numero de pensiones,supuesto
+2041,pensiones_contributivas_familiares,57303.59272,numero de pensiones,supuesto
+2041,pensiones_clases_pasivas,1060451.343,numero de pensiones,supuesto
+2041,pensiones_no_contributivas,595177.2312,numero de pensiones,supuesto
+2041,revalorizacion_pct,2.638378502,%,regla supuesta sobre inflacion simulada
+2041,efecto_composicion_pct,0.3250743739,%,supuesto (inicio estimado)
+2041,gasto_contributivas_ss_meur,393099.8477,M EUR,simulado
+2041,gasto_clases_pasivas_meur,50111.42545,M EUR,simulado
+2041,gasto_no_contributivas_meur,6485.673785,M EUR,simulado
+2041,gasto_pensiones_meur,449696.9469,M EUR,simulado
+2041,gasto_pensiones_pct_pib,16.94926438,% PIB,simulado
+2041,otras_prestaciones_meur,99021.85509,M EUR (resto de D62),simulado
+2041,prestaciones_totales_meur,548718.802,M EUR (D62),simulado
+2041,pension_media_contributiva_eur_anio,27117.82496,EUR por pension y anio,simulado
+2041,pension_media_real_vs_2025,1.090050038,"indice, deflactada con precios de consumo",simulado
+2041,pension_media_sobre_remuneracion_media,43.47668611,% (no es la ratio de sustitucion),simulado
+2041,cotizaciones_sistema_ss_meur,284882.8631,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2041,cotizaciones_medidas_sistema_meur,9857.005954,M EUR,simulado: incremento legislado sobre reglas 2025
+2041,cotizaciones_d61_meur,357774.4235,M EUR (todas las AAPP),simulado
+2041,saldo_cotizaciones_menos_contributivas_meur,-108216.9846,M EUR (no es el saldo oficial de la SS),simulado
+2041,saldo_cotizaciones_menos_contributivas_pct_pib,-4.078743019,% PIB,simulado
+2042,pensiones_contributivas_ss,14730559.54,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2042,pensionistas_contributivos,13324146.49,personas,pensiones / ratio observada 2025
+2042,pensiones_contributivas_jubilacion,9870297.329,numero de pensiones,supuesto
+2042,pensiones_contributivas_incapacidad,1111295.34,numero de pensiones,supuesto
+2042,pensiones_contributivas_viudedad,3358227.863,numero de pensiones,supuesto
+2042,pensiones_contributivas_orfandad,333295.2885,numero de pensiones,supuesto
+2042,pensiones_contributivas_familiares,57443.72081,numero de pensiones,supuesto
+2042,pensiones_clases_pasivas,1080425.56,numero de pensiones,supuesto
+2042,pensiones_no_contributivas,602182.2433,numero de pensiones,supuesto
+2042,revalorizacion_pct,2.739420166,%,regla supuesta sobre inflacion simulada
+2042,efecto_composicion_pct,0.3096279451,%,supuesto (inicio estimado)
+2042,gasto_contributivas_ss_meur,411674.3676,M EUR,simulado
+2042,gasto_clases_pasivas_meur,52616.33454,M EUR,simulado
+2042,gasto_no_contributivas_meur,6737.473927,M EUR,simulado
+2042,gasto_pensiones_meur,471028.176,M EUR,simulado
+2042,gasto_pensiones_pct_pib,17.22860688,% PIB,simulado
+2042,otras_prestaciones_meur,102352.8472,M EUR (resto de D62),simulado
+2042,prestaciones_totales_meur,573381.0233,M EUR (D62),simulado
+2042,pension_media_contributiva_eur_anio,27946.96063,EUR por pension y anio,simulado
+2042,pension_media_real_vs_2025,1.092697111,"indice, deflactada con precios de consumo",simulado
+2042,pension_media_sobre_remuneracion_media,43.34220012,% (no es la ratio de sustitucion),simulado
+2042,cotizaciones_sistema_ss_meur,293388.5166,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2042,cotizaciones_medidas_sistema_meur,10461.95799,M EUR,simulado: incremento legislado sobre reglas 2025
+2042,cotizaciones_d61_meur,368421.4378,M EUR (todas las AAPP),simulado
+2042,saldo_cotizaciones_menos_contributivas_meur,-118285.851,M EUR (no es el saldo oficial de la SS),simulado
+2042,saldo_cotizaciones_menos_contributivas_pct_pib,-4.326493679,% PIB,simulado
+2043,pensiones_contributivas_ss,14955253.25,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2043,pensionistas_contributivos,13527387.37,personas,pensiones / ratio observada 2025
+2043,pensiones_contributivas_jubilacion,10043996.03,numero de pensiones,supuesto
+2043,pensiones_contributivas_incapacidad,1101467.941,numero de pensiones,supuesto
+2043,pensiones_contributivas_viudedad,3420650.352,numero de pensiones,supuesto
+2043,pensiones_contributivas_orfandad,331595.617,numero de pensiones,supuesto
+2043,pensiones_contributivas_familiares,57543.31449,numero de pensiones,supuesto
+2043,pensiones_clases_pasivas,1099078.806,numero de pensiones,supuesto
+2043,pensiones_no_contributivas,608712.1201,numero de pensiones,supuesto
+2043,revalorizacion_pct,2.807871865,%,regla supuesta sobre inflacion simulada
+2043,efecto_composicion_pct,0.3034119267,%,supuesto (inicio estimado)
+2043,gasto_contributivas_ss_meur,430993.2122,M EUR,simulado
+2043,gasto_clases_pasivas_meur,55194.60749,M EUR,simulado
+2043,gasto_no_contributivas_meur,6997.676106,M EUR,simulado
+2043,gasto_pensiones_meur,493185.4958,M EUR,simulado
+2043,gasto_pensiones_pct_pib,17.51116635,% PIB,simulado
+2043,otras_prestaciones_meur,105883.209,M EUR (resto de D62),simulado
+2043,prestaciones_totales_meur,599068.7048,M EUR (D62),simulado
+2043,pension_media_contributiva_eur_anio,28818.85081,EUR por pension y anio,simulado
+2043,pension_media_real_vs_2025,1.095608475,"indice, deflactada con precios de consumo",simulado
+2043,pension_media_sobre_remuneracion_media,43.21812517,% (no es la ratio de sustitucion),simulado
+2043,cotizaciones_sistema_ss_meur,302173.0134,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2043,cotizaciones_medidas_sistema_meur,11093.60357,M EUR,simulado: incremento legislado sobre reglas 2025
+2043,cotizaciones_d61_meur,379418.9201,M EUR (todas las AAPP),simulado
+2043,saldo_cotizaciones_menos_contributivas_meur,-128820.1988,M EUR (no es el saldo oficial de la SS),simulado
+2043,saldo_cotizaciones_menos_contributivas_pct_pib,-4.573921881,% PIB,simulado
+2044,pensiones_contributivas_ss,15164259.71,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2044,pensionistas_contributivos,13716438.76,personas,pensiones / ratio observada 2025
+2044,pensiones_contributivas_jubilacion,10202250.51,numero de pensiones,supuesto
+2044,pensiones_contributivas_incapacidad,1091516.759,numero de pensiones,supuesto
+2044,pensiones_contributivas_viudedad,3482512.928,numero de pensiones,supuesto
+2044,pensiones_contributivas_orfandad,330371.8182,numero de pensiones,supuesto
+2044,pensiones_contributivas_familiares,57607.69454,numero de pensiones,supuesto
+2044,pensiones_clases_pasivas,1115835.703,numero de pensiones,supuesto
+2044,pensiones_no_contributivas,614579.543,numero de pensiones,supuesto
+2044,revalorizacion_pct,2.845782674,%,regla supuesta sobre inflacion simulada
+2044,efecto_composicion_pct,0.2991015663,%,supuesto (inicio estimado)
+2044,gasto_contributivas_ss_meur,450797.4003,M EUR,simulado
+2044,gasto_clases_pasivas_meur,57803.16245,M EUR,simulado
+2044,gasto_no_contributivas_meur,7262.450607,M EUR,simulado
+2044,gasto_pensiones_meur,515863.0134,M EUR,simulado
+2044,gasto_pensiones_pct_pib,17.78665916,% PIB,simulado
+2044,otras_prestaciones_meur,109595.7744,M EUR (resto de D62),simulado
+2044,prestaciones_totales_meur,625458.7878,M EUR (D62),simulado
+2044,pension_media_contributiva_eur_anio,29727.6233,EUR por pension y anio,simulado
+2044,pension_media_real_vs_2025,1.098786724,"indice, deflactada con precios de consumo",simulado
+2044,pension_media_sobre_remuneracion_media,43.10409949,% (no es la ratio de sustitucion),simulado
+2044,cotizaciones_sistema_ss_meur,311236.9577,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2044,cotizaciones_medidas_sistema_meur,11755.35245,M EUR,simulado: incremento legislado sobre reglas 2025
+2044,cotizaciones_d61_meur,390766.7708,M EUR (todas las AAPP),simulado
+2044,saldo_cotizaciones_menos_contributivas_meur,-139560.4427,M EUR (no es el saldo oficial de la SS),simulado
+2044,saldo_cotizaciones_menos_contributivas_pct_pib,-4.811963565,% PIB,simulado
+2045,pensiones_contributivas_ss,15356439.49,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2045,pensionistas_contributivos,13890270,personas,pensiones / ratio observada 2025
+2045,pensiones_contributivas_jubilacion,10344031.27,numero de pensiones,supuesto
+2045,pensiones_contributivas_incapacidad,1081860.484,numero de pensiones,supuesto
+2045,pensiones_contributivas_viudedad,3543252.655,numero de pensiones,supuesto
+2045,pensiones_contributivas_orfandad,329648.2393,numero de pensiones,supuesto
+2045,pensiones_contributivas_familiares,57646.8376,numero de pensiones,supuesto
+2045,pensiones_clases_pasivas,1130414.129,numero de pensiones,supuesto
+2045,pensiones_no_contributivas,619693.4886,numero de pensiones,supuesto
+2045,revalorizacion_pct,2.855023994,%,regla supuesta sobre inflacion simulada
+2045,efecto_composicion_pct,0.2912982384,%,supuesto (inicio estimado)
+2045,gasto_contributivas_ss_meur,470911.7044,M EUR,simulado
+2045,gasto_clases_pasivas_meur,60405.6673,M EUR,simulado
+2045,gasto_no_contributivas_meur,7528.652255,M EUR,simulado
+2045,gasto_pensiones_meur,538846.024,M EUR,simulado
+2045,gasto_pensiones_pct_pib,18.04838354,% PIB,simulado
+2045,otras_prestaciones_meur,113477.7107,M EUR (resto de D62),simulado
+2045,prestaciones_totales_meur,652323.7347,M EUR (D62),simulado
+2045,pension_media_contributiva_eur_anio,30665.42246,EUR por pension y anio,simulado
+2045,pension_media_real_vs_2025,1.102167901,"indice, deflactada con precios de consumo",simulado
+2045,pension_media_sobre_remuneracion_media,42.99724279,% (no es la ratio de sustitucion),simulado
+2045,cotizaciones_sistema_ss_meur,320586.0919,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2045,cotizaciones_medidas_sistema_meur,12447.42785,M EUR,simulado: incremento legislado sobre reglas 2025
+2045,cotizaciones_d61_meur,402472.1927,M EUR (todas las AAPP),simulado
+2045,saldo_cotizaciones_menos_contributivas_meur,-150325.6125,M EUR (no es el saldo oficial de la SS),simulado
+2045,saldo_cotizaciones_menos_contributivas_pct_pib,-5.035082733,% PIB,simulado
+2046,pensiones_contributivas_ss,15530624.89,numero de pensiones,supuesto sobre proyeccion oficial de poblacion
+2046,pensionistas_contributivos,14047824.9,personas,pensiones / ratio observada 2025
+2046,pensiones_contributivas_jubilacion,10469993.35,numero de pensiones,supuesto
+2046,pensiones_contributivas_incapacidad,1072712.969,numero de pensiones,supuesto
+2046,pensiones_contributivas_viudedad,3600953.367,numero de pensiones,supuesto
+2046,pensiones_contributivas_orfandad,329298.3742,numero de pensiones,supuesto
+2046,pensiones_contributivas_familiares,57666.82825,numero de pensiones,supuesto
+2046,pensiones_clases_pasivas,1142907.333,numero de pensiones,supuesto
+2046,pensiones_no_contributivas,624085.7776,numero de pensiones,supuesto
+2046,revalorizacion_pct,2.838186054,%,regla supuesta sobre inflacion simulada
+2046,efecto_composicion_pct,0.2885508671,%,supuesto (inicio estimado)
+2046,gasto_contributivas_ss_meur,491183.3603,M EUR,simulado
+2046,gasto_clases_pasivas_meur,62987.86561,M EUR,simulado
+2046,gasto_no_contributivas_meur,7794.333407,M EUR,simulado
+2046,gasto_pensiones_meur,561965.5593,M EUR,simulado
+2046,gasto_pensiones_pct_pib,18.29204926,% PIB,simulado
+2046,otras_prestaciones_meur,117478.9061,M EUR (resto de D62),simulado
+2046,prestaciones_totales_meur,679444.4654,M EUR (D62),simulado
+2046,pension_media_contributiva_eur_anio,31626.76092,EUR por pension y anio,simulado
+2046,pension_media_real_vs_2025,1.105763294,"indice, deflactada con precios de consumo",simulado
+2046,pension_media_sobre_remuneracion_media,42.89826354,% (no es la ratio de sustitucion),simulado
+2046,cotizaciones_sistema_ss_meur,330010.8266,M EUR,"simulado: 2025 observado x cotizaciones D61 con reglas 2025, mas medidas legisladas del sistema"
+2046,cotizaciones_medidas_sistema_meur,12980.14994,M EUR,simulado: incremento legislado sobre reglas 2025
+2046,cotizaciones_d61_meur,414320.2998,M EUR (todas las AAPP),simulado
+2046,saldo_cotizaciones_menos_contributivas_meur,-161172.5337,M EUR (no es el saldo oficial de la SS),simulado
+2046,saldo_cotizaciones_menos_contributivas_pct_pib,-5.246186134,% PIB,simulado

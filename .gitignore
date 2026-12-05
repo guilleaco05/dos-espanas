@@ -18,3 +18,8 @@ env/
 *.sqlite3
 *.db
 exports/*.zip
+.firecrawl/
+
+# Programas electorales originales: se archivan en local; su huella esta en politicas/programas_v1.json.
+data/raw/programas/**/*.pdf
+politicas/programas/*.pdf

@@ -1,0 +1,1555 @@
+escenario,politica,periodo,variable,valor,unidad,tipo,estado
+composicion_observada_v1,neutral,2026,gdp_real_meur_2025,1690836.041,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,gdp_real_growth_pct,0.04875949887,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,potential_gdp_meur_2025,1714491.433,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,potential_growth_pct,1.448476901,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,output_gap_pct,-1.379732298,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,gdp_nominal_meur,1736003.12,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,gdp_nominal_growth_pct,2.721348704,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,gdp_per_capita_eur_2025,33929.07116,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,consumption_real_meur_2025,943577.107,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,government_consumption_real_meur_2025,329214.5103,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,private_investment_real_meur_2025,298534.4139,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,government_investment_real_meur_2025,51361.33489,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,inventories_real_meur_2025,13124.39627,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,exports_real_meur_2025,611394.5548,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,imports_real_meur_2025,556370.2758,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,exports_long_run_real_meur_2025,611394.5548,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,imports_long_run_real_meur_2025,556370.2758,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,imports_gdp_pct,32.90504,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,exports_gdp_pct,36.15930462,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,net_exports_gdp_pct,3.254264615,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,relative_price_domestic_foreign,1.006581242,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,domestic_demand_net_of_imports_meur_2025,1261345.862,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,exports_net_of_import_content_meur_2025,429490.1795,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,private_capital_meur_2025,4649982.841,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,public_capital_meur_2025,1114285.189,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,private_capital_vs_reference,0.9979462228,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,labour_force_ths,25019.71063,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,employment_ths,22193.73381,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,unemployment_pct,11.29500202,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,productivity_per_hour_eur_2025,46.66500659,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,productivity_growth_pct,0.09008042697,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,wage_nominal_eur,43271.41251,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,wage_growth_pct,3.074292311,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,wage_real_eur_2025,42145.58315,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,compensation_meur,842038.2236,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,business_surplus_meur,893964.896,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,disposable_income_meur,1074878.296,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,disposable_income_real_meur_2025,1046912.268,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,operational_saving_indicator_pct,9.870469983,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,inflation_cpi_pct,2.671286699,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,inflation_domestic_pct,2.671286699,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,inflation_gdp_deflator_pct,2.671286699,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,price_level_consumption,1.026712867,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,gdp_deflator,1.026712867,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,long_rate_pct,3.21381,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,implicit_rate_pct,2.602746963,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,revenue_meur,749563.7803,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,expenditure_meur,806842.3432,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,interest_meur,44203.88318,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,balance_meur,-57278.56287,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,primary_balance_meur,-13074.6797,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_meur,1755633.563,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,revenue_gdp_pct,43.17755952,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,social_contributions_gdp_pct,13.26311209,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,expenditure_gdp_pct,46.47700998,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,interest_gdp_pct,2.546302059,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,balance_gdp_pct,-3.299450458,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,primary_balance_gdp_pct,-0.7531483986,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_gdp_pct,101.1307839,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_change_pp,0.6371187339,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_change_interest_pp,2.546302059,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_change_nominal_growth_pp,-2.662331724,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_change_primary_deficit_pp,0.7531483986,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2026,debt_stabilising_primary_balance_gdp_pct,-0.1160296647,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,gdp_real_meur_2025,1703355.885,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,gdp_real_growth_pct,0.7404528383,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,potential_gdp_meur_2025,1738237.186,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,potential_growth_pct,1.385002685,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,output_gap_pct,-2.006705487,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,gdp_nominal_meur,1786041.211,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,gdp_nominal_growth_pct,2.882373342,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,gdp_per_capita_eur_2025,33852.93066,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,consumption_real_meur_2025,957130.1546,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,government_consumption_real_meur_2025,333774.1401,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,private_investment_real_meur_2025,297170.5462,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,government_investment_real_meur_2025,52072.69075,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,inventories_real_meur_2025,13221.57624,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,exports_real_meur_2025,611843.6834,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,imports_real_meur_2025,561856.9065,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,exports_long_run_real_meur_2025,611843.6834,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,imports_long_run_real_meur_2025,561856.9065,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,imports_gdp_pct,32.98529165,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,exports_gdp_pct,35.91989724,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,net_exports_gdp_pct,2.934605584,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,relative_price_domestic_foreign,1.007826414,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,domestic_demand_net_of_imports_meur_2025,1274148.239,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,exports_net_of_import_content_meur_2025,429207.646,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,private_capital_meur_2025,4668154.417,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,public_capital_meur_2025,1121786.472,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,private_capital_vs_reference,0.9948434582,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,labour_force_ths,25227.45545,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,employment_ths,22340.74349,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,unemployment_pct,11.44273932,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,productivity_per_hour_eur_2025,46.70119365,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,productivity_growth_pct,0.07754645258,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,wage_nominal_eur,44523.48892,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,wage_growth_pct,2.89354182,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,wage_real_eur_2025,42462.26034,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,compensation_meur,872141.9419,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,business_surplus_meur,913899.2689,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,disposable_income_meur,1114555.017,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,disposable_income_real_meur_2025,1062956.35,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,operational_saving_indicator_pct,9.955836424,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,inflation_cpi_pct,2.126177164,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,inflation_domestic_pct,2.126177164,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,inflation_gdp_deflator_pct,2.126177164,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,price_level_consumption,1.048542602,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,gdp_deflator,1.048542602,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,long_rate_pct,3.226552375,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,implicit_rate_pct,2.696317775,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,revenue_meur,775727.5434,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,expenditure_meur,843679.7553,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,interest_meur,47337.45981,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,balance_meur,-67952.21198,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,primary_balance_meur,-20614.75217,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_meur,1823585.775,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,revenue_gdp_pct,43.43279084,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,social_contributions_gdp_pct,13.35197082,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,expenditure_gdp_pct,47.23741817,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,interest_gdp_pct,2.650412517,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,balance_gdp_pct,-3.804627327,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,primary_balance_gdp_pct,-1.15421481,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_gdp_pct,102.1021107,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_change_pp,0.97132687,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_change_interest_pp,2.650412517,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_change_nominal_growth_pp,-2.833300457,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_change_primary_deficit_pp,1.15421481,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2027,debt_stabilising_primary_balance_gdp_pct,-0.1828879403,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,gdp_real_meur_2025,1721510.989,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,gdp_real_growth_pct,1.065843304,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,potential_gdp_meur_2025,1760858.807,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,potential_growth_pct,1.301411666,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,output_gap_pct,-2.234581087,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,gdp_nominal_meur,1837271.301,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,gdp_nominal_growth_pct,2.868359906,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,gdp_per_capita_eur_2025,33902.99062,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,consumption_real_meur_2025,971553.7796,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,government_consumption_real_meur_2025,338117.9157,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,private_investment_real_meur_2025,298556.4845,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,government_investment_real_meur_2025,52750.37083,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,inventories_real_meur_2025,13362.49752,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,exports_real_meur_2025,614906.2943,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,imports_real_meur_2025,567736.353,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,exports_long_run_real_meur_2025,614906.2943,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,imports_long_run_real_meur_2025,567736.353,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,imports_gdp_pct,32.97895607,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,exports_gdp_pct,35.71898745,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,net_exports_gdp_pct,2.740031375,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,relative_price_domestic_foreign,1.005687325,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,domestic_demand_net_of_imports_meur_2025,1290268.419,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,exports_net_of_import_content_meur_2025,431242.5704,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,private_capital_meur_2025,4686621.636,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,public_capital_meur_2025,1129665.384,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,private_capital_vs_reference,0.9914062815,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,labour_force_ths,25422.67679,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,employment_ths,22513.15622,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,unemployment_pct,11.44458779,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,productivity_per_hour_eur_2025,46.83749095,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,productivity_growth_pct,0.2918497245,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,wage_nominal_eur,45603.23007,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,wage_growth_pct,2.425104525,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,wage_real_eur_2025,42729.92328,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,compensation_meur,900186.2008,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,business_surplus_meur,937085.1,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,disposable_income_meur,1153461.319,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,disposable_income_real_meur_2025,1080785.585,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,operational_saving_indicator_pct,10.10670448,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,inflation_cpi_pct,1.78350721,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,inflation_domestic_pct,1.78350721,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,inflation_gdp_deflator_pct,1.78350721,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,price_level_consumption,1.067243434,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,gdp_deflator,1.067243434,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,long_rate_pct,3.245978912,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,implicit_rate_pct,2.778766945,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,revenue_meur,800848.9957,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,expenditure_meur,878327.5219,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,interest_meur,50673.19873,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,balance_meur,-77478.52613,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,primary_balance_meur,-26805.32741,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_meur,1901064.301,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,revenue_gdp_pct,43.589044,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,social_contributions_gdp_pct,13.39564133,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,expenditure_gdp_pct,47.80608729,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,interest_gdp_pct,2.758068376,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,balance_gdp_pct,-4.217043291,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,primary_balance_gdp_pct,-1.458974915,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_gdp_pct,103.4721601,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_change_pp,1.370049318,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_change_interest_pp,2.758068376,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_change_nominal_growth_pp,-2.846993974,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_change_primary_deficit_pp,1.458974915,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2028,debt_stabilising_primary_balance_gdp_pct,-0.08892559766,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,gdp_real_meur_2025,1743108.892,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,gdp_real_growth_pct,1.254589859,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,potential_gdp_meur_2025,1781813.132,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,potential_growth_pct,1.190005946,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,output_gap_pct,-2.172182896,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,gdp_nominal_meur,1888754.766,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,gdp_nominal_growth_pct,2.802170017,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,gdp_per_capita_eur_2025,34040.70561,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,consumption_real_meur_2025,986600.8958,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,government_consumption_real_meur_2025,342141.539,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,private_investment_real_meur_2025,301641.7339,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,government_investment_real_meur_2025,53378.10337,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,inventories_real_meur_2025,13530.14206,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,exports_real_meur_2025,619648.1073,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,imports_real_meur_2025,573831.6297,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,exports_long_run_real_meur_2025,619648.1073,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,imports_long_run_real_meur_2025,573831.6297,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,imports_gdp_pct,32.92001047,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,exports_gdp_pct,35.54844509,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,net_exports_gdp_pct,2.628434621,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,relative_price_domestic_foreign,1.001037548,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,domestic_demand_net_of_imports_meur_2025,1308344.302,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,exports_net_of_import_content_meur_2025,434764.5902,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,private_capital_meur_2025,4707066.072,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,public_capital_meur_2025,1137856.872,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,private_capital_vs_reference,0.9880877771,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,labour_force_ths,25593.45403,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,employment_ths,22708.07303,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,unemployment_pct,11.27390228,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,productivity_per_hour_eur_2025,47.01803163,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,productivity_growth_pct,0.3854618868,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,wage_nominal_eur,46583.21926,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,wage_growth_pct,2.148946882,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,wage_real_eur_2025,42991.0887,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,compensation_meur,927491.9354,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,business_surplus_meur,961262.8309,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,disposable_income_meur,1191826.159,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,disposable_income_real_meur_2025,1099921.923,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,operational_saving_indicator_pct,10.30264285,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,inflation_cpi_pct,1.528404944,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,inflation_domestic_pct,1.528404944,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,inflation_gdp_deflator_pct,1.528404944,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,price_level_consumption,1.083555236,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,gdp_deflator,1.083555236,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,long_rate_pct,3.273379898,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,implicit_rate_pct,2.852958888,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,revenue_meur,825416.5911,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,expenditure_meur,911230.7264,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,interest_meur,54236.58294,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,balance_meur,-85814.13533,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,primary_balance_meur,-31577.55239,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_meur,1986878.436,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,revenue_gdp_pct,43.70162849,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,social_contributions_gdp_pct,13.42189258,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,expenditure_gdp_pct,48.24505239,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,interest_gdp_pct,2.871552406,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,balance_gdp_pct,-4.543423893,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,primary_balance_gdp_pct,-1.671871487,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_gdp_pct,105.1951514,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_change_pp,1.722991363,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_change_interest_pp,2.871552406,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_change_nominal_growth_pp,-2.82043253,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_change_primary_deficit_pp,1.671871487,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2029,debt_stabilising_primary_balance_gdp_pct,0.05111987626,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,gdp_real_meur_2025,1767260.773,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,gdp_real_growth_pct,1.385563556,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,potential_gdp_meur_2025,1800928.793,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,potential_growth_pct,1.072820732,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,output_gap_pct,-1.869480868,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,gdp_nominal_meur,1941568.121,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,gdp_nominal_growth_pct,2.796199689,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,gdp_per_capita_eur_2025,34251.07461,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,consumption_real_meur_2025,1001952.731,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,government_consumption_real_meur_2025,345812.1044,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,private_investment_real_meur_2025,306241.7776,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,government_investment_real_meur_2025,53950.75473,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,inventories_real_meur_2025,13717.61078,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,exports_real_meur_2025,625681.3284,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,imports_real_meur_2025,580095.5337,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,exports_long_run_real_meur_2025,625681.3284,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,imports_long_run_real_meur_2025,580095.5337,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,imports_gdp_pct,32.82455778,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,exports_gdp_pct,35.40401835,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,net_exports_gdp_pct,2.579460567,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,relative_price_domestic_foreign,0.9950642787,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,domestic_demand_net_of_imports_meur_2025,1327831.021,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,exports_net_of_import_content_meur_2025,439429.7519,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,private_capital_meur_2025,4730883.885,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,public_capital_meur_2025,1146293.352,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,private_capital_vs_reference,0.9852678186,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,labour_force_ths,25734.8449,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,employment_ths,22905.57991,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,unemployment_pct,10.9939073,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,productivity_per_hour_eur_2025,47.25845879,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,productivity_growth_pct,0.5113509728,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,wage_nominal_eur,47504.62576,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,wage_growth_pct,1.977979437,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,wage_real_eur_2025,43239.82287,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,compensation_meur,954064.0993,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,business_surplus_meur,987504.0219,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,disposable_income_meur,1230098.216,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,disposable_income_real_meur_2025,1119664.203,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,operational_saving_indicator_pct,10.51310491,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,inflation_cpi_pct,1.391357984,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,inflation_domestic_pct,1.391357984,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,inflation_gdp_deflator_pct,1.391357984,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,price_level_consumption,1.098631368,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,gdp_deflator,1.098631368,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,long_rate_pct,3.307839726,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,implicit_rate_pct,2.921191014,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,revenue_meur,849700.4495,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,expenditure_meur,942922.5982,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,interest_meur,58040.51434,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,balance_meur,-93222.14876,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,primary_balance_meur,-35181.63442,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_meur,2080100.585,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,revenue_gdp_pct,43.76361768,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,social_contributions_gdp_pct,13.42582255,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,expenditure_gdp_pct,48.56500207,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,interest_gdp_pct,2.989362758,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,balance_gdp_pct,-4.801384393,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,primary_balance_gdp_pct,-1.812021635,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_gdp_pct,107.1350813,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_change_pp,1.939929878,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_change_interest_pp,2.989362758,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_change_nominal_growth_pp,-2.861454515,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_change_primary_deficit_pp,1.812021635,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2030,debt_stabilising_primary_balance_gdp_pct,0.127908243,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,gdp_real_meur_2025,1793016.308,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,gdp_real_growth_pct,1.457370334,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,potential_gdp_meur_2025,1818762.31,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,potential_growth_pct,0.9902399981,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,output_gap_pct,-1.415578171,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,gdp_nominal_meur,1996593.653,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,gdp_nominal_growth_pct,2.834076809,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,gdp_per_capita_eur_2025,34516.09772,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,consumption_real_meur_2025,1017532.505,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,government_consumption_real_meur_2025,349236.4742,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,private_investment_real_meur_2025,311913.5354,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,government_investment_real_meur_2025,54484.99669,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,inventories_real_meur_2025,13917.52717,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,exports_real_meur_2025,632456.3557,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,imports_real_meur_2025,586525.0871,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,exports_long_run_real_meur_2025,632456.3557,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,imports_long_run_real_meur_2025,586525.0871,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,imports_gdp_pct,32.71164264,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,exports_gdp_pct,35.27331865,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,net_exports_gdp_pct,2.561676011,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,relative_price_domestic_foreign,0.9887907981,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,domestic_demand_net_of_imports_meur_2025,1348265.759,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,exports_net_of_import_content_meur_2025,444750.549,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,private_capital_meur_2025,4758944.388,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,public_capital_meur_2025,1154926.614,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,private_capital_vs_reference,0.9831784013,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,labour_force_ths,25852.67579,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,employment_ths,23096.99884,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,unemployment_pct,10.65915565,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,productivity_per_hour_eur_2025,47.54982192,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,productivity_growth_pct,0.6165311731,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,wage_nominal_eur,48418.62334,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,wage_growth_pct,1.924018067,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,wage_real_eur_2025,43481.74758,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,compensation_meur,980546.8552,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,business_surplus_meur,1016046.798,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,disposable_income_meur,1268946.677,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,disposable_income_real_meur_2025,1139561.914,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,operational_saving_indicator_pct,10.70844921,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,inflation_cpi_pct,1.356930966,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,inflation_domestic_pct,1.356930966,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,inflation_gdp_deflator_pct,1.356930966,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,price_level_consumption,1.113539037,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,gdp_deflator,1.113539037,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,long_rate_pct,3.346638323,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,implicit_rate_pct,2.98500811,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,revenue_meur,874258.5275,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,expenditure_meur,974295.9621,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,interest_meur,62091.17116,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,balance_meur,-100037.4346,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,primary_balance_meur,-37946.26345,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_meur,2180138.02,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,revenue_gdp_pct,43.78750409,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,social_contributions_gdp_pct,13.41278158,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,expenditure_gdp_pct,48.79790941,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,interest_gdp_pct,3.109855181,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,balance_gdp_pct,-5.01040532,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,primary_balance_gdp_pct,-1.900550139,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_gdp_pct,109.1928754,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_change_pp,2.057794097,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_change_interest_pp,3.109855181,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_change_nominal_growth_pp,-2.952611223,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_change_primary_deficit_pp,1.900550139,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2031,debt_stabilising_primary_balance_gdp_pct,0.1572439578,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,gdp_real_meur_2025,1819164.518,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,gdp_real_growth_pct,1.458336436,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,potential_gdp_meur_2025,1834820.169,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,potential_growth_pct,0.8829003611,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,output_gap_pct,-0.8532526178,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,gdp_nominal_meur,2054340.857,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,gdp_nominal_growth_pct,2.892286244,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,gdp_per_capita_eur_2025,34811.56088,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,consumption_real_meur_2025,1033016.129,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,government_consumption_real_meur_2025,352319.8843,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,private_investment_real_meur_2025,318315.9301,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,government_investment_real_meur_2025,54966.04492,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,inventories_real_meur_2025,14120.49154,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,exports_real_meur_2025,639478.4563,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,imports_real_meur_2025,593052.4188,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,exports_long_run_real_meur_2025,639478.4563,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,imports_long_run_real_meur_2025,593052.4188,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,imports_gdp_pct,32.60026309,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,exports_gdp_pct,35.15231581,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,net_exports_gdp_pct,2.552052718,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,relative_price_domestic_foreign,0.9831036862,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,domestic_demand_net_of_imports_meur_2025,1368876.727,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,exports_net_of_import_content_meur_2025,450287.791,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,private_capital_meur_2025,4791723.655,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,public_capital_meur_2025,1163695.595,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,private_capital_vs_reference,0.9819763963,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,labour_force_ths,25938.67483,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,employment_ths,23266.87783,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,unemployment_pct,10.30043754,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,productivity_per_hour_eur_2025,47.8910187,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,productivity_growth_pct,0.7175563684,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,wage_nominal_eur,49369.40239,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,wage_growth_pct,1.963663946,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,wage_real_eur_2025,43717.70381,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,compensation_meur,1007155.065,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,business_surplus_meur,1047185.792,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,disposable_income_meur,1309111.423,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,disposable_income_real_meur_2025,1159247.28,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,operational_saving_indicator_pct,10.88906164,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,inflation_cpi_pct,1.413338576,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,inflation_domestic_pct,1.413338576,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,inflation_gdp_deflator_pct,1.413338576,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,price_level_consumption,1.129277114,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,gdp_deflator,1.129277114,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,long_rate_pct,3.387794205,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,implicit_rate_pct,3.045426024,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,revenue_meur,899430.0058,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,expenditure_meur,1006277.936,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,interest_meur,66394.49062,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,balance_meur,-106847.9307,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,primary_balance_meur,-40453.44007,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_meur,2286985.95,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,revenue_gdp_pct,43.78192659,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,social_contributions_gdp_pct,13.38420222,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,expenditure_gdp_pct,48.98300753,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,interest_gdp_pct,3.231912095,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,balance_gdp_pct,-5.201080938,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,primary_balance_gdp_pct,-1.969168842,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_gdp_pct,111.3245615,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_change_pp,2.131686108,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_change_interest_pp,3.231912095,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_change_nominal_growth_pp,-3.069394829,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_change_primary_deficit_pp,1.969168842,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2032,debt_stabilising_primary_balance_gdp_pct,0.1625172656,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,gdp_real_meur_2025,1844715.746,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,gdp_real_growth_pct,1.404558402,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,potential_gdp_meur_2025,1849159.258,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,potential_growth_pct,0.7814983476,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,output_gap_pct,-0.2402990618,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,gdp_nominal_meur,2115304.961,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,gdp_nominal_growth_pct,2.967574961,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,gdp_per_capita_eur_2025,35116.8161,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,consumption_real_meur_2025,1048211.298,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,government_consumption_real_meur_2025,355073.2583,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,private_investment_real_meur_2025,325059.8899,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,government_investment_real_meur_2025,55395.60365,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,inventories_real_meur_2025,14318.82209,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,exports_real_meur_2025,646290.7973,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,imports_real_meur_2025,599633.9238,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,exports_long_run_real_meur_2025,646290.7973,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,imports_long_run_real_meur_2025,599633.9238,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,imports_gdp_pct,32.50549171,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,exports_gdp_pct,35.03470921,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,net_exports_gdp_pct,2.529217502,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,relative_price_domestic_foreign,0.9786832583,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,domestic_demand_net_of_imports_meur_2025,1389080.393,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,exports_net_of_import_content_meur_2025,455635.3524,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,private_capital_meur_2025,4829280.125,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,public_capital_meur_2025,1172543.375,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,private_capital_vs_reference,0.9817211776,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,labour_force_ths,25992.95464,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,employment_ths,23406.53379,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,unemployment_pct,9.950468829,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,productivity_per_hour_eur_2025,48.27391903,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,productivity_growth_pct,0.7995243021,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,wage_nominal_eur,50396.89665,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,wage_growth_pct,2.081236981,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,wage_real_eur_2025,43950.1398,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,compensation_meur,1034287.463,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,business_surplus_meur,1081017.498,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,disposable_income_meur,1351218.823,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,disposable_income_real_meur_2025,1178371.291,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,operational_saving_indicator_pct,11.04575387,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,inflation_cpi_pct,1.541367157,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,inflation_domestic_pct,1.541367157,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,inflation_gdp_deflator_pct,1.541367157,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,price_level_consumption,1.146683421,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,gdp_deflator,1.146683421,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,long_rate_pct,3.430427927,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,implicit_rate_pct,3.10317631,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,revenue_meur,925606.6649,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,expenditure_meur,1039729.022,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,interest_meur,70969.20622,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,balance_meur,-114122.3573,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,primary_balance_meur,-43153.15109,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_meur,2401108.308,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,revenue_gdp_pct,43.75759911,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,social_contributions_gdp_pct,13.34396255,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,expenditure_gdp_pct,49.15267733,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,interest_gdp_pct,3.355034263,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,balance_gdp_pct,-5.395078222,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,primary_balance_gdp_pct,-2.040043959,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_gdp_pct,113.5112124,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_change_pp,2.186650896,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_change_interest_pp,3.355034263,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_change_nominal_growth_pp,-3.208427327,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_change_primary_deficit_pp,2.040043959,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2033,debt_stabilising_primary_balance_gdp_pct,0.1466069363,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,gdp_real_meur_2025,1868888.685,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,gdp_real_growth_pct,1.310388284,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,potential_gdp_meur_2025,1862068.144,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,potential_growth_pct,0.6980948705,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,output_gap_pct,0.3662884604,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,gdp_nominal_meur,2179878.181,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,gdp_nominal_growth_pct,3.05266712,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,gdp_per_capita_eur_2025,35414.76696,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,consumption_real_meur_2025,1062997.149,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,government_consumption_real_meur_2025,357552.0065,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,private_investment_real_meur_2025,331768.2623,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,government_investment_real_meur_2025,55782.31752,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,inventories_real_meur_2025,14506.45425,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,exports_real_meur_2025,652516.7807,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,imports_real_meur_2025,606234.2852,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,exports_long_run_real_meur_2025,652516.7807,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,imports_long_run_real_meur_2025,606234.2852,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,imports_gdp_pct,32.43822332,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,exports_gdp_pct,34.91469482,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,net_exports_gdp_pct,2.476471492,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,relative_price_domestic_foreign,0.9759942159,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,domestic_demand_net_of_imports_meur_2025,1408430.762,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,exports_net_of_import_content_meur_2025,460457.9223,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,private_capital_meur_2025,4871291.58,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,public_capital_meur_2025,1181423.957,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,private_capital_vs_reference,0.982378675,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,labour_force_ths,26019.52466,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,employment_ths,23511.66622,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,unemployment_pct,9.638371468,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,productivity_per_hour_eur_2025,48.68780938,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,productivity_growth_pct,0.8573788105,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,wage_nominal_eur,51533.19104,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,wage_growth_pct,2.254691198,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,wage_real_eur_2025,44181.27512,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,compensation_meur,1062357.785,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,business_surplus_meur,1117520.395,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,disposable_income_meur,1395786.825,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,disposable_income_real_meur_2025,1196658.707,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,operational_saving_indicator_pct,11.16956382,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,inflation_cpi_pct,1.719743518,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,inflation_domestic_pct,1.719743518,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,inflation_gdp_deflator_pct,1.719743518,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,price_level_consumption,1.166403434,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,gdp_deflator,1.166403434,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,long_rate_pct,3.474160945,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,implicit_rate_pct,3.158824005,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,revenue_meur,953148.435,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,expenditure_meur,1075421.506,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,interest_meur,75846.78561,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,balance_meur,-122273.0712,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,primary_balance_meur,-46426.28561,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_meur,2523381.379,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,revenue_gdp_pct,43.72484864,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,social_contributions_gdp_pct,13.29642289,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,expenditure_gdp_pct,49.33401856,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,interest_gdp_pct,3.47940478,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,balance_gdp_pct,-5.609169921,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,primary_balance_gdp_pct,-2.129765141,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_gdp_pct,115.757908,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_change_pp,2.246695611,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_change_interest_pp,3.47940478,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_change_nominal_growth_pp,-3.362474311,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_change_primary_deficit_pp,2.129765141,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2034,debt_stabilising_primary_balance_gdp_pct,0.1169304694,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,gdp_real_meur_2025,1891034.79,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,gdp_real_growth_pct,1.184987903,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,potential_gdp_meur_2025,1873662.318,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,potential_growth_pct,0.6226503327,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,output_gap_pct,0.9271933327,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,gdp_nominal_meur,2248225.643,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,gdp_nominal_growth_pct,3.135379898,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,gdp_per_capita_eur_2025,35690.64762,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,consumption_real_meur_2025,1077253.701,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,government_consumption_real_meur_2025,359778.3053,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,private_investment_real_meur_2025,338126.0289,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,government_investment_real_meur_2025,56129.64631,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,inventories_real_meur_2025,14678.35398,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,exports_real_meur_2025,657878.355,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,imports_real_meur_2025,612809.6008,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,exports_long_run_real_meur_2025,657878.355,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,imports_long_run_real_meur_2025,612809.6008,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,imports_gdp_pct,32.40604584,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,exports_gdp_pct,34.78933115,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,net_exports_gdp_pct,2.383285302,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,relative_price_domestic_foreign,0.9753009802,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,domestic_demand_net_of_imports_meur_2025,1426527.192,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,exports_net_of_import_content_meur_2025,464507.5976,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,private_capital_meur_2025,4917140.114,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,public_capital_meur_2025,1190296.645,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,private_capital_vs_reference,0.9838495529,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,labour_force_ths,26020.56078,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,employment_ths,23579.62703,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,unemployment_pct,9.380788398,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,productivity_per_hour_eur_2025,49.12276398,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,productivity_growth_pct,0.8933542071,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,wage_nominal_eur,52801.44667,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,wage_growth_pct,2.461046182,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,wage_real_eur_2025,44412.52279,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,compensation_meur,1091649.234,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,business_surplus_meur,1156576.409,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,disposable_income_meur,1443248.086,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,disposable_income_real_meur_2025,1213949.475,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,operational_saving_indicator_pct,11.26041712,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,inflation_cpi_pct,1.927550751,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,inflation_domestic_pct,1.927550751,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,inflation_gdp_deflator_pct,1.927550751,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,price_level_consumption,1.188886453,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,gdp_deflator,1.188886453,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,long_rate_pct,3.519094857,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,implicit_rate_pct,3.212864633,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,revenue_meur,982307.4972,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,expenditure_meur,1114028.261,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,interest_meur,81072.82788,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,balance_meur,-131720.7642,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,primary_balance_meur,-50647.93635,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_meur,2655102.143,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,revenue_gdp_pct,43.69256709,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,social_contributions_gdp_pct,13.24515239,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,expenditure_gdp_pct,49.5514436,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,interest_gdp_pct,3.606080561,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,balance_gdp_pct,-5.858876517,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,primary_balance_gdp_pct,-2.252795955,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_gdp_pct,118.0976719,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_change_pp,2.339763889,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_change_interest_pp,3.606080561,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_change_nominal_growth_pp,-3.519112628,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_change_primary_deficit_pp,2.252795955,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2035,debt_stabilising_primary_balance_gdp_pct,0.08696793363,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,gdp_real_meur_2025,1910724.541,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,gdp_real_growth_pct,1.041215716,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,potential_gdp_meur_2025,1884098.975,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,potential_growth_pct,0.5570191103,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,output_gap_pct,1.413172381,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,gdp_nominal_meur,2320369.608,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,gdp_nominal_growth_pct,3.208929038,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,gdp_per_capita_eur_2025,35933.85604,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,consumption_real_meur_2025,1090908.749,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,government_consumption_real_meur_2025,361782.3392,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,private_investment_real_meur_2025,343879.3601,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,government_investment_real_meur_2025,56442.29916,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,inventories_real_meur_2025,14831.18731,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,exports_real_meur_2025,662201.9345,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,imports_real_meur_2025,619321.3282,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,exports_long_run_real_meur_2025,662201.9345,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,imports_long_run_real_meur_2025,619321.3282,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,imports_gdp_pct,32.41290489,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,exports_gdp_pct,34.65711149,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,net_exports_gdp_pct,2.244206604,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,relative_price_domestic_foreign,0.9766910263,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,domestic_demand_net_of_imports_meur_2025,1443095.059,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,exports_net_of_import_content_meur_2025,467629.4816,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,private_capital_meur_2025,4965991.067,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,public_capital_meur_2025,1199127.079,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,private_capital_vs_reference,0.9859867369,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,labour_force_ths,25999.25085,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,employment_ths,23610.71569,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,unemployment_pct,9.186938405,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,productivity_per_hour_eur_2025,49.56888361,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,productivity_growth_pct,0.9081729164,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,wage_nominal_eur,54216.58832,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,wage_growth_pct,2.680119084,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,wage_real_eur_2025,44645.02787,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,compensation_meur,1122384.598,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,business_surplus_meur,1197985.01,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,disposable_income_meur,1493900.298,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,disposable_income_real_meur_2025,1230162.622,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,operational_saving_indicator_pct,11.31995648,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,inflation_cpi_pct,2.145375337,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,inflation_domestic_pct,2.145375337,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,inflation_gdp_deflator_pct,2.145375337,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,price_level_consumption,1.214392529,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,gdp_deflator,1.214392529,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,long_rate_pct,3.565890135,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,implicit_rate_pct,3.265818458,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,revenue_meur,1013259.549,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,expenditure_meur,1156078.607,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,interest_meur,86710.81588,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,balance_meur,-142819.0586,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,primary_balance_meur,-56108.24269,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_meur,2797921.202,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,revenue_gdp_pct,43.66802362,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,social_contributions_gdp_pct,13.19336335,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,expenditure_gdp_pct,49.82303695,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,interest_gdp_pct,3.736939821,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,balance_gdp_pct,-6.155013325,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,primary_balance_gdp_pct,-2.418073504,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_gdp_pct,120.5808416,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_change_pp,2.483169694,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_change_interest_pp,3.736939821,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_change_nominal_growth_pp,-3.67184363,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_change_primary_deficit_pp,2.418073504,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2036,debt_stabilising_primary_balance_gdp_pct,0.0650961905,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,gdp_real_meur_2025,1927649.049,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,gdp_real_growth_pct,0.885763861,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,potential_gdp_meur_2025,1893243.629,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,potential_growth_pct,0.4853595403,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,output_gap_pct,1.81727376,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,gdp_nominal_meur,2396132.217,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,gdp_nominal_growth_pct,3.265109522,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,gdp_per_capita_eur_2025,36136.23656,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,consumption_real_meur_2025,1103859.736,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,government_consumption_real_meur_2025,363538.2843,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,private_investment_real_meur_2025,348877.3715,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,government_investment_real_meur_2025,56716.24725,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,inventories_real_meur_2025,14962.55661,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,exports_real_meur_2025,665416.5471,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,imports_real_meur_2025,625721.6939,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,exports_long_run_real_meur_2025,665416.5471,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,imports_long_run_real_meur_2025,625721.6939,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,imports_gdp_pct,32.46035342,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,exports_gdp_pct,34.51958994,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,net_exports_gdp_pct,2.059236522,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,relative_price_domestic_foreign,0.9801233801,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,domestic_demand_net_of_imports_meur_2025,1457888.773,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,exports_net_of_import_content_meur_2025,469760.2754,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,private_capital_meur_2025,5016908.975,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,public_capital_meur_2025,1207878.243,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,private_capital_vs_reference,0.988630915,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,labour_force_ths,25955.0735,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,employment_ths,23605.14405,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,unemployment_pct,9.053834682,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,productivity_per_hour_eur_2025,50.01975049,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,productivity_growth_pct,0.9095764133,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,wage_nominal_eur,55785.84994,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,wage_growth_pct,2.894430772,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,wage_real_eur_2025,44878.80083,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,compensation_meur,1154598.718,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,business_surplus_meur,1241533.5,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,disposable_income_meur,1547934.299,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,disposable_income_real_meur_2025,1245287.742,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,operational_saving_indicator_pct,11.35705442,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,inflation_cpi_pct,2.358455317,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,inflation_domestic_pct,2.358455317,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,inflation_gdp_deflator_pct,2.358455317,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,price_level_consumption,1.243033435,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,gdp_deflator,1.243033435,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,long_rate_pct,3.615553529,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,implicit_rate_pct,3.318278719,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,revenue_meur,1046046.689,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,expenditure_meur,1201958.331,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,interest_meur,92842.82381,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,balance_meur,-155911.6417,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,primary_balance_meur,-63068.8179,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_meur,2953832.843,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,revenue_gdp_pct,43.65563309,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,social_contributions_gdp_pct,13.14271226,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,expenditure_gdp_pct,50.16243771,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,interest_gdp_pct,3.874695359,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,balance_gdp_pct,-6.506804615,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,primary_balance_gdp_pct,-2.632109257,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_gdp_pct,123.2750356,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_change_pp,2.694193987,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_change_interest_pp,3.874695359,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_change_nominal_growth_pp,-3.812610628,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_change_primary_deficit_pp,2.632109257,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2037,debt_stabilising_primary_balance_gdp_pct,0.06208473018,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,gdp_real_meur_2025,1941631.808,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,gdp_real_growth_pct,0.725378915,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,potential_gdp_meur_2025,1901012.913,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,potential_growth_pct,0.4103689629,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,output_gap_pct,2.13669749,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,gdp_nominal_meur,2475190.944,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,gdp_nominal_growth_pct,3.29943088,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,gdp_per_capita_eur_2025,36292.47779,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,consumption_real_meur_2025,1115983.888,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,government_consumption_real_meur_2025,365030.1326,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,private_investment_real_meur_2025,353015.5712,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,government_investment_real_meur_2025,56948.99312,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,inventories_real_meur_2025,15071.09184,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,exports_real_meur_2025,667532.9932,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,imports_real_meur_2025,631950.8618,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,exports_long_run_real_meur_2025,667532.9932,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,imports_long_run_real_meur_2025,631950.8618,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,imports_gdp_pct,32.54740982,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,exports_gdp_pct,34.37999884,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,net_exports_gdp_pct,1.832589023,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,relative_price_domestic_foreign,0.9854613512,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,domestic_demand_net_of_imports_meur_2025,1470721.983,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,exports_net_of_import_content_meur_2025,470909.8253,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,private_capital_meur_2025,5068910.008,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,public_capital_meur_2025,1216512.106,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,private_capital_vs_reference,0.9916194066,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,labour_force_ths,25888.34458,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,employment_ths,23564.53236,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,unemployment_pct,8.976287452,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,productivity_per_hour_eur_2025,50.4694138,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,productivity_growth_pct,0.898971518,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,wage_nominal_eur,57511.13979,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,wage_growth_pct,3.092701564,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,wage_real_eur_2025,45113.87642,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,compensation_meur,1188259.135,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,business_surplus_meur,1286931.809,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,disposable_income_meur,1605260.244,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,disposable_income_real_meur_2025,1259225.822,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,operational_saving_indicator_pct,11.3753968,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,inflation_cpi_pct,2.555514799,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,inflation_domestic_pct,2.555514799,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,inflation_gdp_deflator_pct,2.555514799,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,price_level_consumption,1.274799338,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,gdp_deflator,1.274799338,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,long_rate_pct,3.669437409,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,implicit_rate_pct,3.370952522,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,revenue_meur,1080603.733,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,expenditure_meur,1251771.449,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,interest_meur,99572.30274,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,balance_meur,-171167.7155,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,primary_balance_meur,-71595.41279,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_meur,3125000.559,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,revenue_gdp_pct,43.65738878,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,social_contributions_gdp_pct,13.09462033,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,expenditure_gdp_pct,50.57272257,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,interest_gdp_pct,4.022812987,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,balance_gdp_pct,-6.915333783,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,primary_balance_gdp_pct,-2.892520796,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_gdp_pct,126.2529086,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_change_pp,2.97787299,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_change_interest_pp,4.022812987,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_change_nominal_growth_pp,-3.937460794,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_change_primary_deficit_pp,2.892520796,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2038,debt_stabilising_primary_balance_gdp_pct,0.08535219359,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,gdp_real_meur_2025,1952862.479,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,gdp_real_growth_pct,0.5784140096,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,potential_gdp_meur_2025,1907662.56,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,potential_growth_pct,0.3497949479,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,output_gap_pct,2.369387511,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,gdp_nominal_meur,2557430.654,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,gdp_nominal_growth_pct,3.322560245,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,gdp_per_capita_eur_2025,36404.60896,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,consumption_real_meur_2025,1127367.632,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,government_consumption_real_meur_2025,366306.9896,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,private_investment_real_meur_2025,356269.7614,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,government_investment_real_meur_2025,57148.19782,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,inventories_real_meur_2025,15158.26515,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,exports_real_meur_2025,668626.5825,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,imports_real_meur_2025,638014.9499,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,exports_long_run_real_meur_2025,668626.5825,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,imports_long_run_real_meur_2025,638014.9499,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,imports_gdp_pct,32.67075674,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,exports_gdp_pct,34.23828302,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,net_exports_gdp_pct,1.56752628,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,relative_price_domestic_foreign,0.9924983663,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,domestic_demand_net_of_imports_meur_2025,1481716.759,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,exports_net_of_import_content_meur_2025,471145.7199,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,private_capital_meur_2025,5121045.169,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,public_capital_meur_2025,1224999.82,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,private_capital_vs_reference,0.9947905687,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,labour_force_ths,25804.01558,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,employment_ths,23494.72031,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,unemployment_pct,8.949363969,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,productivity_per_hour_eur_2025,50.91216784,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,productivity_growth_pct,0.8772720147,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,wage_nominal_eur,59389.9716,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,wage_growth_pct,3.266900661,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,wage_real_eur_2025,45350.37811,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,compensation_meur,1223443.05,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,business_surplus_meur,1333987.604,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,disposable_income_meur,1665931.873,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,disposable_income_real_meur_2025,1272111.071,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,operational_saving_indicator_pct,11.37820761,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,inflation_cpi_pct,2.72836499,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,inflation_domestic_pct,2.72836499,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,inflation_gdp_deflator_pct,2.72836499,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,price_level_consumption,1.309580517,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,gdp_deflator,1.309580517,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,long_rate_pct,3.728994869,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,implicit_rate_pct,3.424658874,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,revenue_meur,1116962.691,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,expenditure_meur,1305748.081,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,interest_meur,107020.609,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,balance_meur,-188785.3898,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,primary_balance_meur,-81764.78087,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_meur,3313785.949,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,revenue_gdp_pct,43.67518975,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,social_contributions_gdp_pct,13.05039856,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,expenditure_gdp_pct,51.05702782,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,interest_gdp_pct,4.184692508,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,balance_gdp_pct,-7.381838078,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,primary_balance_gdp_pct,-3.197145571,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_gdp_pct,129.5748115,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_change_pp,3.321902922,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_change_interest_pp,4.184692508,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_change_nominal_growth_pp,-4.059935156,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_change_primary_deficit_pp,3.197145571,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2039,debt_stabilising_primary_balance_gdp_pct,0.1247573514,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,gdp_real_meur_2025,1961697.726,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,gdp_real_growth_pct,0.4524254509,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,potential_gdp_meur_2025,1913488.143,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,potential_growth_pct,0.3053780389,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,output_gap_pct,2.519460755,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,gdp_nominal_meur,2642781.099,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,gdp_nominal_growth_pct,3.337351282,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,gdp_per_capita_eur_2025,36478.47212,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,consumption_real_meur_2025,1138162.931,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,government_consumption_real_meur_2025,367425.6107,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,private_investment_real_meur_2025,358682.8133,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,government_investment_real_meur_2025,57322.71587,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,inventories_real_meur_2025,15226.84499,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,exports_real_meur_2025,668820.3151,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,imports_real_meur_2025,643943.5055,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,exports_long_run_real_meur_2025,668820.3151,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,imports_long_run_real_meur_2025,643943.5055,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,imports_gdp_pct,32.8258272,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,exports_gdp_pct,34.09395374,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,net_exports_gdp_pct,1.268126544,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,relative_price_domestic_foreign,1.000982597,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,domestic_demand_net_of_imports_meur_2025,1491119.531,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,exports_net_of_import_content_meur_2025,470578.1944,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,private_capital_meur_2025,5172465.272,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,public_capital_meur_2025,1233322.543,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,private_capital_vs_reference,0.9979952092,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,labour_force_ths,25707.45517,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,employment_ths,23402.58797,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,unemployment_pct,8.965754059,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,productivity_per_hour_eur_2025,51.34384752,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,productivity_growth_pct,0.8478909815,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,wage_nominal_eur,61416.01896,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,wage_growth_pct,3.41143009,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,wage_real_eur_2025,45588.21189,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,compensation_meur,1260218.67,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,business_surplus_meur,1382562.428,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,disposable_income_meur,1730022.382,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,disposable_income_real_meur_2025,1284170.291,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,operational_saving_indicator_pct,11.3697818,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,inflation_cpi_pct,2.871932478,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,inflation_domestic_pct,2.871932478,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,inflation_gdp_deflator_pct,2.871932478,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,price_level_consumption,1.347190785,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,gdp_deflator,1.347190785,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,long_rate_pct,3.795432927,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,implicit_rate_pct,3.480274982,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,revenue_meur,1155156.934,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,expenditure_meur,1364121.579,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,interest_meur,115328.8633,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,balance_meur,-208964.6445,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,primary_balance_meur,-93635.78117,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_meur,3522750.593,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,revenue_gdp_pct,43.70989844,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,social_contributions_gdp_pct,13.01081487,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,expenditure_gdp_pct,51.61689628,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,interest_gdp_pct,4.363920394,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,balance_gdp_pct,-7.906997845,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,primary_balance_gdp_pct,-3.54307745,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_gdp_pct,133.2971011,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_change_pp,3.722289625,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_change_interest_pp,4.363920394,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_change_nominal_growth_pp,-4.184708219,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_change_primary_deficit_pp,3.54307745,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2040,debt_stabilising_primary_balance_gdp_pct,0.1792121749,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,gdp_real_meur_2025,1968493.63,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,gdp_real_growth_pct,0.3464297614,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,potential_gdp_meur_2025,1918721.863,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,potential_growth_pct,0.2735172713,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,output_gap_pct,2.594006352,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,gdp_nominal_meur,2731060.479,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,gdp_nominal_growth_pct,3.340396979,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,gdp_per_capita_eur_2025,36520.31178,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,consumption_real_meur_2025,1148462.585,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,government_consumption_real_meur_2025,368430.5832,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,private_investment_real_meur_2025,360321.3167,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,government_investment_real_meur_2025,57479.5034,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,inventories_real_meur_2025,15279.59532,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,exports_real_meur_2025,668267.0616,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,imports_real_meur_2025,649747.0154,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,exports_long_run_real_meur_2025,668267.0616,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,imports_long_run_real_meur_2025,649747.0154,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,imports_gdp_pct,33.0073212,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,exports_gdp_pct,33.94814448,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,net_exports_gdp_pct,0.9408232757,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,relative_price_domestic_foreign,1.010635514,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,domestic_demand_net_of_imports_meur_2025,1499149.522,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,exports_net_of_import_content_meur_2025,469344.1086,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,private_capital_meur_2025,5222438.672,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,public_capital_meur_2025,1241469.144,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,private_capital_vs_reference,1.001101985,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,labour_force_ths,25602.97133,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,employment_ths,23294.23664,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,unemployment_pct,9.017448218,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,productivity_per_hour_eur_2025,51.76136714,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,productivity_growth_pct,0.8131833458,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,wage_nominal_eur,63580.12142,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,wage_growth_pct,3.523677531,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,wage_real_eur_2025,45827.27662,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,compensation_meur,1298584.448,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,business_surplus_meur,1432476.03,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,disposable_income_meur,1797397.988,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,disposable_income_real_meur_2025,1295528.429,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,operational_saving_indicator_pct,11.35180365,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,inflation_cpi_pct,2.983631031,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,inflation_domestic_pct,2.983631031,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,inflation_gdp_deflator_pct,2.983631031,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,price_level_consumption,1.387385987,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,gdp_deflator,1.387385987,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,long_rate_pct,3.86987872,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,implicit_rate_pct,3.538715543,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,revenue_meur,1195131.431,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,expenditure_meur,1426924.019,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,interest_meur,124660.1228,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,balance_meur,-231792.5882,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,primary_balance_meur,-107132.4655,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_meur,3754543.182,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,revenue_gdp_pct,43.76070907,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,social_contributions_gdp_pct,12.97632386,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,expenditure_gdp_pct,52.24798315,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,interest_gdp_pct,4.564531755,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,balance_gdp_pct,-8.487274085,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,primary_balance_gdp_pct,-3.922742331,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_gdp_pct,137.4756513,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_change_pp,4.178550228,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_change_interest_pp,4.564531755,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_change_nominal_growth_pp,-4.308723857,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_change_primary_deficit_pp,3.922742331,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2041,debt_stabilising_primary_balance_gdp_pct,0.2558078978,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,gdp_real_meur_2025,1973679.856,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,gdp_real_growth_pct,0.2634616384,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,potential_gdp_meur_2025,1923687.948,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,potential_growth_pct,0.2588225437,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,output_gap_pct,2.598753498,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,gdp_nominal_meur,2822115.066,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,gdp_nominal_growth_pct,3.334037746,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,gdp_per_capita_eur_2025,36537.97033,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,consumption_real_meur_2025,1158386.79,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,government_consumption_real_meur_2025,369384.1646,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,private_investment_real_meur_2025,361270.3815,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,government_investment_real_meur_2025,57628.27331,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,inventories_real_meur_2025,15319.85119,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,exports_real_meur_2025,667134.8277,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,imports_real_meur_2025,655444.4322,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,exports_long_run_real_meur_2025,667134.8277,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,imports_long_run_real_meur_2025,655444.4322,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,imports_gdp_pct,33.20925784,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,exports_gdp_pct,33.80157252,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,net_exports_gdp_pct,0.5923146779,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,relative_price_domestic_foreign,1.021163043,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,domestic_demand_net_of_imports_meur_2025,1506086.178,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,exports_net_of_import_content_meur_2025,467593.6781,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,private_capital_meur_2025,5270362.733,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,public_capital_meur_2025,1249438.652,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,private_capital_vs_reference,1.003995942,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,labour_force_ths,25495.86415,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,employment_ths,23176.25147,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,unemployment_pct,9.097995918,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,productivity_per_hour_eur_2025,52.16193841,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,productivity_growth_pct,0.77388078,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,wage_nominal_eur,65871.02324,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,wage_growth_pct,3.603173087,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,wage_real_eur_2025,46067.68634,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,compensation_meur,1338560.378,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,business_surplus_meur,1483554.688,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,disposable_income_meur,1867862.751,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,disposable_income_real_meur_2025,1306312.11,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,operational_saving_indicator_pct,11.32388797,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,inflation_cpi_pct,3.062507575,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,inflation_domestic_pct,3.062507575,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,inflation_gdp_deflator_pct,3.062507575,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,price_level_consumption,1.429874788,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,gdp_deflator,1.429874788,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,long_rate_pct,3.953449724,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,implicit_rate_pct,3.60092567,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,revenue_meur,1236828.682,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,expenditure_meur,1494134.578,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,interest_meur,135198.3092,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,balance_meur,-257305.8959,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,primary_balance_meur,-122107.5867,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_meur,4011849.077,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,revenue_gdp_pct,43.82630238,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,social_contributions_gdp_pct,12.94737117,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,expenditure_gdp_pct,52.9437866,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,interest_gdp_pct,4.790673168,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,balance_gdp_pct,-9.117484225,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,primary_balance_gdp_pct,-4.326811057,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_gdp_pct,142.1575302,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_change_pp,4.681878875,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_change_interest_pp,4.790673168,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_change_nominal_growth_pp,-4.43560535,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_change_primary_deficit_pp,4.326811057,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2042,debt_stabilising_primary_balance_gdp_pct,0.3550678175,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,gdp_real_meur_2025,1977521.103,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,gdp_real_growth_pct,0.1946235998,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,potential_gdp_meur_2025,1928357.08,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,potential_growth_pct,0.2427177608,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,output_gap_pct,2.549528965,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,gdp_nominal_meur,2915556.517,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,gdp_nominal_growth_pct,3.311043275,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,gdp_per_capita_eur_2025,36536.6714,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,consumption_real_meur_2025,1167901.309,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,government_consumption_real_meur_2025,370280.7256,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,private_investment_real_meur_2025,361634.2419,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,government_investment_real_meur_2025,57768.14736,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,inventories_real_meur_2025,15349.66724,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,exports_real_meur_2025,665596.7117,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,imports_real_meur_2025,661009.7001,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,exports_long_run_real_meur_2025,665596.7117,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,imports_long_run_real_meur_2025,661009.7001,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,imports_gdp_pct,33.4261768,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,exports_gdp_pct,33.65813446,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,net_exports_gdp_pct,0.2319576578,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,relative_price_domestic_foreign,1.032279365,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,domestic_demand_net_of_imports_meur_2025,1512039.689,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,exports_net_of_import_content_meur_2025,465481.4134,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,private_capital_meur_2025,5315775.211,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,public_capital_meur_2025,1257229.253,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,private_capital_vs_reference,1.006592534,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,labour_force_ths,25386.53296,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,employment_ths,23051.775,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,unemployment_pct,9.196836614,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,productivity_per_hour_eur_2025,52.54567344,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,productivity_growth_pct,0.7356609916,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,wage_nominal_eur,68275.61042,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,wage_growth_pct,3.650447579,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,wage_real_eur_2025,46308.9841,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,compensation_meur,1379972.161,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,business_surplus_meur,1535584.356,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,disposable_income_meur,1941007.557,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,disposable_income_real_meur_2025,1316518.264,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,operational_saving_indicator_pct,11.28863604,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,inflation_cpi_pct,3.110366168,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,inflation_domestic_pct,3.110366168,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,inflation_gdp_deflator_pct,3.110366168,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,price_level_consumption,1.47434913,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,gdp_deflator,1.47434913,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,long_rate_pct,4.047087302,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,implicit_rate_pct,3.667849915,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,revenue_meur,1280031.927,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,expenditure_meur,1565519.02,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,interest_meur,147148.603,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,balance_meur,-285487.0933,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,primary_balance_meur,-138338.4904,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_meur,4297336.171,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,revenue_gdp_pct,43.90351959,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,social_contributions_gdp_pct,12.92348047,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,expenditure_gdp_pct,53.69537551,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,interest_gdp_pct,5.047015968,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,balance_gdp_pct,-9.791855918,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,primary_balance_gdp_pct,-4.74483995,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_gdp_pct,147.3933414,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_change_pp,5.235811187,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_change_interest_pp,5.047015968,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_change_nominal_growth_pp,-4.556044731,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_change_primary_deficit_pp,4.74483995,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2043,debt_stabilising_primary_balance_gdp_pct,0.490971237,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,gdp_real_meur_2025,1980454.404,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,gdp_real_growth_pct,0.1483322607,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,potential_gdp_meur_2025,1933057.588,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,potential_growth_pct,0.2437571153,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,output_gap_pct,2.451909182,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,gdp_nominal_meur,3011245.796,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,gdp_nominal_growth_pct,3.282024489,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,gdp_per_capita_eur_2025,36524.93039,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,consumption_real_meur_2025,1177122.625,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,government_consumption_real_meur_2025,371183.3112,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,private_investment_real_meur_2025,361514.7512,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,government_investment_real_meur_2025,57908.96133,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,inventories_real_meur_2025,15372.43574,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,exports_real_meur_2025,663815.5514,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,imports_real_meur_2025,666463.2317,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,exports_long_run_real_meur_2025,663815.5514,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,imports_long_run_real_meur_2025,666463.2317,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,imports_gdp_pct,33.65203613,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,exports_gdp_pct,33.51834559,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,net_exports_gdp_pct,-0.1336905444,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,relative_price_domestic_foreign,1.043705795,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,domestic_demand_net_of_imports_meur_2025,1517302.002,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,exports_net_of_import_content_meur_2025,463152.4021,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,private_capital_meur_2025,5358343.45,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,public_capital_meur_2025,1264849.044,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,private_capital_vs_reference,1.008822215,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,labour_force_ths,25279.85189,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,employment_ths,22926.48562,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,unemployment_pct,9.309256555,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,productivity_per_hour_eur_2025,52.91119483,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,productivity_growth_pct,0.6956260404,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,wage_nominal_eur,70780.69565,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,wage_growth_pct,3.669077762,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,wage_real_eur_2025,46551.47735,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,compensation_meur,1422828.892,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,business_surplus_meur,1588416.904,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,disposable_income_meur,2016544.925,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,disposable_income_real_meur_2025,1326253.501,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,operational_saving_indicator_pct,11.24452265,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,inflation_cpi_pct,3.129050837,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,inflation_domestic_pct,3.129050837,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,inflation_gdp_deflator_pct,3.129050837,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,price_level_consumption,1.520482264,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,gdp_deflator,1.520482264,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,long_rate_pct,4.151803525,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,implicit_rate_pct,3.740442956,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,revenue_meur,1324657.643,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,expenditure_meur,1640986.064,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,interest_meur,160739.4081,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,balance_meur,-316328.4208,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,primary_balance_meur,-155589.0126,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_meur,4613664.592,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,revenue_gdp_pct,43.99035259,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,social_contributions_gdp_pct,12.90484223,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,expenditure_gdp_pct,54.49525462,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,interest_gdp_pct,5.337970362,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,balance_gdp_pct,-10.50490203,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,primary_balance_gdp_pct,-5.166931669,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_gdp_pct,153.2144801,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_change_pp,5.821138729,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_change_interest_pp,5.337970362,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_change_nominal_growth_pp,-4.683763302,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_change_primary_deficit_pp,5.166931669,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2044,debt_stabilising_primary_balance_gdp_pct,0.6542070605,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,gdp_real_meur_2025,1982947.005,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,gdp_real_growth_pct,0.1258600202,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,potential_gdp_meur_2025,1938153.459,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,potential_growth_pct,0.2636171591,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,output_gap_pct,2.31114544,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,gdp_nominal_meur,3109134.484,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,gdp_nominal_growth_pct,3.250770446,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,gdp_per_capita_eur_2025,36511.84737,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,consumption_real_meur_2025,1186206.97,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,government_consumption_real_meur_2025,372161.8141,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,private_investment_real_meur_2025,361022.704,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,government_investment_real_meur_2025,58061.61929,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,inventories_real_meur_2025,15391.78349,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,exports_real_meur_2025,661943.1985,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,imports_real_meur_2025,671841.0842,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,exports_long_run_real_meur_2025,661943.1985,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,imports_long_run_real_meur_2025,671841.0842,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,imports_gdp_pct,33.88093996,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,exports_gdp_pct,33.38178968,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,net_exports_gdp_pct,-0.4991502865,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,relative_price_domestic_foreign,1.055176146,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,domestic_demand_net_of_imports_meur_2025,1522205.369,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,exports_net_of_import_content_meur_2025,460741.6355,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,private_capital_meur_2025,5397865.547,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,public_capital_meur_2025,1272316.702,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,private_capital_vs_reference,1.010629427,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,labour_force_ths,25180.93741,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,employment_ths,22805.98956,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,unemployment_pct,9.43153074,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,productivity_per_hour_eur_2025,53.25769845,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,productivity_growth_pct,0.6548777117,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,wage_nominal_eur,73372.3281,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,wage_growth_pct,3.661496155,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,wage_real_eur_2025,46795.47925,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,compensation_meur,1467173.864,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,business_surplus_meur,1641960.62,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,disposable_income_meur,2094272.098,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,disposable_income_real_meur_2025,1335687.023,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,operational_saving_indicator_pct,11.1912485,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,inflation_cpi_pct,3.120982357,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,inflation_domestic_pct,3.120982357,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,inflation_gdp_deflator_pct,3.120982357,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,price_level_consumption,1.567936247,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,gdp_deflator,1.567936247,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,long_rate_pct,4.2682263,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,implicit_rate_pct,3.819610458,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,revenue_meur,1370663.413,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,expenditure_meur,1720544.291,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,interest_meur,176224.0152,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,balance_meur,-349880.8776,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,primary_balance_meur,-173656.8623,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_meur,4963545.469,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,revenue_gdp_pct,44.08504746,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,social_contributions_gdp_pct,12.89152976,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,expenditure_gdp_pct,55.33836826,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,interest_gdp_pct,5.667944443,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,balance_gdp_pct,-11.2533208,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,primary_balance_gdp_pct,-5.585376355,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_gdp_pct,159.6439618,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_change_pp,6.429481696,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_change_interest_pp,5.667944443,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_change_nominal_growth_pp,-4.823839103,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_change_primary_deficit_pp,5.585376355,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2045,debt_stabilising_primary_balance_gdp_pct,0.8441053402,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,gdp_real_meur_2025,1985301.369,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,gdp_real_growth_pct,0.1187305594,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,potential_gdp_meur_2025,1943705.877,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,potential_growth_pct,0.286479779,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,output_gap_pct,2.140009562,% del potencial,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,gdp_nominal_meur,3209005.155,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,gdp_nominal_growth_pct,3.212169545,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,gdp_per_capita_eur_2025,36503.60192,EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,consumption_real_meur_2025,1195192.877,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,government_consumption_real_meur_2025,373227.9824,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,private_investment_real_meur_2025,360270.5705,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,government_investment_real_meur_2025,58227.95409,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,inventories_real_meur_2025,15410.05825,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,exports_real_meur_2025,660117.4434,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,imports_real_meur_2025,677145.5168,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,exports_long_run_real_meur_2025,660117.4434,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,imports_long_run_real_meur_2025,677145.5168,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,exports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,imports_deviation_from_long_run_pct,0,% sobre la senda de largo plazo,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,imports_gdp_pct,34.1079459,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,exports_gdp_pct,33.25023867,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,net_exports_gdp_pct,-0.8577072272,% PIB nominal,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,relative_price_domestic_foreign,1.066449674,indice 2025=1 (sube = menor competitividad),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,domestic_demand_net_of_imports_meur_2025,1526930.082,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,exports_net_of_import_content_meur_2025,458371.2868,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,private_capital_meur_2025,5434264.184,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,public_capital_meur_2025,1279651.988,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,private_capital_vs_reference,1.011981866,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,public_capital_vs_reference,1,razon,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,labour_force_ths,25090.78149,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,employment_ths,22692.94584,miles de personas,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,unemployment_pct,9.556639925,% de activos,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,productivity_per_hour_eur_2025,53.58654702,EUR de 2025 por hora (indice interno),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,productivity_growth_pct,0.6174667294,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,wage_nominal_eur,76036.03748,EUR por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,wage_growth_pct,3.630400518,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,wage_real_eur_2025,47040.88713,EUR de 2025 por asalariado,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,compensation_meur,1512901.712,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,business_surplus_meur,1696103.444,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,disposable_income_meur,2173881.603,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,disposable_income_real_meur_2025,1344905.948,millones EUR de 2025,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,operational_saving_indicator_pct,11.13186179,"% (indicador operativo provisional, no comparable)",simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,inflation_cpi_pct,3.089770484,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,inflation_domestic_pct,3.089770484,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,inflation_gdp_deflator_pct,3.089770484,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,price_level_consumption,1.616381878,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,gdp_deflator,1.616381878,indice 2025=1,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,long_rate_pct,4.396815934,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,implicit_rate_pct,3.906191279,%,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,vat_policy_burden_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,vat_on_consumers_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,vat_on_household_owners_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,vat_on_firms_retained_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,vat_on_corporate_tax_offset_gdp_pct,0,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,revenue_meur,1417898.265,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,expenditure_meur,1804111.528,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,interest_meur,193885.5803,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,balance_meur,-386213.2629,millones EUR (negativo = deficit),simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,primary_balance_meur,-192327.6826,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,sfa_meur,0,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_meur,5349758.732,millones EUR,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,revenue_gdp_pct,44.18497934,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,social_contributions_gdp_pct,12.88295718,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,expenditure_gdp_pct,56.22027515,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,interest_gdp_pct,6.041921745,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,balance_gdp_pct,-12.03529581,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,primary_balance_gdp_pct,-5.993374063,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_gdp_pct,166.7108176,% PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_change_pp,7.066855801,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_change_interest_pp,6.041921745,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_change_nominal_growth_pp,-4.968440006,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_change_primary_deficit_pp,5.993374063,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_change_sfa_pp,0,pp de PIB,simulado,experimental_no_validado
+composicion_observada_v1,neutral,2046,debt_stabilising_primary_balance_gdp_pct,1.073481738,% PIB,simulado,experimental_no_validado

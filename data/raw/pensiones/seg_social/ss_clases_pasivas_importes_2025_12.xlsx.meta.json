@@ -1,0 +1,16 @@
+{
+  "id": "ss_clases_pasivas_importes_2025_12",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Seguridad Social (INSS)",
+  "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_12.xlsx",
+  "url_peticion": "https://www.seg-social.es/wps/wcm/connect/wss/1e4a0c63-c5e2-48dd-bbf0-9b44089aa498/0101+ImportesCCPPDiciembre2025.xlsx?MOD=AJPERES",
+  "url_final": "https://www.seg-social.es/wps/wcm/connect/wss/1e4a0c63-c5e2-48dd-bbf0-9b44089aa498/0101+ImportesCCPPDiciembre2025.xlsx?MOD=AJPERES",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:28Z",
+  "tamano_bytes": 200912,
+  "sha256": "7e95dc7be59a359af2c0bd312d1e9ba220dcc0d0bc2897659a81bd8cf8cd4a4d",
+  "motivo": "Nomina mensual de Clases Pasivas.",
+  "hoja_exigida": "Importes"
+}

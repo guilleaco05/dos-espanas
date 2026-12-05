@@ -1,0 +1,68 @@
+{
+    "piloto":  "P0.1.1",
+    "organismo":  "Banco de Espana",
+    "indicador":  "general_government_debt_pde_nominal (stock trimestral)",
+    "codigo_oficial":  "DTNPDE2010_P00000_PS_APU",
+    "fichero":  "data/raw/pilot/bde/bde_DTNPDE2010_P00000_PS_APU_deuda_pde_trimestral.json",
+    "url_peticion":  "https://app.bde.es/bierest/resources/srdatosapp/listaSeries?idioma=es\u0026series=DTNPDE2010_P00000_PS_APU\u0026rango=MAX",
+    "url_final":  "https://app.bde.es/bierest/resources/srdatosapp/listaSeries?idioma=es\u0026series=DTNPDE2010_P00000_PS_APU\u0026rango=MAX",
+    "redirecciones":  "no",
+    "fecha_descarga_utc":  "2026-11-27T18:00:54Z",
+    "latencia_ms":  68,
+    "http_status":  200,
+    "tipo_contenido":  "application/json;charset=UTF-8",
+    "content_encoding":  "gzip",
+    "last_modified":  "",
+    "etag":  "",
+    "tamano_bytes":  7010,
+    "sha256":  "16d6b221c8021d63aedebc33b17a9507c5b8aef3e6ba53c31c4e57db203a353a",
+    "frecuencia":  "trimestral",
+    "unidad":  "millones de euros (declarado por los metadatos de la API)",
+    "estado":  "Sin flag de estado por observacion en la respuesta JSON. El catalogo oficial de series declara la serie como FINAL.",
+    "notas":  "PDE (SEC 2010). AAPP. Deuda PDE. Total. Serie trimestral BE_11_1.11. DISCREPANCIA DE UNIDAD: el catalogo CSV catalogo_be.csv declara exponente 3 (\"Miles de euros\") para este mismo codigo, mientras que los metadatos de la API declaran \"Millones de euros\". Las observaciones (1.762.936 en 2026-T2) solo son coherentes con millones de euros. La fecha de cada observacion es el primer dia del trimestre cuyo cierre mide el stock: 2025-10-01 = deuda a 31-12-2025.",
+    "primera_observacion":  "1994-10-01",
+    "ultima_observacion":  "2026-04-01",
+    "numero_observaciones":  127,
+    "codificacion_declarada":  null,
+    "codificacion_real":  "UTF-8",
+    "metadatos_api":  [
+                          {
+                              "titulo":  "Nombre",
+                              "descripcion":  "Deuda PDE. Total Administraciones Públicas"
+                          },
+                          {
+                              "titulo":  "Descripción",
+                              "descripcion":  "Administraciones Públicas. Deuda según PDE. Deuda PDE. Total Administraciones Públicas."
+                          },
+                          {
+                              "titulo":  "Unidades",
+                              "descripcion":  "Millones de euros"
+                          },
+                          {
+                              "titulo":  "Decimales",
+                              "descripcion":  "0"
+                          },
+                          {
+                              "titulo":  "Número de observaciones",
+                              "descripcion":  "127"
+                          },
+                          {
+                              "titulo":  "Primer valor",
+                              "descripcion":  "[4T 1994] 249.508 M\u0026euro;"
+                          },
+                          {
+                              "titulo":  "Último valor",
+                              "descripcion":  "[2T 2026] 1.762.936 M\u0026euro;"
+                          },
+                          {
+                              "titulo":  "Valor mínimo",
+                              "descripcion":  "[4T 1994] 249.508 M\u0026euro;"
+                          },
+                          {
+                              "titulo":  "Valor máximo",
+                              "descripcion":  "[2T 2026] 1.762.936 M\u0026euro;"
+                          }
+                      ],
+    "unidad_declarada_api":  "Millones de euros",
+    "aviso_fechas":  "La fecha de cada observacion es el primer dia del trimestre cuyo cierre mide el stock (2025-10-01 = deuda a 31-12-2025). Verificado: el valor de 2025-10-01 coincide exactamente con la serie anual 2025."
+}

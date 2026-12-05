@@ -1,0 +1,84 @@
+{
+  "tipo": "backtest condicional",
+  "parametros": "motor_parametros_v1",
+  "ejecuciones": [
+    {
+      "ventana": "2010-2013",
+      "papel": "estres: crisis de deuda",
+      "variante": "central",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2010-2013",
+      "papel": "estres: crisis de deuda",
+      "variante": "recalibrada_previa",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0,
+        "g_A": 0.003557983690738369,
+        "u_n": 17.870586666322502
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "papel": "desarrollo",
+      "variante": "central",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2014-2019",
+      "papel": "desarrollo",
+      "variante": "recalibrada_previa",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0,
+        "g_A": 0.006854949832222654,
+        "u_n": 22.01153481558577
+      },
+      "avisos": 0,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "papel": "prueba reservada, imperfecta",
+      "variante": "central",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0
+      },
+      "avisos": 1,
+      "error": ""
+    },
+    {
+      "ventana": "2022-2025",
+      "papel": "prueba reservada, imperfecta",
+      "variante": "recalibrada_previa",
+      "parametros_sustituidos": {
+        "sigma_d": 0.0,
+        "eta_x": 0.0,
+        "eta_m": 0.0,
+        "g_A": 0.0056239685306101505,
+        "u_n": 19.484042394592944
+      },
+      "avisos": 1,
+      "error": ""
+    }
+  ]
+}

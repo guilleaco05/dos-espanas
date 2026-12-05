@@ -1,0 +1,318 @@
+{
+  "id": "pensiones_v1",
+  "script": "scripts/pensiones_normaliza.py",
+  "ficheros_sha256": {
+    "base_2025.json": "816834d6c413025df694980d35dd8fdab684cdc7ad5207163500e280119d9633",
+    "age_profile_2026_10.csv": "61803d07106d2f43fdab0c675a628c92f02e00aa76b5896aa49262fbc0aa9079",
+    "clases_pasivas_monthly.csv": "a638620ffde8a700538d7d2c8071806587eb010c108a12f2068960a3abf269f5",
+    "composition_samples.csv": "c3074e27da081c024a9ffa9800222a52b4a161ddc8544b981c963f50e4410b9d",
+    "pensioners_history.csv": "a44cbc52d9c9a90d19c991d3b45e5d22ec81b24d1cc0d589aeb54fd35882a54d",
+    "retirement_age.csv": "6121b5c8f7d8d1748b36f67e1168f5f6845662c600f0f390b9eb8d03ef557e4a",
+    "ageing_report_2024_es.csv": "abbf5c3ff7edd8516e4fe9bffa6542266b28eb5d9d00ea6ffec6120c50adaac8",
+    "airef_2025.csv": "9d094a460d58492e2b466cd85e984e9440f59eb36ca1552bcd87c07c8c664743",
+    "government_sectors.csv": "3d11b63db9437266e032def64921dc51c636ce1f030b157fc3b115771679f63a",
+    "esspros_pensions.csv": "266989a7ddda3c1bd2b8fa40ecd2c9048466c55a14f911d9f984b81f0cb15bf2",
+    "employment_concepts.csv": "06f245dfc995a3d6dddb96208db307c0d02691f057dab101dc5095b41e3ed1f0"
+  },
+  "series": {
+    "base_2025.json": {
+      "naturaleza": "observado (ejecucion y nominas 2025)",
+      "unidad": "M EUR y pensiones",
+      "fuentes": [
+        {
+          "organismo": "Intervencion General de la Seguridad Social",
+          "url": "https://www.inclusion.gob.es/documents/20121/812318/Ejecucion+Presupuestaria+diciembre+25.pdf/7cd535e1-94bd-9714-23b7-9e699465664d",
+          "fichero": "data/raw/pensiones/seg_social/igss_ejecucion_presupuesto_diciembre_2025.pdf",
+          "sha256": "bc6f6cf200c8a192f50475d784c5cf51c3c8209874d45b12b47fa76ae8416afa",
+          "fecha_descarga_utc": "2026-11-28T17:48:29Z",
+          "fecha_ultima_modificacion_http": "Tue, 31 Mar 2026 11:48:05 GMT",
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/f5268f7a-ccb4-4b4c-9306-9b75115de92d/REG202512.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_pensiones_regimen_202512.xlsx",
+          "sha256": "aee5d914cfade695ba6cd9d783d9d4154c01e651588ecc1dc2f35efb9bb0250c",
+          "fecha_descarga_utc": "2026-11-28T17:48:25Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/52cd36df-0a71-4d83-a15b-88b090b7097d/0102+NumeroCCPPEDiciembre2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_numero_202512.xlsx",
+          "sha256": "ceb625ed9f7b7cd8e74e8f01e9c740bcd54424c9cc965e050af2b237ccabec76",
+          "fecha_descarga_utc": "2026-11-28T17:48:29Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "IMSERSO",
+          "url": "https://imserso.es/documents/20123/121856/evolpncs.xlsx/706b8f90-698b-6b77-941d-8f7f6d3938c6",
+          "fichero": "data/raw/pensiones/imserso/imserso_evolucion_pnc_202610.xlsx",
+          "sha256": "4f3f3464f16d463347e72f8179f93b89c845b18ac0c80ea6f56dededa09df035",
+          "fecha_descarga_utc": "2026-11-28T17:48:30Z",
+          "fecha_ultima_modificacion_http": "Tue, 10 Nov 2026 12:01:57 GMT",
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/65ab91bc-4ba2-4a30-b968-9b6ec69d68d1/202610_LIBRO+DE+PENSIONES+octubre.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_libro_pensiones_202610.xlsx",
+          "sha256": "4f3bacb5c032654113515dc9bd692a9b1d2b4d17f6e490c94518833b95e880e8",
+          "fecha_descarga_utc": "2026-11-28T17:48:23Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/8f0c756d-3ed5-4fe2-92aa-42c0127c297b/0101+ImportesCCPPEnero2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_01.xlsx",
+          "sha256": "9053d71b65c7850f8c469a498ea5f0c166efebc622bcc3cfc2f8b5bfb11de08d",
+          "fecha_descarga_utc": "2026-11-28T17:48:25Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/c5312d41-7b49-4db3-bc65-389496c44c63/0101+ImportesCCPPFebrero2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_02.xlsx",
+          "sha256": "38b711284871dae9dbfb50fb3b94e3f97e363694beafb60e9ce72fc0a421fdd5",
+          "fecha_descarga_utc": "2026-11-28T17:48:25Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/59c7bc64-a019-427c-b10e-0cc7f06bd09c/0101+ImportesCCPPMarzo2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_03.xlsx",
+          "sha256": "bbcb072fcddaa89af81b05923e9ccf601ff99a11da3f033619402a42217c3797",
+          "fecha_descarga_utc": "2026-11-28T17:48:26Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/1593f6dd-bfa2-464e-acdb-c65e2a6647a5/0101+ImportesCCPPAbril2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_04.xlsx",
+          "sha256": "7bc71e484a685697792da761df7c919e7b8a65a0ea28bb0940fd96d23191c311",
+          "fecha_descarga_utc": "2026-11-28T17:48:26Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/ae7b2b24-bced-423e-a6b7-c622a256c2d3/0101+ImportesCCPPMayo2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_05.xlsx",
+          "sha256": "ed114bea7e26c4c79a284c528359d1508f5d0fae6e17f9c9935f90389da5625f",
+          "fecha_descarga_utc": "2026-11-28T17:48:26Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/cc4efcce-b52c-4e8f-abb4-7ab83480b89b/0101+ImportesCCPPJunio2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_06.xlsx",
+          "sha256": "6c00b76ca917aed4ab63d3ccd57d75df5d9d0f9cf4a1aaf43742c512cd4b15b9",
+          "fecha_descarga_utc": "2026-11-28T17:48:27Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/58ea1310-9d04-4889-b030-f91df54e3cf9/0101+ImportesCCPPJulio2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_07.xlsx",
+          "sha256": "0fddf65baffbe9dc0281766cf287bfee89ca3f26bab7b763a32011fd6c029e69",
+          "fecha_descarga_utc": "2026-11-28T17:48:27Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/02f2803f-0967-43db-8c85-d94bcb383139/0101+ImportesCCPPAgosto2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_08.xlsx",
+          "sha256": "e21dab5a5d8ae3ccb710ca4783890fcd3a21886bedd59a178aed57204e3641c5",
+          "fecha_descarga_utc": "2026-11-28T17:48:27Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/547eeb54-256a-4b8b-9f51-8a968e3aa1b3/0101+ImportesCCPPSeptiembre2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_09.xlsx",
+          "sha256": "3737798798c5e727233221d44841eb0040528b72e6f10e422990d2d9573cb19c",
+          "fecha_descarga_utc": "2026-11-28T17:48:28Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/de931138-d9b9-4faf-bd2e-e6dcf7a79510/0101+ImportesCCPPOctubre2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_10.xlsx",
+          "sha256": "1eb5e2c7ec8e5dda04a189312bc68416bb2c31d652e855025a21d4fa7797e1e5",
+          "fecha_descarga_utc": "2026-11-28T17:48:28Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/faa8e90d-bb5e-49c4-8228-d38fd333eb8f/0101+ImportesCCPPNoviembre2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_11.xlsx",
+          "sha256": "d37ebbb1a45684534cb2d1a1760e0b8f8435e415b21b170471e98d6e4b39032c",
+          "fecha_descarga_utc": "2026-11-28T17:48:28Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/1e4a0c63-c5e2-48dd-bbf0-9b44089aa498/0101+ImportesCCPPDiciembre2025.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_12.xlsx",
+          "sha256": "7e95dc7be59a359af2c0bd312d1e9ba220dcc0d0bc2897659a81bd8cf8cd4a4d",
+          "fecha_descarga_utc": "2026-11-28T17:48:28Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        }
+      ]
+    },
+    "age_profile_2026_10.csv": {
+      "naturaleza": "observado a 1-10-2026; el motor usa solo su forma",
+      "unidad": "pensiones; EUR/mes",
+      "fuentes": [
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/9a130d7f-83d3-4009-aece-d56ab3b81aa0/ED202610.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_pensiones_edad_202610.xlsx",
+          "sha256": "f7ec7f2afa7b1aff64d71e7c467c4e01db754c3e50097c8b1d008fe6e3591ddd",
+          "fecha_descarga_utc": "2026-11-28T17:48:23Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        }
+      ]
+    },
+    "composition_samples.csv": {
+      "naturaleza": "estimacion descriptiva propia a partir de observados",
+      "unidad": "% anual",
+      "fuentes": [
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/ffc7cd9b-4ed4-414a-8be8-7fce98192d81/REG202401.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_pensiones_regimen_202401.xlsx",
+          "sha256": "fb8b9bacdd101ff17238c960093da07b756b25d273c2ed9d16bd468bc70105c1",
+          "fecha_descarga_utc": "2026-11-28T17:48:24Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/9838a508-43da-4e88-b8b9-85db3b40d281/REG202412.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_pensiones_regimen_202412.xlsx",
+          "sha256": "24679a43c2240ec58d99f88516d221ceaeb4dba4f26eecd7a6db497e1de16399",
+          "fecha_descarga_utc": "2026-11-28T17:48:24Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/25531ab0-5016-4c58-8d9d-9a2093984083/REG202501.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_pensiones_regimen_202501.xlsx",
+          "sha256": "1b6022c71cb4b7c5f235df9653790cf1be00c37aa82b079db193175d7e108de0",
+          "fecha_descarga_utc": "2026-11-28T17:48:24Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/f5268f7a-ccb4-4b4c-9306-9b75115de92d/REG202512.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_pensiones_regimen_202512.xlsx",
+          "sha256": "aee5d914cfade695ba6cd9d783d9d4154c01e651588ecc1dc2f35efb9bb0250c",
+          "fecha_descarga_utc": "2026-11-28T17:48:25Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        },
+        {
+          "organismo": "Seguridad Social (INSS)",
+          "url": "https://www.seg-social.es/wps/wcm/connect/wss/65ab91bc-4ba2-4a30-b968-9b6ec69d68d1/202610_LIBRO+DE+PENSIONES+octubre.xlsx?MOD=AJPERES",
+          "fichero": "data/raw/pensiones/seg_social/ss_libro_pensiones_202610.xlsx",
+          "sha256": "4f3bacb5c032654113515dc9bd692a9b1d2b4d17f6e490c94518833b95e880e8",
+          "fecha_descarga_utc": "2026-11-28T17:48:23Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        }
+      ]
+    },
+    "ageing_report_2024_es.csv": {
+      "naturaleza": "proyeccion oficial (Ageing Report 2024, base 2022)",
+      "fuentes": [
+        {
+          "organismo": "Comision Europea (DG ECFIN y Ageing Working Group)",
+          "url": "https://economy-finance.ec.europa.eu/document/download/e248db46-f876-4e72-8821-efae678e81ea_en?filename=2024_Ageing_Report-Statistical_annex_all_countryfiches.xlsx",
+          "fichero": "data/raw/pensiones/comision_europea/ec_ageing_report_2024_country_fiches.xlsx",
+          "sha256": "8453dfda8db0ad253d3965cd85490c30e4b5d0598eb6c2ffa4adbf23ab45bb7f",
+          "fecha_descarga_utc": "2026-11-28T17:48:30Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": null
+        }
+      ]
+    },
+    "airef_2025.csv": {
+      "naturaleza": "proyeccion oficial; transcripcion manual del PDF (graficos 45)",
+      "fecha_publicacion": "2025-03-31",
+      "fuentes": [
+        {
+          "organismo": "AIReF",
+          "url": "https://www.airef.es/wp-content/uploads/2025/03/Opini%C3%B3n_sobre_la_sostenibilidad_de_las_AAPP_largo_plazo/Opinion.pdf",
+          "fichero": "data/raw/pensiones/airef/airef_opinion_sostenibilidad_2025.pdf",
+          "sha256": "2af1f49f2d1554c42e0eae82f6855683224d31b89b974216c6d40f1a48680ea1",
+          "fecha_descarga_utc": "2026-11-28T17:48:30Z",
+          "fecha_ultima_modificacion_http": "Thu, 11 Jun 2026 09:13:43 GMT",
+          "actualizado_fuente": null
+        }
+      ]
+    },
+    "government_sectors.csv": {
+      "naturaleza": "observado",
+      "unidad": "M EUR",
+      "fuentes": [
+        {
+          "organismo": "Eurostat (fuente primaria: IGAE)",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?format=JSON&lang=EN&geo=ES&unit=MIO_EUR&sector=S13&sector=S1314&na_item=D61REC&na_item=D62PAY&sinceTimePeriod=2000",
+          "fichero": "data/raw/pensiones/eurostat/eurostat_gov_10a_main_ES_S13_S1314.json",
+          "sha256": "0fc120a0a20c53e34882357267e0f667d301266f1e28b65ca29c2ce8a7c1a56c",
+          "fecha_descarga_utc": "2026-11-28T17:48:31Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": "2026-10-21T11:00:00+0200"
+        }
+      ]
+    },
+    "esspros_pensions.csv": {
+      "naturaleza": "observado; contraste",
+      "unidad": "M EUR",
+      "fuentes": [
+        {
+          "organismo": "Eurostat (ESSPROS)",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/spr_exp_pens?format=JSON&lang=EN&geo=ES&unit=MIO_EUR&spdepm=TOTAL&sinceTimePeriod=2000",
+          "fichero": "data/raw/pensiones/eurostat/eurostat_spr_exp_pens_ES.json",
+          "sha256": "801fa551cfa84510cbd4327839bdfedf667665a718f06d80299f159f5713a8c8",
+          "fecha_descarga_utc": "2026-11-28T17:48:31Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": "2026-10-26T23:00:00+0100"
+        }
+      ]
+    },
+    "employment_concepts.csv": {
+      "naturaleza": "observado",
+      "unidad": "miles de personas",
+      "fuentes": [
+        {
+          "organismo": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_pe?format=JSON&lang=EN&geo=ES&unit=THS_PER&na_item=POP_NC&na_item=EMP_NC&na_item=EMP_DC&sinceTimePeriod=2000",
+          "fichero": "data/raw/pensiones/eurostat/eurostat_nama_10_pe_ES.json",
+          "sha256": "ca07a9756a967fba22976398ad5efbc8eadd98e3f425f70db44abc8854bc186e",
+          "fecha_descarga_utc": "2026-11-28T17:48:32Z",
+          "fecha_ultima_modificacion_http": null,
+          "actualizado_fuente": "2026-11-27T23:00:00+0100"
+        }
+      ]
+    }
+  }
+}

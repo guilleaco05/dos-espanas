@@ -1,0 +1,20 @@
+{
+  "id": "composicion_nula_v1",
+  "extends": "pensiones_central_v1.json",
+  "label": "SUPUESTO: efecto composicion que converge a cero. NO es una prevision ni una politica de ningun partido",
+  "description": "efecto composicion que converge a cero",
+  "pension_block": {
+    "basis": "El efecto composicion converge a 0 en 2036: la pension media real se estanca.",
+    "composition": {
+      "long_run_pct": 0.0,
+      "convergence_year": 2036
+    },
+    "revaluation": {
+      "extra_pp": 0.0,
+      "floor_pct": 0.0
+    },
+    "coverage": {
+      "retirement_change_pct": 0.0
+    }
+  }
+}

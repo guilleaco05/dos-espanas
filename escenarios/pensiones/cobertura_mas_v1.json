@@ -1,0 +1,20 @@
+{
+  "id": "cobertura_mas_v1",
+  "extends": "pensiones_central_v1.json",
+  "label": "SUPUESTO: cobertura de jubilacion creciente. NO es una prevision ni una politica de ningun partido",
+  "description": "cobertura de jubilacion creciente",
+  "pension_block": {
+    "basis": "Hipotesis ilustrativa: cobertura de jubilacion +0,25 % anual desde 2027.",
+    "composition": {
+      "long_run_pct": 0.6,
+      "convergence_year": 2036
+    },
+    "revaluation": {
+      "extra_pp": 0.0,
+      "floor_pct": 0.0
+    },
+    "coverage": {
+      "retirement_change_pct": 0.25
+    }
+  }
+}

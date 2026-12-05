@@ -1,0 +1,19 @@
+{
+  "id": "ine_prop_catalogo",
+  "grupo": "demografia y mercado laboral",
+  "tipo": "soporte",
+  "organismo": "INE",
+  "fichero": "data/raw/demografia/ine/ine_tablas_operacion_PROP.json",
+  "url_peticion": "https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PROP",
+  "url_final": "https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/PROP",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:19:45Z",
+  "tamano_bytes": 41337,
+  "sha256": "948b1a39a3bbec4c901dc5568dbf6633c393f22cb83dbbbed2d5f8a27303f428",
+  "motivo": "Fecha de ultima modificacion de las tablas de proyecciones.",
+  "ultima_modificacion": {
+    "36643": "Wed Jun 17 11:00:00 CEST 2026",
+    "36652": "Wed Jun 17 11:00:00 CEST 2026"
+  }
+}

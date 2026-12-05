@@ -1,0 +1,22 @@
+{
+  "id": "eurostat_nama_10_a10_e",
+  "grupo": "demografia y mercado laboral",
+  "tipo": "datos",
+  "organismo": "Eurostat",
+  "fichero": "data/raw/demografia/eurostat/eurostat_nama_10_a10_e_ES_horas.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&na_item=EMP_DC&na_item=SAL_DC&unit=THS_HW&unit=THS_PER&sinceTimePeriod=2000",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_a10_e?format=JSON&lang=EN&geo=ES&nace_r2=TOTAL&na_item=EMP_DC&na_item=SAL_DC&unit=THS_HW&unit=THS_PER&sinceTimePeriod=2000",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:19:55Z",
+  "tamano_bytes": 5323,
+  "sha256": "65404aef1d7d666ef300eafec2d17abe051d1413cae288756f4c354f57a782ab",
+  "motivo": "Horas totales y ocupados de Contabilidad Nacional.",
+  "actualizado_fuente": "2026-11-27T23:00:00+0100",
+  "numero_valores": 104,
+  "periodos": [
+    "2000",
+    "2025"
+  ],
+  "etiqueta_dataset": "Employment by main industry (NACE Rev.2) - national accounts - annual data"
+}

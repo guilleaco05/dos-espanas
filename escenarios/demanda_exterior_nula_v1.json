@@ -1,0 +1,14 @@
+{
+  "extends": "tecnico_constante_v1.json",
+  "id": "demanda_exterior_nula_v1",
+  "label": "SUPUESTO ALTERNATIVO: demanda exterior estancada",
+  "description": "Variante ilustrativa sobre el escenario tecnico. No es una prevision.",
+  "series": {
+    "foreign_demand_growth_pct": {
+      "type": "supuesto",
+      "rule": "constant",
+      "basis": "Hipotesis ilustrativa, no es proyeccion oficial.",
+      "amount": 0.0
+    }
+  }
+}

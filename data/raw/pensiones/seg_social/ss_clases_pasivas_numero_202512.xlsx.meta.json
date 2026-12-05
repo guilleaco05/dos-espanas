@@ -1,0 +1,16 @@
+{
+  "id": "ss_clases_pasivas_numero_202512",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Seguridad Social (INSS)",
+  "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_numero_202512.xlsx",
+  "url_peticion": "https://www.seg-social.es/wps/wcm/connect/wss/52cd36df-0a71-4d83-a15b-88b090b7097d/0102+NumeroCCPPEDiciembre2025.xlsx?MOD=AJPERES",
+  "url_final": "https://www.seg-social.es/wps/wcm/connect/wss/52cd36df-0a71-4d83-a15b-88b090b7097d/0102+NumeroCCPPEDiciembre2025.xlsx?MOD=AJPERES",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:29Z",
+  "tamano_bytes": 200881,
+  "sha256": "ceb625ed9f7b7cd8e74e8f01e9c740bcd54424c9cc965e050af2b237ccabec76",
+  "motivo": "Numero de pensiones de Clases Pasivas.",
+  "hoja_exigida": "número de pensiones"
+}

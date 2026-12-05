@@ -1,0 +1,71 @@
+{
+  "id": "programas_v1",
+  "nota": "Registro de los programas originales de las generales del 29-11-2026. Los PDF se guardan en data/raw/programas/ y no se versionan. La fecha de publicación no se deduce del nombre, la URL ni los metadatos.",
+  "programas": [
+    {
+      "documento_id": "pp_programa_2026",
+      "partido_id": "pp",
+      "url_pagina_oficial": "https://www.pp.es/programa-electoral-pp-2026/",
+      "url_documento": "https://programaelectoralpp.com/programa-electoral.pdf",
+      "estado": "archivado",
+      "fecha_publicacion": null,
+      "evidencia_fecha_publicacion": null,
+      "fecha_descarga": "2026-11-29",
+      "metodo_obtencion": "descarga_directa_url_oficial",
+      "descargado_por": "Claude Code (sesión del proyecto)",
+      "fichero": "data/raw/programas/pp/pp_programa_2026__ae0c35d7ef3f.pdf",
+      "sha256": "ae0c35d7ef3faf540acaa79d47abbe3ae2bf56a3a755c4e78a8f5bf3ea49789c",
+      "tamano_bytes": 12304990,
+      "paginas_pdf": 64,
+      "convocatoria": {
+        "denominacion": "Elecciones generales de 29-11-2026",
+        "norma": "Real Decreto 806/2026",
+        "boe_id": "BOE-A-2026-20742"
+      },
+      "evidencia_convocatoria": "Pagina 6 del PDF: elecciones 'del proximo 29 de noviembre'; pagina 64: 2026",
+      "intentos_de_descarga": [
+        {
+          "fecha_utc": "2026-11-29T10:56:32Z",
+          "metodo": "curl, petición GET estándar",
+          "resultado": "HTTP 200, application/pdf, 12.304.990 bytes; Last-Modified 2026-11-24T14:10:47Z"
+        }
+      ],
+      "nota": "El PDF declara como fecha de creación el 10-11-2026 y el servidor Last-Modified 24-11-2026; ninguna acredita la publicación."
+    },
+    {
+      "documento_id": "psoe_programa_29n2026",
+      "partido_id": "psoe",
+      "url_pagina_oficial": "https://www.psoe.es/transparencia/informacion-politica-organizativa/programa/",
+      "url_documento": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf",
+      "estado": "archivado",
+      "fecha_publicacion": null,
+      "evidencia_fecha_publicacion": null,
+      "fecha_descarga": "2026-11-29",
+      "metodo_obtencion": "descarga_manual_navegador",
+      "descargado_por": "Responsable del proyecto",
+      "fichero": "data/raw/programas/psoe/psoe_programa_29n2026__e9c834133953.pdf",
+      "sha256": "e9c8341339538b550641b6ddb1c3fdfeef7fda6a8a1a4be9e8d6a44cbc229bf5",
+      "tamano_bytes": 11983706,
+      "paginas_pdf": 114,
+      "convocatoria": {
+        "denominacion": "Elecciones generales de 29-11-2026",
+        "norma": "Real Decreto 806/2026",
+        "boe_id": "BOE-A-2026-20742"
+      },
+      "evidencia_convocatoria": "Pagina 1 del PDF: 'PROGRAMA ELECCIONES GENERALES 29 NOVIEMBRE 2026'",
+      "intentos_de_descarga": [
+        {
+          "fecha_utc": "2026-11-29T10:56:32Z",
+          "metodo": "curl, petición GET estándar",
+          "resultado": "BLOQUEADO: HTTP 200, text/html, 212 bytes (página anti-bots Incapsula). SHA-256 de la respuesta d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d. No es el programa; no se archiva ni se sortea."
+        },
+        {
+          "fecha_utc": "2026-11-29T11:08:41Z",
+          "metodo": "descarga manual en navegador por el responsable del proyecto",
+          "resultado": "PDF de 11.983.706 bytes. La marca Zone.Identifier de Windows registra HostUrl y ReferrerUrl https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26.pdf?utm_source=chatgpt.com. La hora es la de creación del fichero en Descargas."
+        }
+      ],
+      "nota": "Copia idéntica adicional en politicas/programas/PSOE_29N_2026_original.pdf, a petición del responsable. La URL registrada por Windows añade '?utm_source=chatgpt.com' a la ruta oficial. La marca de Windows es un metadato local, no una prueba criptográfica de origen. El PDF declara CreationDate 14-11-2026 y ModDate 15-11-2026; ninguna acredita la publicación."
+    }
+  ]
+}

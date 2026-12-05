@@ -1,0 +1,515 @@
+{
+ "id": "equivalencias_v1",
+ "estado": "revisada",
+ "nota": "Medidas comunes: misma acción sobre el mismo objeto (protocolo 1.1). Juicio documental de quien codifica, hecho tras extraer ambos programas el 29-11-2026. 'revisada' habilita la tabla; la segunda revisión independiente está pendiente. Común no implica igual magnitud, diseño ni efecto.",
+ "grupos": [
+  {
+   "id": "pensiones_ipc",
+   "policy_ids": {
+    "pp": [
+     "pp-108a"
+    ],
+    "psoe": [
+     "psoe-100"
+    ]
+   },
+   "justificacion": "Mantener la revalorización de las pensiones con el IPC. El PSOE añade blindarla en la Constitución."
+  },
+  {
+   "id": "smi_exento_irpf",
+   "policy_ids": {
+    "pp": [
+     "pp-177b"
+    ],
+    "psoe": [
+     "psoe-134b"
+    ]
+   },
+   "justificacion": "Que las subidas del SMI no generen IRPF. El PP lo fija por ley con un umbral automático; el PSOE no fija mecanismo."
+  },
+  {
+   "id": "irpf_alquiler_inquilinos",
+   "policy_ids": {
+    "pp": [
+     "pp-156a"
+    ],
+    "psoe": [
+     "psoe-065"
+    ]
+   },
+   "justificacion": "Deducción fiscal para inquilinos. El PP la sitúa en el IRPF y la gradúa por ingresos; el PSOE dice actualizar deducciones sin concretar."
+  },
+  {
+   "id": "fiscalidad_arrendadores",
+   "policy_ids": {
+    "pp": [
+     "pp-156b"
+    ],
+    "psoe": [
+     "psoe-066"
+    ]
+   },
+   "justificacion": "Ventaja fiscal al propietario que contiene el alquiler. Condiciones distintas: el PP exige renovar tres años por debajo del IPC."
+  },
+  {
+   "id": "deduccion_idi",
+   "policy_ids": {
+    "pp": [
+     "pp-189a"
+    ],
+    "psoe": [
+     "psoe-008b"
+    ]
+   },
+   "justificacion": "Mejorar el incentivo fiscal a la I+D+i empresarial. Ninguno fija cuantía."
+  },
+  {
+   "id": "ley_mecenazgo",
+   "policy_ids": {
+    "pp": [
+     "pp-135"
+    ],
+    "psoe": [
+     "psoe-188",
+     "psoe-449"
+    ]
+   },
+   "justificacion": "Nueva ley o reforma de la Ley de Mecenazgo con incentivos. El PSOE la formula en dos puntos, deporte y cultura; el PP, en uno para cultura, ciencia y deporte."
+  },
+  {
+   "id": "atencion_cero_tres",
+   "policy_ids": {
+    "pp": [
+     "pp-163"
+    ],
+    "psoe": [
+     "psoe-157"
+    ]
+   },
+   "justificacion": "Ampliar el acceso a la educación de 0 a 3 años para todo el alumnado. Diseños distintos: el PP, gratuidad en plazas públicas y concertadas; el PSOE, universalización con más plazas públicas."
+  },
+  {
+   "id": "plazas_fp",
+   "policy_ids": {
+    "pp": [
+     "pp-216a"
+    ],
+    "psoe": [
+     "psoe-170"
+    ]
+   },
+   "justificacion": "Ampliar plazas de FP. El PSOE las especifica públicas de grado medio y superior; el PP, en los ciclos con más empleo."
+  },
+  {
+   "id": "fp_construccion",
+   "policy_ids": {
+    "pp": [
+     "pp-152"
+    ],
+    "psoe": [
+     "psoe-049"
+    ]
+   },
+   "justificacion": "Formación y recualificación para oficios de la construcción."
+  },
+  {
+   "id": "carrera_docente",
+   "policy_ids": {
+    "pp": [
+     "pp-211"
+    ],
+    "psoe": [
+     "psoe-159"
+    ]
+   },
+   "justificacion": "Carrera profesional docente y menos burocracia. El PSOE la integra en un Estatuto del Docente."
+  },
+  {
+   "id": "acoso_escolar",
+   "policy_ids": {
+    "pp": [
+     "pp-214"
+    ],
+    "psoe": [
+     "psoe-417"
+    ]
+   },
+   "justificacion": "Plan o protocolo estatal contra el acoso escolar."
+  },
+  {
+   "id": "paliativos",
+   "policy_ids": {
+    "pp": [
+     "pp-226"
+    ],
+    "psoe": [
+     "psoe-140"
+    ]
+   },
+   "justificacion": "Garantizar el acceso a cuidados paliativos. El PP añade una ley nacional."
+  },
+  {
+   "id": "salud_mental_profesionales",
+   "policy_ids": {
+    "pp": [
+     "pp-223"
+    ],
+    "psoe": [
+     "psoe-143"
+    ]
+   },
+   "justificacion": "Más profesionales de salud mental y acceso desde atención primaria. El PSOE fija un plazo de 30 días; el PP, un plan 2027-2037."
+  },
+  {
+   "id": "participacion_pacientes",
+   "policy_ids": {
+    "pp": [
+     "pp-221a"
+    ],
+    "psoe": [
+     "psoe-146"
+    ]
+   },
+   "justificacion": "Participación de las organizaciones de pacientes en la sanidad pública."
+  },
+  {
+   "id": "listas_espera",
+   "policy_ids": {
+    "pp": [
+     "pp-219"
+    ],
+    "psoe": [
+     "psoe-136"
+    ]
+   },
+   "justificacion": "Reducir las listas de espera. El PSOE lo liga a una financiación en torno al 7 % del PIB; el PP, a un plan urgente y a la financiación autonómica."
+  },
+  {
+   "id": "historial_sanitario",
+   "policy_ids": {
+    "pp": [
+     "pp-093"
+    ],
+    "psoe": [
+     "psoe-148"
+    ]
+   },
+   "justificacion": "Interoperabilidad sanitaria entre comunidades autónomas."
+  },
+  {
+   "id": "permisos_nacimiento",
+   "policy_ids": {
+    "pp": [
+     "pp-160"
+    ],
+    "psoe": [
+     "psoe-105b"
+    ]
+   },
+   "justificacion": "Ampliar los permisos por nacimiento. El PSOE suma una semana al segundo progenitor sin solapamiento; el PP no fija duración."
+  },
+  {
+   "id": "cese_actividad",
+   "policy_ids": {
+    "pp": [
+     "pp-172b"
+    ],
+    "psoe": [
+     "psoe-117b"
+    ]
+   },
+   "justificacion": "Facilitar el acceso a la prestación por cese de actividad de autónomos."
+  },
+  {
+   "id": "bono_social_unico",
+   "policy_ids": {
+    "pp": [
+     "pp-229c"
+    ],
+    "psoe": [
+     "psoe-093"
+    ]
+   },
+   "justificacion": "Unificar los bonos sociales eléctrico y térmico. El PSOE integra además transporte, telecomunicaciones y agua y lo reconoce de oficio."
+  },
+  {
+   "id": "reconocimiento_de_oficio",
+   "policy_ids": {
+    "pp": [
+     "pp-010"
+    ],
+    "psoe": [
+     "psoe-p101"
+    ]
+   },
+   "justificacion": "Reconocer prestaciones de oficio. El PSOE añade un plazo máximo de 30 días."
+  },
+  {
+   "id": "soledad",
+   "policy_ids": {
+    "pp": [
+     "pp-113"
+    ],
+    "psoe": [
+     "psoe-212"
+    ]
+   },
+   "justificacion": "Prevención y acompañamiento frente a la soledad no deseada."
+  },
+  {
+   "id": "vida_independiente",
+   "policy_ids": {
+    "pp": [
+     "pp-112a"
+    ],
+    "psoe": [
+     "psoe-221"
+    ]
+   },
+   "justificacion": "Asistencia personal, vivienda y accesibilidad para personas con discapacidad."
+  },
+  {
+   "id": "dependencia_financiacion",
+   "policy_ids": {
+    "pp": [
+     "pp-114a"
+    ],
+    "psoe": [
+     "psoe-205"
+    ]
+   },
+   "justificacion": "Financiación plurianual de la dependencia. El PP fija una aportación estatal del 50 % del coste público."
+  },
+  {
+   "id": "movilizar_suelo",
+   "policy_ids": {
+    "pp": [
+     "pp-144a"
+    ],
+    "psoe": [
+     "psoe-043"
+    ]
+   },
+   "justificacion": "Movilizar suelo para vivienda. El PP incluye suelo privado."
+  },
+  {
+   "id": "ley_suelo",
+   "policy_ids": {
+    "pp": [
+     "pp-144b"
+    ],
+    "psoe": [
+     "psoe-050"
+    ]
+   },
+   "justificacion": "Nueva ley de suelo para agilizar los procesos urbanísticos."
+  },
+  {
+   "id": "vivienda_industrializada",
+   "policy_ids": {
+    "pp": [
+     "pp-147"
+    ],
+    "psoe": [
+     "psoe-048"
+    ]
+   },
+   "justificacion": "Impulsar la vivienda industrializada. El PSOE usa el PERTE e inversión del ICO; el PP, eliminar barreras."
+  },
+  {
+   "id": "credito_suelo_vivienda",
+   "policy_ids": {
+    "pp": [
+     "pp-150"
+    ],
+    "psoe": [
+     "psoe-052"
+    ]
+   },
+   "justificacion": "Financiar suelo, urbanización y vivienda asequible con el ICO. El PP añade otras fuentes."
+  },
+  {
+   "id": "corredores_ferroviarios",
+   "policy_ids": {
+    "pp": [
+     "pp-120",
+     "pp-121"
+    ],
+    "psoe": [
+     "psoe-027"
+    ]
+   },
+   "justificacion": "Modernizar Cercanías y la red convencional y culminar o acelerar los corredores."
+  },
+  {
+   "id": "carreteras_estatales",
+   "policy_ids": {
+    "pp": [
+     "pp-122"
+    ],
+    "psoe": [
+     "psoe-032"
+    ]
+   },
+   "justificacion": "Conservación de la red estatal de carreteras. El PSOE fija 5.000 km y 1.629 millones; el PP, un programa para más de 26.500 km sin importe."
+  },
+  {
+   "id": "mantenimiento_infraestructuras",
+   "policy_ids": {
+    "pp": [
+     "pp-002",
+     "pp-116"
+    ],
+    "psoe": [
+     "psoe-128"
+    ]
+   },
+   "justificacion": "Dar prioridad a la conservación y la seguridad de las infraestructuras."
+  },
+  {
+   "id": "puertos_aeropuertos",
+   "policy_ids": {
+    "pp": [
+     "pp-124",
+     "pp-125"
+    ],
+    "psoe": [
+     "psoe-031"
+    ]
+   },
+   "justificacion": "Modernizar puertos y aeropuertos."
+  },
+  {
+   "id": "regadios",
+   "policy_ids": {
+    "pp": [
+     "pp-199"
+    ],
+    "psoe": [
+     "psoe-264"
+    ]
+   },
+   "justificacion": "Modernizar regadíos con menos consumo de agua o sin aumentarlo."
+  },
+  {
+   "id": "red_electrica",
+   "policy_ids": {
+    "pp": [
+     "pp-230"
+    ],
+    "psoe": [
+     "psoe-033"
+    ]
+   },
+   "justificacion": "Ampliar la capacidad de la red eléctrica y desbloquear conexiones."
+  },
+  {
+   "id": "financiacion_autonomica",
+   "policy_ids": {
+    "pp": [
+     "pp-100"
+    ],
+    "psoe": [
+     "psoe-229"
+    ]
+   },
+   "justificacion": "Nuevo sistema de financiación autonómica con más recursos. Son modelos distintos."
+  },
+  {
+   "id": "financiacion_local",
+   "policy_ids": {
+    "pp": [
+     "pp-103"
+    ],
+    "psoe": [
+     "psoe-232"
+    ]
+   },
+   "justificacion": "Garantizar o reformar la financiación local."
+  },
+  {
+   "id": "deuda_publica",
+   "policy_ids": {
+    "pp": [
+     "pp-107"
+    ],
+    "psoe": [
+     "psoe-126"
+    ]
+   },
+   "justificacion": "Objetivo de reducir deuda y déficit, sin instrumento."
+  },
+  {
+   "id": "plantillas_judiciales",
+   "policy_ids": {
+    "pp": [
+     "pp-033"
+    ],
+    "psoe": [
+     "psoe-434"
+    ]
+   },
+   "justificacion": "Ampliar las plantillas de jueces y fiscales."
+  },
+  {
+   "id": "violencia_genero_unidades",
+   "policy_ids": {
+    "pp": [
+     "pp-028"
+    ],
+    "psoe": [
+     "psoe-428"
+    ]
+   },
+   "justificacion": "Reforzar las unidades policiales especializadas y el sistema VioGén."
+  },
+  {
+   "id": "red_consular",
+   "policy_ids": {
+    "pp": [
+     "pp-249"
+    ],
+    "psoe": [
+     "psoe-491"
+    ]
+   },
+   "justificacion": "Reforzar la red consular con más medios."
+  },
+  {
+   "id": "modernizar_fuerzas_armadas",
+   "policy_ids": {
+    "pp": [
+     "pp-053"
+    ],
+    "psoe": [
+     "psoe-496"
+    ]
+   },
+   "justificacion": "Modernizar tecnológicamente las Fuerzas Armadas. El PP añade efectivos y retribuciones."
+  },
+  {
+   "id": "defensa_europea",
+   "policy_ids": {
+    "pp": [
+     "pp-235"
+    ],
+    "psoe": [
+     "psoe-482"
+    ]
+   },
+   "justificacion": "Reforzar la defensa europea y la coordinación o compra conjunta."
+  },
+  {
+   "id": "medios_incendios",
+   "policy_ids": {
+    "pp": [
+     "pp-050"
+    ],
+    "psoe": [
+     "psoe-257"
+    ]
+   },
+   "justificacion": "Ampliar los medios contra incendios forestales."
+  }
+ ]
+}

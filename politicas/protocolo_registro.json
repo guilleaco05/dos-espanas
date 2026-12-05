@@ -1,0 +1,23 @@
+{
+  "id": "protocolo_registro",
+  "nota": "Huellas SHA-256 con finales de línea LF. Registro local sin sello externo: permite comprobar el contenido, no demuestra la fecha ante terceros.",
+  "versiones": [
+    {
+      "version": "protocolo-1.0",
+      "fichero": "docs/historico/PROTOCOLO_COMPARACION_POLITICA_1.0.md",
+      "sha256_lf": "f9a0126570ecd3eacee696a912720350f2afa49ec41a28a5a9cd6b04b592855e",
+      "estado": "sustituida"
+    },
+    {
+      "version": "protocolo-1.1",
+      "fichero": "docs/PROTOCOLO_COMPARACION_POLITICA.md",
+      "sha256_lf": "3a3408aae7b3ba0baa9db475c9708878431a6d52807d576cf6e90d4609741ebd",
+      "estado": "vigente",
+      "registrado_utc": "2026-11-29T10:56:25Z",
+      "programas_descargados_al_registrar": false,
+      "programas_leidos_al_registrar": false,
+      "resultados_electorales_consultados": false,
+      "resultados_de_partidos_ejecutados": false
+    }
+  ]
+}

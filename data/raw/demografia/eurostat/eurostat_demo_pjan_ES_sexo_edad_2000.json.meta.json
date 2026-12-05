@@ -1,0 +1,22 @@
+{
+  "id": "eurostat_demo_pjan_sexo_edad",
+  "grupo": "demografia y mercado laboral",
+  "tipo": "datos",
+  "organismo": "Eurostat",
+  "fichero": "data/raw/demografia/eurostat/eurostat_demo_pjan_ES_sexo_edad_2000.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&unit=NR&sex=M&sex=F&sex=T&sinceTimePeriod=2000",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&geo=ES&unit=NR&sex=M&sex=F&sex=T&sinceTimePeriod=2000",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:19:48Z",
+  "tamano_bytes": 115515,
+  "sha256": "318d1ad9760eb2cafd3f7fb1d4b16c714f9aeda3e33e225c0e8deb392a42f6e3",
+  "motivo": "Poblacion historica a 1 de enero por edad simple y sexo.",
+  "actualizado_fuente": "2026-11-26T11:00:00+0100",
+  "numero_valores": 8034,
+  "periodos": [
+    "2000",
+    "2025"
+  ],
+  "etiqueta_dataset": "Population on 1 January by age and sex"
+}

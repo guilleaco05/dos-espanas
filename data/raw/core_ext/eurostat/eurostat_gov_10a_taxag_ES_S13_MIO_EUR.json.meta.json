@@ -1,0 +1,46 @@
+{
+  "id": "eurostat_gov_10a_taxag",
+  "grupo": "P0.2 core_ext",
+  "organismo": "Eurostat",
+  "codigo_oficial": "gov_10a_taxag",
+  "fichero": "data/raw/core_ext/eurostat/eurostat_gov_10a_taxag_ES_S13_MIO_EUR.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=D211&na_item=D51A_C1&na_item=D51B_C2&na_item=D61&sinceTimePeriod=1995",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&na_item=D211&na_item=D51A_C1&na_item=D51B_C2&na_item=D61&sinceTimePeriod=1995",
+  "http_status": 200,
+  "fecha_descarga_utc": "2026-11-28T11:14:04Z",
+  "actualizado_fuente": "2026-11-05T23:00:00+0100",
+  "tamano_bytes": 5306,
+  "sha256": "964305d295e0ea7df57f54ba556e2e1f81633669fd6fd175b6fb3c22d2fefe72",
+  "frecuencia": "anual",
+  "periodos_solicitados": [
+    "1995",
+    "2025"
+  ],
+  "valores_por_codigo": {
+    "D211": 31,
+    "D51A_C1": 31,
+    "D51B_C2": 31,
+    "D61": 31
+  },
+  "etiquetas": {
+    "freq": {
+      "A": "Annual"
+    },
+    "unit": {
+      "MIO_EUR": "Million euro"
+    },
+    "sector": {
+      "S13": "General government"
+    },
+    "na_item": {
+      "D211": "Value added type taxes (VAT)",
+      "D51A_C1": "Taxes on individual or household income including holding gains",
+      "D51B_C2": "Taxes on the income or profits of corporations including holding gains",
+      "D61": "Net social contributions"
+    },
+    "geo": {
+      "ES": "Spain"
+    }
+  },
+  "motivo": "IRPF y Sociedades: gov_10a_main no devolvio valores para estos conceptos."
+}

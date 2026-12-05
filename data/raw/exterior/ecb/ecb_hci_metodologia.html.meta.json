@@ -1,0 +1,15 @@
+{
+  "id": "ecb_hci_metodologia",
+  "grupo": "sector exterior",
+  "tipo": "soporte",
+  "organismo": "BCE",
+  "fichero": "data/raw/exterior/ecb/ecb_hci_metodologia.html",
+  "url_peticion": "https://www.ecb.europa.eu/stats/balance_of_payments_and_external/hci/html/index.en.html",
+  "url_final": "https://www.ecb.europa.eu/stats/balance_of_payments_and_external/hci/html/index.en.html",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T13:25:48Z",
+  "tamano_bytes": 109997,
+  "sha256": "1a4f5ba08389a67b917e486b665dd2c8171bdf9d0d4dc0c69b46ab51110e8523",
+  "motivo": "Metodologia de los HCI."
+}

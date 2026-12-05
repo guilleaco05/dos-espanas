@@ -1,0 +1,76 @@
+{
+  "grupo": "cohortes_v2",
+  "script": "scripts/correccion_descarga.py",
+  "descargas": [
+    {
+      "id": "boe_revalorizacion_2023",
+      "grupo": "cohortes_v2",
+      "organismo": "BOE",
+      "fichero": "data/raw/cohortes_v2/boe/BOE-A-2022-22694.xml",
+      "url_peticion": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-22694",
+      "url_final": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-22694",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T19:36:47Z",
+      "tamano_bytes": 135781,
+      "sha256": "fccd87ee2cd6ae9a1f1aeb3baf15d6eaff0e9828d322036b1c5327580ab4df7c",
+      "motivo": "Revalorizacion general de 2023 (RD 1058/2022)."
+    },
+    {
+      "id": "boe_revalorizacion_2024",
+      "grupo": "cohortes_v2",
+      "organismo": "BOE",
+      "fichero": "data/raw/cohortes_v2/boe/BOE-A-2023-26452.xml",
+      "url_peticion": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-26452",
+      "url_final": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-26452",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T19:36:47Z",
+      "tamano_bytes": 777380,
+      "sha256": "7e3ee95b7c12179a1ab8235aa21e19f44c32c46ac8457ca51d0a5a21272995e7",
+      "motivo": "Revalorizacion general de 2024 (RDL 8/2023)."
+    },
+    {
+      "id": "boe_revalorizacion_2025",
+      "grupo": "cohortes_v2",
+      "organismo": "BOE",
+      "fichero": "data/raw/cohortes_v2/boe/BOE-A-2025-1560.xml",
+      "url_peticion": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-1560",
+      "url_final": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-1560",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T19:36:47Z",
+      "tamano_bytes": 414982,
+      "sha256": "8cbb035553ffde9bf329de3ce47979c389f4069b4850004edc057cbf68789e13",
+      "motivo": "Revalorizacion general de 2025 (RDL 1/2025)."
+    },
+    {
+      "id": "eurostat_cens_21m_estado_civil",
+      "grupo": "cohortes_v2",
+      "organismo": "Eurostat (fuente: INE)",
+      "fichero": "data/raw/cohortes_v2/eurostat/eurostat_cens_21m_ES.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21m?format=JSON&lang=EN&geo=ES&time=2021&sex=M&sex=F&unit=NR",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cens_21m?format=JSON&lang=EN&geo=ES&time=2021&sex=M&sex=F&unit=NR",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T19:36:46Z",
+      "tamano_bytes": 31311,
+      "sha256": "5ddcfd4ce5219efe6de21e75e1007d85118432c25d3137356009fb6e2e4ea249",
+      "motivo": "Proporcion de personas casadas o con pareja registrada por sexo y edad."
+    },
+    {
+      "id": "eurostat_demo_nind_matrimonio",
+      "grupo": "cohortes_v2",
+      "organismo": "Eurostat (fuente: INE)",
+      "fichero": "data/raw/cohortes_v2/eurostat/eurostat_demo_nind_ES.json",
+      "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_nind?format=JSON&lang=EN&geo=ES",
+      "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_nind?format=JSON&lang=EN&geo=ES",
+      "http_status": 200,
+      "http_last_modified": null,
+      "fecha_descarga_utc": "2026-11-28T19:36:46Z",
+      "tamano_bytes": 8718,
+      "sha256": "1ff17eef751645fe70467c1a2cd83c06c296465dacaf34ff08aa244133551e20",
+      "motivo": "Diferencia de edad entre conyuges (edad media al primer matrimonio por sexo)."
+    }
+  ]
+}

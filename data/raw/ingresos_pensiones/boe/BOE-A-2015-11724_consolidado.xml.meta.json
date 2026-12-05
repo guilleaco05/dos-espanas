@@ -1,0 +1,16 @@
+{
+  "id": "boe_lgss_consolidada",
+  "grupo": "ingresos legislados de pensiones",
+  "organismo": "Boletin Oficial del Estado",
+  "fichero": "data/raw/ingresos_pensiones/boe/BOE-A-2015-11724_consolidado.xml",
+  "url_peticion": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-11724/texto",
+  "url_final": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2015-11724/texto",
+  "cabecera_accept": "application/xml",
+  "http_status": 200,
+  "fecha_descarga_utc": "2026-11-28T18:32:21Z",
+  "tamano_bytes": 3873383,
+  "sha256": "24bcf0191e7c27fdcddbaea171c80c7643eaacf19ed46ae4b4d41a80b16ad249",
+  "motivo": "LGSS: arts. 19, 19 bis, 58, 127 bis y disposiciones transitorias 38, 42 y 43.",
+  "bloques": 633,
+  "version": "texto consolidado vigente en la fecha de descarga"
+}

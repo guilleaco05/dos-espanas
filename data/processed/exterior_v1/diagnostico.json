@@ -1,0 +1,977 @@
+{
+  "nota": "Controles de calidad. Ninguna cifra de este fichero es una serie del modelo ni se ha usado para estimar o calibrar parametros.",
+  "cobertura": {
+    "ecb.EXR.A.E01.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        11.05
+      ]
+    },
+    "ecb.EXR.A.E01.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        12.88
+      ]
+    },
+    "ecb.EXR.A.E01.ESP.NRD0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        13.82
+      ]
+    },
+    "ecb.EXR.A.E01.ESP.NRP0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        11.4
+      ]
+    },
+    "ecb.EXR.A.E01.ESP.NRU1.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        12.1
+      ]
+    },
+    "ecb.EXR.A.E02.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        11.48
+      ]
+    },
+    "ecb.EXR.A.E02.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        13.25
+      ]
+    },
+    "ecb.EXR.A.E02.ESP.NRD0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        14.01
+      ]
+    },
+    "ecb.EXR.A.E02.ESP.NRP0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        11.75
+      ]
+    },
+    "ecb.EXR.A.E02.ESP.NRU1.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        12.2
+      ]
+    },
+    "ecb.EXR.A.E03.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        12.57
+      ]
+    },
+    "ecb.EXR.A.E03.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        13.2
+      ]
+    },
+    "ecb.EXR.A.E03.ESP.NRD0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        14.13
+      ]
+    },
+    "ecb.EXR.A.H00.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2008,
+        -0.06
+      ]
+    },
+    "ecb.EXR.A.H00.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2023,
+        -1.91
+      ]
+    },
+    "ecb.EXR.A.H00.ESP.NRD0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2005,
+        2.39
+      ]
+    },
+    "ecb.EXR.A.H00.ESP.NRP0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2021,
+        2.53
+      ]
+    },
+    "ecb.EXR.A.H00.ESP.NRU1.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -4.61
+      ]
+    },
+    "ecb.EXR.A.H01.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        3.62
+      ]
+    },
+    "ecb.EXR.A.H01.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        4.89
+      ]
+    },
+    "ecb.EXR.A.H01.ESP.NRD0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.79
+      ]
+    },
+    "ecb.EXR.A.H01.ESP.NRP0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        3.53
+      ]
+    },
+    "ecb.EXR.A.H01.ESP.NRU1.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -6.41
+      ]
+    },
+    "ecb.EXR.A.H02.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2015,
+        -4.2
+      ]
+    },
+    "ecb.EXR.A.H02.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.38
+      ]
+    },
+    "ecb.EXR.A.H02.ESP.NRD0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        6.22
+      ]
+    },
+    "ecb.EXR.A.H02.ESP.NRP0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        4.06
+      ]
+    },
+    "ecb.EXR.A.H02.ESP.NRU1.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -6.93
+      ]
+    },
+    "ecb.EXR.A.H03.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.12
+      ]
+    },
+    "ecb.EXR.A.H03.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.99
+      ]
+    },
+    "ecb.EXR.A.H03.ESP.NRD0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "mayor_variacion_anual_pct": [
+        2003,
+        6.89
+      ]
+    },
+    "ecb.EXR.A.H37.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        4.32
+      ]
+    },
+    "ecb.EXR.A.H37.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.1
+      ]
+    },
+    "ecb.EXR.A.H42.ESP.NN00.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.09
+      ]
+    },
+    "ecb.EXR.A.H42.ESP.NRC0.A": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.56
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_EA20.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2008,
+        -0.07
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_EA20.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2008,
+        -0.07
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_EA21.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2008,
+        -0.06
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_EA21.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2008,
+        -0.06
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_EU27_2020.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2009,
+        1.05
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_EU27_2020.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2009,
+        1.05
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_IC37.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        4.32
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_IC37.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        4.32
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_IC42.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.09
+      ]
+    },
+    "estat.ert_eff_ic_a.NEER_IC42.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.09
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA20_CPI.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2023,
+        -1.94
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA20_CPI.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2023,
+        -1.94
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA20_ULCT.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -4.66
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA20_ULCT.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -4.66
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA21_CPI.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2023,
+        -1.96
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA21_CPI.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2023,
+        -1.96
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA21_ULCT.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -4.67
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EA21_ULCT.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -4.67
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EU27_2020_CPI.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2023,
+        -2.42
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EU27_2020_CPI.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2023,
+        -2.42
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EU27_2020_ULCT.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -4.65
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_EU27_2020_ULCT.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -4.65
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_IC37_CPI.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.1
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_IC37_CPI.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.1
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_IC37_ULCT.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -6.41
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_IC37_ULCT.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2012,
+        -6.41
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_IC42_CPI.I15": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.56
+      ]
+    },
+    "estat.ert_eff_ic_a.REER_IC42_CPI.I20": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2003,
+        5.56
+      ]
+    },
+    "oecd.XGSVD": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2020,
+        -20.1
+      ]
+    },
+    "oecd.XMKT": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2010,
+        10.33
+      ]
+    },
+    "oecd.XPERF": {
+      "observaciones": 26,
+      "primer_ano": 2000,
+      "ultimo_ano": 2025,
+      "anos_ausentes_2000_2025": [],
+      "anos_provisionales": [],
+      "mayor_variacion_anual_pct": [
+        2020,
+        -11.57
+      ]
+    }
+  },
+  "oecd_identidad_XPERF": {
+    "formula": "XGSVD / XMKT = XPERF",
+    "error_relativo_maximo_pct": 0.0012
+  },
+  "oecd_exportaciones_frente_a_core_v2": {
+    "variaciones_comparadas": 25,
+    "diferencia_media_absoluta_pp": 0.068,
+    "diferencia_maxima_pp": 0.998,
+    "ano_diferencia_maxima": 2025,
+    "correlacion": 0.9993,
+    "anos_con_signo_distinto": [],
+    "periodo_acumulado": [
+      2000,
+      2025
+    ],
+    "variacion_acumulada_primera_pct": 104.34,
+    "variacion_acumulada_segunda_pct": 103.71
+  },
+  "eurostat_I15_frente_a_I20_dispersion_maxima_pct": 0.0112,
+  "comparaciones_de_competitividad": {
+    "mismo_concepto_nominal_IC37": {
+      "primera": "ecb.EXR.A.H37.ESP.NN00.A",
+      "segunda": "estat.ert_eff_ic_a.NEER_IC37.I15",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 0.0,
+      "diferencia_maxima_pp": -0.0,
+      "ano_diferencia_maxima": 2020,
+      "correlacion": 1.0,
+      "anos_con_signo_distinto": [],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 23.11,
+      "variacion_acumulada_segunda_pct": 23.11
+    },
+    "mismo_concepto_nominal_IC42": {
+      "primera": "ecb.EXR.A.H42.ESP.NN00.A",
+      "segunda": "estat.ert_eff_ic_a.NEER_IC42.I15",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 0.0,
+      "diferencia_maxima_pp": 0.0,
+      "ano_diferencia_maxima": 2013,
+      "correlacion": 1.0,
+      "anos_con_signo_distinto": [],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 26.24,
+      "variacion_acumulada_segunda_pct": 26.24
+    },
+    "mismo_concepto_consumo_IC37": {
+      "primera": "ecb.EXR.A.H37.ESP.NRC0.A",
+      "segunda": "estat.ert_eff_ic_a.REER_IC37_CPI.I15",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 0.002,
+      "diferencia_maxima_pp": 0.009,
+      "ano_diferencia_maxima": 2006,
+      "correlacion": 1.0,
+      "anos_con_signo_distinto": [],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 13.93,
+      "variacion_acumulada_segunda_pct": 13.93
+    },
+    "mismo_concepto_consumo_IC42": {
+      "primera": "ecb.EXR.A.H42.ESP.NRC0.A",
+      "segunda": "estat.ert_eff_ic_a.REER_IC42_CPI.I15",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 0.002,
+      "diferencia_maxima_pp": 0.008,
+      "ano_diferencia_maxima": 2006,
+      "correlacion": 1.0,
+      "anos_con_signo_distinto": [],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 13.04,
+      "variacion_acumulada_segunda_pct": 13.04
+    },
+    "metodologia_distinta_consumo": {
+      "primera": "ecb.EXR.A.H03.ESP.NRC0.A",
+      "segunda": "estat.ert_eff_ic_a.REER_IC42_CPI.I15",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 0.24,
+      "diferencia_maxima_pp": -0.776,
+      "ano_diferencia_maxima": 2015,
+      "correlacion": 0.9934,
+      "anos_con_signo_distinto": [
+        2023
+      ],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 12.02,
+      "variacion_acumulada_segunda_pct": 13.04
+    },
+    "metodologia_distinta_CLU": {
+      "primera": "ecb.EXR.A.H02.ESP.NRU1.A",
+      "segunda": "estat.ert_eff_ic_a.REER_IC37_ULCT.I15",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 0.481,
+      "diferencia_maxima_pp": 1.251,
+      "ano_diferencia_maxima": 2023,
+      "correlacion": 0.98,
+      "anos_con_signo_distinto": [
+        2001,
+        2018,
+        2021,
+        2023
+      ],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 0.59,
+      "variacion_acumulada_segunda_pct": 6.84
+    },
+    "deflactor_PIB_frente_consumo": {
+      "primera": "ecb.EXR.A.H03.ESP.NRD0.A",
+      "segunda": "ecb.EXR.A.H03.ESP.NRC0.A",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 0.911,
+      "diferencia_maxima_pp": 2.803,
+      "ano_diferencia_maxima": 2023,
+      "correlacion": 0.91,
+      "anos_con_signo_distinto": [
+        2011,
+        2021,
+        2023
+      ],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 8.68,
+      "variacion_acumulada_segunda_pct": 12.02
+    },
+    "deflactor_CLU_frente_PIB": {
+      "primera": "ecb.EXR.A.H02.ESP.NRU1.A",
+      "segunda": "ecb.EXR.A.H02.ESP.NRD0.A",
+      "variaciones_comparadas": 25,
+      "diferencia_media_absoluta_pp": 1.226,
+      "diferencia_maxima_pp": 3.943,
+      "ano_diferencia_maxima": 2020,
+      "correlacion": 0.8443,
+      "anos_con_signo_distinto": [
+        2001,
+        2013,
+        2016,
+        2018,
+        2019,
+        2020,
+        2024
+      ],
+      "periodo_acumulado": [
+        2000,
+        2025
+      ],
+      "variacion_acumulada_primera_pct": 0.59,
+      "variacion_acumulada_segunda_pct": 8.05
+    }
+  }
+}

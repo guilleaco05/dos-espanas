@@ -1,0 +1,16 @@
+{
+  "id": "ss_clases_pasivas_importes_2025_08",
+  "grupo": "pensiones y diagnosticos",
+  "tipo": "datos",
+  "organismo": "Seguridad Social (INSS)",
+  "fichero": "data/raw/pensiones/seg_social/ss_clases_pasivas_importes_2025_08.xlsx",
+  "url_peticion": "https://www.seg-social.es/wps/wcm/connect/wss/02f2803f-0967-43db-8c85-d94bcb383139/0101+ImportesCCPPAgosto2025.xlsx?MOD=AJPERES",
+  "url_final": "https://www.seg-social.es/wps/wcm/connect/wss/02f2803f-0967-43db-8c85-d94bcb383139/0101+ImportesCCPPAgosto2025.xlsx?MOD=AJPERES",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_descarga_utc": "2026-11-28T17:48:27Z",
+  "tamano_bytes": 200906,
+  "sha256": "e21dab5a5d8ae3ccb710ca4783890fcd3a21886bedd59a178aed57204e3641c5",
+  "motivo": "Nomina mensual de Clases Pasivas.",
+  "hoja_exigida": "Importes"
+}

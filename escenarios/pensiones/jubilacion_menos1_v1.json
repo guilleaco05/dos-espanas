@@ -1,0 +1,26 @@
+{
+  "id": "jubilacion_menos1_v1",
+  "extends": "pensiones_central_v1.json",
+  "label": "SUPUESTO: jubilacion efectiva un anio antes. NO es una prevision ni una politica de ningun partido",
+  "description": "jubilacion efectiva un anio antes",
+  "pension_block": {
+    "basis": "Hipotesis ilustrativa: la edad efectiva se desplaza en rampa 2027-2035; mueve cobertura y actividad.",
+    "composition": {
+      "long_run_pct": 0.6,
+      "convergence_year": 2036
+    },
+    "revaluation": {
+      "extra_pp": 0.0,
+      "floor_pct": 0.0
+    },
+    "coverage": {
+      "retirement_change_pct": 0.0
+    },
+    "retirement_age": {
+      "shift_years": -1.0,
+      "start_year": 2027,
+      "end_year": 2035,
+      "moves_activity": true
+    }
+  }
+}
