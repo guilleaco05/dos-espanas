@@ -175,9 +175,9 @@ def _find_start(text: str, number: int, after: int, layout: Layout, document: st
     raise ValidationError(f"{document}: no se encuentra el punto {number}")
 
 
-def split_points(pages: Sequence[str], document: str) -> dict[int, Point]:
+def split_points(pages: Sequence[str], document: str, artefactos: bool = True) -> dict[int, Point]:
     layout = LAYOUTS[document]
-    clean = clean_pages(pages, layout)
+    clean = clean_pages(pages, layout) if artefactos else [body(page) for page in pages]
     offsets, chunks, length = [], [], 0
     for page in clean:
         offsets.append(length)

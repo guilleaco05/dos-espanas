@@ -1,0 +1,63 @@
+{
+ "id": "bateria_v1",
+ "protocolo": "protocolo-1.3",
+ "fecha": "2026-12-24",
+ "horizontes": [2030, 2035, 2046],
+ "cruce": {
+  "pensiones": ["cohortes_moderada_v2", "cohortes_salarios_v2", "cohortes_contenida_v2"],
+  "financiacion": ["F0", "F1", "F2"],
+  "modalidad": ["A", "B1"],
+  "parametros": ["motor_parametros_v1", "motor_parametros_v3"]
+ },
+ "conjuntos": [
+  {"id": "central", "paquete": "central", "lectura": "temporal"},
+  {"id": "sensibilidad_temporal", "paquete": "sensibilidad", "lectura": "temporal"},
+  {"id": "sensibilidad_permanente", "paquete": "sensibilidad", "lectura": "permanente"}
+ ],
+ "control": "B0 (solo base comun) es la diferencia cero por construccion: se comprueba una vez por entorno y no cuenta para los signos.",
+ "alternativas": [
+  {"id": "inicio_2028", "inicio": 2028},
+  {"id": "senda_comun_central", "conversion": "senda_central"},
+  {"id": "senda_comun_deflactor_menos", "conversion": "senda_deflactor_menos"},
+  {"id": "senda_comun_deflactor_mas", "conversion": "senda_deflactor_mas"},
+  {"id": "senda_comun_real_ageing_2024", "conversion": "senda_real_ageing_2024"},
+  {"id": "senda_neutral_del_motor", "conversion": "neutral"},
+  {"id": "euros_fijos", "conversion": "euros_fijos"},
+  {"id": "psoe-032_como_central", "lectura_alternativa": "psoe-032_como_central"},
+  {"id": "base_sin_deflactar", "lectura_alternativa": "base_sin_deflactar"},
+  {"id": "calendario_programa", "importes": {"psoe-032": {"2027": 407.25, "2028": 407.25, "2029": 407.25, "2030": 407.25}}},
+  {"id": "calendario_concentrado", "importes": {"psoe-032": {"2029": 814.5, "2030": 814.5}}},
+  {"id": "alpha_g_0", "parametros": {"alpha_g": 0.0}},
+  {"id": "alpha_g_012", "parametros": {"alpha_g": 0.12}},
+  {"id": "iota_cit_0", "parametros": {"iota_cit": 0.0}},
+  {"id": "iota_cit_4", "parametros": {"iota_cit": 4.0}},
+  {"id": "eps_l_0", "parametros": {"eps_l": 0.0}},
+  {"id": "eps_l_05", "parametros": {"eps_l": 0.5}},
+  {"id": "chi_03", "parametros": {"chi": 0.3}},
+  {"id": "chi_1", "parametros": {"chi": 1.0}},
+  {"id": "theta_ig_0", "parametros": {"theta_ig": 0.0}},
+  {"id": "iota_cf_0", "parametros": {"iota_cf": 0.0}},
+  {"id": "iota_cf_4", "parametros": {"iota_cf": 4.0}},
+  {"id": "sin_segunda_ronda", "parametros": {"psi": 0.0}},
+  {"id": "sin_canales_de_oferta", "parametros": {"alpha_g": 0.0, "alpha_p": 0.0, "eps_l": 0.0, "iota_cit": 0.0}},
+  {"id": "sin_canal_de_capital", "parametros": {"alpha_g": 0.0, "alpha_p": 0.0}},
+  {"id": "sin_competitividad", "parametros": {"eta_x": 0.0, "eta_m": 0.0, "eta_x_lr": 0.0, "eta_m_lr": 0.0}},
+  {"id": "sin_ajuste_gradual", "parametros": {"lambda_x": 0.0, "lambda_m": 0.0}},
+  {"id": "sin_coste_salarial_en_empleo", "parametros": {"eps_uw": 0.0}},
+  {"id": "sin_prima_de_deuda", "parametros": {"sigma_d": 0.0}},
+  {"id": "prima_de_deuda_maxima", "parametros": {"sigma_d": 0.05}},
+  {"id": "tipos_externos_menos1", "serie": ["external_rate_change_pp", -1.0]},
+  {"id": "tipos_externos_mas2", "serie": ["external_rate_change_pp", 2.0]},
+  {"id": "demanda_exterior_0", "serie": ["foreign_demand_growth_pct", 0.0]},
+  {"id": "demanda_exterior_08", "serie": ["foreign_demand_growth_pct", 0.8]},
+  {"id": "pensiones_demanda_coherente", "pensiones": "cohortes_moderada_demanda_coherente_v2"}
+ ],
+ "no_aplica": {
+  "calculo_propio": "Sin cifras E5.",
+  "rho_emp": "Ningun paquete mueve cot_emp.",
+  "sendas_en_cambios_parametricos": "La proporcion sale del PIB del anio de la cifra, no de una senda.",
+  "iva_traslado_integro": "Es la alternativa chi_1.",
+  "gasto_sin_continuidad_se_mantiene": "En B1 el gasto sin continuidad legal termina en 2030; la lectura en que se mantiene coincide con la modalidad A.",
+  "costes_conjuntos_bajo_y_alto": "Ninguna cifra tiene rango."
+ }
+}

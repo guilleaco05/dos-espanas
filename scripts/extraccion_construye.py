@@ -5,7 +5,11 @@ Salidas: politicas/perfiles/*.json, politicas/extraccion_v1/{inventario.csv,refe
 
 La cita de cada ficha se corta del PDF; aqui no se transcribe texto de los
 programas. Falla si un punto numerado queda sin destino. No simula nada.
-Uso: python -B scripts/extraccion_construye.py [--comprobar]
+Uso: python -B scripts/extraccion_construye.py [--comprobar] [--conservar-citas]
+
+--conservar-citas reutiliza la cita, pagina y apartado de las fichas ya guardadas
+y solo corta del PDF las nuevas. Hace falta con poppler 26.09.0, que no
+reconstruye las originales; CitasReales comprueba que sigan en su pagina.
 """
 
 from __future__ import annotations
@@ -23,7 +27,7 @@ sys.path.insert(0, str(ROOT))
 
 from comparacion import perfiles, programas  # noqa: E402
 from comparacion.citas import normalise, pdf_pages  # noqa: E402
-from comparacion.segmentos import (LAYOUTS, clean_pages, page_of_quote, quote_spans, segment,  # noqa: E402
+from comparacion.segmentos import (LAYOUTS, body, clean_pages, page_of_quote, quote_spans, segment,  # noqa: E402
                                    split_points)
 from nucleo_contable.schema import ValidationError  # noqa: E402
 
@@ -32,6 +36,10 @@ DATE = "2026-11-29"
 AUTHOR = "Claude Code (sesión del proyecto)"
 DOCUMENTS = {"psoe": "psoe_programa_29n2026", "pp": "pp_programa_2026"}
 NAMES = {"psoe": "PSOE", "pp": "PP"}
+#: Modo de pdftotext para cortar y localizar con --conservar-citas.
+CITATION_MODES = {"psoe": "-raw", "pp": "-layout"}
+REVIEWER = "Claude Code (segunda revisión propia, no independiente)"
+REVIEW_DATE = "2026-12-24"
 
 AREAS = {"iva": "iva", "irpf": "irpf", "soc": "sociedades", "cot": "cotizaciones", "inv": "inversion_publica",
          "gas": "gasto_publico", "pen": "pensiones", "smi": "salario_minimo", "emp": "empleo", "viv": "vivienda",
@@ -260,20 +268,39 @@ def _measure(item: dict, policy_id: str, group: str | None, quote: str, page: in
         "retardo": {"inicio_aplicacion": None, "retardo_anios": None, "descripcion": None},
         "mecanismo": mechanism, "efectos_no_representados": effects, "motivo_exclusion": exclusion,
         "cuantificacion": None,
-        "revision": {"extraida_por": AUTHOR, "fecha_extraccion": DATE, "verificada_por": None,
-                     "fecha_verificacion": None},
+        "revision": {"extraida_por": AUTHOR, "fecha_extraccion": DATE, "verificada_por": REVIEWER,
+                     "fecha_verificacion": REVIEW_DATE},
         "motivos_null": reasons,
     }
     return measure
 
 
-def build_party(party: str, annotations: dict) -> tuple[dict, list[dict], list[dict], list[str]]:
+def _stored(party: str) -> tuple[dict, dict, dict]:
+    """Fichas, filas del inventario y referencias ya guardadas de un partido."""
+    profile = json.loads((ROOT / "politicas" / "perfiles" / f"{party}.json").read_text(encoding="utf-8"))
+    measures = {m["policy_id"]: m["fuente"] for a in profile["areas"].values() for m in a["medidas"]}
+    with (EXTRACTION / "inventario.csv").open(encoding="utf-8", newline="") as handle:
+        pages = {r["punto"]: r["paginas_pdf"] for r in csv.DictReader(handle) if r["partido"] == party}
+    references = json.loads((EXTRACTION / "referencias.json").read_text(encoding="utf-8"))
+    return measures, pages, {(r["punto"], r["referencia"]): r for r in references if r["partido"] == party}
+
+
+def build_party(party: str, annotations: dict,
+                keep: bool = False) -> tuple[dict, list[dict], list[dict], list[str]]:
     document = DOCUMENTS[party]
     entry = programas.load_registry()[document]
     layout = LAYOUTS[document]
-    pages = pdf_pages(ROOT / entry["fichero"])
-    clean = clean_pages(pages, layout)
-    points = split_points(pages, document)
+    path = ROOT / entry["fichero"]
+    pages = pdf_pages(path)
+    if keep:
+        stored, stored_pages, stored_references = _stored(party)
+        mode_pages = pdf_pages(path, CITATION_MODES[party])
+        clean = [body(page) for page in mode_pages]
+        points = split_points(mode_pages, document, artefactos=False)
+    else:
+        stored, stored_pages, stored_references = {}, {}, {}
+        clean = clean_pages(pages, layout)
+        points = split_points(pages, document)
     codes = parse_codes(EXTRACTION / f"{party}.codigos")
     _check_coverage(codes, layout.total, party)
     if sorted(codes["no_publicadas"]) != sorted(layout.unpublished):
@@ -289,21 +316,29 @@ def build_party(party: str, annotations: dict) -> tuple[dict, list[dict], list[d
             raise ValidationError(f"{policy_id}: la cita no está en la página {page}")
         notes = annotations.get(party, {}).get(key, {})
         used.add(key)
-        measure = _measure(item, policy_id, group, quote, page, _printed_page(pages[page - 1], party), section,
-                           party, entry, notes)
+        printed = stored[policy_id]["pagina_impresa"] if policy_id in stored else _printed_page(pages[page - 1], party)
+        measure = _measure(item, policy_id, group, quote, page, printed, section, party, entry, notes)
         built.append((AREAS[item["area"]], measure))
 
     for item in codes["fichas"]:
-        point = points[item["number"]]
-        quote = segment(point, *_anchors(item["anchors"]))
-        page = page_of_quote(clean, point.pages, quote)
         suffix = item["id"][len(str(item["number"])):]
-        heading = re.split(r" \d+\. ", point.heading)[0].rstrip(":")
-        section = f"{heading} · punto {item['number']}"
-        if len(point.pages) > 1:
-            section += f" (el punto ocupa las páginas {point.pages[0]}-{point.pages[-1]})"
+        policy_id = f"{party}-{item['number']:03d}{suffix}"
+        if policy_id in stored:
+            source = stored[policy_id]
+            quote, page, section = source["texto_literal"], source["pagina_pdf"], source["apartado"]
+            start, end = _anchors(item["anchors"])
+            if (start and not quote.startswith(normalise(start))) or (end and not quote.endswith(normalise(end))):
+                raise ValidationError(f"{policy_id}: la cita guardada no responde al recorte; quítela de la ficha")
+        else:
+            point = points[item["number"]]
+            quote = segment(point, *_anchors(item["anchors"]))
+            page = page_of_quote(clean, point.pages, quote)
+            heading = re.split(r" \d+\. ", point.heading)[0].rstrip(":")
+            section = f"{heading} · punto {item['number']}"
+            if len(point.pages) > 1:
+                section += f" (el punto ocupa las páginas {point.pages[0]}-{point.pages[-1]})"
         group = f"{party}-{item['number']:03d}" if item["number"] in split else None
-        add(item, item["id"], f"{party}-{item['number']:03d}{suffix}", group, quote, page, section)
+        add(item, item["id"], policy_id, group, quote, page, section)
 
     def prose_quote(page: int, anchors: str) -> str:
         text = normalise(clean[page - 1] + ("\n" + clean[page] if page < len(clean) else ""))
@@ -321,8 +356,10 @@ def build_party(party: str, annotations: dict) -> tuple[dict, list[dict], list[d
 
     for item in codes["prosa"]:
         identifier = item["id"] if not item["id"].startswith("p") else f"p{int(item['id'][1:]):03d}"
-        add(item, item["id"], f"{party}-{identifier}", None, prose_quote(item["page"], item["anchors"]),
-            item["page"], f"Anuncio fuera de los puntos numerados (página {item['page']} del PDF)")
+        policy_id = f"{party}-{identifier}"
+        quote = stored[policy_id]["texto_literal"] if policy_id in stored else prose_quote(item["page"], item["anchors"])
+        add(item, item["id"], policy_id, None, quote, item["page"],
+            f"Anuncio fuera de los puntos numerados (página {item['page']} del PDF)")
 
     unused = sorted(set(annotations.get(party, {})) - used)
     if unused:
@@ -331,12 +368,13 @@ def build_party(party: str, annotations: dict) -> tuple[dict, list[dict], list[d
     areas = {}
     for area in perfiles.catalog_areas():
         measures = [m for a, m in built if a == area]
-        note = ("Programa completo leído el 29-11-2026. Segunda revisión pendiente."
+        reviewed = "Segunda revisión el 24-12-2026, no independiente."
+        note = (f"Programa completo leído el 29-11-2026. {reviewed}"
                 if measures else "Programa completo leído el 29-11-2026: no_especificado en esta área. "
-                                 "No implica oposición. Segunda revisión pendiente.")
+                                 f"No implica oposición. {reviewed}")
         areas[area] = {"estado": "revisada", "nota_de_revision": note, "medidas": measures}
     profile = {"schema": perfiles.SCHEMA, "partido_id": party, "nombre": NAMES[party],
-               "estado": "extraido_sin_segunda_revision", "areas": areas}
+               "estado": "extraido_con_segunda_revision_no_independiente", "areas": areas}
     perfiles.validate_profile(profile, perfiles.catalog_areas(), perfiles.load_documents(),
                               programas.load_registry())
 
@@ -355,7 +393,8 @@ def build_party(party: str, annotations: dict) -> tuple[dict, list[dict], list[d
         else:
             row = ("ficha", " ".join(ids))
         inventory.append({"partido": party, "punto": str(number),
-                          "paginas_pdf": " ".join(map(str, point.pages)) if point else "",
+                          "paginas_pdf": stored_pages.get(str(number),
+                                                          " ".join(map(str, point.pages)) if point else ""),
                           "destino": row[0], "detalle": row[1]})
     for item in codes["prosa"]:
         inventory.append({"partido": party, "punto": item["id"], "paginas_pdf": str(item["page"]),
@@ -363,9 +402,14 @@ def build_party(party: str, annotations: dict) -> tuple[dict, list[dict], list[d
 
     references = []
     for source, target in sorted(codes["repetidas"].items()):
-        references.append({"partido": party, "punto": target, "referencia": f"punto {source}",
+        reference = f"punto {source}"
+        references.append(stored_references.get((target, reference)) or
+                          {"partido": party, "punto": target, "referencia": reference,
                            "pagina_pdf": points[source].pages[0], "texto_literal": points[source].text})
     for item in codes["ref_prosa"]:
+        if (item["punto"], "prosa") in stored_references:
+            references.append(stored_references[(item["punto"], "prosa")])
+            continue
         quote = prose_quote(item["page"], item["anchors"])
         if not quote_spans(clean, item["page"], quote):
             raise ValidationError(f"{party}: referencia en prosa fuera de la página {item['page']}")
@@ -382,13 +426,13 @@ def dump(data) -> str:
     return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
 
 
-def outputs() -> tuple[dict[Path, str], dict[str, list[str]]]:
+def outputs(keep: bool = False) -> tuple[dict[Path, str], dict[str, list[str]]]:
     annotations = json.loads((EXTRACTION / "anotaciones.json").read_text(encoding="utf-8"))
     programas.require_both_archived(programas.load_registry())
     programas.verify_files(programas.load_registry())
     files, inventory, references, warnings = {}, [], [], {}
     for party in ("psoe", "pp"):
-        profile, rows, refs, unreviewed = build_party(party, annotations)
+        profile, rows, refs, unreviewed = build_party(party, annotations, keep)
         files[ROOT / "politicas" / "perfiles" / f"{party}.json"] = dump(profile)
         inventory += rows
         references += refs
@@ -405,8 +449,9 @@ def outputs() -> tuple[dict[Path, str], dict[str, list[str]]]:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--comprobar", action="store_true", help="no escribe: exige que las salidas coincidan")
+    parser.add_argument("--conservar-citas", action="store_true", help="solo corta del PDF las fichas nuevas")
     arguments = parser.parse_args()
-    files, warnings = outputs()
+    files, warnings = outputs(arguments.conservar_citas)
     for path, content in files.items():
         if arguments.comprobar:
             if path.read_text(encoding="utf-8") != content:

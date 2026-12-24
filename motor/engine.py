@@ -117,6 +117,8 @@ class YearRecord:
     warnings: tuple[Warning_, ...] = ()
     pensions: PensionAccounts | None = None
     contribution_measures: ContributionAccounts | None = None
+    #: Cuota empresarial decidida que soportan las empresas (mismo reparto que el IVA absorbido).
+    employer_incidence: incidence.VatIncidence | None = None
 
 
 @dataclass(frozen=True)
@@ -186,8 +188,11 @@ class _Predetermined:
 def _predetermined(previous: DynamicState, calibration: Calibration, p: ModelParameters,
                    exo: YearExogenous, policy: Mapping[str, float], period: str) -> _Predetermined:
     shock = exo.shock
+    # La cuota que soporta el trabajador es, para el, un impuesto sobre el sueldo: actua como el IRPF.
+    decided = previous.effective_policy
     lf = supply.labour_force(
-        exo.labour_force_ths, previous_income_tax_policy_pp=previous.effective_policy["irpf"],
+        exo.labour_force_ths,
+        previous_income_tax_policy_pp=decided["irpf"] + decided["cot_trab"] + p["rho_emp"] * decided["cot_emp"],
         eps_l=p["eps_l"], shock_fraction=shock.labour_force_fraction)
     hours = exo.hours_per_worker * (1.0 + shock.hours_fraction)
     log_a = supply.log_efficiency(
@@ -301,6 +306,7 @@ class _Equilibrium:
     corporate: incidence.CorporateTaxIncidence
     vat_retained_pct: float
     measures: ContributionAccounts | None
+    employer: incidence.VatIncidence
 
 
 def _evaluate(gdp: float, consumed: float, pre: _Predetermined, previous: DynamicState,
@@ -347,15 +353,24 @@ def _evaluate(gdp: float, consumed: float, pre: _Predetermined, previous: Dynami
     vat_total = policy["iva"] / 100.0 * gdp_ex_wedge
     consumer_content = level.pd * (level.vat_wedge - 1.0) * consumed
     margin_burden = vat_total - consumer_content
-    offset = public_sector.corporate_tax_offset(
-        reference_revenue, calibration.reference_bases, p, gdp_ex_vat_wedge=gdp_ex_wedge,
-        vat_margin_burden=margin_burden, trend_index=trend_index)
+    # Cuota empresarial que no se traslada al trabajador: carga el excedente como el IVA absorbido.
+    firm_contributions = (1.0 - p["rho_emp"]) * policy["cot_emp"] / 100.0 * gdp_ex_wedge
+    burden = margin_burden + firm_contributions
+
+    def corporate_offset(amount: float) -> float:
+        return public_sector.corporate_tax_offset(
+            reference_revenue, calibration.reference_bases, p, gdp_ex_vat_wedge=gdp_ex_wedge,
+            vat_margin_burden=amount, trend_index=trend_index)
+
+    offset = corporate_offset(margin_burden)
     share = calibration.household_surplus_share
     vat = incidence.split_vat(vat_total, consumer_price_content=consumer_content, household_share=share,
                               corporate_tax_offset=offset)
+    employer = incidence.split_vat(firm_contributions, consumer_price_content=0.0, household_share=share,
+                                   corporate_tax_offset=corporate_offset(burden) - offset)
     corporate = incidence.split_corporate_tax(policy["is"] / 100.0 * gdp_ex_wedge, share)
     surplus = incidence.business_surplus(
-        gdp_ex_vat_wedge=gdp_ex_wedge, compensation=compensation, vat_margin_burden=margin_burden)
+        gdp_ex_vat_wedge=gdp_ex_wedge, compensation=compensation, vat_margin_burden=burden)
     other_income = (share * surplus - corporate.household_owners
                     + calibration.household_other_fixed_ratio * gdp_ex_wedge)
     income_tax, contributions = public_sector.household_taxes(
@@ -373,6 +388,7 @@ def _evaluate(gdp: float, consumed: float, pre: _Predetermined, previous: Dynami
         contributions += measures.total_meur
         # Las AAPP tambien pagan como empleadoras: mas gasto, y ese dinero no sale de los hogares.
         spending = replace(spending, other=spending.other + measures.public_employer_meur)
+    contributions += (policy["cot_trab"] + p["rho_emp"] * policy["cot_emp"]) / 100.0 * gdp_ex_wedge
     public_employer = 0.0 if measures is None else measures.public_employer_meur
     # El gasto extraordinario es una transferencia a los hogares: tiene receptor y efecto de demanda.
     income = disposable_income(
@@ -391,7 +407,7 @@ def _evaluate(gdp: float, consumed: float, pre: _Predetermined, previous: Dynami
         real_consumption=consumed, consumption_price=level.consumption,
         nominal_disposable_income=income).operational_saving_indicator_pct
     real_rate = pre.long_rate - pic
-    retained_pct = 100.0 * vat.firms_retained / gdp_ex_wedge
+    retained_pct = 100.0 * (vat.firms_retained + employer.firms_retained) / gdp_ex_wedge
     investment_core = demand.private_investment(
         previous.private_investment_core, potential_growth_log=pre.potential_growth,
         gdp_growth_log=gdp_growth, real_rate_change_pp=real_rate - previous.real_rate_pct,
@@ -432,7 +448,7 @@ def _evaluate(gdp: float, consumed: float, pre: _Predetermined, previous: Dynami
         imports_long_run=import_volume(0.0), imports_adjustment=imports_adjustment,
         import_demand_weighted=weighted,
         components=MappingProxyType(components), vat=vat, corporate=corporate, vat_retained_pct=retained_pct,
-        measures=measures)
+        measures=measures, employer=employer)
 
 
 def _solve(previous, calibration, reference_revenue, p, exo, policy, pre, period
@@ -467,11 +483,19 @@ def step(
         pd=level.pd, energy_wedge=level.energy_wedge, real_consumption=consumed,
         compensation=eq.compensation, social_benefits=eq.spending.social_benefits,
         gdp_ex_vat_wedge=level.pd * gdp)
+    if pre.government_investment < 0:
+        raise ValidationError(f"{period}: inversion publica negativa; fuera del dominio del modelo")
+    # D7: de la inversion DECIDIDA solo la fraccion theta_ig suma capital. La demanda y la deuda usan toda.
+    productive_investment = (pre.government_investment
+                             - (1.0 - p["theta_ig"]) * policy["ig"] / 100.0 * pre.potential)
     revenues = public_sector.revenue(
         reference_revenue, calibration.reference_bases, bases, p, policy=policy,
-        gdp_ex_vat_wedge=level.pd * gdp, trend_index=trend_index, vat_margin_burden=eq.vat.firm_margins)
+        gdp_ex_vat_wedge=level.pd * gdp, trend_index=trend_index,
+        vat_margin_burden=eq.vat.firm_margins + eq.employer.total)
     if eq.measures is not None:
         revenues = replace(revenues, social_contributions=revenues.social_contributions + eq.measures.total_meur)
+    decided_contributions = (policy["cot_trab"] + policy["cot_emp"]) / 100.0 * level.pd * gdp
+    revenues = replace(revenues, social_contributions=revenues.social_contributions + decided_contributions)
     close = close_public_accounts(
         revenues, eq.spending, previous_debt=previous.debt,
         sfa_meur=sfa_from_pct(exo.sfa_pct_gdp, nominal.gdp), nominal_gdp=nominal.gdp)
@@ -494,7 +518,7 @@ def step(
         trade_price_ratio=pre.trade_price_ratio, import_demand_weighted=eq.import_demand_weighted,
         real_wage_gap_pp=prices.real_wage_gap_pp(pre.wage_growth, eq.domestic_inflation, p["g_A"]),
         vat_retained_pct=eq.vat_retained_pct,
-        public_capital=supply.accumulate_capital(previous.public_capital, pre.government_investment, p["delta_g"]),
+        public_capital=supply.accumulate_capital(previous.public_capital, productive_investment, p["delta_g"]),
         public_capital_reference=supply.accumulate_capital(
             previous.public_capital_reference, calibration.spending.government_investment * pre.potential,
             p["delta_g"]),
@@ -535,7 +559,7 @@ def step(
         social_contributions=eq.contributions, household_other_income=eq.other_income,
         business_surplus=eq.surplus, vat_incidence=eq.vat, corporate_tax_incidence=eq.corporate,
         contributions_to_gdp=contributions, solver_iterations=iterations, values=values,
-        pensions=pre.pensions, contribution_measures=eq.measures)
+        pensions=pre.pensions, contribution_measures=eq.measures, employer_incidence=eq.employer)
 
 
 def _indicators(previous, s, exo, v, n, r, eq, close, contributions, *, long_run_trade

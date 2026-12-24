@@ -1,10 +1,34 @@
 # Protocolo de comparación política
 
-**Versión:** protocolo-1.2 · **Fecha:** 05-12-2026 · **Motor de referencia:** 0.8.3 (`comparacion/referencia_v1.json`)
+**Versión:** protocolo-1.3 · **Fecha:** 24-12-2026 · **Motor de referencia:** 0.10.0 (`comparacion/referencia_v3.json`)
 
-Fija las reglas para comparar paquetes de programa. La 1.1 se registró antes de leer los programas; **la 1.2 cambia reglas después de haberlos leído**. No contiene medidas, no configura países, no usa resultados electorales y no autoriza ejecutar la comparación.
+Fija las reglas para comparar paquetes de programa. La 1.1 se registró antes de leer los programas; **la 1.2 y la 1.3 cambian reglas después de haberlos leído, y la 1.3 además después de saber qué cifras de coste existen**. No contiene medidas, no configura países, no usa resultados electorales y no autoriza ejecutar la comparación.
 
-La huella y el estado de cada versión se anotan en [`politicas/protocolo_registro.json`](../politicas/protocolo_registro.json). La [1.1](historico/PROTOCOLO_COMPARACION_POLITICA_1.1.md) y la [1.0](historico/PROTOCOLO_COMPARACION_POLITICA_1.0.md) se conservan en `historico/`.
+La huella y el estado de cada versión se anotan en [`politicas/protocolo_registro.json`](../politicas/protocolo_registro.json). La [1.2](historico/PROTOCOLO_COMPARACION_POLITICA_1.2.md), la [1.1](historico/PROTOCOLO_COMPARACION_POLITICA_1.1.md) y la [1.0](historico/PROTOCOLO_COMPARACION_POLITICA_1.0.md) se conservan en `historico/`.
+
+### Cambios respecto de la 1.2
+
+Motivo: el motor pasa a 0.10.0 (gasto por partidas, `theta_ig`, zonas de validez y cotizaciones por economía) y la búsqueda de costes está hecha.
+
+**Visto al redactarlos:** todas las fichas; el resultado de la búsqueda de costes, incluido **a qué partido corresponde cada cifra** (ninguna E1, E2 ni E5; una E3 de cada uno: firmes del PSOE e IVA de alimentos del PP); y que los paquetes centrales quedan vacíos. **No visto:** ninguna simulación de los paquetes reales ni ningún resultado electoral. Sí se han simulado paquetes inventados con los mismos instrumentos y signos (rebaja de IVA e inversión pública), al escribir las pruebas y en la revisión independiente de este texto: las pruebas solo miran ceros, simetría y límites, pero quien revisó pudo ver la salida numérica, que no se abrió al corregir. No son reglas ciegas.
+
+| Apartado | 1.2 | 1.3 | Efecto conocido |
+|---|---|---|---|
+| Cabecera, 1 | Motor 0.8.3, `referencia_v1` | Motor 0.10.0, `referencia_v3`; base común: las tres variantes, sin capa legislada cuantificada | Las referencias neutrales son idénticas byte a byte |
+| 1, 2 | Cinco instrumentos | Siete: se añaden `cot_trab` y `cot_emp`, con las reglas de [DISENO_COTIZACIONES.md](DISENO_COTIZACIONES.md) §6 | Las fichas de cotizaciones pasan de `excluida_motor` a `excluida_sin_cifra`, salvo `psoe-116` y `pp-114c`, que no cambian ni tipo ni base |
+| 2 | — | Las partidas de gasto no convierten: un importe sin naturaleza económica documentada no se reparte con los pesos de COFOG | Ninguno en los paquetes |
+| 4.1 | E2: «memoria de impacto o presupuesto oficial» | Un plan o presentación ministerial sin presupuesto aprobado **no es E2**; como mucho E3. La batería ejecuta además la lectura contraria | **Aclaración hecha sabiendo que afecta a una medida del PSOE** (`psoe-032`) |
+| 4.2.3 | `iva`, `irpf`, `is` sobre PIB sin cuña | Igual para `cot_trab` y `cot_emp`; positivo = recaudar más | Ninguno en los paquetes |
+| 4.2.13 | «Supera el rango» | Rango es la **zona validada**; los paquetes nunca extrapolan | Ninguno |
+| 7, batería | Sin `theta_ig` ni `rho_emp` | `theta_ig` = 0 como alternativa; `rho_emp` 1 y 0 solo si un paquete mueve `cot_emp`; alternativas enumeradas en `politicas/bateria_v1.json` | — |
+| 7, batería | F0, F1, F2 | Un escenario de financiación que anule por construcción el instrumento del paquete (F2 con solo `irpf` o `cot_trab`; F1 con solo `g`) no cuenta como cambio de signo ni como cero | Ninguno en los paquetes actuales |
+| 4.1 | E3: «medida comparable», sin definir | Misma acción y objeto, intensidad fijada por el programa, sin escalado propio, incremental | **Escrito conociendo las cifras**; no cambia las dos que entran |
+| 4.2.10, 7 | La base supone el IRPF deflactado | Además, lectura alternativa `base_sin_deflactar`, informada aparte | **Escrita sabiendo que afecta a una medida del PP** |
+| 4.2 | Conversión de importes fijos por implementar | Implementada en `comparacion/paquetes.py` | — |
+| 7, batería | Sin `iota_cf` ni variantes estructurales enumeradas; un solo calendario | Se enumeran; dos calendarios más para `psoe-032` | — |
+| 8 | «Exploratorio» antes de mirar si faltan ejecuciones; sin umbral de cero | Lo que falta se mira antes; cero es ≤ 0,000001 | — |
+| 8, desigualdades | — | Se añaden la deflactación y la asimetría de fuentes | **La primera, escrita sabiendo que afecta a `pp-178`** |
+| 9 | «Segunda revisión hecha» | Se admite la segunda revisión **no independiente**, declarada junto a cada resultado | Debilita la garantía sobre las fichas |
 
 ### Cambios respecto de la 1.1
 
@@ -106,14 +130,14 @@ Cada tipo de fuente sirve para una cosa. No son intercambiables.
 
 ### Base común legislada
 
-**Alcance del inventario:** normas que afectan a un instrumento (`iva`, `irpf`, `is`, `g`, `ig`) o a un mecanismo modelado (pensiones, cotizaciones, gasto público y sus precios, transferencias a hogares, salarios y empleo). El resto se anota como fuera de alcance, con motivo. Que una norma sea relevante no significa que sea representable.
+**Alcance del inventario:** normas que afectan a un instrumento (`iva`, `irpf`, `is`, `g`, `ig`, `cot_trab`, `cot_emp`) o a un mecanismo modelado (pensiones, cotizaciones, gasto público y sus precios, transferencias a hogares, salarios y empleo). El resto se anota como fuera de alcance, con motivo. Que una norma sea relevante no significa que sea representable.
 
 - Los RDL 42, 43, 44 y 45/2026 se registran siempre, con fecha de publicación, entrada en vigor, efectos y situación parlamentaria, sean o no relevantes.
 - Un RDL publicado y sin convalidar al corte forma parte de la base, marcado como pendiente; si llega a cuantificarse, se ejecuta además una sensibilidad sin él. Una norma publicada con entrada en vigor posterior se registra con su fecha.
 
 - La norma en vigor al corte se aplica a **las dos economías**, la haya aprobado quien la haya aprobado. Una propuesta de mantenerla vale 0 frente a esta base. Derogarla o modificarla se mide como incremento.
 - El motor replica la situación de 2025 más las medidas de cotización ya modeladas. Antes de la extracción se inventarían las demás normas vigentes con efecto posterior a 2025. Las representables se añaden **idénticas a A y B** como capa común; las demás se listan como exclusiones de la base.
-- La **base común** es esa capa sobre cada una de las tres variantes `v2`. `referencia_v1` no se modifica. Se informan A − base, B − base y A − B.
+- La **base común** es esa capa sobre cada una de las tres variantes `v2`. Ninguna norma del inventario está cuantificada, así que hoy la base son las tres variantes de `referencia_v3` y todo el inventario se declara como exclusión de la base, igual para A y B. Se informan A − base, B − base y A − B.
 - El año puente 2026 no admite cambios: la capa común y los paquetes empiezan en 2027. El efecto de 2026 que quede fuera se declara.
 - Los límites de cada instrumento se aplican a la suma de capa común y paquete.
 - Parte de la actuación de quien gobernaba está ya en la base. Se declara así y no se cuenta como diferencia entre paquetes.
@@ -133,7 +157,7 @@ Un anuncio, proyecto de ley o medida sin aprobar no es C1. Un objetivo de result
 
 | Estado | Significado |
 |---|---|
-| `representada` | Cabe en `iva`, `irpf`, `is`, `g` o `ig` |
+| `representada` | Cabe en `iva`, `irpf`, `is`, `g`, `ig`, `cot_trab` o `cot_emp` |
 | `parcial` | Solo se representa un componente separable y documentado; el resto se lista como excluido |
 | `excluida_motor` | No hay palanca que pueda diferir por país |
 | `excluida_sin_cifra` | Hay palanca, pero no una magnitud utilizable |
@@ -193,6 +217,8 @@ Una ficha por medida. Las propuestas compuestas se dividen y conservan un identi
 - Coste que **incluye respuestas** de comportamiento o macroeconómicas y no separa el efecto estático: no es entrada del motor, tampoco en sensibilidad.
 - Una magnitud escrita en el programa (euros o % del PIB) es E4.
 - Si varias estimaciones del mismo uso difieren, se ejecutan la más baja y la más alta. No se promedian. Un rango publicado se trata igual.
+- Un plan, anuncio o presentación ministerial sin presupuesto aprobado ni memoria de impacto no es E2; como mucho E3. La batería ejecuta también la lectura contraria.
+- **E3 exige** la misma acción sobre el mismo objeto (o sobre una parte, declarando lo que falta), con la intensidad que fija el programa (tipo, euros o unidades), sin escalado propio, e incremental sobre la base. Las cifras descartadas se anotan con su motivo en `politicas/costes_v1/busquedas.json`.
 - Un cambio de tipo, tramo o deducción **solo se convierte con una estimación o mediante E5**. Sigue prohibida cualquier regla del tipo «un punto de tipo equivale a X» que no salga del método registrado.
 - No se usan fuentes de prensa, de partidos distintos del proponente ni de entidades vinculadas a partidos.
 - El **paquete central** contiene solo cifras centrales. El **paquete de sensibilidad** añade las demás. Ambos se construyen igual para los dos partidos. Un paquete central vacío significa que no hay cifras admisibles, no que el programa no tenga coste.
@@ -228,17 +254,19 @@ Una ficha por medida. Las propuestas compuestas se dividen y conservan un identi
 
 La forma no cambia el nivel de evidencia: una cifra de sensibilidad sigue siéndolo.
 
-3. **Denominador propio.** `iva`, `irpf`, `is`: PIB sin cuña de IVA de esa economía. `g`, `ig`: PIB potencial nominal de esa economía (potencial por deflactor), porque así está definido el instrumento. Con ambos se conservan los euros ex ante. Un % del PIB usado en `g` o `ig` es una aproximación al % del potencial, que se anota.
+3. **Denominador propio.** `iva`, `irpf`, `is`, `cot_trab`, `cot_emp`: PIB sin cuña de IVA de esa economía. `g`, `ig`: PIB potencial nominal de esa economía (potencial por deflactor), porque así está definido el instrumento. Con ambos se conservan los euros ex ante. Un % del PIB usado en `g` o `ig` es una aproximación al % del potencial, que se anota.
 4. **Circularidad.** El PIB propio depende de la política. Se resuelve fuera del motor por iteración: se parte de la senda común, se simula, se recalculan los pp con el denominador obtenido y se repite hasta que ningún pp cambie más de 0,000001, con un máximo de 50 iteraciones. Sin convergencia, la ejecución es inviable. Los retardos del motor pueden desplazar euros entre años; se informa la diferencia.
 5. **Senda común** (`pib_nominal_v1`): referencia para expresar y comparar cifras fuera del motor y punto de partida de la iteración. 2025 es **observado**; 2026–2028, **cálculo propio sobre previsiones oficiales**; 2029–2046, **extensión propia**. No sustituye al PIB propio ni se presenta como proyección oficial. Su diferencia con las sendas neutrales del motor se publica.
 6. **Importe fijo recurrente [S].** Una cuantía anual sin regla de actualización se mantiene en los mismos euros nominales; sensibilidad actualizada con el deflactor de la senda común. Sin año o base de precios declarados, solo sensibilidad, leyendo la cifra como euros corrientes de cada año.
-7. **Unidades del motor.** `iva`, `irpf`, `is`: positivo = recaudar más. `g`, `ig`: positivo = gastar más.
-8. **Naturaleza económica, no nombre.** El gasto va a `ig` solo si es formación bruta de capital según SEC 2010, y a `g` solo si es consumo público. «Invertir en educación» no basta. `ig` eleva el potencial y `g` no.
+7. **Unidades del motor.** `iva`, `irpf`, `is`, `cot_trab`, `cot_emp`: positivo = recaudar más. `g`, `ig`: positivo = gastar más.
+8. **Naturaleza económica, no nombre.** El gasto va a `ig` solo si es formación bruta de capital según SEC 2010, y a `g` solo si es consumo público. «Invertir en educación» no basta. `ig` eleva el potencial y `g` no. Las partidas de gasto del motor (COFOG) no convierten: un importe sin naturaleza económica documentada no se reparte con sus pesos.
 9. Transferencias, subvenciones, préstamos y participaciones de capital **no se meten en `g` ni en `ig`**. Una deducción o beneficio fiscal solo va al impuesto correspondiente si hay estimación de su recaudación. Un gasto mixto sin desglose documentado queda excluido.
 10. **Sin doble contabilización.** No son entrada: recaudación atribuida a más actividad, empleo o consumo; ahorros por menores prestaciones debidos a esos efectos; intereses y efectos de segunda ronda, que calcula el motor; ni cifras ya incluidas en la base común. No se suman estimaciones alternativas de una medida, ni un total y sus componentes. Cada euro va a un solo instrumento.
+
+    **Deflactación del IRPF.** La base supone que la tarifa se actualiza sola en las dos economías. Sumar a eso la cifra de deflactar contaría dos veces; no representarla deja sin efecto la propuesta. Con la base principal no se ve, por tanto, lo siguiente: frente a una base sin deflactar, quien propone deflactar tendría menos ingresos de IRPF y, sin compensación, más déficit que quien no lo propone, en unos 8.300 millones al año en 2030. La lectura `base_sin_deflactar` lo ejecuta: en las dos economías el IRPF recauda además la suma acumulada de los incrementos anuales de la AIReF (1.900, 4.000, 6.100, 8.300 y 10.500 millones en 2027–2031, de 0,10 a 0,48 puntos del PIB de la senda común, y la última proporción después), y el paquete del PP, que la propone, la quita. En B1 lo que quita se queda en la proporción de 2030. La capa común no se compensa en F1 ni F2; la medida del PP, sí. Trata como E1 la cifra de la AIReF y se informa aparte.
 11. **Sin doble retardo.** La trayectoria es el nivel **decidido**; el motor aplica sus retardos.
 12. **Agregación.** Se suman con su signo las medidas de un instrumento y se conservan los componentes. Si se solapan y no hay estimación conjunta, la interacción se declara no evaluada.
-13. **Sin recortes al rango.** Si la suma supera el rango, no se trunca ni se eligen medidas para que quepa. El instrumento completo pasa a `excluida_rango` en ese paquete y la comparación queda marcada como no concluyente.
+13. **Sin recortes al rango.** El rango es la zona validada del motor; un paquete nunca usa la de extrapolación. Si la suma supera el rango, no se trunca ni se eligen medidas para que quepa. El instrumento completo pasa a `excluida_rango` en ese paquete y la comparación queda marcada como no concluyente. En la batería aparece como ejecución inviable.
 14. **Palancas compartidas.** Transferencias extraordinarias y series laborales no pueden diferir por economía. Las cotizaciones, la revalorización de las pensiones y la edad efectiva de jubilación tampoco, **salvo que exista para ellas un instrumento por economía** que cumpla todo esto:
     - su diseño (unidad, límites, ecuaciones, incidencia y pruebas) se sella con huella, aprobación del responsable, commit local y etiqueta **antes de asignarle ninguna medida**; para las cotizaciones, `instrumento-cotizaciones`;
     - es una capa de cada economía sobre el exógeno común, que sigue siendo el mismo para las dos; con la capa a cero se reproducen exactamente los resultados anteriores;
@@ -246,7 +274,7 @@ La forma no cambia el nivel de evidencia: una cifra de sensibilidad sigue siénd
 
     Una vez probado, cuenta como instrumento a efectos del apartado 2. Mientras no lo esté, las propuestas sobre estas materias son `excluida_motor`. Ninguna se aproxima con otro instrumento ni con exógenos o parámetros.
 
-La conversión de importes fijos (puntos 3 y 4) está **especificada, no implementada**.
+La conversión de importes fijos (puntos 3 y 4) está implementada en `comparacion/paquetes.py`.
 
 ### 4.3 Calendario
 
@@ -278,7 +306,7 @@ Se ejecutan tres escenarios, aplicando el mismo a A y a B. Ninguno es el central
 | **F1. Compensación por gasto [S]** | Se compensa ex ante con `g` |
 | **F2. Compensación por ingresos [S]** | Se compensa ex ante con `irpf` |
 
-La compensación es anual y funciona en los dos sentidos: un superávit representado reduce IRPF o aumenta `g`. Se calcula sobre los niveles decididos: los retardos del motor pueden dejar desfases anuales, que se informan. No garantiza equilibrio ex post. Si no cabe en el rango, ese escenario se declara inviable, sin recortarlo. F1 y F2 no son propuestas de ningún partido.
+La compensación es anual y funciona en los dos sentidos: un superávit representado reduce IRPF o aumenta `g`. Se calcula sobre los niveles decididos: los retardos del motor pueden dejar desfases anuales, que se informan. No garantiza equilibrio ex post. Si no cabe en el rango, ese escenario se declara inviable, sin recortarlo. F1 y F2 no son propuestas de ningún partido. Un escenario que anule por construcción el instrumento de un paquete (F2 con solo `irpf` o `cot_trab`; F1 con solo `g`) no cuenta como cambio de signo ni como cero.
 
 ## 6. Duración y modalidades
 
@@ -305,7 +333,7 @@ Solo hay un periodo de decisión documentado: **2027–2030** **[S]** (ejercicio
 
 - Desde 2031 no se adoptan decisiones nuevas.
 - Continúa lo que se implantaría mediante una norma sin fecha final. Vence lo temporal y lo ligado a mandato.
-- El gasto que dependa de cada presupuesto anual y no tenga continuidad legal clara se ejecuta de dos formas: se mantiene o termina en 2030.
+- El gasto que dependa de cada presupuesto anual y no tenga continuidad legal clara se ejecuta de dos formas: se mantiene o termina en 2030. Para los importes representados, la primera lectura coincide con la modalidad A.
 - Una rampa se detiene en el nivel alcanzado en 2030. Los tramos prometidos para después no se ejecutan.
 - Como al corte ninguna promesa está ejecutada, cada una lleva estado propio:
   - **B1, cumplimiento programado [S]:** se ejecuta dentro del mandato según su calendario.
@@ -321,7 +349,7 @@ La continuidad legal en B es una hipótesis sobre la forma que tendría la norma
 - **El motor solo recibe instrumentos.** Las etiquetas son `A` y `B`; la correspondencia con los partidos queda en un registro externo. Intercambiar paquetes entre etiquetas debe intercambiar exactamente los resultados.
 - Esto no es una revisión ciega: la simetría de la extracción depende de la ficha y de la segunda revisión.
 - Los paquetes, sus alternativas y la batería se **congelan con huella antes de la primera ejecución**. Una corrección posterior se documenta según la regla inicial.
-- **Prerregistro.** Cada hito lleva aprobación del responsable, commit local sin push y etiqueta anotada: `protocolo-1.2`, `metodo-e5`, `instrumento-cotizaciones`, `paquetes-congelados` y `bateria-congelada`. Una prueba comprueba que el commit de cada registro es anterior, en el historial, al de su primera aplicación. Es un registro local sin sello externo: no demuestra la fecha ante terceros.
+- **Prerregistro.** Cada hito lleva aprobación del responsable, commit local sin push y etiqueta anotada: `protocolo-1.2`, `protocolo-1.3`, `metodo-e5`, `instrumento-cotizaciones`, `paquetes-congelados` y `bateria-congelada`. Una prueba comprueba que el commit de cada registro es anterior, en el historial, al de su primera aplicación. Es un registro local sin sello externo: no demuestra la fecha ante terceros. La batería comprueba además las huellas de `politicas/paquetes_v1/registro.json` antes de ejecutar.
 
 **Orden:** (1) ampliar el esquema y las pruebas; (2) fijar senda nominal y alcance de la base común; (3) archivar ambos programas; (4) extraer todas las medidas de ambos; (5) registrar el método E5 y sellar los instrumentos por economía; (6) segunda revisión de las fichas; (7) buscar costes con el mismo procedimiento, registrar cada búsqueda sin resultado y asignar E5; (8) revisar lo añadido en el paso 7; (9) informe de cobertura; (10) congelar; (11) ejecutar. Cada paso requiere que su fase esté autorizada.
 
@@ -338,14 +366,14 @@ Además, una matriz **medida excluida × indicador** marca `canal_plausible`, `s
 | Pensiones | Las tres variantes `v2`, todas; demanda coherente como sensibilidad |
 | Financiación | F0, F1, F2 |
 | Modalidad | A; B1 y B0 |
-| Paquetes | Central y de sensibilidad (§4.1); costes alternativos, duración y calendario (§4–§6) |
+| Paquetes | Central y de sensibilidad (§4.1); costes alternativos, duración y calendario (§4–§6); lecturas alternativas `psoe-032_como_central` y `base_sin_deflactar`; `psoe-032` con el calendario de cuatro años del programa y concentrado en 2029–2030 |
 | Cálculo propio | Paquete central con E5 baja, con E5 alta y sin cifras E5 |
 | Conversión | Denominador propio como principal; sendas neutrales del motor y senda común con sus variantes (§4.2) |
 | Parámetros | `v1` (referencia de desarrollo) y `v3` (experimental) |
-| Mecanismos asimétricos | `alpha_g`, `iota_cit`, `eps_l` y `chi`, de uno en uno: extremos de su rango declarado, y 0 en los tres primeros |
-| Otros | Variantes estructurales de `motor/sensitivity.py` que apliquen; entornos con tipos externos y demanda exterior alternativos |
+| Mecanismos asimétricos | `alpha_g`, `iota_cit`, `iota_cf`, `eps_l` y `chi`, de uno en uno: extremos de su rango declarado, y 0 en los cuatro primeros; `theta_ig` = 0; `rho_emp` 1 y 0 solo si un paquete mueve `cot_emp` |
+| Otros | Variantes estructurales de `motor/sensitivity.py` (`iva_traslado_integro` es `chi` = 1); entornos con tipos externos y demanda exterior alternativos |
 
-Las tres primeras dimensiones, los parámetros `v1`/`v3` y las tres versiones de «Cálculo propio» se cruzan por completo. Las alternativas de paquetes, mecanismos y otros se ejecutan de una en una sobre ese cruce, además de un caso conjunto con todos los extremos bajos de coste y otro con todos los altos, cada uno aplicado a ambos. Esto no explora todas las interacciones, y se declara. Cada A − B usa el mismo entorno para los dos. No es un intervalo de probabilidad ni un Monte Carlo.
+La lista cerrada de ejecuciones es `politicas/bateria_v1.json`. Sin ninguna cifra E5, la dimensión «Cálculo propio» queda en una sola versión. Las tres primeras dimensiones, los parámetros `v1`/`v3` y las versiones de «Cálculo propio» se cruzan por completo. Las alternativas de paquetes, mecanismos y otros se ejecutan de una en una sobre ese cruce, además de un caso conjunto con todos los extremos bajos de coste y otro con todos los altos, cada uno aplicado a ambos. Esto no explora todas las interacciones, y se declara. Cada A − B usa el mismo entorno para los dos. No es un intervalo de probabilidad ni un Monte Carlo.
 
 ## 8. Reglas de conclusión
 
@@ -362,6 +390,7 @@ Para cada indicador, horizonte (2030, 2035, 2046) y modalidad se asigna la **pri
 | **Condicional (estimación propia)** | Como «Condicional», pero sin las cifras E5 la diferencia desaparece o cambia de signo en alguna ejecución | La frase de «Condicional», diciendo que depende de costes de cálculo propio y nombrando todas las medidas E5 del paquete central |
 | **Condicional** | El paquete central produce la diferencia y el signo se mantiene en toda la batería | «En este modelo experimental y con estos supuestos, A − B es positivo/negativo en …» |
 
+- Una ejecución requerida que falta se mira antes que «Exploratorio». En «Exploratorio», las ejecuciones centrales son todas cero por definición: «cero en parte» se refiere a las de sensibilidad. Una diferencia de valor absoluto no mayor que 0,000001 en la unidad del indicador es cero.
 - No se descarta una exclusión alegando que es pequeña sin una estimación documentada.
 - Si la diferencia depende de un mecanismo hipotético, aunque mantenga el signo, se nombra junto al resultado. Que sobreviva a la batería no lo valida.
 - Déficit, deuda y sostenibilidad nunca pasan de lectura contable de los subpaquetes: faltan reacción fiscal y gasto por envejecimiento en sanidad y cuidados.
@@ -370,7 +399,7 @@ Para cada indicador, horizonte (2030, 2035, 2046) y modalidad se asigna la **pri
 
 ### Desigualdades conocidas del motor
 
-Se publican junto a cualquier resultado: `ig` tiene efecto de oferta y `g` no; IRPF afecta a la oferta de trabajo, y Sociedades e IVA absorbido por márgenes a la inversión; siete áreas del catálogo no tienen palanca por economía, ni las cotizaciones mientras su instrumento no esté sellado y probado; E5 amplía la cobertura de los impuestos y no la del gasto, con distinto peso en cada paquete; y no se ven efectos de calidad ni distributivos. Hasta completar la cobertura no se sabe a qué paquete favorece cada omisión.
+Se publican junto a cualquier resultado: `ig` tiene efecto de oferta y `g` no; IRPF afecta a la oferta de trabajo, y Sociedades e IVA absorbido por márgenes a la inversión; varias áreas del catálogo no tienen palanca por economía; las palancas de cotizaciones no tienen canal de coste laboral ni cambian pensiones futuras; `ig` se ejecuta suponiendo que todo suma capital (`theta_ig` = 1) salvo en su alternativa; la base supone que el IRPF se deflacta solo en las dos economías, así que en la lectura principal proponer deflactarlo no las puede diferenciar y no proponerlo no penaliza (4.2.10); solo el partido que gobierna puede tener planes ministeriales sobre sus propias propuestas, lo que da a un lado más cifras E3 posibles; E5 amplía la cobertura de los impuestos y no la del gasto, con distinto peso en cada paquete; y no se ven efectos de calidad ni distributivos. Hasta completar la cobertura no se sabe a qué paquete favorece cada omisión.
 
 ## 9. Lista de control antes de ejecutar
 
@@ -381,7 +410,7 @@ Se publican junto a cualquier resultado: `ig` tiene efecto de oferta y `g` no; I
 - [ ] Método E5 revisado de forma independiente, registrado y etiquetado antes de asignar medidas; asignación en dos pasadas.
 - [ ] Cada instrumento por economía en uso, sellado antes de asignarle medidas y probado.
 - [ ] Plantillas de programa con su divulgación probada.
-- [ ] Todas las medidas con ficha; ninguna cifra sin fuente; segunda revisión hecha.
+- [ ] Todas las medidas con ficha; ninguna cifra sin fuente; segunda revisión hecha; si no es independiente, se declara junto a cada resultado.
 - [ ] Balances de financiación, anexo de no ejecutadas, informe de cobertura y matriz de canales.
 - [ ] Paquetes y batería congelados con huella, commit y etiqueta; prueba del orden de los commits superada.
 - [ ] Pruebas de integridad, simetría e intercambio de etiquetas superadas.

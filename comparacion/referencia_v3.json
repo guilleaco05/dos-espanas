@@ -1,0 +1,51 @@
+{
+  "id": "referencia_v3",
+  "fecha": "2026-12-24",
+  "version_motor": "0.10.0",
+  "version_especificacion": "spec-0.2",
+  "estado": "experimental_no_validado",
+  "parametros": {
+    "fichero": "parametros/motor_parametros_v1.json",
+    "sha256_lf": "9508303338361ed3d7b45adabe0f8445e749819df9fa7a085b7b6cc9c37c1e75"
+  },
+  "sello_datos_nucleo": "nucleo_contable/core_v2_reference.json",
+  "nota": "La referencia neutral es el RANGO de las tres variantes de pensiones; ninguna es la central ni se elige por su deuda. La de demanda coherente es una sensibilidad. Las huellas de escenario cubren el fichero propio; la cadena heredada queda cubierta por definicion_sha256. referencia_v2 cambia de motor (0.9.0: partidas, ig dividido y zonas); los results.csv son identicos byte a byte a los de referencia_v1. referencia_v3 cambia de motor (0.10.0: palancas de cotizaciones por economia); los results.csv son identicos byte a byte a los de referencia_v2.",
+  "escenarios": [
+    {
+      "id": "cohortes_moderada_v2",
+      "papel": "rango_de_referencia",
+      "fichero": "escenarios/cohortes/cohortes_moderada_v2.json",
+      "sha256_lf": "4b639edac3d9a601037c9d0f4fac933eaf80373e775da1cad5d51d4e219e1039",
+      "resultados": "resultados/motor_0.10.0/cohortes_moderada_v2",
+      "definicion_sha256": "7333df241d8fe258aa19a02c125c1346f47933dd9c4d779808a84c7fc65e9769"
+    },
+    {
+      "id": "cohortes_salarios_v2",
+      "papel": "rango_de_referencia",
+      "fichero": "escenarios/cohortes/cohortes_salarios_v2.json",
+      "sha256_lf": "fd9e0df298f1a3f8205e54d185f20e24dc1481a24c6d3b07fef95c18aa0a359c",
+      "resultados": "resultados/motor_0.10.0/cohortes_salarios_v2",
+      "definicion_sha256": "f818add96a5f3a3aa68de6be1528cb05a37c4e1492b985d71a1e6b9806a4f966"
+    },
+    {
+      "id": "cohortes_contenida_v2",
+      "papel": "rango_de_referencia",
+      "fichero": "escenarios/cohortes/cohortes_contenida_v2.json",
+      "sha256_lf": "08d6c7c173c2bf9971b2dc8765cce3ad63ae2446ab9e69a80458d03222c21463",
+      "resultados": "resultados/motor_0.10.0/cohortes_contenida_v2",
+      "definicion_sha256": "e0feb3bf4c0e35bff449812b72fb9055d337c421fcaefb227baf1b093c12840b"
+    },
+    {
+      "id": "cohortes_moderada_demanda_coherente_v2",
+      "papel": "sensibilidad",
+      "fichero": "escenarios/cohortes/cohortes_moderada_demanda_coherente_v2.json",
+      "sha256_lf": "884da9e86985070f5032161ba755756a386d9e9eaf4edfb79bbfded7d6d90085",
+      "resultados": "resultados/motor_0.10.0/cohortes_moderada_demanda_coherente_v2",
+      "definicion_sha256": "ea7a482847c350ca51e2405b023486cebd3cc12072c607a7b68796707e197625"
+    }
+  ],
+  "archivo_codigo": {
+    "fichero": "resultados/codigo_motor_0.10.0.zip",
+    "sha256": "e24b5fb91896a62073ffcc3f90509fed20eeca888b549be719c1ac8bc4e7fb66"
+  }
+}

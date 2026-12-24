@@ -283,7 +283,8 @@ class Perfiles(unittest.TestCase):
                     self.assertEqual(measure["tipo_evidencia"], "programa")
                     # Extraer no es cuantificar ni dar por revisada una ficha.
                     self.assertIsNone(measure["cuantificacion"])
-                    self.assertIsNone(measure["revision"]["verificada_por"])
+                    self.assertEqual(measure["revision"]["verificada_por"], extraccion.REVIEWER)
+                    self.assertIn("no independiente", extraccion.REVIEWER)
                     self.assertIn(measure["representabilidad"]["nivel"], (None, "no_representable"))
                     for cost in measure["costes"]:
                         self.assertEqual((cost["nivel"], cost["naturaleza"]), ("E4", "no_declarado"))
@@ -491,7 +492,7 @@ class Protocolo(unittest.TestCase):
         for name, item in versions.items():
             content = (ROOT / item["fichero"]).read_bytes().replace(b"\r\n", b"\n")
             self.assertEqual(hashlib.sha256(content).hexdigest(), item["sha256_lf"], name)
-        current = versions["protocolo-1.2"]
+        current = versions["protocolo-1.3"]
         self.assertEqual(current["estado"], "vigente")
         self.assertTrue(current["programas_leidos_al_registrar"])
 
@@ -624,7 +625,14 @@ class ExtraccionReal(unittest.TestCase):
         version = subprocess.run(["pdftotext", "-v"], capture_output=True, text=True).stderr
         if POPPLER_SIN_RECONSTRUCCION in version:
             self.skipTest(f"poppler {POPPLER_SIN_RECONSTRUCCION} no reconstruye las fichas; ver CitasReales")
-        files, _ = extraccion.outputs()
+        self.reproduce()
+
+    def test_las_fichas_se_reproducen_conservando_las_citas(self) -> None:
+        archived_programs(self)
+        self.reproduce(keep=True)
+
+    def reproduce(self, keep: bool = False) -> None:
+        files, _ = extraccion.outputs(keep)
         for path, content in files.items():
             self.assertEqual(path.read_text(encoding="utf-8"), content, path.name)
         for name, content in comparacion_documental.build().items():

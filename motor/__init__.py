@@ -18,7 +18,7 @@ from .inputs import (
 )
 from .state import InitialState, load_initial_state
 
-__version__ = "0.8.3"
+__version__ = "0.10.0"
 
 __all__ = [
     "ExogenousInputs", "InitialState", "ModelParameters", "PolicyChange", "PolicyInputs", "Shock",

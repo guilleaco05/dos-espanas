@@ -81,6 +81,21 @@ def run_world(environment: Environment, policies: Mapping[str, PolicyInputs]) ->
                  MappingProxyType(dict(policies)), MappingProxyType(trajectories))
 
 
+def policy_from_path(path: Mapping[str, Sequence[float]], label: str, *,
+                     extrapolate: bool = False) -> PolicyInputs:
+    """Niveles anuales por instrumento (uno por periodo de PERIODS) como cambios sin duracion."""
+    changes = []
+    for name, levels in path.items():
+        previous = 0.0
+        for period, level in zip(PERIODS, levels, strict=True):
+            if level != previous:
+                limits = INSTRUMENTS[name]
+                outside = extrapolate and not limits.minimum <= level <= limits.maximum
+                changes.append(PolicyChange(name, period, level, extrapolate=outside))
+                previous = level
+    return PolicyInputs(label=label, changes=tuple(changes))
+
+
 def override_years(
     policy: PolicyInputs, instrument: str, year: int | str, value: float,
     years: int | None = 1, *, label: str | None = None,
@@ -106,14 +121,7 @@ def override_years(
     end = len(PERIODS) if years is None else min(len(PERIODS), start + years)
     path[instrument][start:end] = [float(value)] * (end - start)
 
-    changes = []
-    for name, levels in path.items():
-        previous = 0.0
-        for period, level in zip(PERIODS, levels):
-            if level != previous:
-                changes.append(PolicyChange(name, period, level))
-                previous = level
-    return PolicyInputs(label=label or policy.label, changes=tuple(changes))
+    return policy_from_path(path, label or policy.label)
 
 
 def differences(

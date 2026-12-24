@@ -1,0 +1,1012 @@
+{
+ "id": "busqueda_costes_v1",
+ "fecha": "2026-12-24",
+ "protocolo": "1.2",
+ "alcance": "Medidas con palanca del motor (iva, irpf, is, g, ig) o de cotizaciones, mas algunas sin palanca que coincidian por tema. Las demas fichas no se han buscado: ningun coste las haria entrar en un paquete.",
+ "procedimiento": "Una consulta por tema en el buscador, limitada a dominios oficiales, con el mismo criterio para los dos partidos. No es una busqueda exhaustiva.",
+ "resultado": {
+  "cifras_e1": 0,
+  "cifras_e2": 0,
+  "cifras_e5": 0
+ },
+ "e5": "Sin reformas que cumplan la regla del metodo no hay banda: ningun impuesto tiene E5 y no se asigna ninguna medida. El registro queda en reglas_fijadas, sin etiqueta metodo-e5.",
+ "busquedas": [
+  {
+   "id": "B01",
+   "consulta": "AIReF estimación coste medidas programas electorales 2026",
+   "dominios": [
+    "airef.es",
+    "bde.es"
+   ],
+   "medidas": [],
+   "resultado": "No apareció ninguna evaluación de programas por un organismo independiente."
+  },
+  {
+   "id": "B02",
+   "consulta": "AIReF impacto recaudatorio deflactar tarifa IRPF mínimos personales",
+   "dominios": [
+    "airef.es",
+    "bde.es"
+   ],
+   "medidas": [
+    "pp-177a",
+    "pp-177b",
+    "pp-178",
+    "psoe-088",
+    "psoe-134b"
+   ],
+   "resultado": "AIReF estima la recaudación por no deflactar (C01). Ya está incluida en la base del motor: no es entrada."
+  },
+  {
+   "id": "B03",
+   "consulta": "MAIN IVA 0% alimentos básicos recaudación dejada de ingresar",
+   "dominios": [
+    "airef.es",
+    "bde.es",
+    "hacienda.gob.es",
+    "congreso.es",
+    "boe.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "pp-180"
+   ],
+   "resultado": "No se localizó la MAIN."
+  },
+  {
+   "id": "B04",
+   "consulta": "AIReF franquicia IVA autónomos 85.000 euros",
+   "dominios": [
+    "airef.es",
+    "bde.es",
+    "hacienda.gob.es",
+    "congreso.es",
+    "boe.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "pp-171a"
+   ],
+   "resultado": "Sin estimación."
+  },
+  {
+   "id": "B05",
+   "consulta": "memoria de impacto reducción de ratios y horas lectivas",
+   "dominios": [
+    "educacionfpydeportes.gob.es",
+    "congreso.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "psoe-158",
+    "psoe-161"
+   ],
+   "resultado": "Existe el proyecto de ley 121/000092; no se localizó su MAIN ni una cifra."
+  },
+  {
+   "id": "B06",
+   "consulta": "MAIN educación 0 a 3 años gratuita coste anual",
+   "dominios": [
+    "airef.es",
+    "educacionfpydeportes.gob.es",
+    "lamoncloa.gob.es",
+    "congreso.es"
+   ],
+   "medidas": [
+    "psoe-157",
+    "pp-163"
+   ],
+   "resultado": "Solo dotaciones de programas anteriores; ninguna del diseño propuesto."
+  },
+  {
+   "id": "B07",
+   "consulta": "AIReF prestación universal por hijo y deducción reembolsable",
+   "dominios": [
+    "airef.es",
+    "bde.es",
+    "hacienda.gob.es",
+    "congreso.es",
+    "boe.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "psoe-134a",
+    "pp-158"
+   ],
+   "resultado": "Sin estimación del diseño propuesto."
+  },
+  {
+   "id": "B08",
+   "consulta": "memoria de impacto salud bucodental y plantillas de atención primaria",
+   "dominios": [
+    "sanidad.gob.es",
+    "airef.es",
+    "lamoncloa.gob.es",
+    "congreso.es"
+   ],
+   "medidas": [
+    "psoe-137a",
+    "psoe-141",
+    "psoe-142",
+    "pp-220a"
+   ],
+   "resultado": "Solo fondos ya aprobados."
+  },
+  {
+   "id": "B09",
+   "consulta": "deducción IRPF alquiler inquilinos y arrendadores coste recaudatorio",
+   "dominios": [
+    "airef.es",
+    "bde.es",
+    "hacienda.gob.es",
+    "congreso.es",
+    "boe.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "psoe-046",
+    "psoe-065",
+    "psoe-066",
+    "pp-153c",
+    "pp-156a",
+    "pp-156b"
+   ],
+   "resultado": "Sin estimación."
+  },
+  {
+   "id": "B10",
+   "consulta": "rebaja Sociedades pymes, libertad de amortización y deducción I+D impacto",
+   "dominios": [
+    "airef.es",
+    "bde.es",
+    "hacienda.gob.es",
+    "congreso.es",
+    "boe.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "psoe-008b",
+    "psoe-133",
+    "pp-181",
+    "pp-189a"
+   ],
+   "resultado": "AIReF estima cada punto de deducción de I+D y la rebaja de la Ley 7/2024 (ya en la base). Ninguna medida fija el parámetro."
+  },
+  {
+   "id": "B11",
+   "consulta": "bonificación de cuotas de autónomos y cotización a cargo del Estado coste",
+   "dominios": [
+    "inclusion.gob.es",
+    "seg-social.es",
+    "airef.es",
+    "boe.es",
+    "congreso.es"
+   ],
+   "medidas": [
+    "psoe-098b",
+    "psoe-098c",
+    "psoe-116",
+    "pp-114c",
+    "pp-161b",
+    "pp-170",
+    "pp-171b",
+    "pp-172a",
+    "pp-174"
+   ],
+   "resultado": "Sin estimación."
+  },
+  {
+   "id": "B12",
+   "consulta": "memoria económica ampliación de plantillas de jueces y fiscales",
+   "dominios": [
+    "mjusticia.gob.es",
+    "mpr.gob.es",
+    "lamoncloa.gob.es",
+    "boe.es"
+   ],
+   "medidas": [
+    "psoe-434",
+    "pp-033"
+   ],
+   "resultado": "Hay MAIN de plazas ya aprobadas antes del programa: están en la base y no son la medida propuesta."
+  },
+  {
+   "id": "B13",
+   "consulta": "Ley de Familias memoria de impacto presupuestario",
+   "dominios": [
+    "mdsocialesa2030.gob.es",
+    "congreso.es",
+    "boe.es",
+    "airef.es"
+   ],
+   "medidas": [],
+   "resultado": "MAIN del anteproyecto de 2023 (623,07 millones, dictamen CE-D-2023-146). La ficha psoe-199 no tiene palanca."
+  },
+  {
+   "id": "B14",
+   "consulta": "plan de inversión en conservación ferroviaria, carreteras y puertos 2027-2030",
+   "dominios": [
+    "airef.es",
+    "transportes.gob.es",
+    "adif.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "psoe-023",
+    "psoe-027",
+    "psoe-031",
+    "psoe-032",
+    "psoe-128",
+    "psoe-285",
+    "pp-002",
+    "pp-116",
+    "pp-118",
+    "pp-119",
+    "pp-120",
+    "pp-121",
+    "pp-122",
+    "pp-124",
+    "pp-125"
+   ],
+   "resultado": "Plan ministerial de firmes (C02). El resto, cifras de nivel, ya comprometidas o sin adicionalidad."
+  },
+  {
+   "id": "B15",
+   "consulta": "plan de choque de seguridad ferroviaria inversión",
+   "dominios": [
+    "transportes.gob.es",
+    "lamoncloa.gob.es",
+    "adif.es",
+    "boe.es"
+   ],
+   "medidas": [
+    "psoe-026"
+   ],
+   "resultado": "Plan aprobado el 03-11-2026 sin cifra de inversión."
+  },
+  {
+   "id": "B16",
+   "consulta": "MAIN Ley de Servicios Sociales y Ley de equidad universitaria",
+   "dominios": [
+    "mdsocialesa2030.gob.es",
+    "ciencia.gob.es",
+    "congreso.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "psoe-181",
+    "psoe-185",
+    "psoe-202"
+   ],
+   "resultado": "Sin anteproyecto ni cifra."
+  },
+  {
+   "id": "B17",
+   "consulta": "informe anual de recaudación: impacto de la rebaja del IVA de alimentos",
+   "dominios": [
+    "agenciatributaria.es",
+    "hacienda.gob.es",
+    "airef.es"
+   ],
+   "medidas": [
+    "pp-180"
+   ],
+   "resultado": "La AEAT mide la rebaja de 2023 (C03), de alcance más estrecho."
+  },
+  {
+   "id": "B18",
+   "consulta": "IVA primera vivienda y rehabilitación al 4% coste",
+   "dominios": [
+    "airef.es",
+    "hacienda.gob.es",
+    "bde.es",
+    "congreso.es"
+   ],
+   "medidas": [
+    "pp-148a",
+    "pp-153a"
+   ],
+   "resultado": "Sin estimación; solo el total de los tipos reducidos."
+  },
+  {
+   "id": "B19",
+   "consulta": "coste de médicos y psicólogos clínicos adicionales en el SNS",
+   "dominios": [
+    "sanidad.gob.es",
+    "airef.es",
+    "congreso.es",
+    "lamoncloa.gob.es"
+   ],
+   "medidas": [
+    "psoe-139",
+    "psoe-143",
+    "pp-220b",
+    "pp-223"
+   ],
+   "resultado": "Sin estimación en euros."
+  },
+  {
+   "id": "B20",
+   "consulta": "plazas de Fuerzas Armadas, Policía y Guardia Civil: coste anual",
+   "dominios": [
+    "defensa.gob.es",
+    "interior.gob.es",
+    "boe.es",
+    "airef.es"
+   ],
+   "medidas": [
+    "psoe-425",
+    "psoe-429",
+    "psoe-500",
+    "pp-032",
+    "pp-053"
+   ],
+   "resultado": "Solo ofertas de empleo anuales ya aprobadas."
+  },
+  {
+   "id": "B21",
+   "consulta": "proposiciones de ley: deducción por dependientes y ahorro vivienda, impacto",
+   "dominios": [
+    "congreso.es",
+    "airef.es",
+    "hacienda.gob.es"
+   ],
+   "medidas": [
+    "pp-114b",
+    "pp-155"
+   ],
+   "resultado": "Sin estimación oficial."
+  },
+  {
+   "id": "B22",
+   "consulta": "estrategias de cáncer, enfermedades raras, paliativos y salud sexual: memoria económica",
+   "dominios": [
+    "sanidad.gob.es",
+    "airef.es",
+    "lamoncloa.gob.es",
+    "congreso.es"
+   ],
+   "medidas": [
+    "psoe-069",
+    "psoe-136",
+    "psoe-140",
+    "psoe-145",
+    "psoe-150",
+    "psoe-151",
+    "psoe-152",
+    "psoe-153",
+    "psoe-156",
+    "psoe-187",
+    "psoe-197",
+    "psoe-328",
+    "psoe-331",
+    "psoe-340",
+    "psoe-415",
+    "psoe-416",
+    "pp-110",
+    "pp-219",
+    "pp-222",
+    "pp-226",
+    "pp-227"
+   ],
+   "resultado": "Cifras de programas ya aprobados (cribado de mama); ninguna del diseño propuesto."
+  },
+  {
+   "id": "B23",
+   "consulta": "plazas de FP, carrera docente, orientación e inclusión: coste",
+   "dominios": [
+    "educacionfpydeportes.gob.es",
+    "airef.es",
+    "boe.es",
+    "congreso.es"
+   ],
+   "medidas": [
+    "psoe-049",
+    "psoe-159",
+    "psoe-160",
+    "psoe-162",
+    "psoe-163",
+    "psoe-166",
+    "psoe-167",
+    "psoe-169",
+    "psoe-170",
+    "psoe-171",
+    "psoe-173",
+    "psoe-174",
+    "psoe-175",
+    "psoe-182",
+    "psoe-244",
+    "pp-152",
+    "pp-209",
+    "pp-211",
+    "pp-216a"
+   ],
+   "resultado": "Solo repartos anteriores; ninguna estimación de las propuestas."
+  },
+  {
+   "id": "B24",
+   "consulta": "jubilación activa, IRPF de jóvenes, impatriados y celíacos: impacto",
+   "dominios": [
+    "airef.es",
+    "bde.es",
+    "hacienda.gob.es",
+    "congreso.es"
+   ],
+   "medidas": [
+    "psoe-130",
+    "pp-108b",
+    "pp-179",
+    "pp-184",
+    "pp-188a",
+    "pp-225a",
+    "pp-225c"
+   ],
+   "resultado": "Solo una cifra de los proponentes sobre celíacos (proposición de ley), que no es E1 ni E2."
+  },
+  {
+   "id": "B25",
+   "consulta": "red consular, inteligencia, protección civil y VioGén: dotación adicional",
+   "dominios": [
+    "exteriores.gob.es",
+    "interior.gob.es",
+    "boe.es",
+    "airef.es"
+   ],
+   "medidas": [
+    "psoe-024",
+    "psoe-077",
+    "psoe-254",
+    "psoe-395",
+    "psoe-428",
+    "psoe-438",
+    "psoe-491",
+    "psoe-497",
+    "psoe-200",
+    "psoe-201",
+    "psoe-204",
+    "psoe-214b",
+    "psoe-336",
+    "pp-006",
+    "pp-028",
+    "pp-046",
+    "pp-048",
+    "pp-058",
+    "pp-073",
+    "pp-131",
+    "pp-249"
+   ],
+   "resultado": "Sin estimación del diseño propuesto."
+  }
+ ],
+ "cifras": [
+  {
+   "id": "C01",
+   "medidas": [
+    "pp-178"
+   ],
+   "importe_meur": [
+    2600,
+    2300,
+    2200,
+    1900,
+    2100,
+    2100,
+    2200,
+    2200
+   ],
+   "periodo": "2024-2031",
+   "unidad": "millones de euros por año",
+   "estado": "estimacion",
+   "nivel_protocolo": null,
+   "uso": "No es entrada: el motor mantiene el peso del IRPF con la inflación (elas_lr = 1), así que la base ya está deflactada (protocolo 4.2, punto 10).",
+   "fuente": {
+    "fichero": "data/raw/costes_v1/airef_seguimiento_pfemp_2026.pdf",
+    "sha256": "7104e1a01f5b4d40322888fc00bec29b7b0b38c25e239fa6c7fce9e28da3420c",
+    "url": "https://www.airef.es/wp-content/uploads/2026/05/Informe_Progreso_PFEMP/Informe-Seguimiento-PFEMP-2026.pdf",
+    "organismo": "AIReF",
+    "fecha_publicacion": "2026-05",
+    "localizacion": "cuadro 5"
+   }
+  },
+  {
+   "id": "C02",
+   "medidas": [
+    "psoe-032"
+   ],
+   "importe_meur": [
+    185,
+    336,
+    550,
+    353,
+    205
+   ],
+   "periodo": "2027-2031",
+   "unidad": "millones de euros por año",
+   "estado": "plan, sin presupuesto aprobado",
+   "nivel_protocolo": "E3",
+   "uso": "Solo sensibilidad. Es de la misma actuación y la presenta como incremento sobre el presupuesto, pero no es memoria de impacto ni presupuesto (no llega a E2). La ficha dice cuatro años; el plan, cinco.",
+   "fuente": {
+    "fichero": "data/raw/costes_v1/transportes_conservacion_20260415.pdf",
+    "sha256": "2cb15d6cdd259e91f58de510fac520a1b6525f0c7c45a10572456310d502591b",
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Documents/2026/150426-Conservaci%C3%B3n%20en%20Infraestructura%20Terrestre_vdef.pdf",
+    "organismo": "Ministerio de Transportes",
+    "fecha_publicacion": "2026-04-15",
+    "localizacion": "Propuesta de incremento presupuestario 2027-2031"
+   }
+  },
+  {
+   "id": "C03",
+   "medidas": [
+    "pp-180"
+   ],
+   "importe_meur": [
+    1703
+   ],
+   "periodo": "2023",
+   "unidad": "millones de euros en un año",
+   "estado": "estimacion",
+   "nivel_protocolo": "E3",
+   "uso": "Solo sensibilidad. Medida comparable: 0 % en los productos que tributaban al 4 % y 5 % en aceites y pastas; la propuesta añade carne, pescado y conservas, así que su alcance es mayor.",
+   "fuente": {
+    "fichero": "data/raw/costes_v1/aeat_iart2023.pdf",
+    "sha256": "5c4115f4b2bd6ff9240a2fe2b3f16bbf95fbd6267c76ec6d5f95396ebc42fed4",
+    "url": "https://sede.agenciatributaria.gob.es/static_files/AEAT/Estudios/Estadisticas/Informes_Estadisticos/Informes_Anuales_de_Recaudacion_Tributaria/Ejercicio_2023/IART23_es_es.pdf",
+    "organismo": "AEAT",
+    "fecha_publicacion": "2024",
+    "localizacion": "apartado de cambios normativos del IVA"
+   }
+  }
+ ],
+ "fichas_sin_busqueda": [
+  "pp-001",
+  "pp-003",
+  "pp-004",
+  "pp-005",
+  "pp-010",
+  "pp-011",
+  "pp-012",
+  "pp-013",
+  "pp-014",
+  "pp-015",
+  "pp-018",
+  "pp-019",
+  "pp-027",
+  "pp-036",
+  "pp-042b",
+  "pp-045",
+  "pp-047",
+  "pp-049",
+  "pp-050",
+  "pp-051",
+  "pp-052",
+  "pp-054",
+  "pp-055",
+  "pp-093",
+  "pp-095",
+  "pp-096",
+  "pp-098",
+  "pp-099",
+  "pp-100",
+  "pp-102",
+  "pp-103",
+  "pp-105",
+  "pp-106",
+  "pp-107",
+  "pp-108a",
+  "pp-112a",
+  "pp-112b",
+  "pp-112c",
+  "pp-113",
+  "pp-114a",
+  "pp-117",
+  "pp-123",
+  "pp-126",
+  "pp-135",
+  "pp-139",
+  "pp-144a",
+  "pp-144b",
+  "pp-145",
+  "pp-146",
+  "pp-147",
+  "pp-148b",
+  "pp-149",
+  "pp-150",
+  "pp-151",
+  "pp-153b",
+  "pp-154",
+  "pp-157",
+  "pp-159a",
+  "pp-159b",
+  "pp-160",
+  "pp-161a",
+  "pp-162",
+  "pp-165",
+  "pp-166",
+  "pp-169",
+  "pp-172b",
+  "pp-175a",
+  "pp-175b",
+  "pp-176",
+  "pp-182",
+  "pp-183",
+  "pp-185",
+  "pp-187",
+  "pp-188b",
+  "pp-191",
+  "pp-192",
+  "pp-195",
+  "pp-196a",
+  "pp-196b",
+  "pp-196c",
+  "pp-199",
+  "pp-203",
+  "pp-205",
+  "pp-206",
+  "pp-208",
+  "pp-212",
+  "pp-213",
+  "pp-214",
+  "pp-215",
+  "pp-216b",
+  "pp-217",
+  "pp-218",
+  "pp-221a",
+  "pp-221b",
+  "pp-224a",
+  "pp-224b",
+  "pp-225b",
+  "pp-228",
+  "pp-229a",
+  "pp-229b",
+  "pp-229c",
+  "pp-229d",
+  "pp-230",
+  "pp-231",
+  "pp-232",
+  "pp-235",
+  "pp-240",
+  "pp-247",
+  "pp-p051",
+  "psoe-001",
+  "psoe-002",
+  "psoe-003",
+  "psoe-004",
+  "psoe-008a",
+  "psoe-009",
+  "psoe-010",
+  "psoe-011",
+  "psoe-014",
+  "psoe-016",
+  "psoe-017",
+  "psoe-020",
+  "psoe-025",
+  "psoe-028",
+  "psoe-029",
+  "psoe-030",
+  "psoe-033",
+  "psoe-037",
+  "psoe-038",
+  "psoe-039",
+  "psoe-040",
+  "psoe-041",
+  "psoe-042",
+  "psoe-043",
+  "psoe-044",
+  "psoe-045",
+  "psoe-047",
+  "psoe-048",
+  "psoe-050",
+  "psoe-051",
+  "psoe-052",
+  "psoe-053",
+  "psoe-054",
+  "psoe-055",
+  "psoe-056",
+  "psoe-057",
+  "psoe-058",
+  "psoe-059",
+  "psoe-060",
+  "psoe-061",
+  "psoe-062",
+  "psoe-063",
+  "psoe-064",
+  "psoe-067",
+  "psoe-068",
+  "psoe-070",
+  "psoe-071",
+  "psoe-073",
+  "psoe-074",
+  "psoe-075",
+  "psoe-076",
+  "psoe-078",
+  "psoe-079",
+  "psoe-080",
+  "psoe-081",
+  "psoe-082",
+  "psoe-083",
+  "psoe-084",
+  "psoe-085",
+  "psoe-086",
+  "psoe-087",
+  "psoe-089",
+  "psoe-090",
+  "psoe-091",
+  "psoe-092",
+  "psoe-093",
+  "psoe-096",
+  "psoe-097",
+  "psoe-098a",
+  "psoe-099",
+  "psoe-100",
+  "psoe-101",
+  "psoe-102",
+  "psoe-103",
+  "psoe-104",
+  "psoe-105a",
+  "psoe-105b",
+  "psoe-106",
+  "psoe-107",
+  "psoe-108",
+  "psoe-109",
+  "psoe-110",
+  "psoe-111",
+  "psoe-112",
+  "psoe-113",
+  "psoe-114",
+  "psoe-115",
+  "psoe-117a",
+  "psoe-117b",
+  "psoe-117c",
+  "psoe-118",
+  "psoe-119",
+  "psoe-120",
+  "psoe-121",
+  "psoe-122",
+  "psoe-123",
+  "psoe-124",
+  "psoe-125",
+  "psoe-126",
+  "psoe-127",
+  "psoe-129",
+  "psoe-131",
+  "psoe-132",
+  "psoe-135",
+  "psoe-137b",
+  "psoe-138",
+  "psoe-144",
+  "psoe-146",
+  "psoe-147",
+  "psoe-148",
+  "psoe-149",
+  "psoe-154",
+  "psoe-155",
+  "psoe-164",
+  "psoe-165",
+  "psoe-168",
+  "psoe-172",
+  "psoe-176",
+  "psoe-177",
+  "psoe-178",
+  "psoe-179",
+  "psoe-180",
+  "psoe-183",
+  "psoe-184",
+  "psoe-188",
+  "psoe-190",
+  "psoe-192",
+  "psoe-193",
+  "psoe-195",
+  "psoe-196",
+  "psoe-199",
+  "psoe-203",
+  "psoe-205",
+  "psoe-206",
+  "psoe-207",
+  "psoe-208",
+  "psoe-209",
+  "psoe-210",
+  "psoe-211",
+  "psoe-212",
+  "psoe-213",
+  "psoe-214a",
+  "psoe-215",
+  "psoe-216",
+  "psoe-217",
+  "psoe-218",
+  "psoe-219",
+  "psoe-220",
+  "psoe-221",
+  "psoe-226",
+  "psoe-229",
+  "psoe-230",
+  "psoe-231",
+  "psoe-232",
+  "psoe-233",
+  "psoe-234",
+  "psoe-235",
+  "psoe-236",
+  "psoe-237",
+  "psoe-238",
+  "psoe-239",
+  "psoe-240",
+  "psoe-241",
+  "psoe-242",
+  "psoe-253",
+  "psoe-255",
+  "psoe-256",
+  "psoe-257",
+  "psoe-259",
+  "psoe-261",
+  "psoe-264",
+  "psoe-271",
+  "psoe-277",
+  "psoe-278",
+  "psoe-279",
+  "psoe-279b",
+  "psoe-281",
+  "psoe-287",
+  "psoe-295",
+  "psoe-306",
+  "psoe-307",
+  "psoe-308",
+  "psoe-309",
+  "psoe-314",
+  "psoe-315",
+  "psoe-316",
+  "psoe-318",
+  "psoe-319",
+  "psoe-322a",
+  "psoe-322b",
+  "psoe-323",
+  "psoe-324",
+  "psoe-325",
+  "psoe-338",
+  "psoe-339",
+  "psoe-341",
+  "psoe-343",
+  "psoe-344",
+  "psoe-376",
+  "psoe-378",
+  "psoe-381",
+  "psoe-387",
+  "psoe-388",
+  "psoe-389",
+  "psoe-398",
+  "psoe-417",
+  "psoe-433",
+  "psoe-435",
+  "psoe-443",
+  "psoe-449",
+  "psoe-452",
+  "psoe-453",
+  "psoe-454",
+  "psoe-455",
+  "psoe-457",
+  "psoe-458",
+  "psoe-459",
+  "psoe-474",
+  "psoe-482",
+  "psoe-487",
+  "psoe-493",
+  "psoe-494",
+  "psoe-495",
+  "psoe-496",
+  "psoe-498",
+  "psoe-499",
+  "psoe-p046",
+  "psoe-p100",
+  "psoe-p101"
+ ],
+ "criterio_e3": {
+  "regla": "Misma accion sobre el mismo objeto (o sobre una parte, declarando lo que falta), con la intensidad que fija el programa (tipo, euros o unidades), sin escalado propio, e incremental sobre la base.",
+  "escrito": "2026-12-24, en la revision del bloque 19, conociendo las cifras."
+ },
+ "cifras_descartadas": [
+  {
+   "busqueda": "B12",
+   "medidas": [
+    "psoe-434",
+    "pp-033"
+   ],
+   "cifra": "MAIN de plazas de jueces y fiscales",
+   "motivo": "Plazas ya aprobadas: estan en la base."
+  },
+  {
+   "busqueda": "B06",
+   "medidas": [
+    "psoe-157",
+    "pp-163"
+   ],
+   "cifra": "Dotaciones de 0 a 3 anios",
+   "motivo": "De programas anteriores, no del disenio propuesto."
+  },
+  {
+   "busqueda": "B22",
+   "medidas": [
+    "psoe-150"
+   ],
+   "cifra": "Programa de cribado de mama",
+   "motivo": "Ya aprobado."
+  },
+  {
+   "busqueda": "B20",
+   "medidas": [
+    "psoe-425",
+    "pp-053"
+   ],
+   "cifra": "Ofertas de empleo anuales",
+   "motivo": "Ya aprobadas: estan en la base."
+  },
+  {
+   "busqueda": "B17",
+   "medidas": [
+    "pp-177a",
+    "psoe-134b"
+   ],
+   "cifra": "AEAT, reduccion por rendimientos del trabajo de 2023: 1.726 millones",
+   "motivo": "Otra intensidad; las fichas no fijan ninguna."
+  },
+  {
+   "busqueda": "B10",
+   "medidas": [
+    "psoe-008b",
+    "pp-189a"
+   ],
+   "cifra": "AIReF, coste por punto de la deduccion de I+D",
+   "motivo": "Ninguna ficha fija el parametro: exigiria escalado propio."
+  },
+  {
+   "busqueda": "B10",
+   "medidas": [
+    "pp-181"
+   ],
+   "cifra": "AIReF, rebaja de Sociedades de la Ley 7/2024",
+   "motivo": "Ya esta en la base."
+  },
+  {
+   "busqueda": "B13",
+   "medidas": [
+    "psoe-199"
+   ],
+   "cifra": "MAIN de la Ley de Familias: 623,07 millones",
+   "motivo": "La ficha no tiene palanca."
+  },
+  {
+   "busqueda": "B14",
+   "medidas": [
+    "psoe-023",
+    "pp-116"
+   ],
+   "cifra": "Planes ferroviarios y de puertos",
+   "motivo": "Cifras de nivel o ya comprometidas, sin adicionalidad."
+  },
+  {
+   "busqueda": "B23",
+   "medidas": [
+    "psoe-162",
+    "pp-209"
+   ],
+   "cifra": "Coste por plaza de FP de repartos anteriores",
+   "motivo": "Exigiria escalado propio."
+  },
+  {
+   "busqueda": "B08",
+   "medidas": [
+    "psoe-137a",
+    "pp-220a"
+   ],
+   "cifra": "Fondos de salud bucodental",
+   "motivo": "Ya aprobados."
+  },
+  {
+   "busqueda": "B24",
+   "medidas": [
+    "psoe-155",
+    "pp-225c"
+   ],
+   "cifra": "Cifra sobre celiacos de una proposicion de ley",
+   "motivo": "De los proponentes: no es de un organismo oficial."
+  }
+ ],
+ "revisadas_como_deflactacion": "psoe-088, psoe-134b, pp-177a y pp-177b: no son una deflactacion pura y no tienen cifra; siguen excluida_sin_cifra."
+}

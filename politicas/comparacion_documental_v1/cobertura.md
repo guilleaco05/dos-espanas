@@ -1,13 +1,13 @@
 # Anexo generado: cobertura de la comparación documental
 
-Generado por `scripts/comparacion_documental.py`. **No editar a mano.** Sin simulaciones ni puntuaciones. Los recuentos dependen de cómo se divide cada programa y **no miden importancia, coste ni cobertura monetaria**. Segunda revisión pendiente.
+Generado por `scripts/comparacion_documental.py`. **No editar a mano.** Sin simulaciones ni puntuaciones. Los recuentos dependen de cómo se divide cada programa y **no miden importancia, coste ni cobertura monetaria**. Segunda revisión hecha el 24-12-2026, no independiente.
 
 ## 1. Puntos de cada programa
 
 | Destino de los puntos numerados | PSOE | PP |
 |---|---|---|
-| ficha | 288 | 139 |
-| fuera_de_areas | 197 | 102 |
+| ficha | 293 | 140 |
+| fuera_de_areas | 192 | 101 |
 | repetida | 15 | 0 |
 | no_publicada | 0 | 8 |
 | Total | 500 | 249 |
@@ -18,9 +18,9 @@ Generado por `scripts/comparacion_documental.py`. **No editar a mano.** Sin simu
 |---|---|---|
 | C1 | 0 | 0 |
 | C2 | 0 | 0 |
-| C3 | 296 | 166 |
+| C3 | 301 | 167 |
 | C4 | 6 | 2 |
-| Total | 302 | 168 |
+| Total | 307 | 169 |
 
 ## 3. Representabilidad
 
@@ -28,11 +28,11 @@ Generado por `scripts/comparacion_documental.py`. **No editar a mano.** Sin simu
 |---|---|---|
 | representada | 0 | 0 |
 | parcial | 0 | 0 |
-| palanca_sin_cifra | 74 | 53 |
-| palanca_indeterminada | 66 | 40 |
-| requiere_ampliar_motor | 156 | 73 |
+| palanca_sin_cifra | 74 | 54 |
+| palanca_indeterminada | 68 | 40 |
+| requiere_ampliar_motor | 159 | 73 |
 | declaracion | 6 | 2 |
-| Total | 302 | 168 |
+| Total | 307 | 169 |
 
 ## 4. Financiación asociada a la medida
 
@@ -41,26 +41,26 @@ Generado por `scripts/comparacion_documental.py`. **No editar a mano.** Sin simu
 | identificada_representada | 0 | 0 |
 | identificada_no_representable | 1 | 0 |
 | declarada_sin_cuantificar | 8 | 4 |
-| no_especificada | 293 | 164 |
-| Total | 302 | 168 |
+| no_especificada | 298 | 165 |
+| Total | 307 | 169 |
 
 ## 5. Coste registrado
 
 |  | PSOE | PP |
 |---|---|---|
 | con coste E4 (cifra del partido) | 7 | 0 |
-| sin coste | 295 | 168 |
-| Total | 302 | 168 |
+| sin coste | 300 | 169 |
+| Total | 307 | 169 |
 
 ## 6. Duración
 
 |  | PSOE | PP |
 |---|---|---|
-| permanente | 33 | 44 |
-| temporal | 8 | 4 |
+| permanente | 35 | 44 |
+| temporal | 8 | 3 |
 | ligada_a_mandato | 0 | 0 |
-| no_determinada | 261 | 120 |
-| Total | 302 | 168 |
+| no_determinada | 264 | 122 |
+| Total | 307 | 169 |
 
 ## 7. Por área
 
@@ -73,16 +73,16 @@ Fichas (de ellas, con palanca del motor identificada pero sin cifra).
 | Impuesto de sociedades | 2 (2) | 2 (2) |
 | Cotizaciones | 3 (0) | 6 (0) |
 | Inversión pública | 13 (7) | 16 (10) |
-| Gasto público | 46 (9) | 35 (8) |
+| Gasto público | 49 (9) | 36 (9) |
 | Pensiones | 9 (0) | 4 (0) |
 | Salarios y salario mínimo | 3 (0) | no_especificado |
 | Políticas de empleo | 26 (0) | 6 (0) |
 | Vivienda | 45 (2) | 11 (0) |
 | Energía | 10 (0) | 6 (0) |
 | Defensa | 9 (2) | 6 (1) |
-| Otros impuestos y fiscalidad | 14 (0) | 16 (0) |
+| Otros impuestos y fiscalidad | 15 (0) | 16 (0) |
 | Sanidad | 29 (20) | 11 (7) |
-| Educación | 35 (19) | 14 (5) |
+| Educación | 36 (19) | 14 (5) |
 | Protección social | 45 (6) | 12 (1) |
 | Demografía y familia | 6 (0) | 4 (0) |
 
@@ -93,7 +93,7 @@ Fichas (de ellas, con palanca del motor identificada pero sin cifra).
 | `iva` | ninguna | 148a 153a 171a 180 |
 | `irpf` | 046 065 066 088 130 134a 134b | 108b 114b 153c 155 156a 156b 158 177a 177b 178 179 184 188a 225a 225c |
 | `is` | 008b 133 | 181 189a |
-| `g` | 024 254 395 425 428 429 434 438 491 069 077 497 500 136 137a 139 140 141 142 143 145 150 151 152 153 156 187 197 328 331 340 415 416 049 157 159 160 161 162 163 166 167 169 170 171 173 174 175 181 182 185 244 200 201 202 204 214b 336 | 006 028 032 033 046 058 073 249 053 219 220a 220b 222 223 226 227 152 163 209 211 216a 110 |
+| `g` | 024 254 395 425 428 429 434 438 491 069 077 497 500 136 137a 139 140 141 142 143 145 150 151 152 153 156 187 197 328 331 340 415 416 049 157 159 160 161 162 163 166 167 169 170 171 173 174 175 181 182 185 244 200 201 202 204 214b 336 | 006 028 032 033 046 058 073 131 249 053 219 220a 220b 222 223 226 227 152 163 209 211 216a 110 |
 | `ig` | 023 026 027 031 032 128 285 | 002 048 116 118 119 120 121 122 124 125 |
 
 ## 9. Palancas que faltan
@@ -102,7 +102,7 @@ Una fila por bloque que habría que añadir. Añadirlo no basta: además haría 
 
 | Bloque o palanca | PSOE | PP |
 |---|---|---|
-| Transferencias, prestaciones y subvenciones por país | 32 | 8 |
+| Transferencias, prestaciones y subvenciones por país | 34 | 8 |
 | Regulación sin variable presupuestaria (servicios, derechos y procedimientos) | 23 | 16 |
 | Regulación laboral y mercado de trabajo | 26 | 7 |
 | Bloque de vivienda (oferta, suelo, precios y alquiler) | 23 | 7 |
@@ -110,8 +110,8 @@ Una fila por bloque que habría que añadir. Añadirlo no basta: además haría 
 | Operaciones financieras públicas (préstamos, avales, fondos de capital y deuda) | 10 | 5 |
 | Financiación entre administraciones | 5 | 7 |
 | Reglas de pensiones por país | 8 | 4 |
+| Impuestos distintos de IVA, IRPF y Sociedades | 8 | 2 |
 | Cotizaciones sociales por país | 3 | 6 |
-| Impuestos distintos de IVA, IRPF y Sociedades | 7 | 2 |
 | Marco y reglas fiscales sin instrumento | 2 | 4 |
 | Actuación europea o internacional sin instrumento nacional | 4 | 1 |
 | Salario mínimo y fijación de salarios | 3 | 0 |
@@ -182,4 +182,4 @@ Las fichas del PP no registran ningún coste: sus cifras en euros son importes m
 | defensa_europea | psoe-482 | pp-235 | Reforzar la defensa europea y la coordinación o compra conjunta. |
 | medios_incendios | psoe-257 | pp-050 | Ampliar los medios contra incendios forestales. |
 
-Fichas en algún grupo: PSOE 43 de 302; PP 45 de 168. «Sin equivalente identificado» no significa que el otro partido se oponga.
+Fichas en algún grupo: PSOE 43 de 307; PP 45 de 169. «Sin equivalente identificado» no significa que el otro partido se oponga.

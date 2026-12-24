@@ -57,7 +57,7 @@ def build() -> dict[str, str]:
     out = ["# Anexo generado: cobertura de la comparación documental", "",
            "Generado por `scripts/comparacion_documental.py`. **No editar a mano.** Sin simulaciones ni puntuaciones. "
            "Los recuentos dependen de cómo se divide cada programa y **no miden importancia, coste ni cobertura "
-           "monetaria**. Segunda revisión pendiente.", ""]
+           "monetaria**. Segunda revisión hecha el 24-12-2026, no independiente.", ""]
 
     out += ["## 1. Puntos de cada programa", ""]
     destinations = ("ficha", "fuera_de_areas", "repetida", "no_publicada")

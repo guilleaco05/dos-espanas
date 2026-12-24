@@ -21,10 +21,21 @@
     },
     {
       "version": "protocolo-1.2",
-      "fichero": "docs/PROTOCOLO_COMPARACION_POLITICA.md",
+      "fichero": "docs/historico/PROTOCOLO_COMPARACION_POLITICA_1.2.md",
       "sha256_lf": "130e4727fc79fa1186288a59fa7b77bd8b243846195724f20bc24166b7dd6417",
-      "estado": "vigente",
+      "estado": "sustituida",
       "registrado_utc": "2026-12-24T11:02:08Z",
+      "programas_descargados_al_registrar": true,
+      "programas_leidos_al_registrar": true,
+      "resultados_electorales_consultados": false,
+      "resultados_de_partidos_ejecutados": false
+    },
+    {
+      "version": "protocolo-1.3",
+      "fichero": "docs/PROTOCOLO_COMPARACION_POLITICA.md",
+      "sha256_lf": "f26d2785d1ba8b9542f2aa746455f310b0cbfde69f76f8017ece94ab5d308484",
+      "estado": "vigente",
+      "registrado_utc": "2026-12-24T18:33:12Z",
       "programas_descargados_al_registrar": true,
       "programas_leidos_al_registrar": true,
       "resultados_electorales_consultados": false,

@@ -186,7 +186,8 @@ def coherent_anchors(initial: InitialState, p: ModelParameters, exogenous: Exoge
 
 def corner_combinations(p: ModelParameters, count: int):
     """Esquinas deterministas: cada parametro en su minimo o maximo segun un hash."""
-    names = sorted(p.specs)
+    # theta_ig y rho_emp solo actuan con su politica; meterlos cambiaria las esquinas ya publicadas.
+    names = sorted(n for n in p.specs if n not in ("theta_ig", "rho_emp"))
     for index in range(count):
         bits = int.from_bytes(hashlib.sha512(f"esquina-{index}".encode()).digest(), "big")
         yield index, {n: (p.specs[n].high if bits >> k & 1 else p.specs[n].low) for k, n in enumerate(names)}

@@ -1,6 +1,6 @@
 # Criterios de codificación (extracción v1)
 
-Se aplican igual a los dos programas. Concretan el [protocolo 1.1](../../docs/PROTOCOLO_COMPARACION_POLITICA.md), que no se modifica.
+Se aplican igual a los dos programas. Concretan el [protocolo 1.1](../../docs/historico/PROTOCOLO_COMPARACION_POLITICA_1.1.md), que no se modifica.
 
 **Cuándo se fijaron:** el 29-11-2026, **después de leer ambos programas** y antes de redactar las fichas. A diferencia de las reglas del protocolo, estas convenciones no son ciegas al contenido. Son decisiones de quien codifica y deben pasar la segunda revisión.
 

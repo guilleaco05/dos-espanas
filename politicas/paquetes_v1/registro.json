@@ -1,0 +1,14 @@
+{
+ "id": "paquetes_v1_registro",
+ "fecha_utc": "2026-12-24T18:33:12Z",
+ "nota": "Huellas SHA-256 con finales de linea LF. Registro local sin sello externo. Ningun paquete real ejecutado al congelar.",
+ "ficheros": {
+  "docs/PROTOCOLO_COMPARACION_POLITICA.md": "f26d2785d1ba8b9542f2aa746455f310b0cbfde69f76f8017ece94ab5d308484",
+  "politicas/paquetes_v1/paquetes.json": "6c6abea52171cf461022d7daa9d1821cdccc0c95f3a7cf2925b10c4ddeb96530",
+  "politicas/bateria_v1.json": "82b543c88aa87e6891e9851dd1adc944dd223e9405d78a8e6ca4a9558efc1226",
+  "politicas/paquetes_v1/matriz_canales.csv": "2f905d9c5edfe3d699c91557af0c6b0da99c040e6ca35487cff4b3a6d58f4c71",
+  "politicas/paquetes_v1/informe_cobertura.md": "2d881d237ab979c96256c0efea2002de4412578bb429dc5f5a6d6efd513101c3",
+  "comparacion/paquetes.py": "4c637b111ea2a57bb722e82ff549e2dc16b3c16a41bfc9646dafeec351cfa3f6",
+  "comparacion/bateria.py": "99e48f0713522320db78b199b882caa7638a21e6c6c4bea928613a35e4b02899"
+ }
+}

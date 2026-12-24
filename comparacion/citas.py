@@ -33,11 +33,11 @@ def quote_on_page(page_text: str, quote: str) -> bool:
     return bool(wanted) and wanted in normalise(page_text)
 
 
-def pdf_pages(path: Path) -> list[str]:
+def pdf_pages(path: Path, *opciones: str) -> list[str]:
     tool = shutil.which("pdftotext")
     if tool is None:
         raise MissingValueError("pdftotext no esta disponible: las citas quedan sin verificar")
-    raw = subprocess.run([tool, "-enc", "UTF-8", str(path), "-"], capture_output=True, check=True).stdout
+    raw = subprocess.run([tool, "-enc", "UTF-8", *opciones, str(path), "-"], capture_output=True, check=True).stdout
     pages = raw.decode("utf-8").split("\f")
     return pages[:-1] if pages and not pages[-1].strip() else pages
 

@@ -1,0 +1,172 @@
+{
+  "id": "cofog_v1",
+  "unidad": "millones EUR corrientes",
+  "anios": [
+    "2022",
+    "2023",
+    "2024"
+  ],
+  "anio_nivel": "2024",
+  "consumo": [
+    "D1",
+    "P2",
+    "D632"
+  ],
+  "inversion": [
+    "P5"
+  ],
+  "codigos_i_mas_d": [
+    "GF0104",
+    "GF0105",
+    "GF0204",
+    "GF0305",
+    "GF0408",
+    "GF0505",
+    "GF0605",
+    "GF0705",
+    "GF0805",
+    "GF0907",
+    "GF1008"
+  ],
+  "originales_sha256": {
+    "data/raw/cofog_v1/eurostat/eurostat_gov_10a_exp_ES_S13_TE_MIO_EUR.json": "0f14bbc2b8f1dcd15ba1fcde4cc61736e55e313f01f78a858b33afe913c0bf1f",
+    "data/raw/cofog_v1/eurostat/eurostat_gov_10a_exp_ES_S13_D1_MIO_EUR.json": "d5f4701e7a04861f3355469764cff546a601e732cf1699507144708f08f40a76",
+    "data/raw/cofog_v1/eurostat/eurostat_gov_10a_exp_ES_S13_P2_MIO_EUR.json": "84ee858d93baedf9bc5b1647945f7bf259831a701ba0642a1acd37cfad0bced1",
+    "data/raw/cofog_v1/eurostat/eurostat_gov_10a_exp_ES_S13_D632_MIO_EUR.json": "ea7c9a6b5d2f0793eb66abed7bd09ddf498e2eb641f3294cf9da93da5c12616f",
+    "data/raw/cofog_v1/eurostat/eurostat_gov_10a_exp_ES_S13_P5_MIO_EUR.json": "eff57a9f927651033b34573c0e3b21d4279ee773d02ca0256a62cf65a31b0eb1"
+  },
+  "total_por_anio_meur": {
+    "2022": {
+      "g": 271781.0,
+      "ig": 38140.0,
+      "te": 637117.0
+    },
+    "2023": {
+      "g": 290176.0,
+      "ig": 44115.0,
+      "te": 680225.0
+    },
+    "2024": {
+      "g": 304710.0,
+      "ig": 43322.0,
+      "te": 725001.0
+    }
+  },
+  "partidas": {
+    "defensa": {
+      "s_g": 0.7563412949072247,
+      "s_ig": 0.24365870509277537,
+      "gasto_bienes_servicios_inversion_pct_pib": 0.7999559611357022,
+      "gasto_total_pct_pib": 0.8458089263775281,
+      "por_anio_meur": {
+        "2022": {
+          "g": 9873.0,
+          "ig": 4648.0,
+          "te": 14916.0
+        },
+        "2023": {
+          "g": 10385.0,
+          "ig": 2834.0,
+          "te": 13400.0
+        },
+        "2024": {
+          "g": 10395.0,
+          "ig": 2393.0,
+          "te": 13521.0
+        }
+      }
+    },
+    "sanidad": {
+      "s_g": 0.9703360631360574,
+      "s_ig": 0.02966393686394267,
+      "gasto_bienes_servicios_inversion_pct_pib": 6.012305859921381,
+      "gasto_total_pct_pib": 6.144735228839451,
+      "por_anio_meur": {
+        "2022": {
+          "g": 84534.0,
+          "ig": 2969.0,
+          "te": 89523.0
+        },
+        "2023": {
+          "g": 89217.0,
+          "ig": 2890.0,
+          "te": 94230.0
+        },
+        "2024": {
+          "g": 93792.0,
+          "ig": 2320.0,
+          "te": 98229.0
+        }
+      }
+    },
+    "educacion": {
+      "s_g": 0.9590577255964476,
+      "s_ig": 0.040942274403552345,
+      "gasto_bienes_servicios_inversion_pct_pib": 3.8018551371585425,
+      "gasto_total_pct_pib": 4.032621288286913,
+      "por_anio_meur": {
+        "2022": {
+          "g": 52255.0,
+          "ig": 1966.0,
+          "te": 57602.0
+        },
+        "2023": {
+          "g": 55172.0,
+          "ig": 2562.0,
+          "te": 61209.0
+        },
+        "2024": {
+          "g": 58232.0,
+          "ig": 2544.0,
+          "te": 64465.0
+        }
+      }
+    },
+    "i_mas_d": {
+      "s_g": 0.4580609360639533,
+      "s_ig": 0.5419390639360466,
+      "gasto_bienes_servicios_inversion_pct_pib": 1.3047139100255976,
+      "gasto_total_pct_pib": 1.388225108658391,
+      "por_anio_meur": {
+        "2022": {
+          "g": 8092.0,
+          "ig": 9242.0,
+          "te": 18444.0
+        },
+        "2023": {
+          "g": 8896.0,
+          "ig": 10580.0,
+          "te": 21065.0
+        },
+        "2024": {
+          "g": 9427.0,
+          "ig": 11430.0,
+          "te": 22192.0
+        }
+      }
+    },
+    "otras": {
+      "s_g": 0.8447046203287283,
+      "s_ig": 0.15529537967127172,
+      "gasto_bienes_servicios_inversion_pct_pib": 9.852382227315607,
+      "gasto_total_pct_pib": 32.94119560512152,
+      "por_anio_meur": {
+        "2022": {
+          "g": 117027.0,
+          "ig": 19315.0,
+          "te": 456632.0
+        },
+        "2023": {
+          "g": 126506.0,
+          "ig": 25249.0,
+          "te": 490321.0
+        },
+        "2024": {
+          "g": 132864.0,
+          "ig": 24635.0,
+          "te": 526594.0
+        }
+      }
+    }
+  }
+}

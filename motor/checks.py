@@ -33,7 +33,9 @@ def identity_results(record, previous, calibration, p) -> tuple[CheckResult, ...
                     + e.interest + e.other + e.extraordinary)
     employer_cost = (0.0 if record.contribution_measures is None
                      else record.contribution_measures.public_employer_meur)
-    income = (s.compensation + e.social_benefits - r.household_income_tax - r.social_contributions
+    employer = record.employer_incidence
+    # De las cotizaciones ingresadas, la parte que soportan las empresas no sale de los hogares.
+    income = (s.compensation + e.social_benefits - r.household_income_tax - (r.social_contributions - employer.total)
               + record.household_other_income + e.extraordinary + employer_cost)
     vat, corporate = record.vat_incidence, record.corporate_tax_incidence
     vat_total = record.policy["iva"] / 100.0 * s.pd * s.gdp
@@ -112,7 +114,9 @@ def identity_results(record, previous, calibration, p) -> tuple[CheckResult, ...
             check("ingresos_mei", mei_extra * item.mei_base_2025_meur * ratio * collected, m.mei_meur),
             check("ingresos_solidaridad", (quota - frozen) * mass * ratio * collected, m.solidarity_meur),
             # Dos caminos distintos: renta de los hogares (reglas 2025) e ingresos publicos por bases.
-            check("cotizaciones_sin_doble_conteo", r.social_contributions - m.total_meur, m.frozen_rules_meur),
+            check("cotizaciones_sin_doble_conteo", r.social_contributions - m.total_meur
+                  - (record.policy["cot_trab"] + record.policy["cot_emp"]) / 100.0 * s.pd * s.gdp,
+                  m.frozen_rules_meur),
         )
 
     employer_checks = ()
@@ -162,13 +166,19 @@ def identity_results(record, previous, calibration, p) -> tuple[CheckResult, ...
         check("iva_margenes", vat.firm_margins, margins),
         check("sociedades_incidencia_completa", corporate.household_owners + corporate.firms_retained,
               record.policy["is"] / 100.0 * s.pd * s.gdp),
-        check("pib_por_rentas", s.compensation + vat_total + record.business_surplus, n.gdp),
+        check("pib_por_rentas", s.compensation + employer.total + vat_total + record.business_surplus, n.gdp),
+        check("cuota_empresarial_no_trasladada", (1.0 - p["rho_emp"]) * record.policy["cot_emp"] / 100.0
+              * s.pd * s.gdp, employer.total),
+        check("cuota_empresarial_incidencia", employer.household_owners + employer.firms_retained
+              + employer.government_corporate_tax_offset, employer.total),
+        check("cotizaciones_hogares_y_empresas", record.social_contributions + employer.total,
+              r.social_contributions),
         check("renta_no_salarial_hogares", other_income, record.household_other_income),
         check("descomposicion_deuda", debt_decomposition, s.debt_ratio_pct - previous.debt_ratio_pct, 1e-6),
         check("indicador_ahorro", 100.0 * (1.0 - consumption_nominal / record.disposable_income),
               s.saving_indicator_pct, fine),
-        check("capital_publico", (1.0 - p["delta_g"]) * previous.public_capital + v.government_investment,
-              s.public_capital),
+        check("capital_publico", (1.0 - p["delta_g"]) * previous.public_capital + v.government_investment
+              - (1.0 - p["theta_ig"]) * record.policy["ig"] / 100.0 * s.potential, s.public_capital),
         check("capital_publico_referencia", (1.0 - p["delta_g"]) * previous.public_capital_reference
               + calibration.spending.government_investment * s.potential, s.public_capital_reference),
         check("capital_privado", (1.0 - p["delta_p"]) * previous.private_capital + v.private_investment,

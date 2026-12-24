@@ -2,11 +2,11 @@
  "schema": "perfil_v2",
  "partido_id": "pp",
  "nombre": "PP",
- "estado": "extraido_sin_segunda_revision",
+ "estado": "extraido_con_segunda_revision_no_independiente",
  "areas": {
   "iva": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-148a",
@@ -73,8 +73,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -150,8 +150,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -227,8 +227,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -284,8 +284,8 @@
       "importe_meur": null
      },
      "duracion": {
-      "tipo": "temporal",
-      "persistencia": "temporal",
+      "tipo": null,
+      "persistencia": "no_determinada",
       "inicio": null,
       "fin": null,
       "calendario": "Mientras persista la actual crisis de inflación y de poder adquisitivo"
@@ -304,8 +304,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -313,15 +313,15 @@
       "retardo.retardo_anios": "El texto no declara ningún retardo.",
       "costes": "El programa no presenta un coste o impacto fiscal utilizable de la medida; no se han buscado estimaciones E1-E3.",
       "evidencia.coste": "No hay ningún coste registrado.",
-      "duracion.inicio": "El texto no fija el año de inicio.",
-      "duracion.fin": "El texto la presenta como temporal sin fecha de fin."
+      "duracion.tipo": "El texto no permite saber si la medida es temporal o permanente.",
+      "duracion.inicio": "El texto no fija el año de inicio."
      }
     }
    ]
   },
   "irpf": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-108b",
@@ -384,8 +384,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -462,8 +462,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -535,8 +535,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -613,8 +613,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -686,8 +686,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -760,8 +760,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -834,8 +834,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -908,8 +908,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -982,8 +982,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1056,8 +1056,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1137,8 +1137,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1210,8 +1210,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1289,8 +1289,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1362,8 +1362,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1436,8 +1436,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1453,7 +1453,7 @@
   },
   "sociedades": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-181",
@@ -1516,8 +1516,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1590,8 +1590,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1607,7 +1607,7 @@
   },
   "cotizaciones": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-114c",
@@ -1670,8 +1670,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1749,8 +1749,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1823,8 +1823,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1905,8 +1905,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -1979,8 +1979,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2054,8 +2054,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2072,7 +2072,7 @@
   },
   "inversion_publica": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-002",
@@ -2135,8 +2135,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2210,8 +2210,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2286,8 +2286,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2361,8 +2361,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2437,8 +2437,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2516,8 +2516,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2591,8 +2591,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2666,8 +2666,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2741,8 +2741,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2816,8 +2816,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2895,8 +2895,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -2969,8 +2969,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3045,8 +3045,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3120,8 +3120,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3199,8 +3199,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3273,8 +3273,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3292,7 +3292,7 @@
   },
   "gasto_publico": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-001",
@@ -3355,8 +3355,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3431,8 +3431,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3507,8 +3507,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3583,8 +3583,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3659,8 +3659,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3734,8 +3734,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3810,8 +3810,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3886,8 +3886,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -3961,8 +3961,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4037,8 +4037,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4113,8 +4113,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4189,8 +4189,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4264,8 +4264,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4339,8 +4339,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4414,8 +4414,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4490,8 +4490,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4570,8 +4570,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4644,8 +4644,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4720,8 +4720,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4796,8 +4796,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4871,8 +4871,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -4946,8 +4946,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5021,8 +5021,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5097,8 +5097,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5173,8 +5173,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5249,8 +5249,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5328,8 +5328,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5398,8 +5398,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5414,6 +5414,81 @@
       "costes": "El programa no presenta un coste o impacto fiscal utilizable de la medida; no se han buscado estimaciones E1-E3.",
       "evidencia.coste": "No hay ningún coste registrado.",
       "evidencia.mecanismo": "No hay mecanismo modelado para esta medida.",
+      "duracion.tipo": "El texto no permite saber si la medida es temporal o permanente.",
+      "duracion.inicio": "El texto no fija el año de inicio."
+     }
+    },
+    {
+     "policy_id": "pp-131",
+     "grupo_id": null,
+     "titulo": "IMPEDIREMOS LOS HOMENAJES A ETARRAS Y LA POLÍTICA PENITENCIARIA EXIGIRÁ COLABORAR CON LA JUSTICIA",
+     "estado": "propuesta",
+     "tipo_evidencia": "programa",
+     "concrecion": "directional_commitment",
+     "fuente": {
+      "documento_id": "pp_programa_2026",
+      "documento_sha256": "ae0c35d7ef3faf540acaa79d47abbe3ae2bf56a3a755c4e78a8f5bf3ea49789c",
+      "url": "https://programaelectoralpp.com/programa-electoral.pdf",
+      "fecha_documento": null,
+      "pagina_pdf": 37,
+      "pagina_impresa": 37,
+      "apartado": "3.4 RECUPERAR LO QUE COMPARTIMOS · punto 131 (el punto ocupa las páginas 37-38)",
+      "texto_literal": "IMPEDIREMOS LOS HOMENAJES A ETARRAS Y LA POLÍTICA PENITENCIARIA EXIGIRÁ COLABORAR CON LA JUSTICIA. Haremos efectiva la prohibición de los homenajes a terroristas y haremos responsable a la autoridad que los permita o financie. Además, reforzaremos la exigencia de colaboración con la Justicia para acceder a los beneficios penitenciarios: no habrá tercer grado ni libertad condicional para los condenados por terrorismo sin arrepentimiento veraz y sin una colaboración efectiva y verificable con la Justicia para esclarecer los asesinatos aún sin resolver. Daremos a la Audiencia Nacional, a la Policía Nacional y a la Guardia Civil los medios para revisar todos los casos, uno por uno."
+     },
+     "gobierno_responsable": null,
+     "vigencia": null,
+     "representabilidad": {
+      "nivel": "no_representable",
+      "estado_protocolo": "excluida_sin_cifra"
+     },
+     "instrumento": {
+      "motor": "g",
+      "descripcion": "Consumo público"
+     },
+     "magnitud": null,
+     "evidencia": {
+      "propuesta": "partido",
+      "coste": null,
+      "mecanismo": "hipotesis"
+     },
+     "costes": [],
+     "financiacion": {
+      "estado": "sin_identificar",
+      "estado_protocolo": "no_especificada",
+      "texto": null,
+      "importe_meur": null
+     },
+     "duracion": {
+      "tipo": null,
+      "persistencia": "no_determinada",
+      "inicio": null,
+      "fin": null,
+      "calendario": null
+     },
+     "retardo": {
+      "inicio_aplicacion": null,
+      "retardo_anios": null,
+      "descripcion": null
+     },
+     "mecanismo": "Instrumento g del motor 0.8.3: consumo público como demanda; sin efecto de oferta ni de calidad.",
+     "efectos_no_representados": [
+      "Efecto no evaluado: la medida completa queda fuera de la simulación. No equivale a efecto cero."
+     ],
+     "motivo_exclusion": "Hay palanca, pero el programa no da una cifra utilizable como efecto estático incremental; no se han buscado estimaciones E1-E3.",
+     "cuantificacion": null,
+     "revision": {
+      "extraida_por": "Claude Code (sesión del proyecto)",
+      "fecha_extraccion": "2026-11-29",
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
+     },
+     "motivos_null": {
+      "fuente.fecha_documento": "El programa no declara fecha de publicación.",
+      "retardo.inicio_aplicacion": "El texto no fija el año de inicio de la aplicación.",
+      "retardo.retardo_anios": "El texto no declara ningún retardo.",
+      "magnitud": "No se registra una cuantía de la medida en el texto citado.",
+      "costes": "El programa no presenta un coste o impacto fiscal utilizable de la medida; no se han buscado estimaciones E1-E3.",
+      "evidencia.coste": "No hay ningún coste registrado.",
       "duracion.tipo": "El texto no permite saber si la medida es temporal o permanente.",
       "duracion.inicio": "El texto no fija el año de inicio."
      }
@@ -5479,8 +5554,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5555,8 +5630,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5631,8 +5706,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5707,8 +5782,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5783,8 +5858,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5859,8 +5934,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5935,8 +6010,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -5953,7 +6028,7 @@
   },
   "pensiones": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-018",
@@ -6016,8 +6091,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6091,8 +6166,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6167,8 +6242,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6243,8 +6318,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6262,12 +6337,12 @@
   },
   "salario_minimo": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026: no_especificado en esta área. No implica oposición. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026: no_especificado en esta área. No implica oposición. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": []
   },
   "empleo": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-161a",
@@ -6330,8 +6405,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6406,8 +6481,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6482,8 +6557,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6558,8 +6633,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6634,8 +6709,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6710,8 +6785,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6729,7 +6804,7 @@
   },
   "vivienda": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-144a",
@@ -6796,8 +6871,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6871,8 +6946,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -6946,8 +7021,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7022,8 +7097,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7098,8 +7173,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7174,8 +7249,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7250,8 +7325,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7326,8 +7401,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7402,8 +7477,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7482,8 +7557,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7561,8 +7636,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7578,7 +7653,7 @@
   },
   "energia": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-228",
@@ -7641,8 +7716,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7716,8 +7791,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7792,8 +7867,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7868,8 +7943,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -7944,8 +8019,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8019,8 +8094,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8038,7 +8113,7 @@
   },
   "defensa": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-052",
@@ -8101,8 +8176,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8176,8 +8251,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8251,8 +8326,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8327,8 +8402,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8403,8 +8478,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8479,8 +8554,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8498,7 +8573,7 @@
   },
   "otros_impuestos": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-011",
@@ -8561,8 +8636,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8636,8 +8711,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8711,8 +8786,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8787,8 +8862,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8862,8 +8937,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -8938,8 +9013,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9018,8 +9093,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9093,8 +9168,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9168,8 +9243,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9244,8 +9319,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9319,8 +9394,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9398,8 +9473,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9473,8 +9548,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9549,8 +9624,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9625,8 +9700,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9704,8 +9779,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9721,7 +9796,7 @@
   },
   "sanidad": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-093",
@@ -9784,8 +9859,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9860,8 +9935,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -9939,8 +10014,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10013,8 +10088,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10088,8 +10163,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10164,8 +10239,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10239,8 +10314,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10312,8 +10387,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10388,8 +10463,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10464,8 +10539,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10539,8 +10614,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10556,7 +10631,7 @@
   },
   "educacion": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-095",
@@ -10619,8 +10694,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10695,8 +10770,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10771,8 +10846,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10850,8 +10925,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10924,8 +10999,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -10999,8 +11074,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11074,8 +11149,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11150,8 +11225,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11226,8 +11301,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11302,8 +11377,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11378,8 +11453,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11453,8 +11528,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11529,8 +11604,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11599,8 +11674,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11623,7 +11698,7 @@
   },
   "proteccion_social": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-010",
@@ -11686,8 +11761,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11762,8 +11837,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11838,8 +11913,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11914,8 +11989,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -11989,8 +12064,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12065,8 +12140,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12145,8 +12220,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12220,8 +12295,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12296,8 +12371,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12376,8 +12451,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12451,8 +12526,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12527,8 +12602,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12546,7 +12621,7 @@
   },
   "demografia_familia": {
    "estado": "revisada",
-   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión pendiente.",
+   "nota_de_revision": "Programa completo leído el 29-11-2026. Segunda revisión el 24-12-2026, no independiente.",
    "medidas": [
     {
      "policy_id": "pp-159a",
@@ -12609,8 +12684,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12685,8 +12760,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12761,8 +12836,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",
@@ -12837,8 +12912,8 @@
      "revision": {
       "extraida_por": "Claude Code (sesión del proyecto)",
       "fecha_extraccion": "2026-11-29",
-      "verificada_por": null,
-      "fecha_verificacion": null
+      "verificada_por": "Claude Code (segunda revisión propia, no independiente)",
+      "fecha_verificacion": "2026-12-24"
      },
      "motivos_null": {
       "fuente.fecha_documento": "El programa no declara fecha de publicación.",

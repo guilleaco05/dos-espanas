@@ -87,7 +87,9 @@ R|72>70
 91|smi|d|sal
 92|smi|e|sal
 93|pro|e|tra
-X|cons|94,95,96,97
+X|cons|94,95
+96|gas|d|mix
+97|oim|e|imp
 98a|pen|d|pen|[::con estándares de ingresos del conjunto de la sociedad.]
 98b|cot|d|cot|[Consolidar el refuerzo de ingresos::refuercen también la financiación de la Seguridad Social.]
 98c|cot|e|cot|[Acelerar el despliegue::]
@@ -307,7 +309,8 @@ X|ins|362,363,364
 R|365>100
 R|366>37
 X|civ|367,368,369,370
-X|ins|371,372,373,374,375,376
+X|ins|371-375
+376|gas|d|mix
 R|377>118
 378|edu|d|mix
 R|379>143
@@ -332,7 +335,9 @@ X|cul|420,421,422,423,424
 X|sec|426,427,430,431
 428|gas|d|g
 429|gas|d|g
-X|jus|432,435,436
+X|jus|432
+435|gas|e|tra
+X|jus|436
 433|gas|e|mix
 434|gas|d|g
 X|adm|437,439,440,441,442
@@ -352,7 +357,8 @@ X|ext|456,460,461,462,463,464,465,466,467,468,469,470,471,472,473
 474|oim|d|int
 X|ext|475,476,477,478,479,480,481,483
 482|def|d|int
-X|cul|484,485,486,487
+X|cul|484-486
+487|edu|d|tra
 X|ext|488,489,490
 491|gas|d|g
 X|ins|492

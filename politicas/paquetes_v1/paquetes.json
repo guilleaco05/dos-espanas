@@ -1,0 +1,53 @@
+{
+ "id": "paquetes_v1",
+ "protocolo": "protocolo-1.3",
+ "version_motor": "0.10.0",
+ "fecha": "2026-12-24",
+ "estado": "experimental_no_validado",
+ "correspondencia": {"A": "pp", "B": "psoe"},
+ "nota": "Registro externo: el motor solo recibe instrumentos. A y B van en orden alfabetico e invertirlos intercambia exactamente los resultados.",
+ "paquetes": {
+  "pp": {
+   "central": [],
+   "sensibilidad": [
+    {
+     "ficha": "pp-180",
+     "cifra": "C03",
+     "nivel": "E3",
+     "representabilidad": "parcial",
+     "instrumento": "iva",
+     "forma": "parametrico",
+     "signo": -1,
+     "importe_meur": 1703,
+     "anio_cifra": 2023,
+     "pib_anio_cifra_meur": 1496277,
+     "fuente_pib": "data/processed/core_v2/core_annual_long.csv, gdp_nominal_meur 2023",
+     "inicio": 2027,
+     "lecturas_duracion": {"temporal": 2030, "permanente": null},
+     "justificacion": "Misma accion (rebaja al 0 % del IVA de alimentos basicos) medida por la AEAT para 2023, incluyendo ademas aceites y pastas del 10 % al 5 %.",
+     "base_de_la_cifra": "Recaudacion en caja de 2023. La rebaja empezo el 1 de enero y el IVA se ingresa con desfase, asi que probablemente recoge menos de un anio completo (inferencia propia).",
+     "excluido": "Carne, pescado y conservas, que la propuesta incluye y la cifra no. La magnitud es por eso una cota inferior en esa parte."
+    }
+   ]
+  },
+  "psoe": {
+   "central": [],
+   "sensibilidad": [
+    {
+     "ficha": "psoe-032",
+     "cifra": "C02",
+     "nivel": "E3",
+     "representabilidad": "parcial",
+     "instrumento": "ig",
+     "forma": "importe_fijo",
+     "signo": 1,
+     "importes_meur": {"2027": 185, "2028": 336, "2029": 550, "2030": 353, "2031": 205},
+     "naturaleza": "Clasificacion propia como formacion bruta de capital: el programa y el plan la llaman inversion, y reparar firmes suele alargar la vida del activo, pero ninguno lo acredita segun SEC 2010. theta_ig = 0 es la sensibilidad.",
+     "justificacion": "Plan del Ministerio de Transportes de la misma actuacion (1.629 millones, 5.000 km). No es memoria de impacto ni presupuesto aprobado.",
+     "excluido": "Conservacion ordinaria, modernizacion y seguridad del resto del punto 32."
+    }
+   ]
+  }
+ },
+ "lecturas_alternativas": {"psoe-032_como_central": {"promueve": ["psoe-032"]}, "base_sin_deflactar": {"nota": "La base no deflacta el IRPF en ninguna de las dos economias y deflactarlo pasa a ser una medida del PP. La cifra es la suma acumulada de los incrementos anuales de C01 desde 2027, tratada como E1.", "capa_comun": [{"ficha": "base-sin-deflactar", "cifra": "C01", "instrumento": "irpf", "forma": "acumulado_pct_senda", "signo": 1, "importes_meur": {"2027": 1900, "2028": 4000, "2029": 6100, "2030": 8300, "2031": 10500}, "financiacion": "F0"}], "anade": {"pp": [{"ficha": "pp-178", "cifra": "C01", "instrumento": "irpf", "forma": "acumulado_pct_senda", "signo": -1, "importes_meur": {"2027": 1900, "2028": 4000, "2029": 6100, "2030": 8300, "2031": 10500}, "congela_b1": 2030}]}}}
+}

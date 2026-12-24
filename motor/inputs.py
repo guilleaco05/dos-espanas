@@ -71,7 +71,8 @@ class ModelParameters:
 
 
 #: Limites duros (no el rango de sensibilidad): fuera de ellos las ecuaciones pierden sentido.
-_UNIT_INTERVAL = ("iota", "omega", "chi", "mu", "kappa", "delta_g", "delta_p", "c_y", "lambda_x", "lambda_m")
+_UNIT_INTERVAL = ("iota", "omega", "chi", "mu", "kappa", "delta_g", "delta_p", "c_y", "lambda_x", "lambda_m",
+                  "theta_ig", "rho_emp")
 _NON_NEGATIVE = ("beta_u", "alpha_g", "alpha_p", "eps_l", "iota_cit", "iota_cf", "iota_y", "iota_r", "c_s",
                  "gamma_u", "phi", "psi", "sigma_d", "theta_ben", "eps_uw", "eps_xd", "eta_x", "eps_md", "eta_m",
                  "import_rel_g", "import_rel_i", "import_rel_x", "elas_lr",
@@ -113,6 +114,18 @@ def _disabled_adjustment(specs: Mapping[str, ParameterSpec]) -> dict[str, Parame
     return added
 
 
+def _theta_ig() -> ParameterSpec:
+    """Fraccion de la inversion publica DECIDIDA que suma capital productivo. 1 = motor 0.8.3."""
+    basis = "Hipotesis sin evidencia; una decision de ig se presenta como rango entre 1 y 0"
+    return ParameterSpec(Parameter("theta_ig", 1.0, "fraccion", ParameterKind.HYPOTHESIS, basis), 0.0, 1.0)
+
+
+def _rho_emp() -> ParameterSpec:
+    """Parte de la cuota empresarial DECIDIDA que acaba soportando el trabajador."""
+    basis = "Hipotesis sin evidencia; una decision de cot_emp se presenta como rango entre 1 y 0"
+    return ParameterSpec(Parameter("rho_emp", 1.0, "fraccion", ParameterKind.HYPOTHESIS, basis), 0.0, 1.0)
+
+
 def load_parameters(path: Path = DEFAULT_PARAMETERS) -> ModelParameters:
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     specs = {}
@@ -123,6 +136,8 @@ def load_parameters(path: Path = DEFAULT_PARAMETERS) -> ModelParameters:
             require_number(item["range"][0], f"{name}.range"), require_number(item["range"][1], f"{name}.range"))
     if data["id"] in SINGLE_ELASTICITY_SETS and not set(specs) & {*_LONG_RUN, *_SPEEDS}:
         specs.update(_disabled_adjustment(specs))
+    specs.setdefault("theta_ig", _theta_ig())
+    specs.setdefault("rho_emp", _rho_emp())
     return validate_parameters(ModelParameters(data["id"], MappingProxyType(specs)))
 
 
@@ -341,15 +356,23 @@ class Instrument:
     maximum: float
     lags: tuple[float, ...]  # lambda para t, t+1, t+2
     description: str
+    #: Guarda tecnica: entre el limite validado y ella solo se entra declarando la extrapolacion.
+    guard_minimum: float
+    guard_maximum: float
+
+    def limits(self, extrapolate: bool) -> tuple[float, float]:
+        return (self.guard_minimum, self.guard_maximum) if extrapolate else (self.minimum, self.maximum)
 
 
-#: spec 5.2. z es la desviacion frente al statu quo de 2025, en pp.
+#: spec 5.2. z es la desviacion frente al statu quo de 2025, en pp. Guardas: docs/DISENO_FASE_3.md §5.
 INSTRUMENTS: Mapping[str, Instrument] = MappingProxyType({
-    "iva": Instrument(-2.0, 2.0, (1.0,), "recaudacion ex ante IVA, pp PIB_d"),
-    "irpf": Instrument(-3.0, 3.0, (1.0,), "recaudacion ex ante IRPF, pp PIB_d"),
-    "is": Instrument(-1.5, 1.5, (0.5, 0.5), "recaudacion ex ante Sociedades, pp PIB_d"),
-    "g": Instrument(-2.0, 2.0, (0.8, 0.2), "consumo publico, pp del potencial"),
-    "ig": Instrument(-1.5, 2.0, (0.4, 0.4, 0.2), "inversion publica, pp del potencial"),
+    "iva": Instrument(-2.0, 2.0, (1.0,), "recaudacion ex ante IVA, pp PIB_d", -6.77, 10.0),
+    "irpf": Instrument(-3.0, 3.0, (1.0,), "recaudacion ex ante IRPF, pp PIB_d", -9.55, 10.0),
+    "is": Instrument(-1.5, 1.5, (0.5, 0.5), "recaudacion ex ante Sociedades, pp PIB_d", -3.17, 10.0),
+    "g": Instrument(-2.0, 2.0, (0.8, 0.2), "consumo publico, pp del potencial", -10.0, 10.0),
+    "cot_trab": Instrument(-2.0, 2.0, (1.0,), "cuotas de trabajadores y autonomos, pp PIB_d", -2.2, 10.0),
+    "cot_emp": Instrument(-2.0, 2.0, (1.0,), "cuotas de empleadores privados, pp PIB_d", -8.5, 10.0),
+    "ig": Instrument(-1.5, 2.0, (0.4, 0.4, 0.2), "inversion publica, pp del potencial", -2.99, 10.0),
 })
 
 
@@ -361,15 +384,17 @@ class PolicyChange:
     period: str
     value: float
     duration: int | None = None
+    #: Admite niveles hasta la guarda tecnica. Los paquetes de programas no lo usan.
+    extrapolate: bool = False
 
     def __post_init__(self) -> None:
         if self.instrument not in INSTRUMENTS:
             raise ValidationError(f"instrumento desconocido: {self.instrument!r}")
         object.__setattr__(self, "period", str(self.period))
         value = require_number(self.value, f"politica.{self.instrument}")
-        limits = INSTRUMENTS[self.instrument]
-        if not limits.minimum <= value <= limits.maximum:
-            raise ValidationError(f"{self.instrument}={value}: fuera de [{limits.minimum}, {limits.maximum}]")
+        low, high = INSTRUMENTS[self.instrument].limits(self.extrapolate)
+        if not low <= value <= high:
+            raise ValidationError(f"{self.instrument}={value}: fuera de [{low}, {high}]")
         if self.duration is not None and self.duration < 1:
             raise ValidationError("duration debe ser al menos 1")
 
