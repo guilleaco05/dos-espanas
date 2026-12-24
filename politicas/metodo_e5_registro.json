@@ -1,0 +1,27 @@
+{
+  "id": "metodo_e5_registro",
+  "nota": "Huellas SHA-256 con finales de línea LF. Registro local sin sello externo: permite comprobar el contenido, no demuestra la fecha ante terceros.",
+  "version": "metodo-e5-1",
+  "estado": "reglas_fijadas",
+  "metodo": {
+    "fichero": "docs/METODO_E5.md",
+    "sha256_lf": "0dcbd96f7d9e47dfa1c8ff086865b51e3e81192f96ca7437f3cdc3173127e7f3"
+  },
+  "codigo": null,
+  "datos": null,
+  "bandas": null,
+  "revision": {
+    "revisor": "Codex",
+    "fecha": "2026-12-24",
+    "informe": "docs/revisiones/codex_2026-12-24/metodo_e5.md",
+    "hallazgos": {
+      "P0": 2,
+      "P1": 4
+    },
+    "estado": "corregidos, sin segunda pasada"
+  },
+  "aprobacion": "Delegada por el responsable el 24-12-2026 antes de ver el método (ejecución continua de los bloques 8 a 21). Pendiente de su revisión.",
+  "registrado_utc": "2026-12-24T11:45:00Z",
+  "medidas_asignadas_al_registrar": false,
+  "errores_de_retrocalculo_calculados_al_registrar": false
+}
