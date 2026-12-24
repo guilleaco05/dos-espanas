@@ -1,0 +1,16 @@
+{
+  "version": "instrumento-cot-1",
+  "estado": "sellado",
+  "registrado_utc": "2026-12-24",
+  "diseno": {
+    "fichero": "docs/DISENO_COTIZACIONES.md",
+    "sha256_lf": "3b0f0afdd30cf8d49af5b6f0820eef553a39893643898c51f358b8797b374e1e"
+  },
+  "revision": {
+    "informe": "docs/revisiones/cotizaciones_2026-12-24.md",
+    "sha256_lf": "97a4b438279e0c714da7abe9f939bfbce108ebff3d28553ad5968373804d1722"
+  },
+  "aprobacion": "Delegada por el responsable el 24-12-2026 antes de ver el diseño (ejecución continua de los bloques 8 a 21; revisión por un agente Opus en lugar de la parada). Pendiente de su revisión.",
+  "medidas_asignadas_al_sellar": false,
+  "etiqueta": "instrumento-cotizaciones"
+}
