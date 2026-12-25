@@ -1,5 +1,7 @@
 # Diccionario de indicadores P0.1
 
+> **Aviso (24-12-2026): documento histórico.** Solo define los indicadores del baseline inicial. Los que emite el motor y sus unidades están en `motor/outputs.py` (`UNITS`).
+
 **Versión:** 0.1 · **Corte documental:** 27-11-2026 · **Ámbito base:** España, salvo indicación.  
 Este diccionario cataloga variables para investigación y construcción posterior del baseline; no contiene una serie transformada ni valores estimados. Las URL exactas, identificadores de serie, formato de acceso, cobertura localizada y estado de verificación están en [`data/source_registry.json`](../data/source_registry.json). `null` significa que el identificador de tabla o fichero binario todavía no se ha confirmado y no debe inferirse.
 

@@ -1,5 +1,7 @@
 # P0.2 — Inventario del núcleo de datos
 
+> **Aviso (24-12-2026): documento histórico.** No recoge los derivados posteriores (`exterior_v1`, `demografia_v1`, `pensiones_v1`, `ingresos_pensiones_v1`, `cohortes_v1` y `v2`, `pib_nominal_v1`). Las fichas de programas ya existen.
+
 **Fecha:** 28-11-2026 (usos revisados en P0.2.1; datos sin cambios) · **Estado:** núcleo suficiente para el núcleo contable. Vivienda y pensiones quedan fuera del MVP inicial ([especificación](P0_2_MVP_MODEL_SPEC.md)).
 
 ## 1. Qué usar

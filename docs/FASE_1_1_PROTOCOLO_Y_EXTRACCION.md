@@ -1,6 +1,8 @@
 # Fase 1.1 — Protocolo 1.1 y extracción de programas
 
-Fecha: 29-11-2026. **Estado: extracción completa, con la segunda revisión pendiente.** Resultados en la [comparación documental](COMPARACION_DOCUMENTAL_29N.md). No se ha ejecutado ninguna simulación partidista ni consultado resultados electorales.
+> **Aviso (24-12-2026): documento histórico.** El protocolo vigente es el 1.2. Reconstruir las fichas depende de la versión de `pdftotext`: con poppler 26.09.0 la prueba se omite y `CitasReales` comprueba las citas.
+
+Fecha: 29-11-2026. **Estado: extracción completa.** (La segunda revisión, no independiente, es del 24-12-2026: [nota](revisiones/fichas_2026-12-24.md); las cifras de esta página son las del 29-11.) Resultados en la [comparación documental](COMPARACION_DOCUMENTAL_29N.md). No se ha ejecutado ninguna simulación partidista ni consultado resultados electorales.
 
 ## 1. Estado de los entregables
 
@@ -8,7 +10,7 @@ Fecha: 29-11-2026. **Estado: extracción completa, con la segunda revisión pend
 |---|---|
 | Protocolo 1.1 | Hecho y registrado antes de descargar los programas |
 | Programas archivados y verificados | Hecho: 2 de 2 |
-| Fichas de ambos partidos | Hecho: PSOE 302, PP 168; sin segunda revisión |
+| Fichas de ambos partidos | Hecho: PSOE 302, PP 168 (307 y 169 tras la revisión del 24-12) |
 | Catálogo actualizado | Áreas ampliadas; describe las palancas del motor, no el contenido de los programas |
 | Comparación documental | Hecha, con 42 grupos de medidas comunes |
 | Medidas que requieren ampliar el motor | Hecho: PSOE 156, PP 73 |
@@ -17,7 +19,7 @@ El protocolo (apartado 1) no permitía empezar con un solo programa. Una vez arc
 
 ## 2. Protocolo 1.1
 
-[Protocolo vigente](PROTOCOLO_COMPARACION_POLITICA.md) · [1.0 conservada](historico/PROTOCOLO_COMPARACION_POLITICA_1.0.md) · [registro](../politicas/protocolo_registro.json)
+[Protocolo 1.1](historico/PROTOCOLO_COMPARACION_POLITICA_1.1.md) · [1.0 conservada](historico/PROTOCOLO_COMPARACION_POLITICA_1.0.md) · [registro](../politicas/protocolo_registro.json)
 
 - **SHA-256 (finales de línea LF):** `3a3408aae7b3ba0baa9db475c9708878431a6d52807d576cf6e90d4609741ebd`
 - **Registrado:** 29-11-2026, 10:56:25 UTC. La primera descarga fue a las 10:56:32 UTC.

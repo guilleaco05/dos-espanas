@@ -1,5 +1,7 @@
 # Informe de carencias de datos P0.1
 
+> **Aviso (24-12-2026): documento histórico.** Varios bloques que lista como carencias ya tienen datos: sector exterior, demografía, pensiones, cohortes, ingresos legislados y PIB nominal.
+
 **Corte:** 27-11-2026 · **Estado:** no existe aún un baseline de 01-01-2027. Este informe no propone valores de sustitución.
 
 ## Carencias bloqueantes (P0)

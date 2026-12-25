@@ -1,5 +1,7 @@
 # P0.2 — Especificación del motor económico MVP
 
+> **Aviso (24-12-2026): documento histórico.** Describe el diseño inicial (brecha de producción, modo `prospectivo`), no el motor actual 0.8.3. El código está en `motor/` y los documentos de cada bloque describen sus ecuaciones.
+
 **Fecha:** 28-11-2026 · **Versión:** spec-0.2 · **Implementada solo la Fase 1** ([documentación](FASE_1_NUCLEO_CONTABLE.md)); el modelo económico no está implementado ni validado
 **Complementos:** [inventario de datos](P0_2_CORE_DATA_INVENTORY.md) · [decisiones pendientes](P0_2_DECISIONS_AND_OPEN_QUESTIONS.md) · [resolución de la auditoría](P0_2_1_GEMINI_AUDIT_RESOLUTION.md) · [versión 0.1](historico/P0_2_MVP_MODEL_SPEC_v0.1.md)
 

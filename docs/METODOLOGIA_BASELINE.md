@@ -1,5 +1,7 @@
 # Metodología para el baseline con fecha inicial 01-01-2027
 
+> **Aviso (24-12-2026): documento histórico.** Las capas, el manifiesto y el nowcast que describe no se implementaron. La referencia del núcleo es `data/processed/core_v2/`.
+
 ## 1. Objetivo y principio de corte
 
 El estado inicial representa lo conocido a las 23:59 del **27-11-2026**, no información publicada posteriormente ni una fotografía estadística artificial de 31-12-2026. El estado se congela con un manifiesto de fuentes, versiones y hashes. Las dos réplicas reciben exactamente el mismo manifiesto.

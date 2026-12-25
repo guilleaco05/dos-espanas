@@ -1,5 +1,7 @@
 # P0.2 — Decisiones y cuestiones abiertas
 
+> **Aviso (24-12-2026): documento histórico.** El estado que recoge está superado: las fases 1 y 2 están hechas y el repositorio tiene commits. El avance está en `REGISTRO_EJECUCION.md`.
+
 **Fecha:** 28-11-2026 (revisado en P0.2.1 y al cerrar la Fase 1) · Referencias: [especificación](P0_2_MVP_MODEL_SPEC.md) · [inventario](P0_2_CORE_DATA_INVENTORY.md) · [resolución de la auditoría](P0_2_1_GEMINI_AUDIT_RESOLUTION.md) · [versión anterior](historico/P0_2_DECISIONS_AND_OPEN_QUESTIONS_v0.1.md)
 
 ## 1. Decisiones

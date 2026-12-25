@@ -13,6 +13,10 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from comparacion.pib_nominal import load_path  # noqa: E402
+
 FOLDER = ROOT / "politicas" / "paquetes_v1"
 FAMILIAS = ("pib_y_demanda", "empleo_y_salarios", "precios", "cuentas_publicas", "sector_exterior")
 ALL, SOME = "canal_plausible", "desconocido"
@@ -81,6 +85,49 @@ def state_13(area: str, measure: dict, included: dict) -> str:
     return measure["representabilidad"]["estado_protocolo"] or "declaracion"
 
 
+YEARS = range(2027, 2032)
+
+
+def cost(component: dict, year: int, gdp: dict) -> float:
+    """Millones que empeoran el saldo ese año, sin efectos sobre la economía."""
+    if component["forma"] == "importe_fijo":
+        amount = component["importes_meur"].get(str(year), 0)
+    else:
+        amount = component["importe_meur"] / component["pib_anio_cifra_meur"] * float(gdp[year]["pib_nominal_meur"])
+    return amount * component["signo"] * (1 if component["instrumento"] in ("g", "ig") else -1)
+
+
+def balance(packages: dict) -> list[str]:
+    """Balance anual por paquete (protocolo, apartado 5). No simula."""
+    gdp = load_path()
+    out = ["", "## 3. Balance anual de financiación (paquete de sensibilidad)", "",
+           "Millones de euros. La financiación representada es 0 en los dos, así que el saldo sin financiación",
+           "identificada es el coste entero. **No es** el saldo de ningún programa: el paquete central no tiene coste ni",
+           "financiación representados, y nada se ha calculado con E5.", "",
+           "| Paquete | " + " | ".join(map(str, YEARS)) + " |", "|---|" + "---|" * len(YEARS)]
+    for party in ("psoe", "pp"):
+        for c in packages[party]["sensibilidad"]:
+            cells = [f"{cost(c, y, gdp):.0f}" for y in YEARS]
+            if c["forma"] == "parametrico" and c["lecturas_duracion"]["temporal"] < YEARS[-1]:
+                cells[-1] = f"0 o {cells[-1]}"
+            out.append(f"| {party.upper()}, `{c['ficha']}` | " + " | ".join(cells) + " |")
+    out += ["", "El coste de `pp-180` es su proporción del PIB de 2023 aplicada a la senda común; «0 o …» son las lecturas",
+            "temporal y permanente.", "", "| | PSOE | PP |", "|---|---|---|"]
+    found = {party: [m for _, m in measures(party)] for party in ("psoe", "pp")}
+    included = {p: {c["ficha"] for c in packages[p]["sensibilidad"]} for p in found}
+    rest = {p: [m for m in found[p] if m["policy_id"] not in included[p]] for p in found}
+    for label, keep in (("Medidas no representadas y sin ninguna cifra", lambda m: not m["costes"]),
+                        ("De ellas, de gasto (`g` o `ig`)",
+                         lambda m: not m["costes"] and (m["instrumento"] or {}).get("motor") in ("g", "ig"))):
+        out.append(f"| {label} | " + " | ".join(str(sum(map(keep, rest[p]))) for p in found) + " |")
+    out += ["", "Importes declarados por el propio partido (E4) y excluidos. No se suman: mezclan niveles, totales y",
+            "transferencias entre administraciones.", "", "| Ficha | Importe | Unidad |", "|---|---|---|"]
+    for p in found:
+        out += [f"| `{m['policy_id']}` | {c['importe']} | {c['unidad']} |"
+                for m in rest[p] for c in m["costes"]]
+    return out
+
+
 def build() -> dict[str, str]:
     packages = json.loads((FOLDER / "paquetes.json").read_text(encoding="utf-8"))["paquetes"]
     missing = blocks()
@@ -119,15 +166,8 @@ def build() -> dict[str, str]:
     for area in areas:
         report.append(f"| {area} | " + " | ".join(
             f"{sum(n for (a, _), n in tables[p].items() if a == area)} ({silent[p][area]})" for p in ("psoe", "pp")) + " |")
+    report += balance(packages)
     report += [
-        "", "## 3. Balance de financiación (paquete de sensibilidad)", "",
-        "| | PSOE | PP |", "|---|---|---|",
-        "| Coste representado | 1.629 millones de gasto, 2027-2031 (`psoe-032`) | 1.703 millones al año de ingreso menos (`pp-180`) |",
-        "| Financiación representada | 0 | 0 |",
-        "| Saldo representado sin financiación identificada | el coste entero | el coste entero |",
-        "| Importes E4 registrados y excluidos | 7 fichas (no se suman: ver la comparación documental) | ninguno |",
-        "| Medidas resueltas con E5 | 0 | 0 |", "",
-        "El paquete central no tiene coste ni financiación representados. Este saldo **no es** el saldo de ningún programa.",
         "", "## 4. Anexo de promesas fuera de la ventana de B1", "",
         "Ninguna promesa representada queda fuera: `psoe-032` promete 1.629 millones en cuatro años. El calendario del",
         "plan ministerial, que es el que se ejecuta, pone 205 de ellos en 2031, y B1 no los ejecuta; la batería repite",

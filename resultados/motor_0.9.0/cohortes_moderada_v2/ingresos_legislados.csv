@@ -1,0 +1,358 @@
+periodo,variable,valor,unidad,naturaleza
+2026,tipo_mei_pct,0.9,% de la base,legal
+2026,tipo_solidaridad_tramo_1_pct,1.15,% del exceso,legal
+2026,tipo_solidaridad_tramo_2_pct,1.25,% del exceso,legal
+2026,tipo_solidaridad_tramo_3_pct,1.46,% del exceso,legal
+2026,tope_maximo_mensual_eur,5101.2,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2026,tope_relativo_al_salario,1.008056153,"indice, 1 en 2025",simulado
+2026,base_mei_meur,642021.1414,M EUR,estimacion 2025 x remuneracion simulada
+2026,base_adicional_por_tope_meur,668.5735045,M EUR,estimacion (AEAT) sobre simulacion
+2026,cuota_solidaridad_total_meur,663.3514215,M EUR,estimacion (AEAT) sobre simulacion
+2026,incremento_mei_meur,642.0211414,M EUR sobre reglas 2025,simulado
+2026,incremento_solidaridad_meur,125.0384007,M EUR sobre reglas 2025,simulado
+2026,incremento_tope_seguridad_social_meur,195.2234633,M EUR sobre reglas 2025,simulado
+2026,incremento_tope_otras_cotizaciones_meur,53.15159361,M EUR sobre reglas 2025,simulado
+2026,incremento_total_meur,1015.434599,M EUR sobre reglas 2025,simulado
+2026,incremento_total_pct_pib,0.05853362251,% PIB,simulado
+2026,coste_aapp_empleadoras_meur,187.9279392,M EUR de gasto publico,estimacion
+2026,mejora_directa_saldo_meur,827.5066598,M EUR: incremento menos coste como empleadoras,simulado
+2027,tipo_mei_pct,1,% de la base,legal
+2027,tipo_solidaridad_tramo_1_pct,1.38,% del exceso,legal
+2027,tipo_solidaridad_tramo_2_pct,1.5,% del exceso,legal
+2027,tipo_solidaridad_tramo_3_pct,1.75,% del exceso,legal
+2027,tope_maximo_mensual_eur,5298.220582,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2027,tope_relativo_al_salario,1.017679448,"indice, 1 en 2025",simulado
+2027,base_mei_meur,664630.0269,M EUR,estimacion 2025 x remuneracion simulada
+2027,base_adicional_por_tope_meur,1499.710404,M EUR,estimacion (AEAT) sobre simulacion
+2027,cuota_solidaridad_total_meur,810.6375055,M EUR,estimacion (AEAT) sobre simulacion
+2027,incremento_mei_meur,1329.260054,M EUR sobre reglas 2025,simulado
+2027,incremento_solidaridad_meur,253.3676985,M EUR sobre reglas 2025,simulado
+2027,incremento_tope_seguridad_social_meur,439.4151485,M EUR sobre reglas 2025,simulado
+2027,incremento_tope_otras_cotizaciones_meur,119.2269772,M EUR sobre reglas 2025,simulado
+2027,incremento_total_meur,2141.269878,M EUR sobre reglas 2025,simulado
+2027,incremento_total_pct_pib,0.120088961,% PIB,simulado
+2027,coste_aapp_empleadoras_meur,394.7027391,M EUR de gasto publico,estimacion
+2027,mejora_directa_saldo_meur,1746.567139,M EUR: incremento menos coste como empleadoras,simulado
+2028,tipo_mei_pct,1.1,% de la base,legal
+2028,tipo_solidaridad_tramo_1_pct,1.6,% del exceso,legal
+2028,tipo_solidaridad_tramo_2_pct,1.75,% del exceso,legal
+2028,tipo_solidaridad_tramo_3_pct,2.04,% del exceso,legal
+2028,tope_maximo_mensual_eur,5473.180617,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2028,tope_relativo_al_salario,1.026718296,"indice, 1 en 2025",simulado
+2028,base_mei_meur,685517.5491,M EUR,estimacion 2025 x remuneracion simulada
+2028,base_adicional_por_tope_meur,2310.256251,M EUR,estimacion (AEAT) sobre simulacion
+2028,cuota_solidaridad_total_meur,960.0530371,M EUR,estimacion (AEAT) sobre simulacion
+2028,incremento_mei_meur,2056.552647,M EUR sobre reglas 2025,simulado
+2028,incremento_solidaridad_meur,385.2697489,M EUR sobre reglas 2025,simulado
+2028,incremento_tope_seguridad_social_meur,679.2153378,M EUR sobre reglas 2025,simulado
+2028,incremento_tope_otras_cotizaciones_meur,183.665372,M EUR sobre reglas 2025,simulado
+2028,incremento_total_meur,3304.703106,M EUR sobre reglas 2025,simulado
+2028,incremento_total_pct_pib,0.1803988381,% PIB,simulado
+2028,coste_aapp_empleadoras_meur,613.830171,M EUR de gasto publico,estimacion
+2028,mejora_directa_saldo_meur,2690.872935,M EUR: incremento menos coste como empleadoras,simulado
+2029,tipo_mei_pct,1.2,% de la base,legal
+2029,tipo_solidaridad_tramo_1_pct,1.83,% del exceso,legal
+2029,tipo_solidaridad_tramo_2_pct,2,% del exceso,legal
+2029,tipo_solidaridad_tramo_3_pct,2.33,% del exceso,legal
+2029,tope_maximo_mensual_eur,5633.987978,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2029,tope_relativo_al_salario,1.035223112,"indice, 1 en 2025",simulado
+2029,base_mei_meur,705664.944,M EUR,estimacion 2025 x remuneracion simulada
+2029,base_adicional_por_tope_meur,3100.856433,M EUR,estimacion (AEAT) sobre simulacion
+2029,cuota_solidaridad_total_meur,1113.809528,M EUR,estimacion (AEAT) sobre simulacion
+2029,incremento_mei_meur,2822.659776,M EUR sobre reglas 2025,simulado
+2029,incremento_solidaridad_meur,522.1333305,M EUR sobre reglas 2025,simulado
+2029,incremento_tope_seguridad_social_meur,914.7526478,M EUR sobre reglas 2025,simulado
+2029,incremento_tope_otras_cotizaciones_meur,246.5180864,M EUR sobre reglas 2025,simulado
+2029,incremento_total_meur,4506.063841,M EUR sobre reglas 2025,simulado
+2029,incremento_total_pct_pib,0.239649645,% PIB,simulado
+2029,coste_aapp_empleadoras_meur,833.9437047,M EUR de gasto publico,estimacion
+2029,mejora_directa_saldo_meur,3672.120136,M EUR: incremento menos coste como empleadoras,simulado
+2030,tipo_mei_pct,1.2,% de la base,legal
+2030,tipo_solidaridad_tramo_1_pct,2.06,% del exceso,legal
+2030,tipo_solidaridad_tramo_2_pct,2.25,% del exceso,legal
+2030,tipo_solidaridad_tramo_3_pct,2.63,% del exceso,legal
+2030,tope_maximo_mensual_eur,5783.676738,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2030,tope_relativo_al_salario,1.04297456,"indice, 1 en 2025",simulado
+2030,base_mei_meur,725146.2575,M EUR,estimacion 2025 x remuneracion simulada
+2030,base_adicional_por_tope_meur,3849.249949,M EUR,estimacion (AEAT) sobre simulacion
+2030,cuota_solidaridad_total_meur,1274.264317,M EUR,estimacion (AEAT) sobre simulacion
+2030,incremento_mei_meur,2900.58503,M EUR sobre reglas 2025,simulado
+2030,incremento_solidaridad_meur,666.253697,M EUR sobre reglas 2025,simulado
+2030,incremento_tope_seguridad_social_meur,1135.528735,M EUR sobre reglas 2025,simulado
+2030,incremento_tope_otras_cotizaciones_meur,306.0153709,M EUR sobre reglas 2025,simulado
+2030,incremento_total_meur,5008.382833,M EUR sobre reglas 2025,simulado
+2030,incremento_total_pct_pib,0.2595356775,% PIB,simulado
+2030,coste_aapp_empleadoras_meur,926.9086017,M EUR de gasto publico,estimacion
+2030,mejora_directa_saldo_meur,4081.474231,M EUR: incremento menos coste como empleadoras,simulado
+2031,tipo_mei_pct,1.2,% de la base,legal
+2031,tipo_solidaridad_tramo_1_pct,2.29,% del exceso,legal
+2031,tipo_solidaridad_tramo_2_pct,2.5,% del exceso,legal
+2031,tipo_solidaridad_tramo_3_pct,2.92,% del exceso,legal
+2031,tope_maximo_mensual_eur,5927.91006,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2031,tope_relativo_al_salario,1.049922442,"indice, 1 en 2025",simulado
+2031,base_mei_meur,744387.4639,M EUR,estimacion 2025 x remuneracion simulada
+2031,base_adicional_por_tope_meur,4549.8314,M EUR,estimacion (AEAT) sobre simulacion
+2031,cuota_solidaridad_total_meur,1436.955093,M EUR,estimacion (AEAT) sobre simulacion
+2031,incremento_mei_meur,2977.549856,M EUR sobre reglas 2025,simulado
+2031,incremento_solidaridad_meur,812.8113717,M EUR sobre reglas 2025,simulado
+2031,incremento_tope_seguridad_social_meur,1342.200263,M EUR sobre reglas 2025,simulado
+2031,incremento_tope_otras_cotizaciones_meur,361.7115963,M EUR sobre reglas 2025,simulado
+2031,incremento_total_meur,5494.273087,M EUR sobre reglas 2025,simulado
+2031,incremento_total_pct_pib,0.2773689509,% PIB,simulado
+2031,coste_aapp_empleadoras_meur,1016.833009,M EUR de gasto publico,estimacion
+2031,mejora_directa_saldo_meur,4477.440078,M EUR: incremento menos coste como empleadoras,simulado
+2032,tipo_mei_pct,1.2,% de la base,legal
+2032,tipo_solidaridad_tramo_1_pct,2.52,% del exceso,legal
+2032,tipo_solidaridad_tramo_2_pct,2.75,% del exceso,legal
+2032,tipo_solidaridad_tramo_3_pct,3.21,% del exceso,legal
+2032,tope_maximo_mensual_eur,6072.170982,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2032,tope_relativo_al_salario,1.056124422,"indice, 1 en 2025",simulado
+2032,base_mei_meur,763542.0173,M EUR,estimacion 2025 x remuneracion simulada
+2032,base_adicional_por_tope_meur,5205.740803,M EUR,estimacion (AEAT) sobre simulacion
+2032,cuota_solidaridad_total_meur,1605.062227,M EUR,estimacion (AEAT) sobre simulacion
+2032,incremento_mei_meur,3054.168069,M EUR sobre reglas 2025,simulado
+2032,incremento_solidaridad_meur,964.8580606,M EUR sobre reglas 2025,simulado
+2032,incremento_tope_seguridad_social_meur,1535.693537,M EUR sobre reglas 2025,simulado
+2032,incremento_tope_otras_cotizaciones_meur,413.8563938,M EUR sobre reglas 2025,simulado
+2032,incremento_total_meur,5968.57606,M EUR sobre reglas 2025,simulado
+2032,incremento_total_pct_pib,0.2934266811,% PIB,simulado
+2032,coste_aapp_empleadoras_meur,1104.612941,M EUR de gasto publico,estimacion
+2032,mejora_directa_saldo_meur,4863.963119,M EUR: incremento menos coste como empleadoras,simulado
+2033,tipo_mei_pct,1.2,% de la base,legal
+2033,tipo_solidaridad_tramo_1_pct,2.75,% del exceso,legal
+2033,tipo_solidaridad_tramo_2_pct,3,% del exceso,legal
+2033,tipo_solidaridad_tramo_3_pct,3.5,% del exceso,legal
+2033,tope_maximo_mensual_eur,6221.901223,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2033,tope_relativo_al_salario,1.061690127,"indice, 1 en 2025",simulado
+2033,base_mei_meur,782901.4321,M EUR,estimacion 2025 x remuneracion simulada
+2033,base_adicional_por_tope_meur,5826.204621,M EUR,estimacion (AEAT) sobre simulacion
+2033,cuota_solidaridad_total_meur,1779.324431,M EUR,estimacion (AEAT) sobre simulacion
+2033,incremento_mei_meur,3131.605729,M EUR sobre reglas 2025,simulado
+2033,incremento_solidaridad_meur,1122.88805,M EUR sobre reglas 2025,simulado
+2033,incremento_tope_seguridad_social_meur,1718.730363,M EUR sobre reglas 2025,simulado
+2033,incremento_tope_otras_cotizaciones_meur,463.1832674,M EUR sobre reglas 2025,simulado
+2033,incremento_total_meur,6436.407409,M EUR sobre reglas 2025,simulado
+2033,incremento_total_pct_pib,0.3079781765,% PIB,simulado
+2033,coste_aapp_empleadoras_meur,1191.19516,M EUR de gasto publico,estimacion
+2033,mejora_directa_saldo_meur,5245.212248,M EUR: incremento menos coste como empleadoras,simulado
+2034,tipo_mei_pct,1.2,% de la base,legal
+2034,tipo_solidaridad_tramo_1_pct,2.98,% del exceso,legal
+2034,tipo_solidaridad_tramo_2_pct,3.25,% del exceso,legal
+2034,tipo_solidaridad_tramo_3_pct,3.79,% del exceso,legal
+2034,tope_maximo_mensual_eur,6381.882332,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2034,tope_relativo_al_salario,1.066768951,"indice, 1 en 2025",simulado
+2034,base_mei_meur,802771.9969,M EUR,estimacion 2025 x remuneracion simulada
+2034,base_adicional_por_tope_meur,6425.040947,M EUR,estimacion (AEAT) sobre simulacion
+2034,cuota_solidaridad_total_meur,1960.507091,M EUR,estimacion (AEAT) sobre simulacion
+2034,incremento_mei_meur,3211.087988,M EUR sobre reglas 2025,simulado
+2034,incremento_solidaridad_meur,1287.409913,M EUR sobre reglas 2025,simulado
+2034,incremento_tope_seguridad_social_meur,1895.387079,M EUR sobre reglas 2025,simulado
+2034,incremento_tope_otras_cotizaciones_meur,510.7907552,M EUR sobre reglas 2025,simulado
+2034,incremento_total_meur,6904.675735,M EUR sobre reglas 2025,simulado
+2034,incremento_total_pct_pib,0.3213580402,% PIB,simulado
+2034,coste_aapp_empleadoras_meur,1277.858252,M EUR de gasto publico,estimacion
+2034,mejora_directa_saldo_meur,5626.817483,M EUR: incremento menos coste como empleadoras,simulado
+2035,tipo_mei_pct,1.2,% de la base,legal
+2035,tipo_solidaridad_tramo_1_pct,3.21,% del exceso,legal
+2035,tipo_solidaridad_tramo_2_pct,3.5,% del exceso,legal
+2035,tipo_solidaridad_tramo_3_pct,4.08,% del exceso,legal
+2035,tope_maximo_mensual_eur,6556.015953,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2035,tope_relativo_al_salario,1.071535395,"indice, 1 en 2025",simulado
+2035,base_mei_meur,823361.14,M EUR,estimacion 2025 x remuneracion simulada
+2035,base_adicional_por_tope_meur,7018.580076,M EUR,estimacion (AEAT) sobre simulacion
+2035,cuota_solidaridad_total_meur,2149.101433,M EUR,estimacion (AEAT) sobre simulacion
+2035,incremento_mei_meur,3293.44456,M EUR sobre reglas 2025,simulado
+2035,incremento_solidaridad_meur,1458.740955,M EUR sobre reglas 2025,simulado
+2035,incremento_tope_seguridad_social_meur,2070.481122,M EUR sobre reglas 2025,simulado
+2035,incremento_tope_otras_cotizaciones_meur,557.977116,M EUR sobre reglas 2025,simulado
+2035,incremento_total_meur,7380.643753,M EUR sobre reglas 2025,simulado
+2035,incremento_total_pct_pib,0.3339168065,% PIB,simulado
+2035,coste_aapp_empleadoras_meur,1365.946336,M EUR de gasto publico,estimacion
+2035,mejora_directa_saldo_meur,6014.697417,M EUR: incremento menos coste como empleadoras,simulado
+2036,tipo_mei_pct,1.2,% de la base,legal
+2036,tipo_solidaridad_tramo_1_pct,3.44,% del exceso,legal
+2036,tipo_solidaridad_tramo_2_pct,3.75,% del exceso,legal
+2036,tipo_solidaridad_tramo_3_pct,4.38,% del exceso,legal
+2036,tope_maximo_mensual_eur,6747.232767,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2036,tope_relativo_al_salario,1.076161273,"indice, 1 en 2025",simulado
+2036,base_mei_meur,844822.6872,M EUR,estimacion 2025 x remuneracion simulada
+2036,base_adicional_por_tope_meur,7623.500433,M EUR,estimacion (AEAT) sobre simulacion
+2036,cuota_solidaridad_total_meur,2348.455782,M EUR,estimacion (AEAT) sobre simulacion
+2036,incremento_mei_meur,3379.290749,M EUR sobre reglas 2025,simulado
+2036,incremento_solidaridad_meur,1640.100522,M EUR sobre reglas 2025,simulado
+2036,incremento_tope_seguridad_social_meur,2248.932628,M EUR sobre reglas 2025,simulado
+2036,incremento_tope_otras_cotizaciones_meur,606.0682844,M EUR sobre reglas 2025,simulado
+2036,incremento_total_meur,7874.392183,M EUR sobre reglas 2025,simulado
+2036,incremento_total_pct_pib,0.3461223413,% PIB,simulado
+2036,coste_aapp_empleadoras_meur,1457.325067,M EUR de gasto publico,estimacion
+2036,mejora_directa_saldo_meur,6417.067116,M EUR: incremento menos coste como empleadoras,simulado
+2037,tipo_mei_pct,1.2,% de la base,legal
+2037,tipo_solidaridad_tramo_1_pct,3.67,% del exceso,legal
+2037,tipo_solidaridad_tramo_2_pct,4,% del exceso,legal
+2037,tipo_solidaridad_tramo_3_pct,4.67,% del exceso,legal
+2037,tope_maximo_mensual_eur,6957.460694,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2037,tope_relativo_al_salario,1.080802685,"indice, 1 en 2025",simulado
+2037,base_mei_meur,867185.8998,M EUR,estimacion 2025 x remuneracion simulada
+2037,base_adicional_por_tope_meur,8254.922531,M EUR,estimacion (AEAT) sobre simulacion
+2037,cuota_solidaridad_total_meur,2552.461403,M EUR,estimacion (AEAT) sobre simulacion
+2037,incremento_mei_meur,3468.743599,M EUR sobre reglas 2025,simulado
+2037,incremento_solidaridad_meur,1825.355345,M EUR sobre reglas 2025,simulado
+2037,incremento_tope_seguridad_social_meur,2435.202147,M EUR sobre reglas 2025,simulado
+2037,incremento_tope_otras_cotizaciones_meur,656.2663412,M EUR sobre reglas 2025,simulado
+2037,incremento_total_meur,8385.567432,M EUR sobre reglas 2025,simulado
+2037,incremento_total_pct_pib,0.3579641243,% PIB,simulado
+2037,coste_aapp_empleadoras_meur,1551.929004,M EUR de gasto publico,estimacion
+2037,mejora_directa_saldo_meur,6833.638428,M EUR: incremento menos coste como empleadoras,simulado
+2038,tipo_mei_pct,1.2,% de la base,legal
+2038,tipo_solidaridad_tramo_1_pct,3.9,% del exceso,legal
+2038,tipo_solidaridad_tramo_2_pct,4.25,% del exceso,legal
+2038,tipo_solidaridad_tramo_3_pct,4.96,% del exceso,legal
+2038,tope_maximo_mensual_eur,7187.843362,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2038,tope_relativo_al_salario,1.085579025,"indice, 1 en 2025",simulado
+2038,base_mei_meur,890422.9934,M EUR,estimacion 2025 x remuneracion simulada
+2038,base_adicional_por_tope_meur,8924.816584,M EUR,estimacion (AEAT) sobre simulacion
+2038,cuota_solidaridad_total_meur,2763.811865,M EUR,estimacion (AEAT) sobre simulacion
+2038,incremento_mei_meur,3561.691973,M EUR sobre reglas 2025,simulado
+2038,incremento_solidaridad_meur,2017.22229,M EUR sobre reglas 2025,simulado
+2038,incremento_tope_seguridad_social_meur,2632.820892,M EUR sobre reglas 2025,simulado
+2038,incremento_tope_otras_cotizaciones_meur,709.5229184,M EUR sobre reglas 2025,simulado
+2038,incremento_total_meur,8921.258074,M EUR sobre reglas 2025,simulado
+2038,incremento_total_pct_pib,0.3697744753,% PIB,simulado
+2038,coste_aapp_empleadoras_meur,1651.070041,M EUR de gasto publico,estimacion
+2038,mejora_directa_saldo_meur,7270.188033,M EUR: incremento menos coste como empleadoras,simulado
+2039,tipo_mei_pct,1.2,% de la base,legal
+2039,tipo_solidaridad_tramo_1_pct,4.13,% del exceso,legal
+2039,tipo_solidaridad_tramo_2_pct,4.5,% del exceso,legal
+2039,tipo_solidaridad_tramo_3_pct,5.25,% del exceso,legal
+2039,tope_maximo_mensual_eur,7438.849276,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2039,tope_relativo_al_salario,1.090577098,"indice, 1 en 2025",simulado
+2039,base_mei_meur,914591.4095,M EUR,estimacion 2025 x remuneracion simulada
+2039,base_adicional_por_tope_meur,9643.553978,M EUR,estimacion (AEAT) sobre simulacion
+2039,cuota_solidaridad_total_meur,2982.466646,M EUR,estimacion (AEAT) sobre simulacion
+2039,incremento_mei_meur,3658.365638,M EUR sobre reglas 2025,simulado
+2039,incremento_solidaridad_meur,2215.612671,M EUR sobre reglas 2025,simulado
+2039,incremento_tope_seguridad_social_meur,2844.848423,M EUR sobre reglas 2025,simulado
+2039,incremento_tope_otras_cotizaciones_meur,766.6625412,M EUR sobre reglas 2025,simulado
+2039,incremento_total_meur,9485.489273,M EUR sobre reglas 2025,simulado
+2039,incremento_total_pct_pib,0.3816970641,% PIB,simulado
+2039,coste_aapp_empleadoras_meur,1755.493119,M EUR de gasto publico,estimacion
+2039,mejora_directa_saldo_meur,7729.996155,M EUR: incremento menos coste como empleadoras,simulado
+2040,tipo_mei_pct,1.2,% de la base,legal
+2040,tipo_solidaridad_tramo_1_pct,4.35,% del exceso,legal
+2040,tipo_solidaridad_tramo_2_pct,4.75,% del exceso,legal
+2040,tipo_solidaridad_tramo_3_pct,5.54,% del exceso,legal
+2040,tope_maximo_mensual_eur,7710.384366,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2040,tope_relativo_al_salario,1.095857747,"indice, 1 en 2025",simulado
+2040,base_mei_meur,939735.9887,M EUR,estimacion 2025 x remuneracion simulada
+2040,base_adicional_por_tope_meur,10419.4743,M EUR,estimacion (AEAT) sobre simulacion
+2040,cuota_solidaridad_total_meur,3207.446968,M EUR,estimacion (AEAT) sobre simulacion
+2040,incremento_mei_meur,3758.943955,M EUR sobre reglas 2025,simulado
+2040,incremento_solidaridad_meur,2419.510113,M EUR sobre reglas 2025,simulado
+2040,incremento_tope_seguridad_social_meur,3073.744919,M EUR sobre reglas 2025,simulado
+2040,incremento_tope_otras_cotizaciones_meur,828.3482069,M EUR sobre reglas 2025,simulado
+2040,incremento_total_meur,10080.54719,M EUR sobre reglas 2025,simulado
+2040,incremento_total_pct_pib,0.3937915402,% PIB,simulado
+2040,coste_aapp_empleadoras_meur,1865.621342,M EUR de gasto publico,estimacion
+2040,mejora_directa_saldo_meur,8214.925851,M EUR: incremento menos coste como empleadoras,simulado
+2041,tipo_mei_pct,1.2,% de la base,legal
+2041,tipo_solidaridad_tramo_1_pct,4.58,% del exceso,legal
+2041,tipo_solidaridad_tramo_2_pct,5,% del exceso,legal
+2041,tipo_solidaridad_tramo_3_pct,5.83,% del exceso,legal
+2041,tope_maximo_mensual_eur,8001.892198,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2041,tope_relativo_al_salario,1.101458292,"indice, 1 en 2025",simulado
+2041,base_mei_meur,965840.7711,M EUR,estimacion 2025 x remuneracion simulada
+2041,base_adicional_por_tope_meur,11258.35282,M EUR,estimacion (AEAT) sobre simulacion
+2041,cuota_solidaridad_total_meur,3440.372784,M EUR,estimacion (AEAT) sobre simulacion
+2041,incremento_mei_meur,3863.363084,M EUR sobre reglas 2025,simulado
+2041,incremento_solidaridad_meur,2630.547952,M EUR sobre reglas 2025,simulado
+2041,incremento_tope_seguridad_social_meur,3321.214081,M EUR sobre reglas 2025,simulado
+2041,incremento_tope_otras_cotizaciones_meur,895.0390488,M EUR sobre reglas 2025,simulado
+2041,incremento_total_meur,10710.16417,M EUR sobre reglas 2025,simulado
+2041,incremento_total_pct_pib,0.4061901863,% PIB,simulado
+2041,coste_aapp_empleadoras_meur,1982.145459,M EUR de gasto publico,estimacion
+2041,mejora_directa_saldo_meur,8728.018706,M EUR: incremento menos coste como empleadoras,simulado
+2042,tipo_mei_pct,1.2,% de la base,legal
+2042,tipo_solidaridad_tramo_1_pct,4.81,% del exceso,legal
+2042,tipo_solidaridad_tramo_2_pct,5.25,% del exceso,legal
+2042,tipo_solidaridad_tramo_3_pct,6.13,% del exceso,legal
+2042,tope_maximo_mensual_eur,8312.422525,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2042,tope_relativo_al_salario,1.107396821,"indice, 1 en 2025",simulado
+2042,base_mei_meur,992906.0017,M EUR,estimacion 2025 x remuneracion simulada
+2042,base_adicional_por_tope_meur,12164.4248,M EUR,estimacion (AEAT) sobre simulacion
+2042,cuota_solidaridad_total_meur,3683.620464,M EUR,estimacion (AEAT) sobre simulacion
+2042,incremento_mei_meur,3971.624007,M EUR sobre reglas 2025,simulado
+2042,incremento_solidaridad_meur,2851.102351,M EUR sobre reglas 2025,simulado
+2042,incremento_tope_seguridad_social_meur,3588.505317,M EUR sobre reglas 2025,simulado
+2042,incremento_tope_otras_cotizaciones_meur,967.0717718,M EUR sobre reglas 2025,simulado
+2042,incremento_total_meur,11378.30345,M EUR sobre reglas 2025,simulado
+2042,incremento_total_pct_pib,0.4190167141,% PIB,simulado
+2042,coste_aapp_empleadoras_meur,2105.798955,M EUR de gasto publico,estimacion
+2042,mejora_directa_saldo_meur,9272.504491,M EUR: incremento menos coste como empleadoras,simulado
+2043,tipo_mei_pct,1.2,% de la base,legal
+2043,tipo_solidaridad_tramo_1_pct,5.04,% del exceso,legal
+2043,tipo_solidaridad_tramo_2_pct,5.5,% del exceso,legal
+2043,tipo_solidaridad_tramo_3_pct,6.42,% del exceso,legal
+2043,tope_maximo_mensual_eur,8640.67111,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2043,tope_relativo_al_salario,1.113677294,"indice, 1 en 2025",simulado
+2043,base_mei_meur,1020804.391,M EUR,estimacion 2025 x remuneracion simulada
+2043,base_adicional_por_tope_meur,13138.94866,M EUR,estimacion (AEAT) sobre simulacion
+2043,cuota_solidaridad_total_meur,3929.814082,M EUR,estimacion (AEAT) sobre simulacion
+2043,incremento_mei_meur,4083.217563,M EUR sobre reglas 2025,simulado
+2043,incremento_solidaridad_meur,3073.904113,M EUR sobre reglas 2025,simulado
+2043,incremento_tope_seguridad_social_meur,3875.989854,M EUR sobre reglas 2025,simulado
+2043,incremento_tope_otras_cotizaciones_meur,1044.546418,M EUR sobre reglas 2025,simulado
+2043,incremento_total_meur,12077.65795,M EUR sobre reglas 2025,simulado
+2043,incremento_total_pct_pib,0.4319996191,% PIB,simulado
+2043,coste_aapp_empleadoras_meur,2235.229497,M EUR de gasto publico,estimacion
+2043,mejora_directa_saldo_meur,9842.428451,M EUR: incremento menos coste como empleadoras,simulado
+2044,tipo_mei_pct,1.2,% de la base,legal
+2044,tipo_solidaridad_tramo_1_pct,5.27,% del exceso,legal
+2044,tipo_solidaridad_tramo_2_pct,5.75,% del exceso,legal
+2044,tipo_solidaridad_tramo_3_pct,6.71,% del exceso,legal
+2044,tope_maximo_mensual_eur,8985.182735,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2044,tope_relativo_al_salario,1.120282588,"indice, 1 en 2025",simulado
+2044,base_mei_meur,1049532.224,M EUR,estimacion 2025 x remuneracion simulada
+2044,base_adicional_por_tope_meur,14182.3832,M EUR,estimacion (AEAT) sobre simulacion
+2044,cuota_solidaridad_total_meur,4182.240279,M EUR,estimacion (AEAT) sobre simulacion
+2044,incremento_mei_meur,4198.128894,M EUR sobre reglas 2025,simulado
+2044,incremento_solidaridad_meur,3302.242993,M EUR sobre reglas 2025,simulado
+2044,incremento_tope_seguridad_social_meur,4183.803044,M EUR sobre reglas 2025,simulado
+2044,incremento_tope_otras_cotizaciones_meur,1127.499464,M EUR sobre reglas 2025,simulado
+2044,incremento_total_meur,12811.6744,M EUR sobre reglas 2025,simulado
+2044,incremento_total_pct_pib,0.4452512076,% PIB,simulado
+2044,coste_aapp_empleadoras_meur,2371.074975,M EUR de gasto publico,estimacion
+2044,mejora_directa_saldo_meur,10440.59942,M EUR: incremento menos coste como empleadoras,simulado
+2045,tipo_mei_pct,1.2,% de la base,legal
+2045,tipo_solidaridad_tramo_1_pct,5.5,% del exceso,legal
+2045,tipo_solidaridad_tramo_2_pct,6,% del exceso,legal
+2045,tipo_solidaridad_tramo_3_pct,7,% del exceso,legal
+2045,tope_maximo_mensual_eur,9344.316082,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2045,tope_relativo_al_salario,1.127189473,"indice, 1 en 2025",simulado
+2045,base_mei_meur,1079117.241,M EUR,estimacion 2025 x remuneracion simulada
+2045,base_adicional_por_tope_meur,15295.02726,M EUR,estimacion (AEAT) sobre simulacion
+2045,cuota_solidaridad_total_meur,4440.989698,M EUR,estimacion (AEAT) sobre simulacion
+2045,incremento_mei_meur,4316.468966,M EUR sobre reglas 2025,simulado
+2045,incremento_solidaridad_meur,3536.186375,M EUR sobre reglas 2025,simulado
+2045,incremento_tope_seguridad_social_meur,4512.033041,M EUR sobre reglas 2025,simulado
+2045,incremento_tope_otras_cotizaciones_meur,1215.954667,M EUR sobre reglas 2025,simulado
+2045,incremento_total_meur,13580.64305,M EUR sobre reglas 2025,simulado
+2045,incremento_total_pct_pib,0.4587462727,% PIB,simulado
+2045,coste_aapp_empleadoras_meur,2513.389108,M EUR de gasto publico,estimacion
+2045,mejora_directa_saldo_meur,11067.25394,M EUR: incremento menos coste como empleadoras,simulado
+2046,tipo_mei_pct,1.2,% de la base,legal
+2046,tipo_solidaridad_tramo_1_pct,5.5,% del exceso,legal
+2046,tipo_solidaridad_tramo_2_pct,6,% del exceso,legal
+2046,tipo_solidaridad_tramo_3_pct,7,% del exceso,legal
+2046,tope_maximo_mensual_eur,9716.307541,EUR al mes,regla legal sobre inflacion simulada (2025-2026: publicado)
+2046,tope_relativo_al_salario,1.134370582,"indice, 1 en 2025",simulado
+2046,base_mei_meur,1109504.75,M EUR,estimacion 2025 x remuneracion simulada
+2046,base_adicional_por_tope_meur,16475.96907,M EUR,estimacion (AEAT) sobre simulacion
+2046,cuota_solidaridad_total_meur,4518.102362,M EUR,estimacion (AEAT) sobre simulacion
+2046,incremento_mei_meur,4438.018998,M EUR sobre reglas 2025,simulado
+2046,incremento_solidaridad_meur,3587.820141,M EUR sobre reglas 2025,simulado
+2046,incremento_tope_seguridad_social_meur,4860.410874,M EUR sobre reglas 2025,simulado
+2046,incremento_tope_otras_cotizaciones_meur,1309.839541,M EUR sobre reglas 2025,simulado
+2046,incremento_total_meur,14196.08955,M EUR sobre reglas 2025,simulado
+2046,incremento_total_pct_pib,0.4662643953,% PIB,simulado
+2046,coste_aapp_empleadoras_meur,2627.290676,M EUR de gasto publico,estimacion
+2046,mejora_directa_saldo_meur,11568.79888,M EUR: incremento menos coste como empleadoras,simulado

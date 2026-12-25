@@ -1,5 +1,7 @@
 # Registro de fuentes oficiales P0.1
 
+> **Aviso (24-12-2026): documento histórico.** No recoge las fuentes añadidas después (BCE, demografía, pensiones, cohortes); constan en los documentos y manifiestos de cada bloque.
+
 **Corte:** 27-11-2026. El registro legible se deriva de [`data/source_registry.json`](../data/source_registry.json), que es el artefacto estructurado de referencia. Una entrada `resource_verified` significa que se comprobó que la URL oficial describe el recurso indicado; no significa que se haya descargado ni que sus observaciones estén normalizadas. Las descargas efectivas de P0.1.1 se detallan en la sección «Descargas verificadas en P0.1.1».
 
 ## Resultado de la comprobación

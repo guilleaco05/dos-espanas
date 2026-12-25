@@ -46,7 +46,7 @@ El motor ya contiene los ingresos de 2025, incluidos el MEI al 0,8 % y la solida
 - Tope relativo = (tope / tope 2025) ÷ (salario por ocupado / salario 2025).
 - La subida del MEI sobre la base adicional se cuenta una sola vez, en la línea del tope.
 - Un tope más alto **reduce** la base de la solidaridad. Está restado.
-- Cinco identidades nuevas, 45 en total. Una compara por dos caminos las cotizaciones que reducen la renta de los hogares y las que ingresan las administraciones.
+- Cinco identidades nuevas, 46 en total. Una compara por dos caminos las cotizaciones que reducen la renta de los hogares y las que ingresan las administraciones.
 - Con ninguna medida, o con recaudación 0 %, el resultado es idéntico al escenario actual.
 
 En el saldo de pensiones entran MEI, solidaridad y la parte del tope de contingencias comunes y MEI. Desempleo, FOGASA y formación profesional solo entran en las cuentas públicas generales.

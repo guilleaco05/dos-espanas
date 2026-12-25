@@ -1,0 +1,15 @@
+{
+  "id": "boe_liva",
+  "grupo": "fiscal_v1",
+  "organismo": "BOE",
+  "fichero": "data/raw/fiscal_v1/boe/boe_liva.html",
+  "url_peticion": "https://www.boe.es/buscar/doc.php?id=BOE-A-1992-28740",
+  "url_final": "https://www.boe.es/buscar/doc.php?id=BOE-A-1992-28740",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_publicacion": null,
+  "fecha_descarga_utc": "2026-12-24T11:58:50Z",
+  "tamano_bytes": 971015,
+  "sha256": "f02b8111273dda19882600ed34c58d6349b2296a47e87dbb34b307e0900e8644",
+  "motivo": "Calculo propio de recaudacion (Fase 4)"
+}

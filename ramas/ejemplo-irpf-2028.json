@@ -1,0 +1,111 @@
+{
+  "schema": "rama_v1",
+  "id": "ejemplo-irpf-2028",
+  "nombre": "IRPF +1 pp y su revocación",
+  "padre": null,
+  "huella": "f607b3ed8b80494f49090d6d7a13ecc4138d94606f89d646603512c7d2a5a4c0",
+  "entorno": {
+    "variante_pensiones": "cohortes_moderada_v2",
+    "parametros": "motor_parametros_v1"
+  },
+  "economias": {
+    "A": [
+      {
+        "legislatura": 2027,
+        "tipo": "usuario",
+        "nombre": "Gobierno 1",
+        "decisiones": [
+          {
+            "id": "d1",
+            "instrumento": "irpf",
+            "valor_pp": 1.0,
+            "inicio": 2028,
+            "fin": null,
+            "financiacion": "F0"
+          }
+        ],
+        "revocaciones": []
+      },
+      {
+        "legislatura": 2031,
+        "tipo": "usuario",
+        "nombre": "Gobierno 2",
+        "decisiones": [
+          {
+            "id": "d2",
+            "instrumento": "g",
+            "valor_pp": 0.5,
+            "inicio": 2032,
+            "fin": 2038,
+            "financiacion": "F2"
+          }
+        ],
+        "revocaciones": []
+      },
+      {
+        "legislatura": 2035,
+        "tipo": "usuario",
+        "nombre": "Gobierno 3",
+        "decisiones": [],
+        "revocaciones": [
+          {
+            "decision": "d1",
+            "desde": 2035
+          }
+        ]
+      },
+      {
+        "legislatura": 2039,
+        "tipo": "sin_cambios",
+        "nombre": null,
+        "decisiones": [],
+        "revocaciones": []
+      },
+      {
+        "legislatura": 2043,
+        "tipo": "sin_cambios",
+        "nombre": null,
+        "decisiones": [],
+        "revocaciones": []
+      }
+    ],
+    "B": [
+      {
+        "legislatura": 2027,
+        "tipo": "sin_cambios",
+        "nombre": null,
+        "decisiones": [],
+        "revocaciones": []
+      },
+      {
+        "legislatura": 2031,
+        "tipo": "sin_cambios",
+        "nombre": null,
+        "decisiones": [],
+        "revocaciones": []
+      },
+      {
+        "legislatura": 2035,
+        "tipo": "sin_cambios",
+        "nombre": null,
+        "decisiones": [],
+        "revocaciones": []
+      },
+      {
+        "legislatura": 2039,
+        "tipo": "sin_cambios",
+        "nombre": null,
+        "decisiones": [],
+        "revocaciones": []
+      },
+      {
+        "legislatura": 2043,
+        "tipo": "sin_cambios",
+        "nombre": null,
+        "decisiones": [],
+        "revocaciones": []
+      }
+    ]
+  },
+  "procedencia": []
+}

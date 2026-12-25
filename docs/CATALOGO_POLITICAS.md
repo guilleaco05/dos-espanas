@@ -1,6 +1,6 @@
 # Catálogo de políticas
 
-Generado desde `politicas/catalogo_v1.json` (motor 0.8.3, motor_parametros_v1). No editar a mano.
+Generado desde `politicas/catalogo_v1.json` (motor 0.10.0, motor_parametros_v1). No editar a mano.
 
 Los coeficientes citados son hipótesis salvo que se indique otra cosa. «No definido» no significa cero. Ningún valor pertenece a un partido.
 
@@ -15,7 +15,8 @@ Los coeficientes citados son hipótesis salvo que se indique otra cosa. «No def
 | IVA | Recaudación ex ante del IVA | Simulable | Sí |
 | IRPF | Recaudación ex ante del IRPF | Simulable | Sí |
 | Impuesto de sociedades | Recaudación ex ante de Sociedades | Simulable | Sí |
-| Cotizaciones | Tipos generales de cotización | Requiere desarrollo | No |
+| Cotizaciones | Cuotas de trabajadores y autónomos | Simulable | Sí |
+| Cotizaciones | Cuotas a cargo de los empleadores privados | Simulable | Sí |
 | Cotizaciones | MEI, cuota de solidaridad y tope máximo legislados | Parcial | No |
 | Inversión pública | Inversión pública | Simulable | Sí |
 | Gasto público | Consumo público | Simulable | Sí |
@@ -81,20 +82,35 @@ Impuesto de sociedades · **Simulable** · `sociedades`
 - **Evidencia:** H: mecanismo económico habitual con magnitud hipotética; sin revisión de literatura en el repositorio
 - **No modelado:** Tipos, deducciones y tamaño de empresa; Traslado de beneficios y localización de la inversión; Traslado a salarios o precios
 
-### Tipos generales de cotización
+### Cuotas de trabajadores y autónomos
 
-Cotizaciones · **Requiere desarrollo** · `cot_tipos_generales`
+Cotizaciones · **Simulable** · `cot_trab`
 
-- **Variable:** No definido
-- **Unidad:** tipo legal (%)
-- **Referencia:** No definido
-- **Rango permitido:** No definido
-- **Mecanismo:** Sin instrumento. Las cotizaciones siguen la remuneración (elasticidad 0,9) con las reglas de 2025.
-- **Coste fiscal:** No definido
-- **Retardo:** No definido
-- **Efectos secundarios modelados:** Ninguno en el modelo
-- **Evidencia:** Sin mecanismo en el motor
-- **No modelado:** Instrumento de cotizaciones; Incidencia sobre salarios, precios, empleo y márgenes; Reparto entre empresa y trabajador
+- **Variable:** z_cot_trab
+- **Unidad:** pp del PIB sin cuña de IVA; positivo = subir
+- **Referencia:** 0 pp (lo legislado en el escenario)
+- **Rango permitido:** -2 a 2
+- **Mecanismo:** Renta disponible y consumo; oferta de trabajo como el IRPF.
+- **Coste fiscal:** Ingreso ex ante = +z × PIB sin cuña. Lo pagan los hogares.
+- **Retardo:** t: 100 % (oferta de trabajo: t+1)
+- **Efectos secundarios modelados:** Población activa, empleo y potencial
+- **Evidencia:** H: incidencia y magnitudes hipotéticas; docs/DISENO_COTIZACIONES.md
+- **No modelado:** Tipos, topes, bases, bonificaciones y colectivos; Cambios de base reguladora y de pensiones futuras; Canal de coste laboral sobre salarios, precios y empleo; Deducción de las cuotas en la base del IRPF
+
+### Cuotas a cargo de los empleadores privados
+
+Cotizaciones · **Simulable** · `cot_emp`
+
+- **Variable:** z_cot_emp
+- **Unidad:** pp del PIB sin cuña de IVA; positivo = subir
+- **Referencia:** 0 pp (lo legislado en el escenario)
+- **Rango permitido:** -2 a 2
+- **Mecanismo:** Según rho_emp: la parte que soporta el trabajador actúa como cot_trab; la otra reduce el excedente y la inversión.
+- **Coste fiscal:** Ingreso ex ante = +z × PIB sin cuña, neto de lo que las administraciones se pagan a sí mismas.
+- **Retardo:** t: 100 % (oferta de trabajo: t+1)
+- **Efectos secundarios modelados:** Inversión privada e impuesto de sociedades; Población activa si la soporta el trabajador
+- **Evidencia:** H: incidencia y magnitudes hipotéticas; docs/DISENO_COTIZACIONES.md
+- **No modelado:** Tipos, topes, bases, bonificaciones y colectivos; Cambios de base reguladora y de pensiones futuras; Canal de coste laboral sobre salarios, precios y empleo; Deducción de las cuotas en la base del IRPF
 
 ### MEI, cuota de solidaridad y tope máximo legislados
 

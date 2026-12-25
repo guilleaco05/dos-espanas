@@ -1,0 +1,1639 @@
+periodo,clase,variable,valor,unidad,naturaleza
+2026,jubilacion,pensiones_anio_anterior,6646331,numero,simulado
+2026,jubilacion,existentes,6423803.772,numero,simulado
+2026,jubilacion,altas,387749.314,numero,simulado
+2026,jubilacion,bajas_fallecimiento,251978.9586,numero,simulado
+2026,jubilacion,bajas_otras,17271.04139,numero,simulado
+2026,jubilacion,traslados_entrada,46722.77225,numero,simulado
+2026,jubilacion,traslados_salida,0,numero,simulado
+2026,jubilacion,pensiones,6811553.086,numero,simulado
+2026,jubilacion,gasto_meur,150478.2866,M EUR,simulado
+2026,jubilacion,pension_media_eur_anio,22091.62649,EUR al anio,simulado
+2026,jubilacion,pension_media_existentes_eur_anio,21970.17473,EUR al anio,simulado
+2026,jubilacion,pension_media_altas_eur_anio,24103.70571,EUR al anio,simulado
+2026,jubilacion,pension_media_bajas_eur_anio,19476.69763,"EUR al anio, del anio anterior",simulado
+2026,incapacidad,pensiones_anio_anterior,1054935,numero,simulado
+2026,incapacidad,existentes,984880.2278,numero,simulado
+2026,incapacidad,altas,85241.29604,numero,simulado
+2026,incapacidad,bajas_fallecimiento,7699.186872,numero,simulado
+2026,incapacidad,bajas_otras,15632.81313,numero,simulado
+2026,incapacidad,traslados_entrada,0,numero,simulado
+2026,incapacidad,traslados_salida,46722.77225,numero,simulado
+2026,incapacidad,pensiones,1070121.524,numero,simulado
+2026,incapacidad,gasto_meur,18700.93946,M EUR,simulado
+2026,incapacidad,pension_media_eur_anio,17475.52876,EUR al anio,simulado
+2026,incapacidad,pension_media_existentes_eur_anio,17535.69419,EUR al anio,simulado
+2026,incapacidad,pension_media_altas_eur_anio,16780.37568,EUR al anio,simulado
+2026,incapacidad,pension_media_bajas_eur_anio,18210.17217,"EUR al anio, del anio anterior",simulado
+2026,viudedad,pensiones_anio_anterior,2349623,numero,simulado
+2026,viudedad,existentes,2213763,numero,simulado
+2026,viudedad,altas,136700.4737,numero,simulado
+2026,viudedad,bajas_fallecimiento,135860,numero,simulado
+2026,viudedad,bajas_otras,0,numero,simulado
+2026,viudedad,traslados_entrada,0,numero,simulado
+2026,viudedad,traslados_salida,0,numero,simulado
+2026,viudedad,pensiones,2350463.474,numero,simulado
+2026,viudedad,gasto_meur,30655.39411,M EUR,simulado
+2026,viudedad,pension_media_eur_anio,13042.27632,EUR al anio,simulado
+2026,viudedad,pension_media_existentes_eur_anio,13001.02662,EUR al anio,simulado
+2026,viudedad,pension_media_altas_eur_anio,13710.28481,EUR al anio,simulado
+2026,viudedad,pension_media_bajas_eur_anio,12211.58116,"EUR al anio, del anio anterior",simulado
+2026,orfandad,pensiones_anio_anterior,337183,numero,simulado
+2026,orfandad,existentes,313483.6506,numero,simulado
+2026,orfandad,altas,28863.91987,numero,simulado
+2026,orfandad,bajas_fallecimiento,1387.724051,numero,simulado
+2026,orfandad,bajas_otras,22311.62536,numero,simulado
+2026,orfandad,traslados_entrada,0,numero,simulado
+2026,orfandad,traslados_salida,0,numero,simulado
+2026,orfandad,pensiones,342347.5705,numero,simulado
+2026,orfandad,gasto_meur,2332.456256,M EUR,simulado
+2026,orfandad,pension_media_eur_anio,6813.123438,EUR al anio,simulado
+2026,orfandad,pension_media_existentes_eur_anio,6937.979769,EUR al anio,simulado
+2026,orfandad,pension_media_altas_eur_anio,5457.090765,EUR al anio,simulado
+2026,orfandad,pension_media_bajas_eur_anio,5734.568236,"EUR al anio, del anio anterior",simulado
+2026,familiares,pensiones_anio_anterior,46784,numero,simulado
+2026,familiares,existentes,44972.25344,numero,simulado
+2026,familiares,altas,2780.666836,numero,simulado
+2026,familiares,bajas_fallecimiento,846.2164593,numero,simulado
+2026,familiares,bajas_otras,965.5301012,numero,simulado
+2026,familiares,traslados_entrada,0,numero,simulado
+2026,familiares,traslados_salida,0,numero,simulado
+2026,familiares,pensiones,47752.92028,numero,simulado
+2026,familiares,gasto_meur,515.8707026,M EUR,simulado
+2026,familiares,pension_media_eur_anio,10802.91424,EUR al anio,simulado
+2026,familiares,pension_media_existentes_eur_anio,10880.11775,EUR al anio,simulado
+2026,familiares,pension_media_altas_eur_anio,9554.287248,EUR al anio,simulado
+2026,familiares,pension_media_bajas_eur_anio,10425.62701,"EUR al anio, del anio anterior",simulado
+2026,total,pensiones_anio_anterior,10434856,numero,simulado
+2026,total,existentes,9980902.904,numero,simulado
+2026,total,altas,641335.6705,numero,simulado
+2026,total,bajas_fallecimiento,397772.086,numero,simulado
+2026,total,bajas_otras,56181.00997,numero,simulado
+2026,total,traslados_entrada,0,numero,simulado
+2026,total,traslados_salida,0,numero,simulado
+2026,total,pensiones,10622238.57,numero,simulado
+2026,total,gasto_meur,202682.9472,M EUR,simulado
+2026,total,pension_media_eur_anio,19081.00122,EUR al anio,simulado
+2026,total,pension_media_existentes_eur_anio,19021.13365,EUR al anio,simulado
+2026,total,pension_media_altas_eur_anio,20012.70109,EUR al anio,simulado
+2026,total,pension_media_bajas_eur_anio,16483.72968,"EUR al anio, del anio anterior",simulado
+2027,jubilacion,pensiones_anio_anterior,6811553.086,numero,simulado
+2027,jubilacion,existentes,6591259.916,numero,simulado
+2027,jubilacion,altas,393496.5686,numero,simulado
+2027,jubilacion,bajas_fallecimiento,251249.0082,numero,simulado
+2027,jubilacion,bajas_otras,17201.94878,numero,simulado
+2027,jubilacion,traslados_entrada,48157.78623,numero,simulado
+2027,jubilacion,traslados_salida,0,numero,simulado
+2027,jubilacion,pensiones,6984756.484,numero,simulado
+2027,jubilacion,gasto_meur,160442.1819,M EUR,simulado
+2027,jubilacion,pension_media_eur_anio,22970.33294,EUR al anio,simulado
+2027,jubilacion,pension_media_existentes_eur_anio,22851.73704,EUR al anio,simulado
+2027,jubilacion,pension_media_altas_eur_anio,24956.87226,EUR al anio,simulado
+2027,jubilacion,pension_media_bajas_eur_anio,20392.67327,"EUR al anio, del anio anterior",simulado
+2027,incapacidad,pensiones_anio_anterior,1070121.524,numero,simulado
+2027,incapacidad,existentes,998100.189,numero,simulado
+2027,incapacidad,altas,86237.62662,numero,simulado
+2027,incapacidad,bajas_fallecimiento,7714.557326,numero,simulado
+2027,incapacidad,bajas_otras,16148.99122,numero,simulado
+2027,incapacidad,traslados_entrada,0,numero,simulado
+2027,incapacidad,traslados_salida,48157.78623,numero,simulado
+2027,incapacidad,pensiones,1084337.816,numero,simulado
+2027,incapacidad,gasto_meur,19382.66591,M EUR,simulado
+2027,incapacidad,pension_media_eur_anio,17875.11754,EUR al anio,simulado
+2027,incapacidad,pension_media_existentes_eur_anio,17918.3823,EUR al anio,simulado
+2027,incapacidad,pension_media_altas_eur_anio,17374.37827,EUR al anio,simulado
+2027,incapacidad,pension_media_bajas_eur_anio,18704.1118,"EUR al anio, del anio anterior",simulado
+2027,viudedad,pensiones_anio_anterior,2350463.474,numero,simulado
+2027,viudedad,existentes,2218200.353,numero,simulado
+2027,viudedad,altas,138262.7846,numero,simulado
+2027,viudedad,bajas_fallecimiento,132263.1207,numero,simulado
+2027,viudedad,bajas_otras,0,numero,simulado
+2027,viudedad,traslados_entrada,0,numero,simulado
+2027,viudedad,traslados_salida,0,numero,simulado
+2027,viudedad,pensiones,2356463.138,numero,simulado
+2027,viudedad,gasto_meur,31876.51526,M EUR,simulado
+2027,viudedad,pension_media_eur_anio,13527.27091,EUR al anio,simulado
+2027,viudedad,pension_media_existentes_eur_anio,13485.45045,EUR al anio,simulado
+2027,viudedad,pension_media_altas_eur_anio,14198.21197,EUR al anio,simulado
+2027,viudedad,pension_media_bajas_eur_anio,12653.03615,"EUR al anio, del anio anterior",simulado
+2027,orfandad,pensiones_anio_anterior,342347.5705,numero,simulado
+2027,orfandad,existentes,318080.3903,numero,simulado
+2027,orfandad,altas,29137.33897,numero,simulado
+2027,orfandad,bajas_fallecimiento,1400.38597,numero,simulado
+2027,orfandad,bajas_otras,22866.79422,numero,simulado
+2027,orfandad,traslados_entrada,0,numero,simulado
+2027,orfandad,traslados_salida,0,numero,simulado
+2027,orfandad,pensiones,347217.7292,numero,simulado
+2027,orfandad,gasto_meur,2424.257516,M EUR,simulado
+2027,orfandad,pension_media_eur_anio,6981.95199,EUR al anio,simulado
+2027,orfandad,pension_media_existentes_eur_anio,7103.945461,EUR al anio,simulado
+2027,orfandad,pension_media_altas_eur_anio,5650.199253,EUR al anio,simulado
+2027,orfandad,pension_media_bajas_eur_anio,5900.973567,"EUR al anio, del anio anterior",simulado
+2027,familiares,pensiones_anio_anterior,47752.92028,numero,simulado
+2027,familiares,existentes,45901.47118,numero,simulado
+2027,familiares,altas,2816.463202,numero,simulado
+2027,familiares,bajas_fallecimiento,857.0917273,numero,simulado
+2027,familiares,bajas_otras,994.3573659,numero,simulado
+2027,familiares,traslados_entrada,0,numero,simulado
+2027,familiares,traslados_salida,0,numero,simulado
+2027,familiares,pensiones,48717.93438,numero,simulado
+2027,familiares,gasto_meur,539.7732679,M EUR,simulado
+2027,familiares,pension_media_eur_anio,11079.55981,EUR al anio,simulado
+2027,familiares,pension_media_existentes_eur_anio,11152.39093,EUR al anio,simulado
+2027,familiares,pension_media_altas_eur_anio,9892.590382,EUR al anio,simulado
+2027,familiares,pension_media_bajas_eur_anio,10749.16759,"EUR al anio, del anio anterior",simulado
+2027,total,pensiones_anio_anterior,10622238.57,numero,simulado
+2027,total,existentes,10171542.32,numero,simulado
+2027,total,altas,649950.782,numero,simulado
+2027,total,bajas_fallecimiento,393484.164,numero,simulado
+2027,total,bajas_otras,57212.09158,numero,simulado
+2027,total,traslados_entrada,0,numero,simulado
+2027,total,traslados_salida,0,numero,simulado
+2027,total,pensiones,10821493.1,numero,simulado
+2027,total,gasto_meur,214665.3939,M EUR,simulado
+2027,total,pension_media_eur_anio,19836.94781,EUR al anio,simulado
+2027,total,pension_media_existentes_eur_anio,19779.79746,EUR al anio,simulado
+2027,total,pension_media_altas_eur_anio,20731.33432,EUR al anio,simulado
+2027,total,pension_media_bajas_eur_anio,17212.05937,"EUR al anio, del anio anterior",simulado
+2028,jubilacion,pensiones_anio_anterior,6984756.484,numero,simulado
+2028,jubilacion,existentes,6762100.174,numero,simulado
+2028,jubilacion,altas,404417.487,numero,simulado
+2028,jubilacion,bajas_fallecimiento,255425.1212,numero,simulado
+2028,jubilacion,bajas_otras,17391.78552,numero,simulado
+2028,jubilacion,traslados_entrada,50160.59656,numero,simulado
+2028,jubilacion,traslados_salida,0,numero,simulado
+2028,jubilacion,pensiones,7166517.661,numero,simulado
+2028,jubilacion,gasto_meur,170038.2193,M EUR,simulado
+2028,jubilacion,pension_media_eur_anio,23726.75648,EUR al anio,simulado
+2028,jubilacion,pension_media_existentes_eur_anio,23613.59799,EUR al anio,simulado
+2028,jubilacion,pension_media_altas_eur_anio,25618.8335,EUR al anio,simulado
+2028,jubilacion,pension_media_bajas_eur_anio,21232.0861,"EUR al anio, del anio anterior",simulado
+2028,incapacidad,pensiones_anio_anterior,1084337.816,numero,simulado
+2028,incapacidad,existentes,1009787.715,numero,simulado
+2028,incapacidad,altas,86714.46088,numero,simulado
+2028,incapacidad,bajas_fallecimiento,7715.894894,numero,simulado
+2028,incapacidad,bajas_otras,16673.60873,numero,simulado
+2028,incapacidad,traslados_entrada,0,numero,simulado
+2028,incapacidad,traslados_salida,50160.59656,numero,simulado
+2028,incapacidad,pensiones,1096502.176,numero,simulado
+2028,incapacidad,gasto_meur,19934.77332,M EUR,simulado
+2028,incapacidad,pension_media_eur_anio,18180.33174,EUR al anio,simulado
+2028,incapacidad,pension_media_existentes_eur_anio,18210.02657,EUR al anio,simulado
+2028,incapacidad,pension_media_altas_eur_anio,17834.53614,EUR al anio,simulado
+2028,incapacidad,pension_media_bajas_eur_anio,19136.84764,"EUR al anio, del anio anterior",simulado
+2028,viudedad,pensiones_anio_anterior,2356463.138,numero,simulado
+2028,viudedad,existentes,2222106.382,numero,simulado
+2028,viudedad,altas,139908.2216,numero,simulado
+2028,viudedad,bajas_fallecimiento,134356.7557,numero,simulado
+2028,viudedad,bajas_otras,0,numero,simulado
+2028,viudedad,traslados_entrada,0,numero,simulado
+2028,viudedad,traslados_salida,0,numero,simulado
+2028,viudedad,pensiones,2362014.604,numero,simulado
+2028,viudedad,gasto_meur,32934.45444,M EUR,simulado
+2028,viudedad,pension_media_eur_anio,13943.3746,EUR al anio,simulado
+2028,viudedad,pension_media_existentes_eur_anio,13903.51662,EUR al anio,simulado
+2028,viudedad,pension_media_altas_eur_anio,14576.42307,EUR al anio,simulado
+2028,viudedad,pension_media_bajas_eur_anio,13115.92788,"EUR al anio, del anio anterior",simulado
+2028,orfandad,pensiones_anio_anterior,347217.7292,numero,simulado
+2028,orfandad,existentes,321994.6558,numero,simulado
+2028,orfandad,altas,29034.89001,numero,simulado
+2028,orfandad,bajas_fallecimiento,1414.688757,numero,simulado
+2028,orfandad,bajas_otras,23808.38467,numero,simulado
+2028,orfandad,traslados_entrada,0,numero,simulado
+2028,orfandad,traslados_salida,0,numero,simulado
+2028,orfandad,pensiones,351029.5458,numero,simulado
+2028,orfandad,gasto_meur,2498.168543,M EUR,simulado
+2028,orfandad,pension_media_eur_anio,7116.69024,EUR al anio,simulado
+2028,orfandad,pension_media_existentes_eur_anio,7235.454698,EUR al anio,simulado
+2028,orfandad,pension_media_altas_eur_anio,5799.601699,EUR al anio,simulado
+2028,orfandad,pension_media_bajas_eur_anio,6080.095815,"EUR al anio, del anio anterior",simulado
+2028,familiares,pensiones_anio_anterior,48717.93438,numero,simulado
+2028,familiares,existentes,46814.11842,numero,simulado
+2028,familiares,altas,2839.434488,numero,simulado
+2028,familiares,bajas_fallecimiento,867.362473,numero,simulado
+2028,familiares,bajas_otras,1036.45349,numero,simulado
+2028,familiares,traslados_entrada,0,numero,simulado
+2028,familiares,traslados_salida,0,numero,simulado
+2028,familiares,pensiones,49653.55291,numero,simulado
+2028,familiares,gasto_meur,560.9760584,M EUR,simulado
+2028,familiares,pension_media_eur_anio,11297.80299,EUR al anio,simulado
+2028,familiares,pension_media_existentes_eur_anio,11367.11066,EUR al anio,simulado
+2028,familiares,pension_media_altas_eur_anio,10155.11857,EUR al anio,simulado
+2028,familiares,pension_media_bajas_eur_anio,11072.73925,"EUR al anio, del anio anterior",simulado
+2028,total,pensiones_anio_anterior,10821493.1,numero,simulado
+2028,total,existentes,10362803.05,numero,simulado
+2028,total,altas,662914.494,numero,simulado
+2028,total,bajas_fallecimiento,399779.823,numero,simulado
+2028,total,bajas_otras,58910.23241,numero,simulado
+2028,total,traslados_entrada,0,numero,simulado
+2028,total,traslados_salida,0,numero,simulado
+2028,total,pensiones,11025717.54,numero,simulado
+2028,total,gasto_meur,225966.5917,M EUR,simulado
+2028,total,pension_media_eur_anio,20494.50214,EUR al anio,simulado
+2028,total,pension_media_existentes_eur_anio,20440.68456,EUR al anio,simulado
+2028,total,pension_media_altas_eur_anio,21335.78855,EUR al anio,simulado
+2028,total,pension_media_bajas_eur_anio,17867.9761,"EUR al anio, del anio anterior",simulado
+2029,jubilacion,pensiones_anio_anterior,7166517.661,numero,simulado
+2029,jubilacion,existentes,6940504.757,numero,simulado
+2029,jubilacion,altas,418733.9286,numero,simulado
+2029,jubilacion,bajas_fallecimiento,259965.7987,numero,simulado
+2029,jubilacion,bajas_otras,18146.3948,numero,simulado
+2029,jubilacion,traslados_entrada,52099.28977,numero,simulado
+2029,jubilacion,traslados_salida,0,numero,simulado
+2029,jubilacion,pensiones,7359238.686,numero,simulado
+2029,jubilacion,gasto_meur,179494.1054,M EUR,simulado
+2029,jubilacion,pension_media_eur_anio,24390.30897,EUR al anio,simulado
+2029,jubilacion,pension_media_existentes_eur_anio,24285.57125,EUR al anio,simulado
+2029,jubilacion,pension_media_altas_eur_anio,26126.33427,EUR al anio,simulado
+2029,jubilacion,pension_media_bajas_eur_anio,21984.94713,"EUR al anio, del anio anterior",simulado
+2029,incapacidad,pensiones_anio_anterior,1096502.176,numero,simulado
+2029,incapacidad,existentes,1019649.696,numero,simulado
+2029,incapacidad,altas,86655.27929,numero,simulado
+2029,incapacidad,bajas_fallecimiento,7697.658713,numero,simulado
+2029,incapacidad,bajas_otras,17055.53232,numero,simulado
+2029,incapacidad,traslados_entrada,0,numero,simulado
+2029,incapacidad,traslados_salida,52099.28977,numero,simulado
+2029,incapacidad,pensiones,1106304.975,numero,simulado
+2029,incapacidad,gasto_meur,20385.81893,M EUR,simulado
+2029,incapacidad,pension_media_eur_anio,18426.9432,EUR al anio,simulado
+2029,incapacidad,pension_media_existentes_eur_anio,18447.23787,EUR al anio,simulado
+2029,incapacidad,pension_media_altas_eur_anio,18188.14127,EUR al anio,simulado
+2029,incapacidad,pension_media_bajas_eur_anio,19109.22126,"EUR al anio, del anio anterior",simulado
+2029,viudedad,pensiones_anio_anterior,2362014.604,numero,simulado
+2029,viudedad,existentes,2225506.56,numero,simulado
+2029,viudedad,altas,141695.7201,numero,simulado
+2029,viudedad,bajas_fallecimiento,136508.0432,numero,simulado
+2029,viudedad,bajas_otras,0,numero,simulado
+2029,viudedad,traslados_entrada,0,numero,simulado
+2029,viudedad,traslados_salida,0,numero,simulado
+2029,viudedad,pensiones,2367202.281,numero,simulado
+2029,viudedad,gasto_meur,33869.81996,M EUR,simulado
+2029,viudedad,pension_media_eur_anio,14307.95342,EUR al anio,simulado
+2029,viudedad,pension_media_existentes_eur_anio,14272.34881,EUR al anio,simulado
+2029,viudedad,pension_media_altas_eur_anio,14867.16774,EUR al anio,simulado
+2029,viudedad,pension_media_bajas_eur_anio,13520.45804,"EUR al anio, del anio anterior",simulado
+2029,orfandad,pensiones_anio_anterior,351029.5458,numero,simulado
+2029,orfandad,existentes,324884.7535,numero,simulado
+2029,orfandad,altas,28803.98727,numero,simulado
+2029,orfandad,bajas_fallecimiento,1426.569267,numero,simulado
+2029,orfandad,bajas_otras,24718.2231,numero,simulado
+2029,orfandad,traslados_entrada,0,numero,simulado
+2029,orfandad,traslados_salida,0,numero,simulado
+2029,orfandad,pensiones,353688.7407,numero,simulado
+2029,orfandad,gasto_meur,2555.658909,M EUR,simulado
+2029,orfandad,pension_media_eur_anio,7225.728768,EUR al anio,simulado
+2029,orfandad,pension_media_existentes_eur_anio,7341.991217,EUR al anio,simulado
+2029,orfandad,pension_media_altas_eur_anio,5914.386106,EUR al anio,simulado
+2029,orfandad,pension_media_bajas_eur_anio,6254.122142,"EUR al anio, del anio anterior",simulado
+2029,familiares,pensiones_anio_anterior,49653.55291,numero,simulado
+2029,familiares,existentes,47699.27258,numero,simulado
+2029,familiares,altas,2852.953598,numero,simulado
+2029,familiares,bajas_fallecimiento,879.0116963,numero,simulado
+2029,familiares,bajas_otras,1075.268635,numero,simulado
+2029,familiares,traslados_entrada,0,numero,simulado
+2029,familiares,traslados_salida,0,numero,simulado
+2029,familiares,pensiones,50552.22618,numero,simulado
+2029,familiares,gasto_meur,580.0750708,M EUR,simulado
+2029,familiares,pension_media_eur_anio,11474.76807,EUR al anio,simulado
+2029,familiares,pension_media_existentes_eur_anio,11541.57045,EUR al anio,simulado
+2029,familiares,pension_media_altas_eur_anio,10357.88172,EUR al anio,simulado
+2029,familiares,pension_media_bajas_eur_anio,11329.17828,"EUR al anio, del anio anterior",simulado
+2029,total,pensiones_anio_anterior,11025717.54,numero,simulado
+2029,total,existentes,10558245.04,numero,simulado
+2029,total,altas,678741.8688,numero,simulado
+2029,total,bajas_fallecimiento,406477.0815,numero,simulado
+2029,total,bajas_otras,60995.41885,numero,simulado
+2029,total,traslados_entrada,0,numero,simulado
+2029,total,traslados_salida,0,numero,simulado
+2029,total,pensiones,11236986.91,numero,simulado
+2029,total,gasto_meur,236885.4782,M EUR,simulado
+2029,total,pension_media_eur_anio,21080.8716,EUR al anio,simulado
+2029,total,pension_media_existentes_eur_anio,21032.17664,EUR al anio,simulado
+2029,total,pension_media_altas_eur_anio,21838.35155,EUR al anio,simulado
+2029,total,pension_media_bajas_eur_anio,18436.59349,"EUR al anio, del anio anterior",simulado
+2030,jubilacion,pensiones_anio_anterior,7359238.686,numero,simulado
+2030,jubilacion,existentes,7128280.919,numero,simulado
+2030,jubilacion,altas,427116.6851,numero,simulado
+2030,jubilacion,bajas_fallecimiento,264739.666,numero,simulado
+2030,jubilacion,bajas_otras,19590.79574,numero,simulado
+2030,jubilacion,traslados_entrada,53372.69466,numero,simulado
+2030,jubilacion,traslados_salida,0,numero,simulado
+2030,jubilacion,pensiones,7555397.604,numero,simulado
+2030,jubilacion,gasto_meur,188660.9949,M EUR,simulado
+2030,jubilacion,pension_media_eur_anio,24970.35957,EUR al anio,simulado
+2030,jubilacion,pension_media_existentes_eur_anio,24876.3345,EUR al anio,simulado
+2030,jubilacion,pension_media_altas_eur_anio,26539.57263,EUR al anio,simulado
+2030,jubilacion,pension_media_bajas_eur_anio,22677.04605,"EUR al anio, del anio anterior",simulado
+2030,incapacidad,pensiones_anio_anterior,1106304.975,numero,simulado
+2030,incapacidad,existentes,1027960.199,numero,simulado
+2030,incapacidad,altas,86810.07772,numero,simulado
+2030,incapacidad,bajas_fallecimiento,7660.026788,numero,simulado
+2030,incapacidad,bajas_otras,17312.0541,numero,simulado
+2030,incapacidad,traslados_entrada,0,numero,simulado
+2030,incapacidad,traslados_salida,53372.69466,numero,simulado
+2030,incapacidad,pensiones,1114770.277,numero,simulado
+2030,incapacidad,gasto_meur,20766.06073,M EUR,simulado
+2030,incapacidad,pension_media_eur_anio,18628.10765,EUR al anio,simulado
+2030,incapacidad,pension_media_existentes_eur_anio,18640.80508,EUR al anio,simulado
+2030,incapacidad,pension_media_altas_eur_anio,18477.75127,EUR al anio,simulado
+2030,incapacidad,pension_media_bajas_eur_anio,19022.47637,"EUR al anio, del anio anterior",simulado
+2030,viudedad,pensiones_anio_anterior,2367202.281,numero,simulado
+2030,viudedad,existentes,2229039.991,numero,simulado
+2030,viudedad,altas,143430.0609,numero,simulado
+2030,viudedad,bajas_fallecimiento,138162.2893,numero,simulado
+2030,viudedad,bajas_otras,0,numero,simulado
+2030,viudedad,traslados_entrada,0,numero,simulado
+2030,viudedad,traslados_salida,0,numero,simulado
+2030,viudedad,pensiones,2372470.052,numero,simulado
+2030,viudedad,gasto_meur,34703.61513,M EUR,simulado
+2030,viudedad,pension_media_eur_anio,14627.63043,EUR al anio,simulado
+2030,viudedad,pension_media_existentes_eur_anio,14596.88146,EUR al anio,simulado
+2030,viudedad,pension_media_altas_eur_anio,15105.49886,EUR al anio,simulado
+2030,viudedad,pension_media_bajas_eur_anio,13877.85583,"EUR al anio, del anio anterior",simulado
+2030,orfandad,pensiones_anio_anterior,353688.7407,numero,simulado
+2030,orfandad,existentes,326870.326,numero,simulado
+2030,orfandad,altas,28564.12543,numero,simulado
+2030,orfandad,bajas_fallecimiento,1437.921072,numero,simulado
+2030,orfandad,bajas_otras,25380.4937,numero,simulado
+2030,orfandad,traslados_entrada,0,numero,simulado
+2030,orfandad,traslados_salida,0,numero,simulado
+2030,orfandad,pensiones,355434.4514,numero,simulado
+2030,orfandad,gasto_meur,2599.013985,M EUR,simulado
+2030,orfandad,pension_media_eur_anio,7312.217414,EUR al anio,simulado
+2030,orfandad,pension_media_existentes_eur_anio,7426.192387,EUR al anio,simulado
+2030,orfandad,pension_media_altas_eur_anio,6007.957749,EUR al anio,simulado
+2030,orfandad,pension_media_bajas_eur_anio,6408.704973,"EUR al anio, del anio anterior",simulado
+2030,familiares,pensiones_anio_anterior,50552.22618,numero,simulado
+2030,familiares,existentes,48556.87126,numero,simulado
+2030,familiares,altas,2867.129059,numero,simulado
+2030,familiares,bajas_fallecimiento,891.8998038,numero,simulado
+2030,familiares,bajas_otras,1103.455111,numero,simulado
+2030,familiares,traslados_entrada,0,numero,simulado
+2030,familiares,traslados_salida,0,numero,simulado
+2030,familiares,pensiones,51424.00032,numero,simulado
+2030,familiares,gasto_meur,597.4131335,M EUR,simulado
+2030,familiares,pension_media_eur_anio,11617.39907,EUR al anio,simulado
+2030,familiares,pension_media_existentes_eur_anio,11682.04352,EUR al anio,simulado
+2030,familiares,pension_media_altas_eur_anio,10522.59936,EUR al anio,simulado
+2030,familiares,pension_media_bajas_eur_anio,11538.56417,"EUR al anio, del anio anterior",simulado
+2030,total,pensiones_anio_anterior,11236986.91,numero,simulado
+2030,total,existentes,10760708.31,numero,simulado
+2030,total,altas,688788.0782,numero,simulado
+2030,total,bajas_fallecimiento,412891.8029,numero,simulado
+2030,total,bajas_otras,63386.79865,numero,simulado
+2030,total,traslados_entrada,0,numero,simulado
+2030,total,traslados_salida,0,numero,simulado
+2030,total,pensiones,11449496.38,numero,simulado
+2030,total,gasto_meur,247327.0978,M EUR,simulado
+2030,total,pension_media_eur_anio,21601.57002,EUR al anio,simulado
+2030,total,pension_media_existentes_eur_anio,21561.70185,EUR al anio,simulado
+2030,total,pension_media_altas_eur_anio,22224.41724,EUR al anio,simulado
+2030,total,pension_media_bajas_eur_anio,18970.19293,"EUR al anio, del anio anterior",simulado
+2031,jubilacion,pensiones_anio_anterior,7555397.604,numero,simulado
+2031,jubilacion,existentes,7318986.756,numero,simulado
+2031,jubilacion,altas,428306.8951,numero,simulado
+2031,jubilacion,bajas_fallecimiento,269773.0422,numero,simulado
+2031,jubilacion,bajas_otras,20410.45279,numero,simulado
+2031,jubilacion,traslados_entrada,53772.647,numero,simulado
+2031,jubilacion,traslados_salida,0,numero,simulado
+2031,jubilacion,pensiones,7747293.651,numero,simulado
+2031,jubilacion,gasto_meur,197408.5576,M EUR,simulado
+2031,jubilacion,pension_media_eur_anio,25480.97007,EUR al anio,simulado
+2031,jubilacion,pension_media_existentes_eur_anio,25400.70068,EUR al anio,simulado
+2031,jubilacion,pension_media_altas_eur_anio,26852.62801,EUR al anio,simulado
+2031,jubilacion,pension_media_bajas_eur_anio,23381.91755,"EUR al anio, del anio anterior",simulado
+2031,incapacidad,pensiones_anio_anterior,1114770.277,numero,simulado
+2031,incapacidad,existentes,1035812.568,numero,simulado
+2031,incapacidad,altas,87039.2804,numero,simulado
+2031,incapacidad,bajas_fallecimiento,7613.267697,numero,simulado
+2031,incapacidad,bajas_otras,17571.79463,numero,simulado
+2031,incapacidad,traslados_entrada,0,numero,simulado
+2031,incapacidad,traslados_salida,53772.647,numero,simulado
+2031,incapacidad,pensiones,1122851.848,numero,simulado
+2031,incapacidad,gasto_meur,21128.08671,M EUR,simulado
+2031,incapacidad,pension_media_eur_anio,18816.45093,EUR al anio,simulado
+2031,incapacidad,pension_media_existentes_eur_anio,18826.6758,EUR al anio,simulado
+2031,incapacidad,pension_media_altas_eur_anio,18694.76974,EUR al anio,simulado
+2031,incapacidad,pension_media_bajas_eur_anio,19258.63005,"EUR al anio, del anio anterior",simulado
+2031,viudedad,pensiones_anio_anterior,2372470.052,numero,simulado
+2031,viudedad,existentes,2232863.294,numero,simulado
+2031,viudedad,altas,145152.0692,numero,simulado
+2031,viudedad,bajas_fallecimiento,139606.7576,numero,simulado
+2031,viudedad,bajas_otras,0,numero,simulado
+2031,viudedad,traslados_entrada,0,numero,simulado
+2031,viudedad,traslados_salida,0,numero,simulado
+2031,viudedad,pensiones,2378015.364,numero,simulado
+2031,viudedad,gasto_meur,35466.56281,M EUR,simulado
+2031,viudedad,pension_media_eur_anio,14914.35394,EUR al anio,simulado
+2031,viudedad,pension_media_existentes_eur_anio,14890.27561,EUR al anio,simulado
+2031,viudedad,pension_media_altas_eur_anio,15284.74906,EUR al anio,simulado
+2031,viudedad,pension_media_bajas_eur_anio,14196.53947,"EUR al anio, del anio anterior",simulado
+2031,orfandad,pensiones_anio_anterior,355434.4514,numero,simulado
+2031,orfandad,existentes,327965.8597,numero,simulado
+2031,orfandad,altas,28253.72387,numero,simulado
+2031,orfandad,bajas_fallecimiento,1450.485022,numero,simulado
+2031,orfandad,bajas_otras,26018.10665,numero,simulado
+2031,orfandad,traslados_entrada,0,numero,simulado
+2031,orfandad,traslados_salida,0,numero,simulado
+2031,orfandad,pensiones,356219.5836,numero,simulado
+2031,orfandad,gasto_meur,2630.035891,M EUR,simulado
+2031,orfandad,pension_media_eur_anio,7383.187258,EUR al anio,simulado
+2031,orfandad,pension_media_existentes_eur_anio,7495.634571,EUR al anio,simulado
+2031,orfandad,pension_media_altas_eur_anio,6077.912253,EUR al anio,simulado
+2031,orfandad,pension_media_bajas_eur_anio,6538.861671,"EUR al anio, del anio anterior",simulado
+2031,familiares,pensiones_anio_anterior,51424.00032,numero,simulado
+2031,familiares,existentes,49395.07549,numero,simulado
+2031,familiares,altas,2876.148201,numero,simulado
+2031,familiares,bajas_fallecimiento,905.8078863,numero,simulado
+2031,familiares,bajas_otras,1123.116944,numero,simulado
+2031,familiares,traslados_entrada,0,numero,simulado
+2031,familiares,traslados_salida,0,numero,simulado
+2031,familiares,pensiones,52271.22369,numero,simulado
+2031,familiares,gasto_meur,613.5274996,M EUR,simulado
+2031,familiares,pension_media_eur_anio,11737.38544,EUR al anio,simulado
+2031,familiares,pension_media_existentes_eur_anio,11800.94559,EUR al anio,simulado
+2031,familiares,pension_media_altas_eur_anio,10645.80097,EUR al anio,simulado
+2031,familiares,pension_media_bajas_eur_anio,11696.41456,"EUR al anio, del anio anterior",simulado
+2031,total,pensiones_anio_anterior,11449496.38,numero,simulado
+2031,total,existentes,10965023.55,numero,simulado
+2031,total,altas,691628.1168,numero,simulado
+2031,total,bajas_fallecimiento,419349.3604,numero,simulado
+2031,total,bajas_otras,65123.47101,numero,simulado
+2031,total,traslados_entrada,0,numero,simulado
+2031,total,traslados_salida,0,numero,simulado
+2031,total,pensiones,11656651.67,numero,simulado
+2031,total,gasto_meur,257246.7705,M EUR,simulado
+2031,total,pension_media_eur_anio,22068.66756,EUR al anio,simulado
+2031,total,pension_media_existentes_eur_anio,22042.58557,EUR al anio,simulado
+2031,total,pension_media_altas_eur_anio,22482.16949,EUR al anio,simulado
+2031,total,pension_media_bajas_eur_anio,19516.78825,"EUR al anio, del anio anterior",simulado
+2032,jubilacion,pensiones_anio_anterior,7747293.651,numero,simulado
+2032,jubilacion,existentes,7506766.63,numero,simulado
+2032,jubilacion,altas,434469.0076,numero,simulado
+2032,jubilacion,bajas_fallecimiento,274968.1312,numero,simulado
+2032,jubilacion,bajas_otras,20263.2823,numero,simulado
+2032,jubilacion,traslados_entrada,54704.39211,numero,simulado
+2032,jubilacion,traslados_salida,0,numero,simulado
+2032,jubilacion,pensiones,7941235.637,numero,simulado
+2032,jubilacion,gasto_meur,206126.5741,M EUR,simulado
+2032,jubilacion,pension_media_eur_anio,25956.48631,EUR al anio,simulado
+2032,jubilacion,pension_media_existentes_eur_anio,25884.16731,EUR al anio,simulado
+2032,jubilacion,pension_media_altas_eur_anio,27206.01572,EUR al anio,simulado
+2032,jubilacion,pension_media_bajas_eur_anio,23937.80994,"EUR al anio, del anio anterior",simulado
+2032,incapacidad,pensiones_anio_anterior,1122851.848,numero,simulado
+2032,incapacidad,existentes,1042732.594,numero,simulado
+2032,incapacidad,altas,87036.71276,numero,simulado
+2032,incapacidad,bajas_fallecimiento,7569.374696,numero,simulado
+2032,incapacidad,bajas_otras,17845.48688,numero,simulado
+2032,incapacidad,traslados_entrada,0,numero,simulado
+2032,incapacidad,traslados_salida,54704.39211,numero,simulado
+2032,incapacidad,pensiones,1129769.307,numero,simulado
+2032,incapacidad,gasto_meur,21458.51535,M EUR,simulado
+2032,incapacidad,pension_media_eur_anio,18993.71421,EUR al anio,simulado
+2032,incapacidad,pension_media_existentes_eur_anio,18998.20597,EUR al anio,simulado
+2032,incapacidad,pension_media_altas_eur_anio,18939.90132,EUR al anio,simulado
+2032,incapacidad,pension_media_bajas_eur_anio,19471.82469,"EUR al anio, del anio anterior",simulado
+2032,viudedad,pensiones_anio_anterior,2378015.364,numero,simulado
+2032,viudedad,existentes,2237255.953,numero,simulado
+2032,viudedad,altas,147048.2512,numero,simulado
+2032,viudedad,bajas_fallecimiento,140759.4103,numero,simulado
+2032,viudedad,bajas_otras,0,numero,simulado
+2032,viudedad,traslados_entrada,0,numero,simulado
+2032,viudedad,traslados_salida,0,numero,simulado
+2032,viudedad,pensiones,2384304.204,numero,simulado
+2032,viudedad,gasto_meur,36202.1006,M EUR,simulado
+2032,viudedad,pension_media_eur_anio,15183.50743,EUR al anio,simulado
+2032,viudedad,pension_media_existentes_eur_anio,15163.59169,EUR al anio,simulado
+2032,viudedad,pension_media_altas_eur_anio,15486.5141,EUR al anio,simulado
+2032,viudedad,pension_media_bajas_eur_anio,14489.46804,"EUR al anio, del anio anterior",simulado
+2032,orfandad,pensiones_anio_anterior,356219.5836,numero,simulado
+2032,orfandad,existentes,328199.3214,numero,simulado
+2032,orfandad,altas,27833.6659,numero,simulado
+2032,orfandad,bajas_fallecimiento,1463.73198,numero,simulado
+2032,orfandad,bajas_otras,26556.53019,numero,simulado
+2032,orfandad,traslados_entrada,0,numero,simulado
+2032,orfandad,traslados_salida,0,numero,simulado
+2032,orfandad,pensiones,356032.9873,numero,simulado
+2032,orfandad,gasto_meur,2650.77108,M EUR,simulado
+2032,orfandad,pension_media_eur_anio,7445.296292,EUR al anio,simulado
+2032,orfandad,pension_media_existentes_eur_anio,7554.534897,EUR al anio,simulado
+2032,orfandad,pension_media_altas_eur_anio,6157.214577,EUR al anio,simulado
+2032,orfandad,pension_media_bajas_eur_anio,6674.615282,"EUR al anio, del anio anterior",simulado
+2032,familiares,pensiones_anio_anterior,52271.22369,numero,simulado
+2032,familiares,existentes,50197.5095,numero,simulado
+2032,familiares,altas,2872.622952,numero,simulado
+2032,familiares,bajas_fallecimiento,920.3278711,numero,simulado
+2032,familiares,bajas_otras,1153.386322,numero,simulado
+2032,familiares,traslados_entrada,0,numero,simulado
+2032,familiares,traslados_salida,0,numero,simulado
+2032,familiares,pensiones,53070.13245,numero,simulado
+2032,familiares,gasto_meur,628.7245871,M EUR,simulado
+2032,familiares,pension_media_eur_anio,11847.0514,EUR al anio,simulado
+2032,familiares,pension_media_existentes_eur_anio,11907.75641,EUR al anio,simulado
+2032,familiares,pension_media_altas_eur_anio,10786.26469,EUR al anio,simulado
+2032,familiares,pension_media_bajas_eur_anio,11842.91522,"EUR al anio, del anio anterior",simulado
+2032,total,pensiones_anio_anterior,11656651.67,numero,simulado
+2032,total,existentes,11165152.01,numero,simulado
+2032,total,altas,699260.2604,numero,simulado
+2032,total,bajas_fallecimiento,425680.976,numero,simulado
+2032,total,bajas_otras,65818.68569,numero,simulado
+2032,total,traslados_entrada,0,numero,simulado
+2032,total,traslados_salida,0,numero,simulado
+2032,total,pensiones,11864412.27,numero,simulado
+2032,total,gasto_meur,267066.6857,M EUR,simulado
+2032,total,pension_media_eur_anio,22509.89595,EUR al anio,simulado
+2032,total,pension_media_existentes_eur_anio,22491.26752,EUR al anio,simulado
+2032,total,pension_media_altas_eur_anio,22807.33776,EUR al anio,simulado
+2032,total,pension_media_bajas_eur_anio,19965.79087,"EUR al anio, del anio anterior",simulado
+2033,jubilacion,pensiones_anio_anterior,7941235.637,numero,simulado
+2033,jubilacion,existentes,7696171.295,numero,simulado
+2033,jubilacion,altas,439326.0502,numero,simulado
+2033,jubilacion,bajas_fallecimiento,280470.5276,numero,simulado
+2033,jubilacion,bajas_otras,20436.80213,numero,simulado
+2033,jubilacion,traslados_entrada,55842.98769,numero,simulado
+2033,jubilacion,traslados_salida,0,numero,simulado
+2033,jubilacion,pensiones,8135497.345,numero,simulado
+2033,jubilacion,gasto_meur,214935.1363,M EUR,simulado
+2033,jubilacion,pension_media_eur_anio,26419.42184,EUR al anio,simulado
+2033,jubilacion,pension_media_existentes_eur_anio,26354.07681,EUR al anio,simulado
+2033,jubilacion,pension_media_altas_eur_anio,27564.14459,EUR al anio,simulado
+2033,jubilacion,pension_media_bajas_eur_anio,24475.45595,"EUR al anio, del anio anterior",simulado
+2033,incapacidad,pensiones_anio_anterior,1129769.307,numero,simulado
+2033,incapacidad,existentes,1048296.376,numero,simulado
+2033,incapacidad,altas,86833.76939,numero,simulado
+2033,incapacidad,bajas_fallecimiento,7519.637412,numero,simulado
+2033,incapacidad,bajas_otras,18110.30578,numero,simulado
+2033,incapacidad,traslados_entrada,0,numero,simulado
+2033,incapacidad,traslados_salida,55842.98769,numero,simulado
+2033,incapacidad,pensiones,1135130.146,numero,simulado
+2033,incapacidad,gasto_meur,21768.0214,M EUR,simulado
+2033,incapacidad,pension_media_eur_anio,19176.67457,EUR al anio,simulado
+2033,incapacidad,pension_media_existentes_eur_anio,19175.70066,EUR al anio,simulado
+2033,incapacidad,pension_media_altas_eur_anio,19188.43208,EUR al anio,simulado
+2033,incapacidad,pension_media_bajas_eur_anio,19669.92409,"EUR al anio, del anio anterior",simulado
+2033,viudedad,pensiones_anio_anterior,2384304.204,numero,simulado
+2033,viudedad,existentes,2242450.476,numero,simulado
+2033,viudedad,altas,148899.0543,numero,simulado
+2033,viudedad,bajas_fallecimiento,141853.7283,numero,simulado
+2033,viudedad,bajas_otras,0,numero,simulado
+2033,viudedad,traslados_entrada,0,numero,simulado
+2033,viudedad,traslados_salida,0,numero,simulado
+2033,viudedad,pensiones,2391349.53,numero,simulado
+2033,viudedad,gasto_meur,36942.07851,M EUR,simulado
+2033,viudedad,pension_media_eur_anio,15448.21367,EUR al anio,simulado
+2033,viudedad,pension_media_existentes_eur_anio,15431.98614,EUR al anio,simulado
+2033,viudedad,pension_media_altas_eur_anio,15692.60369,EUR al anio,simulado
+2033,viudedad,pension_media_bajas_eur_anio,14769.56057,"EUR al anio, del anio anterior",simulado
+2033,orfandad,pensiones_anio_anterior,356032.9873,numero,simulado
+2033,orfandad,existentes,327505.9985,numero,simulado
+2033,orfandad,altas,27138.21822,numero,simulado
+2033,orfandad,bajas_fallecimiento,1476.711766,numero,simulado
+2033,orfandad,bajas_otras,27050.27706,numero,simulado
+2033,orfandad,traslados_entrada,0,numero,simulado
+2033,orfandad,traslados_salida,0,numero,simulado
+2033,orfandad,pensiones,354644.2167,numero,simulado
+2033,orfandad,gasto_meur,2661.832181,M EUR,simulado
+2033,orfandad,pension_media_eur_anio,7505.641022,EUR al anio,simulado
+2033,orfandad,pension_media_existentes_eur_anio,7610.706345,EUR al anio,simulado
+2033,orfandad,pension_media_altas_eur_anio,6237.705034,EUR al anio,simulado
+2033,orfandad,pension_media_bajas_eur_anio,6804.908892,"EUR al anio, del anio anterior",simulado
+2033,familiares,pensiones_anio_anterior,53070.13245,numero,simulado
+2033,familiares,existentes,50949.9636,numero,simulado
+2033,familiares,altas,2859.80204,numero,simulado
+2033,familiares,bajas_fallecimiento,935.5643045,numero,simulado
+2033,familiares,bajas_otras,1184.604541,numero,simulado
+2033,familiares,traslados_entrada,0,numero,simulado
+2033,familiares,traslados_salida,0,numero,simulado
+2033,familiares,pensiones,53809.76564,numero,simulado
+2033,familiares,gasto_meur,643.4132741,M EUR,simulado
+2033,familiares,pension_media_eur_anio,11957.1841,EUR al anio,simulado
+2033,familiares,pension_media_existentes_eur_anio,12014.86926,EUR al anio,simulado
+2033,familiares,pension_media_altas_eur_anio,10929.47068,EUR al anio,simulado
+2033,familiares,pension_media_bajas_eur_anio,11973.27985,"EUR al anio, del anio anterior",simulado
+2033,total,pensiones_anio_anterior,11864412.27,numero,simulado
+2033,total,existentes,11365374.11,numero,simulado
+2033,total,altas,705056.8941,numero,simulado
+2033,total,bajas_fallecimiento,432256.1694,numero,simulado
+2033,total,bajas_otras,66781.98951,numero,simulado
+2033,total,traslados_entrada,0,numero,simulado
+2033,total,traslados_salida,0,numero,simulado
+2033,total,pensiones,12070431,numero,simulado
+2033,total,gasto_meur,276950.4816,M EUR,simulado
+2033,total,pension_media_eur_anio,22944.53956,EUR al anio,simulado
+2033,total,pension_media_existentes_eur_anio,22932.59142,EUR al anio,simulado
+2033,total,pension_media_altas_eur_anio,23137.14108,EUR al anio,simulado
+2033,total,pension_media_bajas_eur_anio,20406.47417,"EUR al anio, del anio anterior",simulado
+2034,jubilacion,pensiones_anio_anterior,8135497.345,numero,simulado
+2034,jubilacion,existentes,7885487.974,numero,simulado
+2034,jubilacion,altas,443366.494,numero,simulado
+2034,jubilacion,bajas_fallecimiento,286259.7289,numero,simulado
+2034,jubilacion,bajas_otras,20892.56682,numero,simulado
+2034,jubilacion,traslados_entrada,57142.92461,numero,simulado
+2034,jubilacion,traslados_salida,0,numero,simulado
+2034,jubilacion,pensiones,8328854.468,numero,simulado
+2034,jubilacion,gasto_meur,223959.813,M EUR,simulado
+2034,jubilacion,pension_media_eur_anio,26889.62977,EUR al anio,simulado
+2034,jubilacion,pension_media_existentes_eur_anio,26828.67275,EUR al anio,simulado
+2034,jubilacion,pension_media_altas_eur_anio,27973.77985,EUR al anio,simulado
+2034,jubilacion,pension_media_bajas_eur_anio,25037.29333,"EUR al anio, del anio anterior",simulado
+2034,incapacidad,pensiones_anio_anterior,1135130.146,numero,simulado
+2034,incapacidad,existentes,1052122.571,numero,simulado
+2034,incapacidad,altas,86645.51494,numero,simulado
+2034,incapacidad,bajas_fallecimiento,7460.676856,numero,simulado
+2034,incapacidad,bajas_otras,18403.97279,numero,simulado
+2034,incapacidad,traslados_entrada,0,numero,simulado
+2034,incapacidad,traslados_salida,57142.92461,numero,simulado
+2034,incapacidad,pensiones,1138768.086,numero,simulado
+2034,incapacidad,gasto_meur,22076.89734,M EUR,simulado
+2034,incapacidad,pension_media_eur_anio,19386.64914,EUR al anio,simulado
+2034,incapacidad,pension_media_existentes_eur_anio,19379.71788,EUR al anio,simulado
+2034,incapacidad,pension_media_altas_eur_anio,19470.81438,EUR al anio,simulado
+2034,incapacidad,pension_media_bajas_eur_anio,19578.66061,"EUR al anio, del anio anterior",simulado
+2034,viudedad,pensiones_anio_anterior,2391349.53,numero,simulado
+2034,viudedad,existentes,2248377.75,numero,simulado
+2034,viudedad,altas,150783.6016,numero,simulado
+2034,viudedad,bajas_fallecimiento,142971.7807,numero,simulado
+2034,viudedad,bajas_otras,0,numero,simulado
+2034,viudedad,traslados_entrada,0,numero,simulado
+2034,viudedad,traslados_salida,0,numero,simulado
+2034,viudedad,pensiones,2399161.351,numero,simulado
+2034,viudedad,gasto_meur,37715.93862,M EUR,simulado
+2034,viudedad,pension_media_eur_anio,15720.46774,EUR al anio,simulado
+2034,viudedad,pension_media_existentes_eur_anio,15706.5864,EUR al anio,simulado
+2034,viudedad,pension_media_altas_eur_anio,15927.4563,EUR al anio,simulado
+2034,viudedad,pension_media_bajas_eur_anio,15048.86832,"EUR al anio, del anio anterior",simulado
+2034,orfandad,pensiones_anio_anterior,354644.2167,numero,simulado
+2034,orfandad,existentes,325997.6168,numero,simulado
+2034,orfandad,altas,26556.73555,numero,simulado
+2034,orfandad,bajas_fallecimiento,1488.139723,numero,simulado
+2034,orfandad,bajas_otras,27158.46019,numero,simulado
+2034,orfandad,traslados_entrada,0,numero,simulado
+2034,orfandad,traslados_salida,0,numero,simulado
+2034,orfandad,pensiones,352554.3523,numero,simulado
+2034,orfandad,gasto_meur,2668.616153,M EUR,simulado
+2034,orfandad,pension_media_eur_anio,7569.375148,EUR al anio,simulado
+2034,orfandad,pension_media_existentes_eur_anio,7670.382104,EUR al anio,simulado
+2034,orfandad,pension_media_altas_eur_anio,6329.462693,EUR al anio,simulado
+2034,orfandad,pension_media_bajas_eur_anio,6925.662471,"EUR al anio, del anio anterior",simulado
+2034,familiares,pensiones_anio_anterior,53809.76564,numero,simulado
+2034,familiares,existentes,51644.00305,numero,simulado
+2034,familiares,altas,2842.429937,numero,simulado
+2034,familiares,bajas_fallecimiento,952.0942708,numero,simulado
+2034,familiares,bajas_otras,1213.668318,numero,simulado
+2034,familiares,traslados_entrada,0,numero,simulado
+2034,familiares,traslados_salida,0,numero,simulado
+2034,familiares,pensiones,54486.43299,numero,simulado
+2034,familiares,gasto_meur,658.0668608,M EUR,simulado
+2034,familiares,pension_media_eur_anio,12077.62785,EUR al anio,simulado
+2034,familiares,pension_media_existentes_eur_anio,12131.82902,EUR al anio,simulado
+2034,familiares,pension_media_altas_eur_anio,11092.84881,EUR al anio,simulado
+2034,familiares,pension_media_bajas_eur_anio,12083.77643,"EUR al anio, del anio anterior",simulado
+2034,total,pensiones_anio_anterior,12070431,numero,simulado
+2034,total,existentes,11563629.92,numero,simulado
+2034,total,altas,710194.776,numero,simulado
+2034,total,bajas_fallecimiento,439132.4205,numero,simulado
+2034,total,bajas_otras,67668.66811,numero,simulado
+2034,total,traslados_entrada,0,numero,simulado
+2034,total,traslados_salida,0,numero,simulado
+2034,total,pensiones,12273824.69,numero,simulado
+2034,total,gasto_meur,287079.332,M EUR,simulado
+2034,total,pension_media_eur_anio,23389.5578,EUR al anio,simulado
+2034,total,pension_media_existentes_eur_anio,23382.65915,EUR al anio,simulado
+2034,total,pension_media_altas_eur_anio,23501.8839,EUR al anio,simulado
+2034,total,pension_media_bajas_eur_anio,20861.81016,"EUR al anio, del anio anterior",simulado
+2035,jubilacion,pensiones_anio_anterior,8328854.468,numero,simulado
+2035,jubilacion,existentes,8073715.81,numero,simulado
+2035,jubilacion,altas,449261.0875,numero,simulado
+2035,jubilacion,bajas_fallecimiento,292111.5428,numero,simulado
+2035,jubilacion,bajas_otras,21171.66723,numero,simulado
+2035,jubilacion,traslados_entrada,58144.5514,numero,simulado
+2035,jubilacion,traslados_salida,0,numero,simulado
+2035,jubilacion,pensiones,8522976.897,numero,simulado
+2035,jubilacion,gasto_meur,233351.1285,M EUR,simulado
+2035,jubilacion,pension_media_eur_anio,27379.06383,EUR al anio,simulado
+2035,jubilacion,pension_media_existentes_eur_anio,27324.70902,EUR al anio,simulado
+2035,jubilacion,pension_media_altas_eur_anio,28355.87944,EUR al anio,simulado
+2035,jubilacion,pension_media_bajas_eur_anio,25612.98137,"EUR al anio, del anio anterior",simulado
+2035,incapacidad,pensiones_anio_anterior,1138768.086,numero,simulado
+2035,incapacidad,existentes,1054479.006,numero,simulado
+2035,incapacidad,altas,86543.99319,numero,simulado
+2035,incapacidad,bajas_fallecimiento,7388.215674,numero,simulado
+2035,incapacidad,bajas_otras,18756.31324,numero,simulado
+2035,incapacidad,traslados_entrada,0,numero,simulado
+2035,incapacidad,traslados_salida,58144.5514,numero,simulado
+2035,incapacidad,pensiones,1141022.999,numero,simulado
+2035,incapacidad,gasto_meur,22399.20708,M EUR,simulado
+2035,incapacidad,pension_media_eur_anio,19630.8112,EUR al anio,simulado
+2035,incapacidad,pension_media_existentes_eur_anio,19622.27343,EUR al anio,simulado
+2035,incapacidad,pension_media_altas_eur_anio,19734.83812,EUR al anio,simulado
+2035,incapacidad,pension_media_bajas_eur_anio,19525.21422,"EUR al anio, del anio anterior",simulado
+2035,viudedad,pensiones_anio_anterior,2399161.351,numero,simulado
+2035,viudedad,existentes,2255214.141,numero,simulado
+2035,viudedad,altas,152626.3381,numero,simulado
+2035,viudedad,bajas_fallecimiento,143947.2106,numero,simulado
+2035,viudedad,bajas_otras,0,numero,simulado
+2035,viudedad,traslados_entrada,0,numero,simulado
+2035,viudedad,traslados_salida,0,numero,simulado
+2035,viudedad,pensiones,2407840.479,numero,simulado
+2035,viudedad,gasto_meur,38540.74382,M EUR,simulado
+2035,viudedad,pension_media_eur_anio,16006.35265,EUR al anio,simulado
+2035,viudedad,pension_media_existentes_eur_anio,15996.86988,EUR al anio,simulado
+2035,viudedad,pension_media_altas_eur_anio,16146.47048,EUR al anio,simulado
+2035,viudedad,pension_media_bajas_eur_anio,15337.97933,"EUR al anio, del anio anterior",simulado
+2035,orfandad,pensiones_anio_anterior,352554.3523,numero,simulado
+2035,orfandad,existentes,324151.276,numero,simulado
+2035,orfandad,altas,26238.68497,numero,simulado
+2035,orfandad,bajas_fallecimiento,1499.489579,numero,simulado
+2035,orfandad,bajas_otras,26903.58678,numero,simulado
+2035,orfandad,traslados_entrada,0,numero,simulado
+2035,orfandad,traslados_salida,0,numero,simulado
+2035,orfandad,pensiones,350389.961,numero,simulado
+2035,orfandad,gasto_meur,2676.069883,M EUR,simulado
+2035,orfandad,pension_media_eur_anio,7637.404553,EUR al anio,simulado
+2035,orfandad,pension_media_existentes_eur_anio,7736.354059,EUR al anio,simulado
+2035,orfandad,pension_media_altas_eur_anio,6414.987775,EUR al anio,simulado
+2035,orfandad,pension_media_bajas_eur_anio,7054.520202,"EUR al anio, del anio anterior",simulado
+2035,familiares,pensiones_anio_anterior,54486.43299,numero,simulado
+2035,familiares,existentes,52275.91691,numero,simulado
+2035,familiares,altas,2822.387806,numero,simulado
+2035,familiares,bajas_fallecimiento,968.7589453,numero,simulado
+2035,familiares,bajas_otras,1241.757134,numero,simulado
+2035,familiares,traslados_entrada,0,numero,simulado
+2035,familiares,traslados_salida,0,numero,simulado
+2035,familiares,pensiones,55098.30472,numero,simulado
+2035,familiares,gasto_meur,672.938066,M EUR,simulado
+2035,familiares,pension_media_eur_anio,12213.40783,EUR al anio,simulado
+2035,familiares,pension_media_existentes_eur_anio,12265.7359,EUR al anio,simulado
+2035,familiares,pension_media_altas_eur_anio,11244.19377,EUR al anio,simulado
+2035,familiares,pension_media_bajas_eur_anio,12198.38375,"EUR al anio, del anio anterior",simulado
+2035,total,pensiones_anio_anterior,12273824.69,numero,simulado
+2035,total,existentes,11759836.15,numero,simulado
+2035,total,altas,717492.4915,numero,simulado
+2035,total,bajas_fallecimiento,445915.2175,numero,simulado
+2035,total,bajas_otras,68073.32438,numero,simulado
+2035,total,traslados_entrada,0,numero,simulado
+2035,total,traslados_salida,0,numero,simulado
+2035,total,pensiones,12477328.64,numero,simulado
+2035,total,gasto_meur,297640.0873,M EUR,simulado
+2035,total,pension_media_eur_anio,23854.47205,EUR al anio,simulado
+2035,total,pension_media_existentes_eur_anio,23854.79915,EUR al anio,simulado
+2035,total,pension_media_altas_eur_anio,23849.11077,EUR al anio,simulado
+2035,total,pension_media_bajas_eur_anio,21342.47711,"EUR al anio, del anio anterior",simulado
+2036,jubilacion,pensiones_anio_anterior,8522976.897,numero,simulado
+2036,jubilacion,existentes,8261921.167,numero,simulado
+2036,jubilacion,altas,454898.9695,numero,simulado
+2036,jubilacion,bajas_fallecimiento,298244.4188,numero,simulado
+2036,jubilacion,bajas_otras,21535.75529,numero,simulado
+2036,jubilacion,traslados_entrada,58724.44369,numero,simulado
+2036,jubilacion,traslados_salida,0,numero,simulado
+2036,jubilacion,pensiones,8716820.136,numero,simulado
+2036,jubilacion,gasto_meur,243165.7133,M EUR,simulado
+2036,jubilacion,pension_media_eur_anio,27896.149,EUR al anio,simulado
+2036,jubilacion,pension_media_existentes_eur_anio,27846.51993,EUR al anio,simulado
+2036,jubilacion,pension_media_altas_eur_anio,28797.51725,EUR al anio,simulado
+2036,jubilacion,pension_media_bajas_eur_anio,26211.09449,"EUR al anio, del anio anterior",simulado
+2036,incapacidad,pensiones_anio_anterior,1141022.999,numero,simulado
+2036,incapacidad,existentes,1055868.892,numero,simulado
+2036,incapacidad,altas,86339.31814,numero,simulado
+2036,incapacidad,bajas_fallecimiento,7305.451034,numero,simulado
+2036,incapacidad,bajas_otras,19124.21266,numero,simulado
+2036,incapacidad,traslados_entrada,0,numero,simulado
+2036,incapacidad,traslados_salida,58724.44369,numero,simulado
+2036,incapacidad,pensiones,1142208.21,numero,simulado
+2036,incapacidad,gasto_meur,22767.46696,M EUR,simulado
+2036,incapacidad,pension_media_eur_anio,19932.85179,EUR al anio,simulado
+2036,incapacidad,pension_media_existentes_eur_anio,19924.07298,EUR al anio,simulado
+2036,incapacidad,pension_media_altas_eur_anio,20040.21043,EUR al anio,simulado
+2036,incapacidad,pension_media_bajas_eur_anio,19806.38545,"EUR al anio, del anio anterior",simulado
+2036,viudedad,pensiones_anio_anterior,2407840.479,numero,simulado
+2036,viudedad,existentes,2262861.16,numero,simulado
+2036,viudedad,altas,154458.3346,numero,simulado
+2036,viudedad,bajas_fallecimiento,144979.3188,numero,simulado
+2036,viudedad,bajas_otras,0,numero,simulado
+2036,viudedad,traslados_entrada,0,numero,simulado
+2036,viudedad,traslados_salida,0,numero,simulado
+2036,viudedad,pensiones,2417319.495,numero,simulado
+2036,viudedad,gasto_meur,39431.59978,M EUR,simulado
+2036,viudedad,pension_media_eur_anio,16312.11756,EUR al anio,simulado
+2036,viudedad,pension_media_existentes_eur_anio,16306.1805,EUR al anio,simulado
+2036,viudedad,pension_media_altas_eur_anio,16399.09731,EUR al anio,simulado
+2036,viudedad,pension_media_bajas_eur_anio,15642.24502,"EUR al anio, del anio anterior",simulado
+2036,orfandad,pensiones_anio_anterior,350389.961,numero,simulado
+2036,orfandad,existentes,322181.3903,numero,simulado
+2036,orfandad,altas,25874.12008,numero,simulado
+2036,orfandad,bajas_fallecimiento,1512.072034,numero,simulado
+2036,orfandad,bajas_otras,26696.49861,numero,simulado
+2036,orfandad,traslados_entrada,0,numero,simulado
+2036,orfandad,traslados_salida,0,numero,simulado
+2036,orfandad,pensiones,348055.5104,numero,simulado
+2036,orfandad,gasto_meur,2684.651397,M EUR,simulado
+2036,orfandad,pension_media_eur_anio,7713.285141,EUR al anio,simulado
+2036,orfandad,pension_media_existentes_eur_anio,7809.594882,EUR al anio,simulado
+2036,orfandad,pension_media_altas_eur_anio,6514.047985,EUR al anio,simulado
+2036,orfandad,pension_media_bajas_eur_anio,7183.232791,"EUR al anio, del anio anterior",simulado
+2036,familiares,pensiones_anio_anterior,55098.30472,numero,simulado
+2036,familiares,existentes,52848.53943,numero,simulado
+2036,familiares,altas,2800.838413,numero,simulado
+2036,familiares,bajas_fallecimiento,985.3511864,numero,simulado
+2036,familiares,bajas_otras,1264.414098,numero,simulado
+2036,familiares,traslados_entrada,0,numero,simulado
+2036,familiares,traslados_salida,0,numero,simulado
+2036,familiares,pensiones,55649.37785,numero,simulado
+2036,familiares,gasto_meur,688.3846736,M EUR,simulado
+2036,familiares,pension_media_eur_anio,12370.0336,EUR al anio,simulado
+2036,familiares,pension_media_existentes_eur_anio,12420.43219,EUR al anio,simulado
+2036,familiares,pension_media_altas_eur_anio,11419.07118,EUR al anio,simulado
+2036,familiares,pension_media_bajas_eur_anio,12297.64079,"EUR al anio, del anio anterior",simulado
+2036,total,pensiones_anio_anterior,12477328.64,numero,simulado
+2036,total,existentes,11955681.15,numero,simulado
+2036,total,altas,724371.5807,numero,simulado
+2036,total,bajas_fallecimiento,453026.6119,numero,simulado
+2036,total,bajas_otras,68620.88065,numero,simulado
+2036,total,traslados_entrada,0,numero,simulado
+2036,total,traslados_salida,0,numero,simulado
+2036,total,pensiones,12680052.73,numero,simulado
+2036,total,gasto_meur,308737.8162,M EUR,simulado
+2036,total,pension_media_eur_anio,24348.30696,EUR al anio,simulado
+2036,total,pension_media_existentes_eur_anio,24354.45442,EUR al anio,simulado
+2036,total,pension_media_altas_eur_anio,24246.84373,EUR al anio,simulado
+2036,total,pension_media_bajas_eur_anio,21860.28341,"EUR al anio, del anio anterior",simulado
+2037,jubilacion,pensiones_anio_anterior,8716820.136,numero,simulado
+2037,jubilacion,existentes,8449808,numero,simulado
+2037,jubilacion,altas,462081.01,numero,simulado
+2037,jubilacion,bajas_fallecimiento,304664.2815,numero,simulado
+2037,jubilacion,bajas_otras,22210.92311,numero,simulado
+2037,jubilacion,traslados_entrada,59863.0686,numero,simulado
+2037,jubilacion,traslados_salida,0,numero,simulado
+2037,jubilacion,pensiones,8911889.01,numero,simulado
+2037,jubilacion,gasto_meur,253667.2203,M EUR,simulado
+2037,jubilacion,pension_media_eur_anio,28463.91153,EUR al anio,simulado
+2037,jubilacion,pension_media_existentes_eur_anio,28420.24159,EUR al anio,simulado
+2037,jubilacion,pension_media_altas_eur_anio,29262.47837,EUR al anio,simulado
+2037,jubilacion,pension_media_bajas_eur_anio,26845.11355,"EUR al anio, del anio anterior",simulado
+2037,incapacidad,pensiones_anio_anterior,1142208.21,numero,simulado
+2037,incapacidad,existentes,1055631.787,numero,simulado
+2037,incapacidad,altas,85896.8965,numero,simulado
+2037,incapacidad,bajas_fallecimiento,7218.745404,numero,simulado
+2037,incapacidad,bajas_otras,19494.60886,numero,simulado
+2037,incapacidad,traslados_entrada,0,numero,simulado
+2037,incapacidad,traslados_salida,59863.0686,numero,simulado
+2037,incapacidad,pensiones,1141528.684,numero,simulado
+2037,incapacidad,gasto_meur,23151.77386,M EUR,simulado
+2037,incapacidad,pension_media_eur_anio,20281.37724,EUR al anio,simulado
+2037,incapacidad,pension_media_existentes_eur_anio,20274.76025,EUR al anio,simulado
+2037,incapacidad,pension_media_altas_eur_anio,20362.69686,EUR al anio,simulado
+2037,incapacidad,pension_media_bajas_eur_anio,20130.75153,"EUR al anio, del anio anterior",simulado
+2037,viudedad,pensiones_anio_anterior,2417319.495,numero,simulado
+2037,viudedad,existentes,2271140.508,numero,simulado
+2037,viudedad,altas,156333.4976,numero,simulado
+2037,viudedad,bajas_fallecimiento,146178.9864,numero,simulado
+2037,viudedad,bajas_otras,0,numero,simulado
+2037,viudedad,traslados_entrada,0,numero,simulado
+2037,viudedad,traslados_salida,0,numero,simulado
+2037,viudedad,pensiones,2427474.006,numero,simulado
+2037,viudedad,gasto_meur,40415.55772,M EUR,simulado
+2037,viudedad,pension_media_eur_anio,16649.22369,EUR al anio,simulado
+2037,viudedad,pension_media_existentes_eur_anio,16648.04278,EUR al anio,simulado
+2037,viudedad,pension_media_altas_eur_anio,16666.37934,EUR al anio,simulado
+2037,viudedad,pension_media_bajas_eur_anio,15966.29567,"EUR al anio, del anio anterior",simulado
+2037,orfandad,pensiones_anio_anterior,348055.5104,numero,simulado
+2037,orfandad,existentes,320106.0589,numero,simulado
+2037,orfandad,altas,25505.74873,numero,simulado
+2037,orfandad,bajas_fallecimiento,1525.098819,numero,simulado
+2037,orfandad,bajas_otras,26424.35273,numero,simulado
+2037,orfandad,traslados_entrada,0,numero,simulado
+2037,orfandad,traslados_salida,0,numero,simulado
+2037,orfandad,pensiones,345611.8076,numero,simulado
+2037,orfandad,gasto_meur,2696.154098,M EUR,simulado
+2037,orfandad,pension_media_eur_anio,7801.105283,EUR al anio,simulado
+2037,orfandad,pension_media_existentes_eur_anio,7895.290647,EUR al anio,simulado
+2037,orfandad,pension_media_altas_eur_anio,6619.046049,EUR al anio,simulado
+2037,orfandad,pension_media_bajas_eur_anio,7332.473697,"EUR al anio, del anio anterior",simulado
+2037,familiares,pensiones_anio_anterior,55649.37785,numero,simulado
+2037,familiares,existentes,53353.41303,numero,simulado
+2037,familiares,altas,2774.237095,numero,simulado
+2037,familiares,bajas_fallecimiento,1002.768538,numero,simulado
+2037,familiares,bajas_otras,1293.196282,numero,simulado
+2037,familiares,traslados_entrada,0,numero,simulado
+2037,familiares,traslados_salida,0,numero,simulado
+2037,familiares,pensiones,56127.65012,numero,simulado
+2037,familiares,gasto_meur,704.6652919,M EUR,simulado
+2037,familiares,pension_media_eur_anio,12554.69079,EUR al anio,simulado
+2037,familiares,pension_media_existentes_eur_anio,12604.07031,EUR al anio,simulado
+2037,familiares,pension_media_altas_eur_anio,11605.03646,EUR al anio,simulado
+2037,familiares,pension_media_bajas_eur_anio,12449.91118,"EUR al anio, del anio anterior",simulado
+2037,total,pensiones_anio_anterior,12680052.73,numero,simulado
+2037,total,existentes,12150039.77,numero,simulado
+2037,total,altas,732591.3899,numero,simulado
+2037,total,bajas_fallecimiento,460589.8806,numero,simulado
+2037,total,bajas_otras,69423.08098,numero,simulado
+2037,total,traslados_entrada,0,numero,simulado
+2037,total,traslados_salida,0,numero,simulado
+2037,total,pensiones,12882631.16,numero,simulado
+2037,total,gasto_meur,320635.3713,M EUR,simulado
+2037,total,pension_media_eur_anio,24888.96619,EUR al anio,simulado
+2037,total,pension_media_existentes_eur_anio,24901.82064,EUR al anio,simulado
+2037,total,pension_media_altas_eur_anio,24675.77492,EUR al anio,simulado
+2037,total,pension_media_bajas_eur_anio,22414.96498,"EUR al anio, del anio anterior",simulado
+2038,jubilacion,pensiones_anio_anterior,8911889.01,numero,simulado
+2038,jubilacion,existentes,8638737.602,numero,simulado
+2038,jubilacion,altas,467205.2333,numero,simulado
+2038,jubilacion,bajas_fallecimiento,310928.9784,numero,simulado
+2038,jubilacion,bajas_otras,22882.69641,numero,simulado
+2038,jubilacion,traslados_entrada,60660.26714,numero,simulado
+2038,jubilacion,traslados_salida,0,numero,simulado
+2038,jubilacion,pensiones,9105942.836,numero,simulado
+2038,jubilacion,gasto_meur,264880.7605,M EUR,simulado
+2038,jubilacion,pension_media_eur_anio,29088.7792,EUR al anio,simulado
+2038,jubilacion,pension_media_existentes_eur_anio,29046.45444,EUR al anio,simulado
+2038,jubilacion,pension_media_altas_eur_anio,29871.37418,EUR al anio,simulado
+2038,jubilacion,pension_media_bajas_eur_anio,27539.36587,"EUR al anio, del anio anterior",simulado
+2038,incapacidad,pensiones_anio_anterior,1141528.684,numero,simulado
+2038,incapacidad,existentes,1053898.986,numero,simulado
+2038,incapacidad,altas,85283.21948,numero,simulado
+2038,incapacidad,bajas_fallecimiento,7118.853505,numero,simulado
+2038,incapacidad,bajas_otras,19850.57745,numero,simulado
+2038,incapacidad,traslados_entrada,0,numero,simulado
+2038,incapacidad,traslados_salida,60660.26714,numero,simulado
+2038,incapacidad,pensiones,1139182.205,numero,simulado
+2038,incapacidad,gasto_meur,23560.44999,M EUR,simulado
+2038,incapacidad,pension_media_eur_anio,20681.89785,EUR al anio,simulado
+2038,incapacidad,pension_media_existentes_eur_anio,20673.5206,EUR al anio,simulado
+2038,incapacidad,pension_media_altas_eur_anio,20785.42079,EUR al anio,simulado
+2038,incapacidad,pension_media_bajas_eur_anio,20495.18938,"EUR al anio, del anio anterior",simulado
+2038,viudedad,pensiones_anio_anterior,2427474.006,numero,simulado
+2038,viudedad,existentes,2280337.354,numero,simulado
+2038,viudedad,altas,158022.7997,numero,simulado
+2038,viudedad,bajas_fallecimiento,147136.6515,numero,simulado
+2038,viudedad,bajas_otras,0,numero,simulado
+2038,viudedad,traslados_entrada,0,numero,simulado
+2038,viudedad,traslados_salida,0,numero,simulado
+2038,viudedad,pensiones,2438360.154,numero,simulado
+2038,viudedad,gasto_meur,41505.71833,M EUR,simulado
+2038,viudedad,pension_media_eur_anio,17021.98023,EUR al anio,simulado
+2038,viudedad,pension_media_existentes_eur_anio,17022.32931,EUR al anio,simulado
+2038,viudedad,pension_media_altas_eur_anio,17016.94279,EUR al anio,simulado
+2038,viudedad,pension_media_bajas_eur_anio,16321.99724,"EUR al anio, del anio anterior",simulado
+2038,orfandad,pensiones_anio_anterior,345611.8076,numero,simulado
+2038,orfandad,existentes,318079.0987,numero,simulado
+2038,orfandad,altas,25141.41077,numero,simulado
+2038,orfandad,bajas_fallecimiento,1536.1907,numero,simulado
+2038,orfandad,bajas_otras,25996.51814,numero,simulado
+2038,orfandad,traslados_entrada,0,numero,simulado
+2038,orfandad,traslados_salida,0,numero,simulado
+2038,orfandad,pensiones,343220.5095,numero,simulado
+2038,orfandad,gasto_meur,2712.120201,M EUR,simulado
+2038,orfandad,pension_media_eur_anio,7901.975918,EUR al anio,simulado
+2038,orfandad,pension_media_existentes_eur_anio,7992.498577,EUR al anio,simulado
+2038,orfandad,pension_media_altas_eur_anio,6756.719357,EUR al anio,simulado
+2038,orfandad,pension_media_bajas_eur_anio,7499.317208,"EUR al anio, del anio anterior",simulado
+2038,familiares,pensiones_anio_anterior,56127.65012,numero,simulado
+2038,familiares,existentes,53788.81258,numero,simulado
+2038,familiares,altas,2742.943227,numero,simulado
+2038,familiares,bajas_fallecimiento,1019.533884,numero,simulado
+2038,familiares,bajas_otras,1319.303656,numero,simulado
+2038,familiares,traslados_entrada,0,numero,simulado
+2038,familiares,traslados_salida,0,numero,simulado
+2038,familiares,pensiones,56531.75581,numero,simulado
+2038,familiares,gasto_meur,721.878548,M EUR,simulado
+2038,familiares,pension_media_eur_anio,12769.43441,EUR al anio,simulado
+2038,familiares,pension_media_existentes_eur_anio,12816.42245,EUR al anio,simulado
+2038,familiares,pension_media_altas_eur_anio,11848.00417,EUR al anio,simulado
+2038,familiares,pension_media_bajas_eur_anio,12630.33772,"EUR al anio, del anio anterior",simulado
+2038,total,pensiones_anio_anterior,12882631.16,numero,simulado
+2038,total,existentes,12344841.85,numero,simulado
+2038,total,altas,738395.6065,numero,simulado
+2038,total,bajas_fallecimiento,467740.208,numero,simulado
+2038,total,bajas_otras,70049.09565,numero,simulado
+2038,total,traslados_entrada,0,numero,simulado
+2038,total,traslados_salida,0,numero,simulado
+2038,total,pensiones,13083237.46,numero,simulado
+2038,total,gasto_meur,333380.9276,M EUR,simulado
+2038,total,pension_media_eur_anio,25481.53151,EUR al anio,simulado
+2038,total,pension_media_existentes_eur_anio,25497.35222,EUR al anio,simulado
+2038,total,pension_media_altas_eur_anio,25217.0335,EUR al anio,simulado
+2038,total,pension_media_bajas_eur_anio,23026.27851,"EUR al anio, del anio anterior",simulado
+2039,jubilacion,pensiones_anio_anterior,9105942.836,numero,simulado
+2039,jubilacion,existentes,8827168.746,numero,simulado
+2039,jubilacion,altas,472963.3639,numero,simulado
+2039,jubilacion,bajas_fallecimiento,316936.8254,numero,simulado
+2039,jubilacion,bajas_otras,23297.59994,numero,simulado
+2039,jubilacion,traslados_entrada,61460.33571,numero,simulado
+2039,jubilacion,traslados_salida,0,numero,simulado
+2039,jubilacion,pensiones,9300132.11,numero,simulado
+2039,jubilacion,gasto_meur,276865.1331,M EUR,simulado
+2039,jubilacion,pension_media_eur_anio,29770.02153,EUR al anio,simulado
+2039,jubilacion,pension_media_existentes_eur_anio,29728.44155,EUR al anio,simulado
+2039,jubilacion,pension_media_altas_eur_anio,30546.05091,EUR al anio,simulado
+2039,jubilacion,pension_media_bajas_eur_anio,28305.19698,"EUR al anio, del anio anterior",simulado
+2039,incapacidad,pensiones_anio_anterior,1139182.205,numero,simulado
+2039,incapacidad,existentes,1050562.466,numero,simulado
+2039,incapacidad,altas,84369.23919,numero,simulado
+2039,incapacidad,bajas_fallecimiento,7007.425467,numero,simulado
+2039,incapacidad,bajas_otras,20151.9782,numero,simulado
+2039,incapacidad,traslados_entrada,0,numero,simulado
+2039,incapacidad,traslados_salida,61460.33571,numero,simulado
+2039,incapacidad,pensiones,1134931.705,numero,simulado
+2039,incapacidad,gasto_meur,23983.99702,M EUR,simulado
+2039,incapacidad,pension_media_eur_anio,21132.5465,EUR al anio,simulado
+2039,incapacidad,pension_media_existentes_eur_anio,21122.72071,EUR al anio,simulado
+2039,incapacidad,pension_media_altas_eur_anio,21254.89681,EUR al anio,simulado
+2039,incapacidad,pension_media_bajas_eur_anio,20878.05447,"EUR al anio, del anio anterior",simulado
+2039,viudedad,pensiones_anio_anterior,2438360.154,numero,simulado
+2039,viudedad,existentes,2290503.021,numero,simulado
+2039,viudedad,altas,159651.3211,numero,simulado
+2039,viudedad,bajas_fallecimiento,147857.1328,numero,simulado
+2039,viudedad,bajas_otras,0,numero,simulado
+2039,viudedad,traslados_entrada,0,numero,simulado
+2039,viudedad,traslados_salida,0,numero,simulado
+2039,viudedad,pensiones,2450154.342,numero,simulado
+2039,viudedad,gasto_meur,42706.94791,M EUR,simulado
+2039,viudedad,pension_media_eur_anio,17430.30925,EUR al anio,simulado
+2039,viudedad,pension_media_existentes_eur_anio,17431.95634,EUR al anio,simulado
+2039,viudedad,pension_media_altas_eur_anio,17406.67863,EUR al anio,simulado
+2039,viudedad,pension_media_bajas_eur_anio,16710.12197,"EUR al anio, del anio anterior",simulado
+2039,orfandad,pensiones_anio_anterior,343220.5095,numero,simulado
+2039,orfandad,existentes,315923.0011,numero,simulado
+2039,orfandad,altas,24824.67346,numero,simulado
+2039,orfandad,bajas_fallecimiento,1544.675268,numero,simulado
+2039,orfandad,bajas_otras,25752.83319,numero,simulado
+2039,orfandad,traslados_entrada,0,numero,simulado
+2039,orfandad,traslados_salida,0,numero,simulado
+2039,orfandad,pensiones,340747.6745,numero,simulado
+2039,orfandad,gasto_meur,2731.974168,M EUR,simulado
+2039,orfandad,pension_media_eur_anio,8017.587124,EUR al anio,simulado
+2039,orfandad,pension_media_existentes_eur_anio,8104.626697,EUR al anio,simulado
+2039,orfandad,pension_media_altas_eur_anio,6909.906771,EUR al anio,simulado
+2039,orfandad,pension_media_bajas_eur_anio,7654.301543,"EUR al anio, del anio anterior",simulado
+2039,familiares,pensiones_anio_anterior,56531.75581,numero,simulado
+2039,familiares,existentes,54152.6479,numero,simulado
+2039,familiares,altas,2705.88058,numero,simulado
+2039,familiares,bajas_fallecimiento,1033.707736,numero,simulado
+2039,familiares,bajas_otras,1345.400172,numero,simulado
+2039,familiares,traslados_entrada,0,numero,simulado
+2039,familiares,traslados_salida,0,numero,simulado
+2039,familiares,pensiones,56858.52848,numero,simulado
+2039,familiares,gasto_meur,739.9024895,M EUR,simulado
+2039,familiares,pension_media_eur_anio,13013.04324,EUR al anio,simulado
+2039,familiares,pension_media_existentes_eur_anio,13057.79004,EUR al anio,simulado
+2039,familiares,pension_media_altas_eur_anio,12117.52787,EUR al anio,simulado
+2039,familiares,pension_media_bajas_eur_anio,12852.88608,"EUR al anio, del anio anterior",simulado
+2039,total,pensiones_anio_anterior,13083237.46,numero,simulado
+2039,total,existentes,12538309.88,numero,simulado
+2039,total,altas,744514.4782,numero,simulado
+2039,total,bajas_fallecimiento,474379.7667,numero,simulado
+2039,total,bajas_otras,70547.8115,numero,simulado
+2039,total,traslados_entrada,0,numero,simulado
+2039,total,traslados_salida,0,numero,simulado
+2039,total,pensiones,13282824.36,numero,simulado
+2039,total,gasto_meur,347027.9547,M EUR,simulado
+2039,total,pension_media_eur_anio,26126.06666,EUR al anio,simulado
+2039,total,pension_media_existentes_eur_anio,26144.21013,EUR al anio,simulado
+2039,total,pension_media_altas_eur_anio,25820.51395,EUR al anio,simulado
+2039,total,pension_media_bajas_eur_anio,23686.94656,"EUR al anio, del anio anterior",simulado
+2040,jubilacion,pensiones_anio_anterior,9300132.11,numero,simulado
+2040,jubilacion,existentes,9015783.535,numero,simulado
+2040,jubilacion,altas,479368.2534,numero,simulado
+2040,jubilacion,bajas_fallecimiento,323144.2084,numero,simulado
+2040,jubilacion,bajas_otras,23766.27361,numero,simulado
+2040,jubilacion,traslados_entrada,62561.90694,numero,simulado
+2040,jubilacion,traslados_salida,0,numero,simulado
+2040,jubilacion,pensiones,9495151.788,numero,simulado
+2040,jubilacion,gasto_meur,289636.0913,M EUR,simulado
+2040,jubilacion,pension_media_eur_anio,30503.57675,EUR al anio,simulado
+2040,jubilacion,pension_media_existentes_eur_anio,30463.66915,EUR al anio,simulado
+2040,jubilacion,pension_media_altas_eur_anio,31254.14436,EUR al anio,simulado
+2040,jubilacion,pension_media_bajas_eur_anio,29116.871,"EUR al anio, del anio anterior",simulado
+2040,incapacidad,pensiones_anio_anterior,1134931.705,numero,simulado
+2040,incapacidad,existentes,1045184.544,numero,simulado
+2040,incapacidad,altas,83411.20631,numero,simulado
+2040,incapacidad,bajas_fallecimiento,6882.014771,numero,simulado
+2040,incapacidad,bajas_otras,20303.23947,numero,simulado
+2040,incapacidad,traslados_entrada,0,numero,simulado
+2040,incapacidad,traslados_salida,62561.90694,numero,simulado
+2040,incapacidad,pensiones,1128595.75,numero,simulado
+2040,incapacidad,gasto_meur,24410.91716,M EUR,simulado
+2040,incapacidad,pension_media_eur_anio,21629.46047,EUR al anio,simulado
+2040,incapacidad,pension_media_existentes_eur_anio,21620.05717,EUR al anio,simulado
+2040,incapacidad,pension_media_altas_eur_anio,21747.28847,EUR al anio,simulado
+2040,incapacidad,pension_media_bajas_eur_anio,21309.51995,"EUR al anio, del anio anterior",simulado
+2040,viudedad,pensiones_anio_anterior,2450154.342,numero,simulado
+2040,viudedad,existentes,2301884.174,numero,simulado
+2040,viudedad,altas,161431.5432,numero,simulado
+2040,viudedad,bajas_fallecimiento,148270.1684,numero,simulado
+2040,viudedad,bajas_otras,0,numero,simulado
+2040,viudedad,traslados_entrada,0,numero,simulado
+2040,viudedad,traslados_salida,0,numero,simulado
+2040,viudedad,pensiones,2463315.717,numero,simulado
+2040,viudedad,gasto_meur,44022.67248,M EUR,simulado
+2040,viudedad,pension_media_eur_anio,17871.30743,EUR al anio,simulado
+2040,viudedad,pension_media_existentes_eur_anio,17875.25512,EUR al anio,simulado
+2040,viudedad,pension_media_altas_eur_anio,17815.01659,EUR al anio,simulado
+2040,viudedad,pension_media_bajas_eur_anio,17134.20509,"EUR al anio, del anio anterior",simulado
+2040,orfandad,pensiones_anio_anterior,340747.6745,numero,simulado
+2040,orfandad,existentes,313518.2784,numero,simulado
+2040,orfandad,altas,24555.67063,numero,simulado
+2040,orfandad,bajas_fallecimiento,1551.755934,numero,simulado
+2040,orfandad,bajas_otras,25677.64018,numero,simulado
+2040,orfandad,traslados_entrada,0,numero,simulado
+2040,orfandad,traslados_salida,0,numero,simulado
+2040,orfandad,pensiones,338073.949,numero,simulado
+2040,orfandad,gasto_meur,2754.305797,M EUR,simulado
+2040,orfandad,pension_media_eur_anio,8147.051274,EUR al anio,simulado
+2040,orfandad,pension_media_existentes_eur_anio,8231.370672,EUR al anio,simulado
+2040,orfandad,pension_media_altas_eur_anio,7070.490476,EUR al anio,simulado
+2040,orfandad,pension_media_bajas_eur_anio,7814.096237,"EUR al anio, del anio anterior",simulado
+2040,familiares,pensiones_anio_anterior,56858.52848,numero,simulado
+2040,familiares,existentes,54443.48426,numero,simulado
+2040,familiares,altas,2668.992533,numero,simulado
+2040,familiares,bajas_fallecimiento,1045.697426,numero,simulado
+2040,familiares,bajas_otras,1369.346795,numero,simulado
+2040,familiares,traslados_entrada,0,numero,simulado
+2040,familiares,traslados_salida,0,numero,simulado
+2040,familiares,pensiones,57112.47679,numero,simulado
+2040,familiares,gasto_meur,758.6370462,M EUR,simulado
+2040,familiares,pension_media_eur_anio,13283.21041,EUR al anio,simulado
+2040,familiares,pension_media_existentes_eur_anio,13326.55135,EUR al anio,simulado
+2040,familiares,pension_media_altas_eur_anio,12399.11955,EUR al anio,simulado
+2040,familiares,pension_media_bajas_eur_anio,13103.06641,"EUR al anio, del anio anterior",simulado
+2040,total,pensiones_anio_anterior,13282824.36,numero,simulado
+2040,total,existentes,12730814.02,numero,simulado
+2040,total,altas,751435.666,numero,simulado
+2040,total,bajas_fallecimiento,480893.8449,numero,simulado
+2040,total,bajas_otras,71116.50006,numero,simulado
+2040,total,traslados_entrada,0,numero,simulado
+2040,total,traslados_salida,0,numero,simulado
+2040,total,pensiones,13482249.68,numero,simulado
+2040,total,gasto_meur,361582.6238,M EUR,simulado
+2040,total,pension_media_eur_anio,26819.16092,EUR al anio,simulado
+2040,total,pension_media_existentes_eur_anio,26840.68684,EUR al anio,simulado
+2040,total,pension_media_altas_eur_anio,26454.46905,EUR al anio,simulado
+2040,total,pension_media_bajas_eur_anio,24392.95146,"EUR al anio, del anio anterior",simulado
+2041,jubilacion,pensiones_anio_anterior,9495151.788,numero,simulado
+2041,jubilacion,existentes,9203063.459,numero,simulado
+2041,jubilacion,altas,483411.8183,numero,simulado
+2041,jubilacion,bajas_fallecimiento,331301.2814,numero,simulado
+2041,jubilacion,bajas_otras,24288.70864,numero,simulado
+2041,jubilacion,traslados_entrada,63501.66033,numero,simulado
+2041,jubilacion,traslados_salida,0,numero,simulado
+2041,jubilacion,pensiones,9686475.277,numero,simulado
+2041,jubilacion,gasto_meur,303004.5374,M EUR,simulado
+2041,jubilacion,pension_media_eur_anio,31281.19659,EUR al anio,simulado
+2041,jubilacion,pension_media_existentes_eur_anio,31247.31373,EUR al anio,simulado
+2041,jubilacion,pension_media_altas_eur_anio,31926.24948,EUR al anio,simulado
+2041,jubilacion,pension_media_bajas_eur_anio,29925.4575,"EUR al anio, del anio anterior",simulado
+2041,incapacidad,pensiones_anio_anterior,1128595.75,numero,simulado
+2041,incapacidad,existentes,1038091.484,numero,simulado
+2041,incapacidad,altas,82458.1769,numero,simulado
+2041,incapacidad,bajas_fallecimiento,6741.67977,numero,simulado
+2041,incapacidad,bajas_otras,20260.92594,numero,simulado
+2041,incapacidad,traslados_entrada,0,numero,simulado
+2041,incapacidad,traslados_salida,63501.66033,numero,simulado
+2041,incapacidad,pensiones,1120549.661,numero,simulado
+2041,incapacidad,gasto_meur,24847.00905,M EUR,simulado
+2041,incapacidad,pension_media_eur_anio,22173.94723,EUR al anio,simulado
+2041,incapacidad,pension_media_existentes_eur_anio,22170.63314,EUR al anio,simulado
+2041,incapacidad,pension_media_altas_eur_anio,22215.66932,EUR al anio,simulado
+2041,incapacidad,pension_media_bajas_eur_anio,21816.19489,"EUR al anio, del anio anterior",simulado
+2041,viudedad,pensiones_anio_anterior,2463315.717,numero,simulado
+2041,viudedad,existentes,2313016.542,numero,simulado
+2041,viudedad,altas,163274.7985,numero,simulado
+2041,viudedad,bajas_fallecimiento,150299.1747,numero,simulado
+2041,viudedad,bajas_otras,0,numero,simulado
+2041,viudedad,traslados_entrada,0,numero,simulado
+2041,viudedad,traslados_salida,0,numero,simulado
+2041,viudedad,pensiones,2476291.341,numero,simulado
+2041,viudedad,gasto_meur,45414.19671,M EUR,simulado
+2041,viudedad,pension_media_eur_anio,18339.60163,EUR al anio,simulado
+2041,viudedad,pension_media_existentes_eur_anio,18349.23208,EUR al anio,simulado
+2041,viudedad,pension_media_altas_eur_anio,18203.17274,EUR al anio,simulado
+2041,viudedad,pension_media_bajas_eur_anio,17580.27259,"EUR al anio, del anio anterior",simulado
+2041,orfandad,pensiones_anio_anterior,338073.949,numero,simulado
+2041,orfandad,existentes,311160.5078,numero,simulado
+2041,orfandad,altas,24348.36739,numero,simulado
+2041,orfandad,bajas_fallecimiento,1561.684636,numero,simulado
+2041,orfandad,bajas_otras,25351.75658,numero,simulado
+2041,orfandad,traslados_entrada,0,numero,simulado
+2041,orfandad,traslados_salida,0,numero,simulado
+2041,orfandad,pensiones,335508.8752,numero,simulado
+2041,orfandad,gasto_meur,2780.440066,M EUR,simulado
+2041,orfandad,pension_media_eur_anio,8287.232535,EUR al anio,simulado
+2041,orfandad,pension_media_existentes_eur_anio,8370.498982,EUR al anio,simulado
+2041,orfandad,pension_media_altas_eur_anio,7223.127104,EUR al anio,simulado
+2041,orfandad,pension_media_bajas_eur_anio,7984.538151,"EUR al anio, del anio anterior",simulado
+2041,familiares,pensiones_anio_anterior,57112.47679,numero,simulado
+2041,familiares,existentes,54664.1049,numero,simulado
+2041,familiares,altas,2639.487813,numero,simulado
+2041,familiares,bajas_fallecimiento,1063.436237,numero,simulado
+2041,familiares,bajas_otras,1384.935651,numero,simulado
+2041,familiares,traslados_entrada,0,numero,simulado
+2041,familiares,traslados_salida,0,numero,simulado
+2041,familiares,pensiones,57303.59272,numero,simulado
+2041,familiares,gasto_meur,777.956371,M EUR,simulado
+2041,familiares,pension_media_eur_anio,13576.0488,EUR al anio,simulado
+2041,familiares,pension_media_existentes_eur_anio,13619.91695,EUR al anio,simulado
+2041,familiares,pension_media_altas_eur_anio,12667.53421,EUR al anio,simulado
+2041,familiares,pension_media_bajas_eur_anio,13372.54097,"EUR al anio, del anio anterior",simulado
+2041,total,pensiones_anio_anterior,13482249.68,numero,simulado
+2041,total,existentes,12919996.1,numero,simulado
+2041,total,altas,756132.649,numero,simulado
+2041,total,bajas_fallecimiento,490967.2567,numero,simulado
+2041,total,bajas_otras,71286.32681,numero,simulado
+2041,total,traslados_entrada,0,numero,simulado
+2041,total,traslados_salida,0,numero,simulado
+2041,total,pensiones,13676128.75,numero,simulado
+2041,total,gasto_meur,376824.1396,M EUR,simulado
+2041,total,pension_media_eur_anio,27553.42148,EUR al anio,simulado
+2041,total,pension_media_existentes_eur_anio,27583.39248,EUR al anio,simulado
+2041,total,pension_media_altas_eur_anio,27041.30875,EUR al anio,simulado
+2041,total,pension_media_bajas_eur_anio,25113.61504,"EUR al anio, del anio anterior",simulado
+2042,jubilacion,pensiones_anio_anterior,9686475.277,numero,simulado
+2042,jubilacion,existentes,9387171.255,numero,simulado
+2042,jubilacion,altas,483126.0742,numero,simulado
+2042,jubilacion,bajas_fallecimiento,338822.658,numero,simulado
+2042,jubilacion,bajas_otras,24622.19923,numero,simulado
+2042,jubilacion,traslados_entrada,64140.8351,numero,simulado
+2042,jubilacion,traslados_salida,0,numero,simulado
+2042,jubilacion,pensiones,9870297.329,numero,simulado
+2042,jubilacion,gasto_meur,316767.8834,M EUR,simulado
+2042,jubilacion,pension_media_eur_anio,32093.04369,EUR al anio,simulado
+2042,jubilacion,pension_media_existentes_eur_anio,32066.05876,EUR al anio,simulado
+2042,jubilacion,pension_media_altas_eur_anio,32617.36265,EUR al anio,simulado
+2042,jubilacion,pension_media_bajas_eur_anio,30885.79259,"EUR al anio, del anio anterior",simulado
+2042,incapacidad,pensiones_anio_anterior,1120549.661,numero,simulado
+2042,incapacidad,existentes,1029778.985,numero,simulado
+2042,incapacidad,altas,81516.35532,numero,simulado
+2042,incapacidad,bajas_fallecimiento,6587.724192,numero,simulado
+2042,incapacidad,bajas_otras,20042.11654,numero,simulado
+2042,incapacidad,traslados_entrada,0,numero,simulado
+2042,incapacidad,traslados_salida,64140.8351,numero,simulado
+2042,incapacidad,pensiones,1111295.34,numero,simulado
+2042,incapacidad,gasto_meur,25276.98287,M EUR,simulado
+2042,incapacidad,pension_media_eur_anio,22745.51324,EUR al anio,simulado
+2042,incapacidad,pension_media_existentes_eur_anio,22749.36307,EUR al anio,simulado
+2042,incapacidad,pension_media_altas_eur_anio,22696.87911,EUR al anio,simulado
+2042,incapacidad,pension_media_bajas_eur_anio,22369.98078,"EUR al anio, del anio anterior",simulado
+2042,viudedad,pensiones_anio_anterior,2476291.341,numero,simulado
+2042,viudedad,existentes,2324756.256,numero,simulado
+2042,viudedad,altas,165027.319,numero,simulado
+2042,viudedad,bajas_fallecimiento,151535.0845,numero,simulado
+2042,viudedad,bajas_otras,0,numero,simulado
+2042,viudedad,traslados_entrada,0,numero,simulado
+2042,viudedad,traslados_salida,0,numero,simulado
+2042,viudedad,pensiones,2489783.575,numero,simulado
+2042,viudedad,gasto_meur,46878.78414,M EUR,simulado
+2042,viudedad,pension_media_eur_anio,18828.45746,EUR al anio,simulado
+2042,viudedad,pension_media_existentes_eur_anio,18844.47863,EUR al anio,simulado
+2042,viudedad,pension_media_altas_eur_anio,18602.76564,EUR al anio,simulado
+2042,viudedad,pension_media_bajas_eur_anio,18084.41245,"EUR al anio, del anio anterior",simulado
+2042,orfandad,pensiones_anio_anterior,335508.8752,numero,simulado
+2042,orfandad,existentes,309080.8069,numero,simulado
+2042,orfandad,altas,24214.48158,numero,simulado
+2042,orfandad,bajas_fallecimiento,1572.382301,numero,simulado
+2042,orfandad,bajas_otras,24855.68602,numero,simulado
+2042,orfandad,traslados_entrada,0,numero,simulado
+2042,orfandad,traslados_salida,0,numero,simulado
+2042,orfandad,pensiones,333295.2885,numero,simulado
+2042,orfandad,gasto_meur,2810.958461,M EUR,simulado
+2042,orfandad,pension_media_eur_anio,8433.837975,EUR al anio,simulado
+2042,orfandad,pension_media_existentes_eur_anio,8516.384814,EUR al anio,simulado
+2042,orfandad,pension_media_altas_eur_anio,7380.185699,EUR al anio,simulado
+2042,orfandad,pension_media_bajas_eur_anio,8187.815963,"EUR al anio, del anio anterior",simulado
+2042,familiares,pensiones_anio_anterior,57303.59272,numero,simulado
+2042,familiares,existentes,54823.98018,numero,simulado
+2042,familiares,altas,2619.740631,numero,simulado
+2042,familiares,bajas_fallecimiento,1083.402619,numero,simulado
+2042,familiares,bajas_otras,1396.209922,numero,simulado
+2042,familiares,traslados_entrada,0,numero,simulado
+2042,familiares,traslados_salida,0,numero,simulado
+2042,familiares,pensiones,57443.72081,numero,simulado
+2042,familiares,gasto_meur,797.7116763,M EUR,simulado
+2042,familiares,pension_media_eur_anio,13886.83854,EUR al anio,simulado
+2042,familiares,pension_media_existentes_eur_anio,13931.86761,EUR al anio,simulado
+2042,familiares,pension_media_altas_eur_anio,12944.50372,EUR al anio,simulado
+2042,familiares,pension_media_bajas_eur_anio,13689.75879,"EUR al anio, del anio anterior",simulado
+2042,total,pensiones_anio_anterior,13676128.75,numero,simulado
+2042,total,existentes,13105611.28,numero,simulado
+2042,total,altas,756503.9708,numero,simulado
+2042,total,bajas_fallecimiento,499601.2517,numero,simulado
+2042,total,bajas_otras,70916.2117,numero,simulado
+2042,total,traslados_entrada,0,numero,simulado
+2042,total,traslados_salida,0,numero,simulado
+2042,total,pensiones,13862115.25,numero,simulado
+2042,total,gasto_meur,392532.3206,M EUR,simulado
+2042,total,pension_media_eur_anio,28316.91365,EUR al anio,simulado
+2042,total,pension_media_existentes_eur_anio,28357.41609,EUR al anio,simulado
+2042,total,pension_media_altas_eur_anio,27615.25278,EUR al anio,simulado
+2042,total,pension_media_bajas_eur_anio,25961.95363,"EUR al anio, del anio anterior",simulado
+2043,jubilacion,pensiones_anio_anterior,9870297.329,numero,simulado
+2043,jubilacion,existentes,9565236.717,numero,simulado
+2043,jubilacion,altas,478759.31,numero,simulado
+2043,jubilacion,bajas_fallecimiento,344886.0409,numero,simulado
+2043,jubilacion,bajas_otras,24506.57695,numero,simulado
+2043,jubilacion,traslados_entrada,64332.00623,numero,simulado
+2043,jubilacion,traslados_salida,0,numero,simulado
+2043,jubilacion,pensiones,10043996.03,numero,simulado
+2043,jubilacion,gasto_meur,330790.0696,M EUR,simulado
+2043,jubilacion,pension_media_eur_anio,32934.10996,EUR al anio,simulado
+2043,jubilacion,pension_media_existentes_eur_anio,32913.77306,EUR al anio,simulado
+2043,jubilacion,pension_media_altas_eur_anio,33340.42532,EUR al anio,simulado
+2043,jubilacion,pension_media_bajas_eur_anio,31819.6303,"EUR al anio, del anio anterior",simulado
+2043,incapacidad,pensiones_anio_anterior,1111295.34,numero,simulado
+2043,incapacidad,existentes,1020861.161,numero,simulado
+2043,incapacidad,altas,80606.77982,numero,simulado
+2043,incapacidad,bajas_fallecimiento,6421.70056,numero,simulado
+2043,incapacidad,bajas_otras,19680.47266,numero,simulado
+2043,incapacidad,traslados_entrada,0,numero,simulado
+2043,incapacidad,traslados_salida,64332.00623,numero,simulado
+2043,incapacidad,pensiones,1101467.941,numero,simulado
+2043,incapacidad,gasto_meur,25706.29072,M EUR,simulado
+2043,incapacidad,pension_media_eur_anio,23338.21056,EUR al anio,simulado
+2043,incapacidad,pension_media_existentes_eur_anio,23349.1091,EUR al anio,simulado
+2043,incapacidad,pension_media_altas_eur_anio,23200.18367,EUR al anio,simulado
+2043,incapacidad,pension_media_bajas_eur_anio,22949.87681,"EUR al anio, del anio anterior",simulado
+2043,viudedad,pensiones_anio_anterior,2489783.575,numero,simulado
+2043,viudedad,existentes,2336844.451,numero,simulado
+2043,viudedad,altas,166735.125,numero,simulado
+2043,viudedad,bajas_fallecimiento,152939.1247,numero,simulado
+2043,viudedad,bajas_otras,0,numero,simulado
+2043,viudedad,traslados_entrada,0,numero,simulado
+2043,viudedad,traslados_salida,0,numero,simulado
+2043,viudedad,pensiones,2503579.576,numero,simulado
+2043,viudedad,gasto_meur,48407.67481,M EUR,simulado
+2043,viudedad,pension_media_eur_anio,19335.38493,EUR al anio,simulado
+2043,viudedad,pension_media_existentes_eur_anio,19357.76178,EUR al anio,simulado
+2043,viudedad,pension_media_altas_eur_anio,19021.76654,EUR al anio,simulado
+2043,viudedad,pension_media_bajas_eur_anio,18577.06473,"EUR al anio, del anio anterior",simulado
+2043,orfandad,pensiones_anio_anterior,333295.2885,numero,simulado
+2043,orfandad,existentes,307514.081,numero,simulado
+2043,orfandad,altas,24081.536,numero,simulado
+2043,orfandad,bajas_fallecimiento,1580.199079,numero,simulado
+2043,orfandad,bajas_otras,24201.00837,numero,simulado
+2043,orfandad,traslados_entrada,0,numero,simulado
+2043,orfandad,traslados_salida,0,numero,simulado
+2043,orfandad,pensiones,331595.617,numero,simulado
+2043,orfandad,gasto_meur,2846.509685,M EUR,simulado
+2043,orfandad,pension_media_eur_anio,8584.280188,EUR al anio,simulado
+2043,orfandad,pension_media_existentes_eur_anio,8665.709579,EUR al anio,simulado
+2043,orfandad,pension_media_altas_eur_anio,7544.450979,EUR al anio,simulado
+2043,orfandad,pension_media_bajas_eur_anio,8406.545227,"EUR al anio, del anio anterior",simulado
+2043,familiares,pensiones_anio_anterior,57443.72081,numero,simulado
+2043,familiares,existentes,54943.72831,numero,simulado
+2043,familiares,altas,2599.586182,numero,simulado
+2043,familiares,bajas_fallecimiento,1100.329336,numero,simulado
+2043,familiares,bajas_otras,1399.663162,numero,simulado
+2043,familiares,traslados_entrada,0,numero,simulado
+2043,familiares,traslados_salida,0,numero,simulado
+2043,familiares,pensiones,57543.31449,numero,simulado
+2043,familiares,gasto_meur,817.8310484,M EUR,simulado
+2043,familiares,pension_media_eur_anio,14212.4425,EUR al anio,simulado
+2043,familiares,pension_media_existentes_eur_anio,14258.74794,EUR al anio,simulado
+2043,familiares,pension_media_altas_eur_anio,13233.75067,EUR al anio,simulado
+2043,familiares,pension_media_bajas_eur_anio,14015.45621,"EUR al anio, del anio anterior",simulado
+2043,total,pensiones_anio_anterior,13862115.25,numero,simulado
+2043,total,existentes,13285400.14,numero,simulado
+2043,total,altas,752782.337,numero,simulado
+2043,total,bajas_fallecimiento,506927.3946,numero,simulado
+2043,total,bajas_otras,69787.72115,numero,simulado
+2043,total,traslados_entrada,0,numero,simulado
+2043,total,traslados_salida,0,numero,simulado
+2043,total,pensiones,14038182.48,numero,simulado
+2043,total,gasto_meur,408568.3758,M EUR,simulado
+2043,total,pension_media_eur_anio,29104.07929,EUR al anio,simulado
+2043,total,pension_media_existentes_eur_anio,29155.95765,EUR al anio,simulado
+2043,total,pension_media_altas_eur_anio,28188.5094,EUR al anio,simulado
+2043,total,pension_media_bajas_eur_anio,26782.56077,"EUR al anio, del anio anterior",simulado
+2044,jubilacion,pensiones_anio_anterior,10043996.03,numero,simulado
+2044,jubilacion,existentes,9731524.182,numero,simulado
+2044,jubilacion,altas,470726.3299,numero,simulado
+2044,jubilacion,bajas_fallecimiento,352642.9364,numero,simulado
+2044,jubilacion,bajas_otras,24096.70731,numero,simulado
+2044,jubilacion,traslados_entrada,64267.79824,numero,simulado
+2044,jubilacion,traslados_salida,0,numero,simulado
+2044,jubilacion,pensiones,10202250.51,numero,simulado
+2044,jubilacion,gasto_meur,344828.4268,M EUR,simulado
+2044,jubilacion,pension_media_eur_anio,33799.2511,EUR al anio,simulado
+2044,jubilacion,pension_media_existentes_eur_anio,33783.66966,EUR al anio,simulado
+2044,jubilacion,pension_media_altas_eur_anio,34121.37273,EUR al anio,simulado
+2044,jubilacion,pension_media_bajas_eur_anio,32755.86261,"EUR al anio, del anio anterior",simulado
+2044,incapacidad,pensiones_anio_anterior,1101467.941,numero,simulado
+2044,incapacidad,existentes,1011715.661,numero,simulado
+2044,incapacidad,altas,79801.09755,numero,simulado
+2044,incapacidad,bajas_fallecimiento,6251.170749,numero,simulado
+2044,incapacidad,bajas_otras,19233.31066,numero,simulado
+2044,incapacidad,traslados_entrada,0,numero,simulado
+2044,incapacidad,traslados_salida,64267.79824,numero,simulado
+2044,incapacidad,pensiones,1091516.759,numero,simulado
+2044,incapacidad,gasto_meur,26141.37991,M EUR,simulado
+2044,incapacidad,pension_media_eur_anio,23949.59097,EUR al anio,simulado
+2044,incapacidad,pension_media_existentes_eur_anio,23965.51834,EUR al anio,simulado
+2044,incapacidad,pension_media_altas_eur_anio,23747.66437,EUR al anio,simulado
+2044,incapacidad,pension_media_bajas_eur_anio,23485.47146,"EUR al anio, del anio anterior",simulado
+2044,viudedad,pensiones_anio_anterior,2503579.576,numero,simulado
+2044,viudedad,existentes,2348186.722,numero,simulado
+2044,viudedad,altas,168466.4433,numero,simulado
+2044,viudedad,bajas_fallecimiento,155392.8539,numero,simulado
+2044,viudedad,bajas_otras,0,numero,simulado
+2044,viudedad,traslados_entrada,0,numero,simulado
+2044,viudedad,traslados_salida,0,numero,simulado
+2044,viudedad,pensiones,2516653.165,numero,simulado
+2044,viudedad,gasto_meur,49973.2147,M EUR,simulado
+2044,viudedad,pension_media_eur_anio,19857.01303,EUR al anio,simulado
+2044,viudedad,pension_media_existentes_eur_anio,19884.28112,EUR al anio,simulado
+2044,viudedad,pension_media_altas_eur_anio,19476.93405,EUR al anio,simulado
+2044,viudedad,pension_media_bajas_eur_anio,19089.15699,"EUR al anio, del anio anterior",simulado
+2044,orfandad,pensiones_anio_anterior,331595.617,numero,simulado
+2044,orfandad,existentes,306376.1402,numero,simulado
+2044,orfandad,altas,23995.67802,numero,simulado
+2044,orfandad,bajas_fallecimiento,1589.4293,numero,simulado
+2044,orfandad,bajas_otras,23630.04754,numero,simulado
+2044,orfandad,traslados_entrada,0,numero,simulado
+2044,orfandad,traslados_salida,0,numero,simulado
+2044,orfandad,pensiones,330371.8182,numero,simulado
+2044,orfandad,gasto_meur,2886.756879,M EUR,simulado
+2044,orfandad,pension_media_eur_anio,8737.902932,EUR al anio,simulado
+2044,orfandad,pension_media_existentes_eur_anio,8817.400695,EUR al anio,simulado
+2044,orfandad,pension_media_altas_eur_anio,7722.877746,EUR al anio,simulado
+2044,orfandad,pension_media_bajas_eur_anio,8621.383768,"EUR al anio, del anio anterior",simulado
+2044,familiares,pensiones_anio_anterior,57543.31449,numero,simulado
+2044,familiares,existentes,55024.38761,numero,simulado
+2044,familiares,altas,2583.306932,numero,simulado
+2044,familiares,bajas_fallecimiento,1121.285421,numero,simulado
+2044,familiares,bajas_otras,1397.641461,numero,simulado
+2044,familiares,traslados_entrada,0,numero,simulado
+2044,familiares,traslados_salida,0,numero,simulado
+2044,familiares,pensiones,57607.69454,numero,simulado
+2044,familiares,gasto_meur,838.1498758,M EUR,simulado
+2044,familiares,pension_media_eur_anio,14549.26955,EUR al anio,simulado
+2044,familiares,pension_media_existentes_eur_anio,14596.24383,EUR al anio,simulado
+2044,familiares,pension_media_altas_eur_anio,13548.71823,EUR al anio,simulado
+2044,familiares,pension_media_bajas_eur_anio,14368.85034,"EUR al anio, del anio anterior",simulado
+2044,total,pensiones_anio_anterior,14038182.48,numero,simulado
+2044,total,existentes,13452827.09,numero,simulado
+2044,total,altas,745572.8557,numero,simulado
+2044,total,bajas_fallecimiento,516997.6757,numero,simulado
+2044,total,bajas_otras,68357.70697,numero,simulado
+2044,total,traslados_entrada,0,numero,simulado
+2044,total,traslados_salida,0,numero,simulado
+2044,total,pensiones,14198399.95,numero,simulado
+2044,total,gasto_meur,424667.9282,M EUR,simulado
+2044,total,pension_media_eur_anio,29909.56233,EUR al anio,simulado
+2044,total,pension_media_existentes_eur_anio,29972.10038,EUR al anio,simulado
+2044,total,pension_media_altas_eur_anio,28781.15004,EUR al anio,simulado
+2044,total,pension_media_bajas_eur_anio,27605.25828,"EUR al anio, del anio anterior",simulado
+2045,jubilacion,pensiones_anio_anterior,10202250.51,numero,simulado
+2045,jubilacion,existentes,9882999.794,numero,simulado
+2045,jubilacion,altas,461031.4801,numero,simulado
+2045,jubilacion,bajas_fallecimiento,359870.1871,numero,simulado
+2045,jubilacion,bajas_otras,23455.97523,numero,simulado
+2045,jubilacion,traslados_entrada,64075.4449,numero,simulado
+2045,jubilacion,traslados_salida,0,numero,simulado
+2045,jubilacion,pensiones,10344031.27,numero,simulado
+2045,jubilacion,gasto_meur,358737.7234,M EUR,simulado
+2045,jubilacion,pension_media_eur_anio,34680.64953,EUR al anio,simulado
+2045,jubilacion,pension_media_existentes_eur_anio,34668.60466,EUR al anio,simulado
+2045,jubilacion,pension_media_altas_eur_anio,34938.85201,EUR al anio,simulado
+2045,jubilacion,pension_media_bajas_eur_anio,33725.80701,"EUR al anio, del anio anterior",simulado
+2045,incapacidad,pensiones_anio_anterior,1091516.759,numero,simulado
+2045,incapacidad,existentes,1002608.657,numero,simulado
+2045,incapacidad,altas,79251.82767,numero,simulado
+2045,incapacidad,bajas_fallecimiento,6078.14311,numero,simulado
+2045,incapacidad,bajas_otras,18754.51393,numero,simulado
+2045,incapacidad,traslados_entrada,0,numero,simulado
+2045,incapacidad,traslados_salida,64075.4449,numero,simulado
+2045,incapacidad,pensiones,1081860.484,numero,simulado
+2045,incapacidad,gasto_meur,26585.81724,M EUR,simulado
+2045,incapacidad,pension_media_eur_anio,24574.16425,EUR al anio,simulado
+2045,incapacidad,pension_media_existentes_eur_anio,24594.43684,EUR al anio,simulado
+2045,incapacidad,pension_media_altas_eur_anio,24317.6973,EUR al anio,simulado
+2045,incapacidad,pension_media_bajas_eur_anio,24038.34964,"EUR al anio, del anio anterior",simulado
+2045,viudedad,pensiones_anio_anterior,2516653.165,numero,simulado
+2045,viudedad,existentes,2359513.52,numero,simulado
+2045,viudedad,altas,170216.1332,numero,simulado
+2045,viudedad,bajas_fallecimiento,157139.6453,numero,simulado
+2045,viudedad,bajas_otras,0,numero,simulado
+2045,viudedad,traslados_entrada,0,numero,simulado
+2045,viudedad,traslados_salida,0,numero,simulado
+2045,viudedad,pensiones,2529729.653,numero,simulado
+2045,viudedad,gasto_meur,51579.00892,M EUR,simulado
+2045,viudedad,pension_media_eur_anio,20389.13876,EUR al anio,simulado
+2045,viudedad,pension_media_existentes_eur_anio,20420.76681,EUR al anio,simulado
+2045,viudedad,pension_media_altas_eur_anio,19950.71482,EUR al anio,simulado
+2045,viudedad,pension_media_bajas_eur_anio,19609.76137,"EUR al anio, del anio anterior",simulado
+2045,orfandad,pensiones_anio_anterior,330371.8182,numero,simulado
+2045,orfandad,existentes,305593.8063,numero,simulado
+2045,orfandad,altas,24054.43303,numero,simulado
+2045,orfandad,bajas_fallecimiento,1599.314817,numero,simulado
+2045,orfandad,bajas_otras,23178.69708,numero,simulado
+2045,orfandad,traslados_entrada,0,numero,simulado
+2045,orfandad,traslados_salida,0,numero,simulado
+2045,orfandad,pensiones,329648.2393,numero,simulado
+2045,orfandad,gasto_meur,2931.645356,M EUR,simulado
+2045,orfandad,pension_media_eur_anio,8893.253493,EUR al anio,simulado
+2045,orfandad,pension_media_existentes_eur_anio,8970.757757,EUR al anio,simulado
+2045,orfandad,pension_media_altas_eur_anio,7908.619066,EUR al anio,simulado
+2045,orfandad,pension_media_bajas_eur_anio,8831.21861,"EUR al anio, del anio anterior",simulado
+2045,familiares,pensiones_anio_anterior,57607.69454,numero,simulado
+2045,familiares,existentes,55070.41847,numero,simulado
+2045,familiares,altas,2576.419127,numero,simulado
+2045,familiares,bajas_fallecimiento,1144.222351,numero,simulado
+2045,familiares,bajas_otras,1393.053719,numero,simulado
+2045,familiares,traslados_entrada,0,numero,simulado
+2045,familiares,traslados_salida,0,numero,simulado
+2045,familiares,pensiones,57646.8376,numero,simulado
+2045,familiares,gasto_meur,858.5690956,M EUR,simulado
+2045,familiares,pension_media_eur_anio,14893.60269,EUR al anio,simulado
+2045,familiares,pension_media_existentes_eur_anio,14941.17498,EUR al anio,simulado
+2045,familiares,pension_media_altas_eur_anio,13876.75501,EUR al anio,simulado
+2045,familiares,pension_media_bajas_eur_anio,14734.31973,"EUR al anio, del anio anterior",simulado
+2045,total,pensiones_anio_anterior,14198399.95,numero,simulado
+2045,total,existentes,13605786.2,numero,simulado
+2045,total,altas,737130.2931,numero,simulado
+2045,total,bajas_fallecimiento,525831.5126,numero,simulado
+2045,total,bajas_otras,66782.23996,numero,simulado
+2045,total,traslados_entrada,0,numero,simulado
+2045,total,traslados_salida,0,numero,simulado
+2045,total,pensiones,14342916.49,numero,simulado
+2045,total,gasto_meur,440692.764,M EUR,simulado
+2045,total,pension_media_eur_anio,30725.46398,EUR al anio,simulado
+2045,total,pension_media_existentes_eur_anio,30798.3458,EUR al anio,simulado
+2045,total,pension_media_altas_eur_anio,29380.22766,EUR al anio,simulado
+2045,total,pension_media_bajas_eur_anio,28454.61519,"EUR al anio, del anio anterior",simulado
+2046,jubilacion,pensiones_anio_anterior,10344031.27,numero,simulado
+2046,jubilacion,existentes,10018385.78,numero,simulado
+2046,jubilacion,altas,451607.5691,numero,simulado
+2046,jubilacion,bajas_fallecimiento,366628.1672,numero,simulado
+2046,jubilacion,bajas_otras,22745.7795,numero,simulado
+2046,jubilacion,traslados_entrada,63728.45264,numero,simulado
+2046,jubilacion,traslados_salida,0,numero,simulado
+2046,jubilacion,pensiones,10469993.35,numero,simulado
+2046,jubilacion,gasto_meur,372407.7692,M EUR,simulado
+2046,jubilacion,pension_media_eur_anio,35569.05499,EUR al anio,simulado
+2046,jubilacion,pension_media_existentes_eur_anio,35560.32539,EUR al anio,simulado
+2046,jubilacion,pension_media_altas_eur_anio,35762.71114,EUR al anio,simulado
+2046,jubilacion,pension_media_bajas_eur_anio,34721.61234,"EUR al anio, del anio anterior",simulado
+2046,incapacidad,pensiones_anio_anterior,1081860.484,numero,simulado
+2046,incapacidad,existentes,993943.2477,numero,simulado
+2046,incapacidad,altas,78769.72139,numero,simulado
+2046,incapacidad,bajas_fallecimiento,5907.262598,numero,simulado
+2046,incapacidad,bajas_otras,18281.52131,numero,simulado
+2046,incapacidad,traslados_entrada,0,numero,simulado
+2046,incapacidad,traslados_salida,63728.45264,numero,simulado
+2046,incapacidad,pensiones,1072712.969,numero,simulado
+2046,incapacidad,gasto_meur,27040.56001,M EUR,simulado
+2046,incapacidad,pension_media_eur_anio,25207.63782,EUR al anio,simulado
+2046,incapacidad,pension_media_existentes_eur_anio,25232.8293,EUR al anio,simulado
+2046,incapacidad,pension_media_altas_eur_anio,24889.76321,EUR al anio,simulado
+2046,incapacidad,pension_media_bajas_eur_anio,24674.95074,"EUR al anio, del anio anterior",simulado
+2046,viudedad,pensiones_anio_anterior,2529729.653,numero,simulado
+2046,viudedad,existentes,2370360.606,numero,simulado
+2046,viudedad,altas,171946.2194,numero,simulado
+2046,viudedad,bajas_fallecimiento,159369.0467,numero,simulado
+2046,viudedad,bajas_otras,0,numero,simulado
+2046,viudedad,traslados_entrada,0,numero,simulado
+2046,viudedad,traslados_salida,0,numero,simulado
+2046,viudedad,pensiones,2542306.826,numero,simulado
+2046,viudedad,gasto_meur,53200.17776,M EUR,simulado
+2046,viudedad,pension_media_eur_anio,20925.94695,EUR al anio,simulado
+2046,viudedad,pension_media_existentes_eur_anio,20962.28129,EUR al anio,simulado
+2046,viudedad,pension_media_altas_eur_anio,20425.06064,EUR al anio,simulado
+2046,viudedad,pension_media_bajas_eur_anio,20146.88171,"EUR al anio, del anio anterior",simulado
+2046,orfandad,pensiones_anio_anterior,329648.2393,numero,simulado
+2046,orfandad,existentes,305178.2033,numero,simulado
+2046,orfandad,altas,24120.17089,numero,simulado
+2046,orfandad,bajas_fallecimiento,1609.359269,numero,simulado
+2046,orfandad,bajas_otras,22860.67679,numero,simulado
+2046,orfandad,traslados_entrada,0,numero,simulado
+2046,orfandad,traslados_salida,0,numero,simulado
+2046,orfandad,pensiones,329298.3742,numero,simulado
+2046,orfandad,gasto_meur,2980.013455,M EUR,simulado
+2046,orfandad,pension_media_eur_anio,9049.584475,EUR al anio,simulado
+2046,orfandad,pension_media_existentes_eur_anio,9125.034835,EUR al anio,simulado
+2046,orfandad,pension_media_altas_eur_anio,8094.95586,EUR al anio,simulado
+2046,orfandad,pension_media_bajas_eur_anio,9025.720245,"EUR al anio, del anio anterior",simulado
+2046,familiares,pensiones_anio_anterior,57646.8376,numero,simulado
+2046,familiares,existentes,55092.41663,numero,simulado
+2046,familiares,altas,2574.41162,numero,simulado
+2046,familiares,bajas_fallecimiento,1167.861797,numero,simulado
+2046,familiares,bajas_otras,1386.559167,numero,simulado
+2046,familiares,traslados_entrada,0,numero,simulado
+2046,familiares,traslados_salida,0,numero,simulado
+2046,familiares,pensiones,57666.82825,numero,simulado
+2046,familiares,gasto_meur,878.9477133,M EUR,simulado
+2046,familiares,pension_media_eur_anio,15241.82515,EUR al anio,simulado
+2046,familiares,pension_media_existentes_eur_anio,15290.24974,EUR al anio,simulado
+2046,familiares,pension_media_altas_eur_anio,14205.53888,EUR al anio,simulado
+2046,familiares,pension_media_bajas_eur_anio,15099.19062,"EUR al anio, del anio anterior",simulado
+2046,total,pensiones_anio_anterior,14342916.49,numero,simulado
+2046,total,existentes,13742960.25,numero,simulado
+2046,total,altas,729018.0924,numero,simulado
+2046,total,bajas_fallecimiento,534681.6975,numero,simulado
+2046,total,bajas_otras,65274.53676,numero,simulado
+2046,total,traslados_entrada,0,numero,simulado
+2046,total,traslados_salida,0,numero,simulado
+2046,total,pensiones,14471978.35,numero,simulado
+2046,total,gasto_meur,456507.4682,M EUR,simulado
+2046,total,pension_media_eur_anio,31544.23378,EUR al anio,simulado
+2046,total,pension_media_existentes_eur_anio,31627.27351,EUR al anio,simulado
+2046,total,pension_media_altas_eur_anio,29978.82435,EUR al anio,simulado
+2046,total,pension_media_bajas_eur_anio,29313.41655,"EUR al anio, del anio anterior",simulado

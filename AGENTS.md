@@ -2,7 +2,7 @@
 
 ## Propósito
 
-Este repositorio desarrolla un experimento reproducible de escenarios comparados entre dos economías gemelas inspiradas en España: una gobernada inicialmente por el PSOE y otra por el PP. Lee `PLAN_MAESTRO.md` y `FUENTES_OFICIALES.md` antes de trabajar.
+Este repositorio desarrolla un laboratorio económico reproducible: dos economías gemelas que parten de la España real (2025 observado, 2026 año puente) y se simulan hasta 2046 bajo distintas decisiones de gobierno, ya sean programas electorales o decisiones del usuario. Lee `PLAN_MAESTRO.md` y `FUENTES_OFICIALES.md` antes de trabajar.
 
 ## Reglas no negociables
 
@@ -11,7 +11,7 @@ Este repositorio desarrolla un experimento reproducible de escenarios comparados
 3. Trazabilidad: cada observación debe almacenar URL, organismo, fecha de publicación, periodo observado, unidad, metodología/base y estado (provisional/definitivo/estimación).
 4. Separación: distinguir dato observado, previsión oficial, supuesto del modelo, parámetro calibrado y salida simulada.
 5. Causalidad: no inferir que una política causó un resultado por mera coincidencia histórica. Documentar mecanismo y evidencia.
-6. Simetría: usar la misma ecuación, versión, parámetros generales y seed para ambos países, salvo diferencias justificadas por decisiones o estados endógenos.
+6. Simetría: usar la misma ecuación, versión, parámetros generales para ambos países, salvo diferencias justificadas por decisiones o estados endógenos.
 7. Contabilidad: validar identidades de cuentas nacionales y presupuestarias; impedir déficits/deuda incoherentes por errores de cálculo.
 8. IA: los modelos generativos no calculan ni alteran indicadores cuantitativos. Solo pueden proponer acciones en un formato estructurado sujeto a validación y redactar explicaciones vinculadas a resultados registrados.
 9. No construir un índice único de ganador. Presentar indicadores desglosados y distribuciones de incertidumbre.
@@ -20,10 +20,10 @@ Este repositorio desarrolla un experimento reproducible de escenarios comparados
 ## Flujo de trabajo
 
 - Antes de modificar archivos, inspecciona el repositorio y explica el alcance propuesto.
-- Trabaja por fases; no empieces la fase siguiente automáticamente.
+- Trabaja por fases. No empieces una fase que no esté autorizada. Dentro de un plan aprobado, sigue su regla de continuidad entre bloques (`PLAN_MAESTRO.md` §3).
 - Mantén separados los datos originales, los datos normalizados, los parámetros del modelo y los resultados simulados.
 - Añade tests a cada ecuación o transformación nueva.
-- Usa seeds explícitas y registra versiones para que una simulación se pueda reproducir.
+- El motor es determinista: no hay semilla. Registra la versión y la huella `definicion_sha256` para que una simulación se pueda reproducir.
 - No sobrescribas los datos fuente originales.
 - Actualiza documentación cuando cambie una definición, unidad, fuente o supuesto.
 
@@ -125,7 +125,18 @@ Reglas específicas:
 **Autorizada: extracción de medidas de ambos programas** (encargo posterior, 29-11-2026; motor sin cambios). Fichas en `politicas/perfiles/`, codificación en `politicas/extraccion_v1/`, comparación en `docs/COMPARACION_DOCUMENTAL_29N.md`. Se regeneran con `scripts/extraccion_construye.py` y `scripts/comparacion_documental.py`; no editar las salidas a mano.
 
 - Ninguna medida está cuantificada: los paquetes central y de sensibilidad están vacíos. No presentar eso como ausencia de efectos.
-- Las fichas no tienen segunda revisión. Los criterios de codificación se fijaron después de leer ambos programas.
+- Las fichas tienen una segunda revisión (24-12-2026) **no independiente**: `docs/revisiones/fichas_2026-12-24.md`. Los criterios de codificación se fijaron después de leer ambos programas.
 - No están autorizadas la búsqueda de costes, las simulaciones PSOE–PP, los cambios de motor, la interfaz ni los commits.
 
-**No están aprobados:** proyecciones presentadas como válidas, escenarios PSOE/PP, shocks estocásticos y catálogo de eventos, Monte Carlo, vivienda, la descarga masiva de datos, el uso de nuevas APIs externas, la interfaz y el despliegue. Cada fase nueva requiere autorización expresa.
+**Archivo local de programas (05-12-2026; descarga pedida por el responsable):** los PDF del PP y del PSOE están en `data/raw/programas/`, con huellas que coinciden con `politicas/programas_v1.json`. Los de Vox y Frente Amplio también están archivados ahí, pero no registrados ni leídos, y quedan fuera del protocolo 1.1. El de Frente Amplio lleva fecha de servidor posterior al corte.
+
+**Aprobado: Plan maestro 2.0** (aprobación expresa del responsable, 05-12-2026). Laboratorio primero, programas como paquetes después, coaliciones en la v2. Sustituye las prohibiciones anteriores de este fichero solo en lo que el plan nombra, y cuando llega su bloque.
+
+- **Ejecución por bloques:** `docs/REGISTRO_EJECUCION.md` contiene la lista aprobada de bloques (del 0 al 21), su estado, las decisiones D1–D9 y cómo se arranca. Cuando el responsable diga «empieza», ejecutar la tanda siguiente según el orden del registro, cerrando cada bloque antes de empezar otro, y detenerse al acabarla. Los bloques con parada esperan su aprobación.
+- **Protocolo:** vigente el 1.2, sellado el 24-12-2026; la 1.1 se conserva en `docs/historico/`. Cambiarlo exige nueva versión.
+- **Fases que autoriza el plan:** 0 a 4, 7 y 8. Las fases 5 y 6 están diferidas (D8) y la 9 exige un encargo propio. La interfaz (fase 2) es local, en `127.0.0.1` (D9).
+- **Descargas que autoriza el plan:** solo las que nombra cada bloque: COFOG que falte (12), datos de la AEAT y del IVA (15) y búsqueda de costes E1 y E2 (18). Los originales no se sobrescriben.
+- **Codex:** bloques 8, 14 y 20, cada ejecución con confirmación expresa en el momento, tras comprobar que no hay `.env`, claves ni datos personales. Sin *review gate*. Para los bloques 8 a 21 rige la ejecución continua aprobada el 24-12-2026 (ver el registro).
+- **Git:** sin commits ni push, salvo los commits locales con etiqueta de los hitos de prerregistro (D1). Se sube cuando el responsable dice «súbelo».
+
+**No están aprobados:** proyecciones presentadas como válidas, resultados de escenarios PSOE/PP antes del bloque 21, shocks estocásticos y catálogo de eventos, Monte Carlo, vivienda, la descarga masiva de datos, nuevas APIs externas y el despliegue.

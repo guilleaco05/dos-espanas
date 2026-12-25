@@ -1,0 +1,50 @@
+{
+ "estado": "experimental_no_validado",
+ "aviso": "Salida SIMULADA y EXPERIMENTAL. No es una prevision ni una proyeccion validada de Espana. La mayoria de parametros de comportamiento son hipotesis; el backtest es condicional y no valida el modelo. Sin vivienda, politicas de pensiones ni reaccion fiscal: la sostenibilidad fiscal a largo plazo no es interpretable.",
+ "commit_congelado": "db506e71964105ce78f18da53c7bd387ccc343b1",
+ "registro": {
+  "id": "paquetes_v1_registro",
+  "fecha_utc": "2026-12-24T18:33:12Z",
+  "nota": "Huellas SHA-256 con finales de linea LF. Registro local sin sello externo. Ningun paquete real ejecutado al congelar.",
+  "ficheros": {
+   "docs/PROTOCOLO_COMPARACION_POLITICA.md": "f26d2785d1ba8b9542f2aa746455f310b0cbfde69f76f8017ece94ab5d308484",
+   "politicas/paquetes_v1/paquetes.json": "6c6abea52171cf461022d7daa9d1821cdccc0c95f3a7cf2925b10c4ddeb96530",
+   "politicas/bateria_v1.json": "82b543c88aa87e6891e9851dd1adc944dd223e9405d78a8e6ca4a9558efc1226",
+   "politicas/paquetes_v1/matriz_canales.csv": "2f905d9c5edfe3d699c91557af0c6b0da99c040e6ca35487cff4b3a6d58f4c71",
+   "politicas/paquetes_v1/informe_cobertura.md": "4c364171131371f5552ccd8626d13ba80d01fca12772d27c043493fbe2cc1329",
+   "comparacion/paquetes.py": "4c637b111ea2a57bb722e82ff549e2dc16b3c16a41bfc9646dafeec351cfa3f6",
+   "comparacion/bateria.py": "72c09d33e813f9d7926d878b642bbf47006aa372906beed5863a07ab623ac1e1"
+  },
+  "correcciones": [
+   {
+    "fecha_utc": "2026-12-24T18:48:05Z",
+    "ficheros": [
+     "politicas/paquetes_v1/informe_cobertura.md",
+     "comparacion/bateria.py"
+    ],
+    "motivo": "Barreras de ejecucion, deuda y deficit como lectura contable y balance anual. Ningun paquete real ejecutado. Pendiente de la auditoria: sin etiqueta nueva, la bateria se niega a ejecutarse."
+   },
+   {
+    "fecha_utc": "2026-12-25T09:42:29Z",
+    "ficheros": [
+     "comparacion/bateria.py"
+    ],
+    "motivo": "Auditoría del bloque 20: control B0, salida sin ficheros a medias ni sobrescritura, y conclusiones cuando nada es viable. Ningún paquete real ejecutado. Pendiente de completar la auditoría del motor y de volver a congelar."
+   },
+   {
+    "fecha_utc": "2026-12-25T10:25:38Z",
+    "ficheros": [
+     "comparacion/bateria.py"
+    ],
+    "motivo": "Auditoría del motor (sin P0 ni P1): la batería informa el desfase anual por retardos que exige el protocolo (desfases.csv). No cambia ninguna cifra. Ningún paquete real ejecutado."
+   }
+  ]
+ },
+ "control_b0": {
+  "entornos": 212,
+  "inviables": []
+ },
+ "cobertura_y_balance": "politicas/paquetes_v1/informe_cobertura.md",
+ "exclusiones": "politicas/paquetes_v1/matriz_canales.csv",
+ "desigualdades": "docs/PROTOCOLO_COMPARACION_POLITICA.md, apartado 8"
+}

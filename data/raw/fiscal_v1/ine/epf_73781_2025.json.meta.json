@@ -1,0 +1,15 @@
+{
+  "id": "epf_73781_2025",
+  "grupo": "fiscal_v1",
+  "organismo": "INE",
+  "fichero": "data/raw/fiscal_v1/ine/epf_73781_2025.json",
+  "url_peticion": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/73781?nult=1",
+  "url_final": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/73781?nult=1",
+  "http_status": 200,
+  "http_last_modified": "Thu, 24 Dec 2026 11:58:47 GMT",
+  "fecha_publicacion": null,
+  "fecha_descarga_utc": "2026-12-24T11:58:50Z",
+  "tamano_bytes": 658456,
+  "sha256": "31df3319ae9a6064259c09d25b430a6e378b2f721be84a830caec59f08708feb",
+  "motivo": "Calculo propio de recaudacion (Fase 4)"
+}

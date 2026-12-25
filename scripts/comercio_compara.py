@@ -27,7 +27,6 @@ sys.path.insert(0, str(ROOT))
 
 from motor import load_exogenous, load_initial_state, load_parameters, simulate  # noqa: E402
 from motor.inputs import (  # noqa: E402
-    INSTRUMENTS,
     ExogenousInputs,
     ExogenousSeries,
     Mode,
@@ -147,7 +146,8 @@ def behaviour(p) -> dict[str, float]:
     at = base.periods.index("2030")
     result["magnitud_choque_demanda_menos3_impacto"] = effect[at]
     result["magnitud_choque_demanda_menos3_en_2046"] = effect[-1]
-    for name in INSTRUMENTS:
+    # Los instrumentos que existian cuando se publico esta comparacion.
+    for name in ("iva", "irpf", "is", "g", "ig"):
         policy = PolicyInputs().with_change(PolicyChange(name, "2027", 1.0))
         gap = deviation(simulate(initial, p, exogenous, policy), base, "output_gap_pct")
         result[f"magnitud_politica_{name}_impacto"] = gap[base.periods.index("2027")]

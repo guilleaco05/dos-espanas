@@ -1,0 +1,15 @@
+{
+  "id": "boe_lis",
+  "grupo": "fiscal_v1",
+  "organismo": "BOE",
+  "fichero": "data/raw/fiscal_v1/boe/boe_lis.html",
+  "url_peticion": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-12328",
+  "url_final": "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-12328",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_publicacion": null,
+  "fecha_descarga_utc": "2026-12-24T11:58:50Z",
+  "tamano_bytes": 1172654,
+  "sha256": "54ea2e5e09d93c5a45f592a2a90a86e3e4bc372fa2656fbc5301b7e14e0cf0b7",
+  "motivo": "Calculo propio de recaudacion (Fase 4)"
+}

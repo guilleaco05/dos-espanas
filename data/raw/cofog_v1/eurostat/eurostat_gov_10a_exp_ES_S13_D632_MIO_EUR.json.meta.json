@@ -1,0 +1,15 @@
+{
+  "id": "gov_10a_exp_D632",
+  "grupo": "cofog_v1",
+  "organismo": "Eurostat",
+  "fichero": "data/raw/cofog_v1/eurostat/eurostat_gov_10a_exp_ES_S13_D632_MIO_EUR.json",
+  "url_peticion": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&sinceTimePeriod=2015&na_item=D632",
+  "url_final": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?format=JSON&lang=EN&geo=ES&sector=S13&unit=MIO_EUR&sinceTimePeriod=2015&na_item=D632",
+  "http_status": 200,
+  "http_last_modified": null,
+  "fecha_publicacion": null,
+  "fecha_descarga_utc": "2026-12-24T11:51:08Z",
+  "tamano_bytes": 16072,
+  "sha256": "ea7c9a6b5d2f0793eb66abed7bd09ddf498e2eb641f3294cf9da93da5c12616f",
+  "motivo": "Composicion del gasto por partidas (Fase 3)"
+}

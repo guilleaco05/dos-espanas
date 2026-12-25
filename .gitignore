@@ -23,3 +23,7 @@ exports/*.zip
 # Programas electorales originales: se archivan en local; su huella esta en politicas/programas_v1.json.
 data/raw/programas/**/*.pdf
 politicas/programas/*.pdf
+
+# CSV grandes de la comparación: se suben comprimidos (.csv.gz).
+resultados/comparacion_v1/diferencias.csv
+resultados/comparacion_v1/desfases.csv

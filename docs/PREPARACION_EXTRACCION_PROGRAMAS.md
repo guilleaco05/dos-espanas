@@ -1,5 +1,7 @@
 # Preparación de la extracción de programas
 
+> **Aviso (24-12-2026): documento histórico.** La extracción que aquí figura como pendiente ya está hecha; ver `FASE_1_1_PROTOCOLO_Y_EXTRACCION.md`.
+
 > **Documento de la fase anterior.** La enmienda del apartado 5 se resolvió en el protocolo 1.1, y el esquema, el recuento legislativo y el estado de los programas han cambiado. Estado vigente: [FASE_1_1_PROTOCOLO_Y_EXTRACCION.md](FASE_1_1_PROTOCOLO_Y_EXTRACCION.md).
 
 Fecha: 29-11-2026. Protocolo aprobado: 1.0. Motor 0.8.3 sin cambios. **No se ha extraído ninguna medida, no se ha descargado ningún programa y no se ha ejecutado ninguna comparación.**

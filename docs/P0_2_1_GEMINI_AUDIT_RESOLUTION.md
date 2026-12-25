@@ -1,5 +1,7 @@
 # P0.2.1 — Resolución de la auditoría independiente (hallazgos P0)
 
+> **Aviso (24-12-2026): documento histórico.** Las correcciones que da por pendientes y el estado de fases y de Git están superados.
+
 **Fecha:** 28-11-2026 · **Especificación corregida:** [spec-0.2](P0_2_MVP_MODEL_SPEC.md) · **Auditada:** [spec-0.1](historico/P0_2_MVP_MODEL_SPEC_v0.1.md)
 
 ## Alcance de esta revisión

@@ -1,5 +1,7 @@
 # Fase 0.9 — Preparación de escenarios políticos
 
+> **Aviso (24-12-2026): documento histórico.** Después, las fichas pasaron a `perfil_v2`, con 17 áreas y las medidas extraídas (PSOE 302, PP 168), y ambos PDF se archivaron.
+
 Fecha: 29-11-2026. Motor sin cambios (0.8.3). **No se ha ejecutado ninguna comparación entre partidos** y no hay interfaz. Las políticas usadas en las pruebas son impulsos artificiales y no se publica ningún resultado de ellas.
 
 ## 1. Auditoría interna

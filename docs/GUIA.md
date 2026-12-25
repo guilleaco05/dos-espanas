@@ -39,6 +39,8 @@ La batería compara los paquetes congelados de PP y PSOE:
 
 Se niega a ejecutarse si algo cambió desde que se congeló (etiqueta `bateria-congelada`). Los resultados van a `resultados/comparacion_v1/` y no se sobrescriben. Una vez ejecutada, la pantalla ofrece las plantillas «Programa PP» y «Programa PSOE».
 
+Los resultados de la primera ejecución están explicados en [RESULTADOS_COMPARACION_V1.md](RESULTADOS_COMPARACION_V1.md).
+
 **Antes de leer nada:** solo se ha podido representar una medida pequeña de cada programa (ver [PAQUETES_V1.md](PAQUETES_V1.md)). No es una comparación de los programas y ningún resultado dice quién gobernaría mejor.
 
 En la carpeta de resultados, `conclusiones.csv` da la etiqueta y los rangos, `diferencias.csv` cada ejecución (A − B) y `desfases.csv` cuánto se aparta cada año el saldo por los retardos, aunque las decisiones estén compensadas.

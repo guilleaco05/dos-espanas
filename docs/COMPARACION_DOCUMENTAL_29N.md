@@ -1,6 +1,6 @@
 # Comparación documental de los programas del 29-N de 2026
 
-Fecha: 29-11-2026. **Extracción completa; segunda revisión pendiente.** Compara textos. No simula, no calcula efectos, no consulta resultados electorales y no declara ganador.
+Fecha: 29-11-2026; revisado el 24-12-2026. **Extracción completa; segunda revisión hecha, no independiente** ([nota](revisiones/fichas_2026-12-24.md)). Compara textos. No simula, no calcula efectos, no consulta resultados electorales y no declara ganador.
 
 Detalle: [fichas PSOE](../politicas/perfiles/psoe.json) · [fichas PP](../politicas/perfiles/pp.json) · [tabla completa](../politicas/comparacion_documental_v1/tabla.csv) · [anexo de cobertura](../politicas/comparacion_documental_v1/cobertura.md) · [requieren ampliar el motor](../politicas/comparacion_documental_v1/requieren_ampliar_motor.csv) · [inventario de todos los puntos](../politicas/extraccion_v1/inventario.csv) · [criterios](../politicas/extraccion_v1/CRITERIOS.md)
 
@@ -12,15 +12,15 @@ Detalle: [fichas PSOE](../politicas/perfiles/psoe.json) · [fichas PP](../politi
 |---|---:|---:|
 | Puntos numerados | 500 | 249 |
 | de ellos, no publicados | 0 | 8 |
-| de ellos, fuera de las áreas | 197 | 102 |
-| Fichas | 302 | 168 |
+| de ellos, fuera de las áreas | 192 | 101 |
+| Fichas | 307 | 169 |
 | Promesas cuantificables (C2) | 0 | 0 |
-| Promesas sin cuantificar (C3) | 296 | 166 |
+| Promesas sin cuantificar (C3) | 301 | 167 |
 | Declaraciones generales (C4) | 6 | 2 |
 | Representadas o parciales | 0 | 0 |
-| Con palanca identificada, sin cifra utilizable | 74 | 53 |
-| Palanca indeterminada (gasto mixto o impuesto sin identificar) | 66 | 40 |
-| Requieren ampliar el motor | 156 | 73 |
+| Con palanca identificada, sin cifra utilizable | 74 | 54 |
+| Palanca indeterminada (gasto mixto o impuesto sin identificar) | 68 | 40 |
+| Requieren ampliar el motor | 159 | 73 |
 | Con algún coste del partido registrado (E4) | 7 | 0 |
 | Con financiación identificada | 1 | 0 |
 | Con financiación nombrada sin cifra utilizable | 8 | 4 |
@@ -95,9 +95,9 @@ En alquiler van en sentido contrario. El PSOE menciona el desalojo en 48 horas e
 |---|---:|---:|---|
 | Representable hoy | 0 | 0 | — |
 | Parcialmente representable | 0 | 0 | — |
-| Palanca identificada | 74 | 53 | Una cifra utilizable |
-| Palanca indeterminada | 66 | 40 | Desglose y cifra; puede que además una palanca nueva |
-| Requiere ampliar el modelo | 156 | 73 | Palanca, cifra y mecanismo documentado |
+| Palanca identificada | 74 | 54 | Una cifra utilizable |
+| Palanca indeterminada | 68 | 40 | Desglose y cifra; puede que además una palanca nueva |
+| Requiere ampliar el modelo | 159 | 73 | Palanca, cifra y mecanismo documentado |
 
 Con palanca identificada (la lista completa está en el [anexo](../politicas/comparacion_documental_v1/cobertura.md), apartado 8):
 
@@ -116,10 +116,10 @@ En **pensiones y cotizaciones** el motor ya tiene módulos, pero comunes a las d
 2. **No se han buscado costes E1-E3** (paso 5 del protocolo). Esta extracción solo recoge lo que dicen los programas. No se sabe cuántas medidas tienen estimación utilizable. Una cifra E3 solo serviría como sensibilidad.
 3. **Cambios de impuestos sin recaudación estimada.** Son las fichas de `iva`, `irpf` e `is`.
 4. **Gasto sin adicionalidad o sin naturaleza económica.** Hay importes de los que no se sabe si son nuevos, ni si son consumo, inversión o transferencia.
-5. **Faltan palancas** para 156 fichas del PSOE y 73 del PP; no existen bloques de vivienda ni de energía.
+5. **Faltan palancas** para 159 fichas del PSOE y 73 del PP; no existen bloques de vivienda ni de energía.
 6. **La conversión de importes fijos** al PIB propio está especificada, no implementada.
 7. **Cobertura.** El apartado 8 del protocolo declara no concluyente por cobertura un indicador si alguna medida excluida de cualquiera de los dos tiene un canal plausible o desconocido hacia él. Con tantas exclusiones es previsible que, incluso consiguiendo algunos costes, solo se puedan describir **subpaquetes**. La matriz de canales, que lo determina, no está hecha.
-8. **Pasos previos pendientes:** segunda revisión, informe de cobertura con la matriz de canales, balances de financiación, congelación de la batería y base común legislada (identificada, sin cuantificar ni aplicar).
+8. **Pasos previos pendientes:** informe de cobertura con la matriz de canales, balances de financiación, congelación de la batería y base común legislada (identificada, sin cuantificar ni aplicar).
 
 ## 5. Casos límite
 
@@ -136,9 +136,9 @@ La convención con más consecuencias es exigir que una cifra se identifique com
 
 ## 6. Cómo se ha extraído y qué fiabilidad tiene
 
-- **Lectura:** el texto de los dos PDF completos. Se revisaron en imagen las 2 páginas sin texto del PSOE y las 13 del PP: fotos, fondos, portadillas o páginas en blanco, sin propuestas. También las páginas del PSOE con la numeración descolocada y cuatro páginas del PP con huecos de medidas no publicadas. En las demás páginas no se ha comprobado visualmente si hay texto dentro de imágenes.
+- **Lectura:** el texto de los dos PDF completos, dos veces (29-11 y 24-12). Se revisaron en imagen las 2 páginas sin texto del PSOE y las 13 del PP: fotos, fondos, portadillas o páginas en blanco, sin propuestas. También las páginas del PSOE con la numeración descolocada y cuatro páginas del PP con huecos de medidas no publicadas. En las demás páginas no se ha comprobado visualmente si hay texto dentro de imágenes.
 - **Cobertura:** cada número tiene destino (ficha, fuera de áreas, repetición o no publicado). El programa falla si falta uno.
 - **Citas:** se cortan del PDF y se comprueban contra su página. Algunas continúan en la siguiente; `pagina_pdf` indica dónde empiezan. En el PSOE, la página del PDF suele ser una menos que la impresa. El orden del texto y la asignación de números dependen de `pdftotext`.
 - **Juicios:** área, concreción, palanca, inclusión, división y medidas comunes son decisiones de quien codifica. Las convenciones se fijaron **después de leer ambos programas**.
 - **Simetría:** en la revisión se igualaron dos pares codificados de forma distinta (`pp-093` con `psoe-148`; `psoe-264` con `pp-199`) y se dividió `psoe-214`. Quedan divididos 21 puntos del PP y 8 del PSOE. Los puntos del PP son más largos, pero la diferencia puede reflejar también un criterio desigual: **debe comprobarse**.
-- **Segunda revisión:** no está hecha. `verificada_por` es `null` en todas las fichas. La revisión propia y las pruebas automáticas no la sustituyen: comprueban forma y citas, no que la clasificación sea correcta.
+- **Segunda revisión:** hecha el 24-12-2026 por el mismo codificador, así que **no es independiente**: puede repetir los mismos errores de juicio. Añadió 6 fichas que faltaban (PSOE 96, 97, 376, 435 y 487; PP 131), ninguna con palanca que cambie un paquete. Ver la [nota de revisión](revisiones/fichas_2026-12-24.md).
