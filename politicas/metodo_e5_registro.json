@@ -7,9 +7,22 @@
     "fichero": "docs/METODO_E5.md",
     "sha256_lf": "0dcbd96f7d9e47dfa1c8ff086865b51e3e81192f96ca7437f3cdc3173127e7f3"
   },
-  "codigo": null,
-  "datos": null,
-  "bandas": null,
+  "codigo": {
+    "calculadora/__init__.py": "6e54114acdbcf1cbc9861e767d2fa0957efdfb09c8c18a3f89cf58ba7bea6f0d",
+    "calculadora/__main__.py": "21b9382d3f18780c48ebf8bd97c165c545d0bbda696afc2287fbb375a0f3fab6",
+    "scripts/fiscal_descarga.py": "58694896ce28f0060ab83fa864192d4ea9af78c58c775ffdc03e10282fbbcca4",
+    "scripts/fiscal_normaliza.py": "8db02a566dbe4680c6602a8188f8222307220566bd41182081fcd314df3069b9",
+    "scripts/fiscal_inventario.py": "a7b79070c0ded7d2fd4238fd43f76d730cb3ed2475a8b9c7e5642ad0af294d9f"
+  },
+  "datos": {
+    "data/processed/fiscal_v1/bases.json": "8d1938a7f766e6904c11f02e820f39b6e960bd2379eda931fb2373835f10b94d",
+    "data/processed/fiscal_v1/inventario_reformas.json": "c389e1a5d541fa53fdd80bc96597f85dddc4e948c642ace696e5b61a3371a427"
+  },
+  "bandas": {
+    "irpf": null,
+    "iva": null,
+    "is": null
+  },
   "revision": {
     "revisor": "Codex",
     "fecha": "2026-12-24",
@@ -23,5 +36,11 @@
   "aprobacion": "Delegada por el responsable el 24-12-2026 antes de ver el método (ejecución continua de los bloques 8 a 21). Pendiente de su revisión.",
   "registrado_utc": "2026-12-24T11:45:00Z",
   "medidas_asignadas_al_registrar": false,
-  "errores_de_retrocalculo_calculados_al_registrar": false
+  "errores_de_retrocalculo_calculados_al_registrar": false,
+  "categorias_retiradas": {
+    "irpf_escala_general": "sin tabla por tramos de base liquidable",
+    "irpf_escala_ahorro": "sin tabla por tramos de base del ahorro",
+    "iva_tipo": "las bases publicadas incluyen ventas entre empresas"
+  },
+  "pendiente": "Dos estimaciones oficiales por localizar (docs/DATOS_FISCALES.md). El estado pasa a registrado, con etiqueta metodo-e5, antes de asignar medidas en el bloque 18."
 }

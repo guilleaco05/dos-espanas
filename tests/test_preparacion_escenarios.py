@@ -37,7 +37,8 @@ def read(path) -> dict:
     return json.loads((ROOT / path).read_text(encoding="utf-8"))
 
 
-REFERENCE = read("comparacion/referencia_v1.json")
+REFERENCE = read("comparacion/referencia_v3.json")
+PREVIOUS = read("comparacion/referencia_v2.json")
 CATALOG = read("politicas/catalogo_v1.json")
 INITIAL = load_initial_state()
 P = load_parameters()
@@ -56,6 +57,15 @@ class Referencia(unittest.TestCase):
             self.assertEqual(normalised_sha256(ROOT / item["fichero"]), item["sha256_lf"], item["fichero"])
         archive = REFERENCE["archivo_codigo"]
         self.assertEqual(hashlib.sha256((ROOT / archive["fichero"]).read_bytes()).hexdigest(), archive["sha256"])
+
+    def test_el_cambio_de_motor_no_mueve_la_referencia(self) -> None:
+        """0.10.0 frente a 0.9.0: mismas cifras byte a byte; la referencia anterior no se toca."""
+        archive = PREVIOUS["archivo_codigo"]
+        self.assertEqual(hashlib.sha256((ROOT / archive["fichero"]).read_bytes()).hexdigest(), archive["sha256"])
+        for old, new in zip(PREVIOUS["escenarios"], REFERENCE["escenarios"], strict=True):
+            self.assertEqual(old["id"], new["id"])
+            self.assertEqual((ROOT / old["resultados"] / "results.csv").read_bytes(),
+                             (ROOT / new["resultados"] / "results.csv").read_bytes(), old["id"])
 
     def test_los_resultados_de_referencia_se_reproducen(self) -> None:
         for item in REFERENCE["escenarios"]:

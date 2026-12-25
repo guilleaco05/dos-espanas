@@ -31,6 +31,8 @@ IMPUESTOS = ("iva", "irpf", "is", "cot_trab", "cot_emp")
 # cot_trab actua como irpf: compensarla con IRPF se anula.
 PROHIBIDAS = (("g", "F1"), ("irpf", "F2"), ("cot_trab", "F2"))
 PARAMETROS = ("motor_parametros_v1", "motor_parametros_v3")
+#: Procedencias admitidas: la interfaz muestra la divulgación de cada una.
+PLANTILLAS = ("plantilla:pp", "plantilla:psoe")
 _ID = re.compile(r"[a-z0-9_-]{1,64}")
 
 
@@ -236,8 +238,9 @@ def rama_desde_dict(datos: Mapping, sellada: bool = True) -> Rama:
     _keys(environment, ("variante_pensiones", "parametros"), "entorno")
     _choice(environment["variante_pensiones"], variantes(), "entorno.variante_pensiones")
     _choice(environment["parametros"], PARAMETROS, "entorno.parametros")
-    if datos["procedencia"] != []:
-        raise ValidationError("procedencia: rama_v1 no admite plantillas; falta la divulgacion del protocolo")
+    source = datos["procedencia"]
+    if not isinstance(source, list) or source != [p for p in PLANTILLAS if p in source]:
+        raise ValidationError(f"procedencia: solo se admiten, en orden y sin repetir, {list(PLANTILLAS)}")
     _keys(datos["economias"], ECONOMIAS, "economias")
     economies = {}
     for name in ECONOMIAS:
@@ -249,7 +252,7 @@ def rama_desde_dict(datos: Mapping, sellada: bool = True) -> Rama:
             _government(item, start, seen, revoked, f"economias.{name}.{start}")
             for item, start in zip(items, LEGISLATURAS))
     rama = Rama(datos["id"], datos["nombre"], parent, environment["variante_pensiones"],
-                environment["parametros"], MappingProxyType(economies))
+                environment["parametros"], MappingProxyType(economies), tuple(source))
     for name in ECONOMIAS:
         _limite_partidas(vigentes(rama, name), f"economias.{name}")
     if datos["huella"] != (rama.huella if sellada else None):

@@ -35,6 +35,10 @@ Se informan aparte y no cuentan para las etiquetas de la batería.
 - `psoe-032_como_central`: el plan de firmes cuenta como cifra central.
 - `base_sin_deflactar`: las dos economías parten sin deflactar el IRPF y el paquete del PP lo deflacta. Las cifras acumuladas salen de la AIReF.
 
+## Barreras antes de ejecutar
+
+La batería exige las huellas del registro y que motor, código, datos y políticas sigan como en la etiqueta `bateria-congelada`. Deuda y déficit no pasan de «No concluyente por cobertura».
+
 ## Límites
 
 - La segunda revisión de las fichas no es independiente.

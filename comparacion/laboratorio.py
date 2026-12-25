@@ -18,7 +18,7 @@ import json
 import re
 import time
 from collections.abc import Callable, Mapping, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import lru_cache
 from pathlib import Path
 from types import MappingProxyType
@@ -40,6 +40,7 @@ from .ramas import (
     IMPUESTOS,
     LEGISLATURAS,
     PARAMETROS,
+    PROHIBIDAS,
     ROOT,
     Decision,
     Gobierno,
@@ -180,6 +181,13 @@ def resolver_financiacion(env: Environment, niveles_de: Callable, financiada: bo
                              extrapolacion=_fuera(path, extrapolate=False))
 
 
+def saldo_ex_ante(record, levels: Mapping[str, float]) -> float:
+    """M€ de unos niveles por instrumento; positivo mejora el saldo. Impuestos sobre el PIB, gasto sobre el potencial."""
+    return record.state.pd / 100.0 * sum(
+        levels[n] * record.state.gdp if n in IMPUESTOS else -levels[n] * record.state.potential
+        for n in INSTRUMENTS)
+
+
 def _balance_financiacion(world: World, decisions: Sequence[Decision]) -> tuple[Mapping, ...]:
     """Euros ex ante de las decisiones compensadas. El neto efectivo es el desfase de los retardos."""
     financed = [d for d in decisions if d.financiacion != "F0"]
@@ -192,18 +200,11 @@ def _balance_financiacion(world: World, decisions: Sequence[Decision]) -> tuple[
     lagged = effective_path(total)
     rows = []
     for k, record in enumerate(records):
-        gdp = record.state.pd * record.state.gdp
-        potential = record.state.pd * record.state.potential
-
-        def balance(levels) -> float:
-            return sum((levels[n] * gdp if n in IMPUESTOS else -levels[n] * potential) / 100.0
-                       for n in INSTRUMENTS)
-
-        decided = balance({n: own[n][k] for n in INSTRUMENTS})
-        net = balance({n: total[n][k] for n in INSTRUMENTS})
+        decided = saldo_ex_ante(record, {n: own[n][k] for n in INSTRUMENTS})
+        net = saldo_ex_ante(record, {n: total[n][k] for n in INSTRUMENTS})
         rows.append(MappingProxyType({
             "periodo": record.period, "saldo_decisiones_meur": decided,
-            "compensacion_meur": net - decided, "desfase_retardos_meur": balance(lagged[k])}))
+            "compensacion_meur": net - decided, "desfase_retardos_meur": saldo_ex_ante(record, lagged[k])}))
     return tuple(rows)
 
 
@@ -297,6 +298,58 @@ def comparar(base: Resultado, economia_base: str, otro: Resultado, economia: str
     return rows
 
 
+def rango(rama: Rama, financiaciones: Sequence[str | None] = (None,)) -> dict:
+    """Minimo y maximo de la diferencia frente al neutral de cada entorno: 3 variantes x v1 y v3.
+
+    Con `financiaciones` se repite cambiando la de todas las decisiones (None: la que tengan). Si la rama mueve
+    la inversion publica o la cuota empresarial, cada entorno se repite en sus extremos.
+    """
+    valores: dict[str, dict] = {n: {} for n in ECONOMIAS}
+    excluidas, ejecutadas, extrapoladas = [], 0, 0
+    cases = extremos(rama)
+    for variante in variantes():
+        if variante.endswith("demanda_coherente_v2"):
+            continue  # sensibilidad, no forma parte del rango de referencia
+        for parametros, financing, (theta, rho) in (
+                (p, f, c) for p in PARAMETROS for f in financiaciones for c in cases):
+            other = replace(rama, variante_pensiones=variante, parametros=parametros)
+            where = {"variante": variante, "parametros": parametros, "theta_ig": theta, "rho_emp": rho}
+            if financing:
+                where["financiacion"] = financing
+                if any(d.partida is None and (d.instrumento, financing) in PROHIBIDAS
+                       for name in ECONOMIAS for d in vigentes(other, name)):
+                    excluidas.append({**where, "economia": "A y B", "estado": "combinacion_prohibida",
+                                      "detalle": "la compensacion seria el propio instrumento"})
+                    continue
+                other = replace(other, economias=MappingProxyType({
+                    name: tuple(replace(g, decisiones=tuple(replace(d, financiacion=financing) for d in g.decisiones))
+                                for g in governments) for name, governments in other.economias.items()}))
+            result = ejecutar_escenario(other, theta, rho)
+            base = ejecutar_escenario(neutral("neutral", "Neutral", variante, parametros), theta, rho)
+            for name in ECONOMIAS:
+                item = result.economias[name]
+                if item.estado != "ejecutable" or base.economias["A"].estado != "ejecutable":
+                    excluidas.append({**where, "economia": name, "estado": item.estado, "detalle": item.detalle})
+                    continue
+                ejecutadas += 1
+                extrapoladas += bool(item.extrapolacion)
+                paths: dict[str, list] = {}
+                for row in comparar(base, "A", result, name):
+                    value = row["diferencia"] if row["diferencia_pct"] is None else row["diferencia_pct"]
+                    paths.setdefault(row["variable"], []).append(value)
+                for variable, values in paths.items():
+                    valores[name].setdefault(variable, []).append(values)
+
+    def limits(paths: list[list]) -> dict:
+        columns = [[v for v in year if v is not None] for year in zip(*paths)]
+        return {"min": [min(c) if c else None for c in columns], "max": [max(c) if c else None for c in columns]}
+
+    return {"economias": {n: {v: limits(p) for v, p in table.items()} for n, table in valores.items()},
+            "ejecutadas": ejecutadas, "extrapoladas": extrapoladas,
+            "theta_ig": sorted({t for t, _ in cases if t is not None}, reverse=True),
+            "rho_emp": sorted({r for _, r in cases if r is not None}, reverse=True), "excluidas": excluidas}
+
+
 def _write_csv(path: Path, rows: Sequence[Mapping]) -> None:
     buffer = io.StringIO()
     writer = csv.DictWriter(buffer, fieldnames=list(rows[0]), lineterminator="\n")
@@ -331,8 +384,17 @@ def exportar(resultado: Resultado, carpeta: Path) -> None:
             entry["avisos"] = len(trajectory.warnings)
         summary[name] = entry
         financing += [{"economia": name, **row} for row in item.financiacion]
+    disclosure = None
+    if resultado.rama.procedencia:
+        from . import plantillas  # aqui para no importar en circulo
+
+        disclosure = plantillas.divulgacion(resultado.rama)
+        _write_json(carpeta / "divulgacion.json", disclosure)
+        for name in ("informe_cobertura.md", "matriz_canales.csv"):
+            (carpeta / name).write_bytes((plantillas.CARPETA / name).read_bytes())
     _write_json(carpeta / "rama.json", rama_a_dict(resultado.rama))
     _write_json(carpeta / "resultado.json", {
+        "rotulos": [] if disclosure is None else disclosure["rotulos"],
         "huella": resultado.huella, "entorno_sha256": resultado.entorno_sha256, "estado": "experimental_no_validado",
         "aviso": DISCLAIMER, "comparable": resultado.comparable, "segundos": round(resultado.segundos, 3),
         "theta_ig": resultado.theta_ig, "rho_emp": resultado.rho_emp, "avisos": list(resultado.avisos),
@@ -340,7 +402,11 @@ def exportar(resultado: Resultado, carpeta: Path) -> None:
     if financing:
         _write_csv(carpeta / "financiacion.csv", financing)
     if resultado.comparable:
-        _write_csv(carpeta / "diferencias.csv", comparar(resultado, "A", resultado, "B"))
+        rows = comparar(resultado, "A", resultado, "B")
+        for row in rows:
+            if disclosure and row["variable"] in disclosure["sin_canal"]:
+                row["diferencia"] = row["diferencia_pct"] = "efecto no evaluado"
+        _write_csv(carpeta / "diferencias.csv", rows)
 
 
 def _print_differences(title: str, rows: Sequence[Mapping]) -> None:
@@ -415,6 +481,8 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("hace falta --rama, o --economia --instrumento|--partida --valor --desde --financiacion")
     try:
         branch = cargar(args.rama) if args.rama else _consulta(args)
+        if branch.procedencia:
+            parser.error("una rama con plantilla de programa solo se abre en la interfaz, que muestra su divulgacion")
         cases = extremos(branch, args.theta_ig, args.rho_emp)
         result = ejecutar_escenario(branch, *cases[0])
         print(f"{DISCLAIMER}\n\nRama {branch.id} · parametros {branch.parametros}")

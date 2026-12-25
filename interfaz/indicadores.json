@@ -1,0 +1,218 @@
+{
+  "desigualdades": [
+    "La inversión pública (ig) tiene efecto de oferta y el consumo público (g) no.",
+    "El IRPF afecta a la oferta de trabajo; Sociedades y el IVA absorbido por márgenes, a la inversión.",
+    "No hay reacción fiscal ni gasto por envejecimiento en sanidad y cuidados: déficit y deuda son lecturas contables.",
+    "No se ven efectos de calidad de los servicios ni distributivos."
+  ],
+  "no_evaluable": [
+    "Renta disponible por hogar: no evaluable hasta la v2.",
+    "Riesgo de pobreza: no evaluable hasta la v2.",
+    "Dificultad para llegar a fin de mes: no evaluable hasta la v2."
+  ],
+  "indicadores": {
+    "gdp_real_meur_2025": {
+      "nombre": "PIB real",
+      "calculo": "Volumen, en euros de 2025",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "gdp_real",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "gdp_nominal_meur": {
+      "nombre": "PIB nominal",
+      "calculo": "Volúmenes por sus precios",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "gdp_nominal",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "gdp_real_growth_pct": {
+      "nombre": "Crecimiento del PIB real",
+      "calculo": "Variación anual del PIB real",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "gdp_real_growth_yoy",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "gdp_per_capita_eur_2025": {
+      "nombre": "PIB por habitante",
+      "calculo": "PIB real / población",
+      "origen": "Eurostat (cuentas nacionales), core_v2; población del escenario demográfico",
+      "diccionario": null,
+      "limitaciones": "La población futura es una proyección oficial; actividad y horas son supuestos"
+    },
+    "consumption_real_meur_2025": {
+      "nombre": "Consumo de los hogares",
+      "calculo": "Volumen",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "household_final_consumption",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "private_investment_real_meur_2025": {
+      "nombre": "Inversión privada",
+      "calculo": "Volumen",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "gross_fixed_capital_formation",
+      "limitaciones": "La ficha del diccionario no separa inversión privada y pública"
+    },
+    "government_investment_real_meur_2025": {
+      "nombre": "Inversión pública",
+      "calculo": "Volumen",
+      "origen": "Eurostat gov_10a_main y cuentas nacionales, core_v2",
+      "diccionario": "gross_fixed_capital_formation",
+      "limitaciones": "Tiene efecto de oferta, a diferencia del consumo público"
+    },
+    "government_consumption_real_meur_2025": {
+      "nombre": "Consumo público",
+      "calculo": "Volumen",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "government_final_consumption",
+      "limitaciones": "Sin efecto de oferta ni de calidad de los servicios"
+    },
+    "productivity_per_hour_eur_2025": {
+      "nombre": "Productividad por hora",
+      "calculo": "PIB real / (ocupados × horas)",
+      "origen": "Eurostat nama_10_lp_ulc, core_v2",
+      "diccionario": "labour_productivity_per_hour",
+      "limitaciones": "Índice interno del modelo"
+    },
+    "employment_ths": {
+      "nombre": "Empleo",
+      "calculo": "Activos × (1 − paro)",
+      "origen": "Eurostat, encuesta de población activa, core_v2",
+      "diccionario": "employment_epa",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "unemployment_pct": {
+      "nombre": "Paro",
+      "calculo": "Parados en % de los activos",
+      "origen": "Eurostat une_rt_a, core_v2",
+      "diccionario": "unemployment_rate_epa",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "labour_force_ths": {
+      "nombre": "Población activa",
+      "calculo": "Serie común y respuesta al IRPF",
+      "origen": "Derivada de empleo y paro, core_v2",
+      "diccionario": "labour_force_epa",
+      "limitaciones": "Los activos futuros son un supuesto propio"
+    },
+    "wage_nominal_eur": {
+      "nombre": "Salario nominal",
+      "calculo": "Por asalariado",
+      "origen": "Eurostat nama_10_lp_ulc, core_v2",
+      "diccionario": null,
+      "limitaciones": "No es el salario mediano ni el de una persona concreta"
+    },
+    "wage_real_eur_2025": {
+      "nombre": "Salario real por asalariado",
+      "calculo": "Salario nominal por asalariado / nivel de precios de consumo",
+      "origen": "Eurostat nama_10_lp_ulc y HICP, core_v2",
+      "diccionario": "real_wage_index",
+      "limitaciones": "Media agregada: no dice nada de la distribución"
+    },
+    "inflation_cpi_pct": {
+      "nombre": "Inflación",
+      "calculo": "Variación anual del precio de consumo",
+      "origen": "Eurostat HICP, core_v2",
+      "diccionario": "hicp_yoy",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "price_level_consumption": {
+      "nombre": "Nivel de precios de consumo",
+      "calculo": "Índice, 2025 = 1",
+      "origen": "Eurostat HICP, core_v2",
+      "diccionario": null,
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "gdp_deflator": {
+      "nombre": "Deflactor del PIB",
+      "calculo": "Índice, 2025 = 1",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "gdp_deflator",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "exports_real_meur_2025": {
+      "nombre": "Exportaciones",
+      "calculo": "Volumen",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "exports_goods_services",
+      "limitaciones": "La demanda exterior futura es un supuesto técnico"
+    },
+    "imports_real_meur_2025": {
+      "nombre": "Importaciones",
+      "calculo": "Volumen",
+      "origen": "Eurostat (cuentas nacionales), core_v2",
+      "diccionario": "imports_goods_services",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "relative_price_domestic_foreign": {
+      "nombre": "Competitividad (precio relativo)",
+      "calculo": "Precio interior / exterior; si sube, empeora",
+      "origen": "BCE, tipo de cambio efectivo real",
+      "diccionario": null,
+      "limitaciones": "Elasticidades provisionales y no causales"
+    },
+    "revenue_gdp_pct": {
+      "nombre": "Ingresos públicos",
+      "calculo": "% del PIB",
+      "origen": "Eurostat gov_10a_main, core_v2",
+      "diccionario": "general_government_revenue_sec",
+      "limitaciones": "Modelo experimental con parámetros en su mayoría hipotéticos"
+    },
+    "expenditure_gdp_pct": {
+      "nombre": "Gasto público",
+      "calculo": "% del PIB",
+      "origen": "Eurostat gov_10a_main, core_v2",
+      "diccionario": null,
+      "limitaciones": "Sin envejecimiento en sanidad ni cuidados"
+    },
+    "balance_gdp_pct": {
+      "nombre": "Saldo público",
+      "calculo": "% del PIB; negativo = déficit",
+      "origen": "Eurostat gov_10a_main, core_v2",
+      "diccionario": null,
+      "limitaciones": "Lectura contable: no hay reacción fiscal"
+    },
+    "primary_balance_gdp_pct": {
+      "nombre": "Saldo primario",
+      "calculo": "Saldo sin intereses, % del PIB",
+      "origen": "Eurostat gov_10a_main, core_v2",
+      "diccionario": null,
+      "limitaciones": "Lectura contable: no hay reacción fiscal"
+    },
+    "interest_gdp_pct": {
+      "nombre": "Intereses de la deuda",
+      "calculo": "% del PIB",
+      "origen": "Eurostat gov_10a_main, core_v2",
+      "diccionario": null,
+      "limitaciones": "El tipo de interés externo es un supuesto"
+    },
+    "debt_gdp_pct": {
+      "nombre": "Deuda pública",
+      "calculo": "% del PIB",
+      "origen": "Banco de España (deuda PDE), core_v2",
+      "diccionario": null,
+      "limitaciones": "Lectura contable: no hay reacción fiscal; no es una proyección de sostenibilidad"
+    },
+    "horas_por_ocupado": {
+      "nombre": "Horas por ocupado",
+      "calculo": "Serie común a A y B",
+      "origen": "Eurostat nama_10_lp_ulc, core_v2",
+      "diccionario": "hours_worked_cntr",
+      "limitaciones": "Las horas futuras son un supuesto propio"
+    },
+    "horas_totales_modelo_millones": {
+      "nombre": "Horas totales",
+      "calculo": "Ocupados × horas",
+      "origen": "Eurostat nama_10_lp_ulc, core_v2",
+      "diccionario": "hours_worked_cntr",
+      "limitaciones": "Las horas futuras son un supuesto propio"
+    },
+    "gasto_pensiones_pct_pib": {
+      "nombre": "Gasto en pensiones",
+      "calculo": "Módulo de pensiones por cohortes, % del PIB",
+      "origen": "Seguridad Social y Clases Pasivas, pensiones_v1 y cohortes_v2",
+      "diccionario": null,
+      "limitaciones": "Viudedad y altas calibradas; el gasto de 2026 crece menos que la nómina observada"
+    }
+  }
+}

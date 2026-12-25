@@ -1,9 +1,9 @@
 {
   "id": "catalogo_v1",
   "fecha": "2026-11-29",
-  "version_motor": "0.8.3",
+  "version_motor": "0.10.0",
   "parametros_citados": "motor_parametros_v1",
-  "nota": "Los rangos de los instrumentos simulables son hipótesis que acotan un modelo lineal (spec 5.2). null = no definido; no equivale a cero.",
+  "nota": "Los rangos de los instrumentos simulables son hipótesis que acotan un modelo lineal (spec 5.2). Desde 0.9.0, el laboratorio admite valores fuera del rango hasta una guarda técnica y los marca como extrapolación (fuera de paquetes y conclusiones), permite elegir gasto por partidas que se reparten entre consumo e inversión públicos, y separa con theta_ig la inversión decidida que suma capital. Desde 0.10.0 hay palancas de cotizaciones por economía (cot_trab y cot_emp). null = no definido; no equivale a cero.",
   "disponibilidad": {
     "simulable": "Instrumento del motor: distinto por país y año",
     "parcial": "El motor responde, pero no como palanca por país y año",
@@ -167,25 +167,60 @@
       ]
     },
     {
-      "id": "cot_tipos_generales",
+      "id": "cot_trab",
       "area": "cotizaciones",
-      "nombre": "Tipos generales de cotización",
-      "disponibilidad": "requiere_desarrollo",
-      "instrumento_motor": null,
-      "por_pais_y_anio": false,
-      "variable": null,
-      "unidad": "tipo legal (%)",
-      "valor_referencia": null,
-      "rango_permitido": null,
-      "mecanismo": "Sin instrumento. Las cotizaciones siguen la remuneración (elasticidad 0,9) con las reglas de 2025.",
-      "coste_fiscal": null,
-      "retardo": null,
-      "efectos_secundarios": [],
-      "nivel_evidencia": "Sin mecanismo en el motor",
+      "nombre": "Cuotas de trabajadores y autónomos",
+      "disponibilidad": "simulable",
+      "instrumento_motor": "cot_trab",
+      "por_pais_y_anio": true,
+      "variable": "z_cot_trab",
+      "unidad": "pp del PIB sin cuña de IVA; positivo = subir",
+      "valor_referencia": "0 pp (lo legislado en el escenario)",
+      "rango_permitido": [
+        -2.0,
+        2.0
+      ],
+      "mecanismo": "Renta disponible y consumo; oferta de trabajo como el IRPF.",
+      "coste_fiscal": "Ingreso ex ante = +z × PIB sin cuña. Lo pagan los hogares.",
+      "retardo": "t: 100 % (oferta de trabajo: t+1)",
+      "efectos_secundarios": [
+        "Población activa, empleo y potencial"
+      ],
+      "nivel_evidencia": "H: incidencia y magnitudes hipotéticas; docs/DISENO_COTIZACIONES.md",
       "no_modelado": [
-        "Instrumento de cotizaciones",
-        "Incidencia sobre salarios, precios, empleo y márgenes",
-        "Reparto entre empresa y trabajador"
+        "Tipos, topes, bases, bonificaciones y colectivos",
+        "Cambios de base reguladora y de pensiones futuras",
+        "Canal de coste laboral sobre salarios, precios y empleo",
+        "Deducción de las cuotas en la base del IRPF"
+      ]
+    },
+    {
+      "id": "cot_emp",
+      "area": "cotizaciones",
+      "nombre": "Cuotas a cargo de los empleadores privados",
+      "disponibilidad": "simulable",
+      "instrumento_motor": "cot_emp",
+      "por_pais_y_anio": true,
+      "variable": "z_cot_emp",
+      "unidad": "pp del PIB sin cuña de IVA; positivo = subir",
+      "valor_referencia": "0 pp (lo legislado en el escenario)",
+      "rango_permitido": [
+        -2.0,
+        2.0
+      ],
+      "mecanismo": "Según rho_emp: la parte que soporta el trabajador actúa como cot_trab; la otra reduce el excedente y la inversión.",
+      "coste_fiscal": "Ingreso ex ante = +z × PIB sin cuña, neto de lo que las administraciones se pagan a sí mismas.",
+      "retardo": "t: 100 % (oferta de trabajo: t+1)",
+      "efectos_secundarios": [
+        "Inversión privada e impuesto de sociedades",
+        "Población activa si la soporta el trabajador"
+      ],
+      "nivel_evidencia": "H: incidencia y magnitudes hipotéticas; docs/DISENO_COTIZACIONES.md",
+      "no_modelado": [
+        "Tipos, topes, bases, bonificaciones y colectivos",
+        "Cambios de base reguladora y de pensiones futuras",
+        "Canal de coste laboral sobre salarios, precios y empleo",
+        "Deducción de las cuotas en la base del IRPF"
       ]
     },
     {

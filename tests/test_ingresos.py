@@ -219,7 +219,7 @@ class Integration(unittest.TestCase):
 
     def test_identities_exist_and_detect_incoherence(self) -> None:
         record, previous = LEGAL.records[8], LEGAL.records[7].state
-        self.assertEqual(len(identity_results(record, previous, LEGAL.calibration, P)), 46)
+        self.assertEqual(len(identity_results(record, previous, LEGAL.calibration, P)), 49)
         require_identities(record, previous, LEGAL.calibration, P)
         m = record.contribution_measures
         broken = (

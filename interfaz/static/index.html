@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dos Españas — laboratorio local</title>
+<link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+<header>
+  <h1>Dos Españas</h1>
+  <p id="aviso" class="aviso"></p>
+</header>
+<main>
+  <section>
+    <h2>Entorno</h2>
+    <label>Variante de pensiones <select id="variante"></select></label>
+    <label>Parámetros <select id="parametros"></select></label>
+  </section>
+
+  <section>
+    <h2>Gobiernos</h2>
+    <p id="origen"></p>
+    <div class="columnas">
+      <div><h3>Economía A</h3><ol id="gobiernos-A" class="gobiernos"></ol></div>
+      <div><h3>Economía B</h3><ol id="gobiernos-B" class="gobiernos"></ol></div>
+    </div>
+  </section>
+
+  <section id="zona-plantilla" hidden>
+    <h2>Plantilla de programa</h2>
+    <form id="plantilla">
+      <label>Economía <select name="economia"><option>A</option><option>B</option></select></label>
+      <label>Programa <select name="programa"></select></label>
+      <button type="submit">Añadir plantilla</button>
+    </form>
+    <p class="nota">Copia en el gobierno solo lo que se ha podido representar de un programa. El resultado es un escenario tuyo, no el del programa.</p>
+  </section>
+
+  <section>
+    <h2>Añadir decisión</h2>
+    <form id="decision">
+      <label>Economía <select name="economia"><option>A</option><option>B</option></select></label>
+      <label>Palanca <select name="instrumento"></select></label>
+      <label>Valor (pp) <input name="valor" type="number" step="0.01" required></label>
+      <label>Desde <input name="inicio" type="number" min="2027" max="2046" value="2028" required></label>
+      <label>Hasta <input name="fin" type="number" min="2027" max="2046" placeholder="sin fin"></label>
+      <label>Financiación <select name="financiacion"></select></label>
+      <button type="submit">Añadir</button>
+    </form>
+    <p id="ayuda" class="nota"></p>
+    <form id="revocacion">
+      <label>Revocar <select name="decision"></select></label>
+      <label>Desde <input name="desde" type="number" min="2027" max="2046" required></label>
+      <button type="submit">Revocar</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Rama</h2>
+    <form id="rama">
+      <label>Id <input name="id" value="mi-rama" pattern="[a-z0-9_\-]{1,64}" required></label>
+      <label>Nombre <input name="nombre" value="Mi rama" required></label>
+    </form>
+    <p>
+      <button id="ejecutar" class="principal">Ejecutar</button>
+      <button id="rango">Rango de variantes</button>
+      <button id="guardar">Guardar</button>
+      <button id="exportar">Exportar .zip</button>
+      <button id="vaciar">Empezar de cero</button>
+    </p>
+    <label>Rama guardada <select id="guardadas"></select></label>
+    <button id="cargar">Cargar</button>
+    <button id="duplicar">Duplicar</button>
+    <p id="mensaje" role="status"></p>
+  </section>
+
+  <section id="resultados" hidden>
+    <h2>Resultado</h2>
+    <p id="obsoleto" class="alerta" hidden>Has cambiado las decisiones: vuelve a ejecutar.</p>
+    <ul id="estados"></ul>
+    <div id="divulgacion"></div>
+    <p class="leyenda">
+      <span class="muestra a"></span> A
+      <span class="muestra b"></span> B
+      <span class="muestra n"></span> Neutral
+    </p>
+    <label>Año de la tabla <input id="anio" type="range" min="2025" max="2046" value="2030"> <output id="anio-texto">2030</output></label>
+    <div id="graficos" class="graficos"></div>
+    <h3>Diferencias</h3>
+    <div class="tabla"><table id="tabla"></table></div>
+    <div id="rango-salida"></div>
+    <details><summary>Balance de la financiación</summary><div id="financiacion" class="tabla"></div></details>
+    <details><summary>Avisos del motor</summary><div id="avisos"></div></details>
+    <p id="huellas" class="nota"></p>
+  </section>
+
+  <section>
+    <h2>Hogares: no evaluable</h2>
+    <ul id="no-evaluable"></ul>
+  </section>
+  <section>
+    <h2>Desigualdades conocidas del motor</h2>
+    <ul id="desigualdades"></ul>
+  </section>
+</main>
+<dialog id="ficha">
+  <h3></h3>
+  <dl></dl>
+  <form method="dialog"><button>Cerrar</button></form>
+</dialog>
+<script src="/app.js"></script>
+</body>
+</html>

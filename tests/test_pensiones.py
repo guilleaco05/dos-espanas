@@ -231,7 +231,7 @@ class FiscalIntegration(unittest.TestCase):
     def test_pension_identities_exist_and_detect_incoherence(self) -> None:
         run = RUNS[CENTRAL]
         record, previous = run.records[8], run.records[7].state
-        self.assertEqual(len(identity_results(record, previous, run.calibration, P)), 40)
+        self.assertEqual(len(identity_results(record, previous, run.calibration, P)), 43)
         require_identities(record, previous, run.calibration, P)
         broken = (
             replace(record, state=replace(record.state,

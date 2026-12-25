@@ -16,6 +16,9 @@ class Registro(unittest.TestCase):
         texto = (ROOT / registro["metodo"]["fichero"]).read_bytes().replace(b"\r\n", b"\n")
         self.assertEqual(hashlib.sha256(texto).hexdigest(), registro["metodo"]["sha256_lf"])
         self.assertTrue((ROOT / registro["revision"]["informe"]).is_file())
+        for fichero, huella in {**registro["codigo"], **registro["datos"]}.items():
+            contenido = (ROOT / fichero).read_bytes().replace(b"\r\n", b"\n")
+            self.assertEqual(hashlib.sha256(contenido).hexdigest(), huella, fichero)
 
 
 if __name__ == "__main__":

@@ -1,10 +1,14 @@
 """Paquetes, batería y etiquetas. Solo paquetes inventados: los reales no se ejecutan antes del bloque 21."""
 
 import copy
+import csv
 import json
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -14,6 +18,7 @@ import paquetes_cobertura  # noqa: E402
 from comparacion import bateria, paquetes  # noqa: E402
 from comparacion.laboratorio import entorno  # noqa: E402
 from motor.sensitivity import STRUCTURAL_VARIANTS  # noqa: E402
+from nucleo_contable.schema import ValidationError  # noqa: E402
 
 FIJO = {"ficha": "x-1", "instrumento": "ig", "forma": "importe_fijo", "signo": 1,
         "importes_meur": {"2027": 4000, "2031": 6000}}
@@ -103,6 +108,12 @@ class Bateria(unittest.TestCase):
         self.assertTrue(all(r["central_max"] == 0 for r in main))
         self.assertTrue(any(r["central_max"] != 0 for r in other))
 
+    def test_deuda_y_deficit_no_pasan_de_lectura_contable(self) -> None:
+        rows = [{"lectura": "", "modalidad": "A", "horizonte": "2030", "conjunto": c, "anulada": 0, "a_menos_b": 1.0,
+                 "indicador": i} for c in ("central", "sensibilidad") for i in ("debt_gdp_pct", "employment_ths")]
+        tags = {r["indicador"]: r["etiqueta"] for r in bateria.conclusions(rows, [], False)}
+        self.assertEqual(tags, {"debt_gdp_pct": "No concluyente por cobertura", "employment_ths": "Condicional"})
+
     def test_etiquetas_en_el_orden_del_protocolo(self) -> None:
         tag = lambda c, s, **kw: bateria.etiqueta(c, s, **{"canal": True, "excluidas": False, "faltan": False, **kw})
         self.assertEqual(tag([1], [1], canal=False), "No evaluable")
@@ -114,6 +125,63 @@ class Bateria(unittest.TestCase):
         self.assertEqual(tag([1], [1], faltan=True), "No concluyente por sensibilidad")
         self.assertEqual(tag([0, 0], [1, 2], faltan=True), "No concluyente por sensibilidad")
         self.assertEqual(tag([1, 2], [3]), "Condicional")
+
+
+class SalidaBateria(unittest.TestCase):
+    """Con paquetes y batería inventados."""
+
+    def setUp(self) -> None:
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.folder = Path(folder.name)
+        self.data = {"correspondencia": {"A": "pp", "B": "psoe"}, "lecturas_alternativas": {"otra": {}},
+                     "paquetes": {"pp": {"central": [], "sensibilidad": [PARAMETRICO]},
+                                  "psoe": {"central": [], "sensibilidad": [FIJO]}}}
+        self.battery = {"horizontes": [2030], "alternativas": [],
+                        "cruce": {"pensiones": ["cohortes_moderada_v2"], "parametros": ["motor_parametros_v1"],
+                                  "modalidad": ["A"], "financiacion": ["F0"]},
+                        "conjuntos": [{"id": "central", "paquete": "central", "lectura": "temporal"}]}
+
+    def main(self) -> Path:
+        for name, content in (("paquetes", self.data), ("bateria", self.battery)):
+            (self.folder / f"{name}.json").write_text(json.dumps(content), encoding="utf-8")
+        out = self.folder / "salida"
+        with mock.patch.object(bateria, "PAQUETES", self.folder / "paquetes.json"), \
+                mock.patch.object(bateria, "BATERIA", self.folder / "bateria.json"), \
+                mock.patch.object(bateria, "congelado", lambda: "abc"), \
+                mock.patch.object(bateria, "verify", lambda: None), \
+                mock.patch.object(bateria, "excluded_channels", lambda: False):
+            bateria.main(["--salida", str(out)])
+        return out
+
+    def test_b0_se_comprueba_y_queda_en_el_manifiesto(self) -> None:
+        out = self.main()
+        control = json.loads((out / "manifiesto.json").read_text(encoding="utf-8"))["control_b0"]
+        self.assertEqual(control, {"entornos": 1, "inviables": []})
+        self.assertFalse(list(self.folder.glob("salida.parcial-*")))
+        with self.assertRaises(ValidationError):
+            self.main()
+
+    def test_todo_inviable_se_declara_sin_fallar(self) -> None:
+        huge = {**PARAMETRICO, "importe_meur": 900000}
+        self.data["paquetes"]["pp"]["central"] = [huge]
+        out = self.main()
+        self.assertEqual(len((out / "diferencias.csv").read_text(encoding="utf-8").splitlines()), 1)
+        self.assertTrue(json.loads((out / "inviables.json").read_text(encoding="utf-8")))
+        rows = (out / "conclusiones.csv").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(len(rows), 1 + len(bateria.INDICADORES))
+        self.assertTrue(all("sensibilidad" in r or "cobertura" in r for r in rows[1:]))
+
+
+    def test_el_desfase_de_la_compensacion_se_informa(self) -> None:
+        self.data["paquetes"]["pp"]["central"] = [FIJO]
+        self.battery["cruce"]["financiacion"] = ["F1"]
+        out = self.main()
+        with (out / "desfases.csv").open(encoding="utf-8") as handle:
+            rows = {r["periodo"]: r for r in csv.DictReader(handle) if r["economia"] == "A"}
+        # ig entra con retardos y g no: lo decidido queda compensado, lo efectivo no.
+        self.assertAlmostEqual(float(rows["2027"]["saldo_decidido_meur"]), 0.0, delta=0.1)
+        self.assertGreater(float(rows["2027"]["desfase_retardos_meur"]), 100.0)
 
 
 class PaquetesReales(unittest.TestCase):
@@ -136,6 +204,17 @@ class PaquetesReales(unittest.TestCase):
 
     def test_lo_congelado_no_ha_cambiado(self) -> None:
         bateria.verify()
+
+    def test_sin_etiqueta_no_se_ejecuta(self) -> None:
+        with mock.patch.object(bateria, "ETIQUETA", "no-existe"), self.assertRaises(ValidationError):
+            bateria.congelado()
+
+    def test_los_resultados_son_posteriores_a_la_congelacion(self) -> None:
+        manifest = bateria.SALIDA / "manifiesto.json"
+        if not manifest.exists():
+            self.skipTest("la batería no se ha ejecutado")
+        commit = json.loads(manifest.read_text(encoding="utf-8"))["commit_congelado"]
+        self.assertEqual(subprocess.run(("git", "merge-base", "--is-ancestor", commit, "HEAD"), cwd=ROOT).returncode, 0)
 
     def test_la_bateria_nombra_componentes_existentes(self) -> None:
         battery = json.loads(bateria.BATERIA.read_text(encoding="utf-8"))

@@ -35,17 +35,37 @@ ninguna medida de ninguno de los dos**.
 | sociedades | 2 (2) | 2 (2) |
 | vivienda | 45 (44) | 11 (11) |
 
-## 3. Balance de financiación (paquete de sensibilidad)
+## 3. Balance anual de financiación (paquete de sensibilidad)
+
+Millones de euros. La financiación representada es 0 en los dos, así que el saldo sin financiación
+identificada es el coste entero. **No es** el saldo de ningún programa: el paquete central no tiene coste ni
+financiación representados, y nada se ha calculado con E5.
+
+| Paquete | 2027 | 2028 | 2029 | 2030 | 2031 |
+|---|---|---|---|---|---|
+| PSOE, `psoe-032` | 185 | 336 | 550 | 353 | 205 |
+| PP, `pp-180` | 2140 | 2233 | 2325 | 2416 | 0 o 2505 |
+
+El coste de `pp-180` es su proporción del PIB de 2023 aplicada a la senda común; «0 o …» son las lecturas
+temporal y permanente.
 
 | | PSOE | PP |
 |---|---|---|
-| Coste representado | 1.629 millones de gasto, 2027-2031 (`psoe-032`) | 1.703 millones al año de ingreso menos (`pp-180`) |
-| Financiación representada | 0 | 0 |
-| Saldo representado sin financiación identificada | el coste entero | el coste entero |
-| Importes E4 registrados y excluidos | 7 fichas (no se suman: ver la comparación documental) | ninguno |
-| Medidas resueltas con E5 | 0 | 0 |
+| Medidas no representadas y sin ninguna cifra | 300 | 168 |
+| De ellas, de gasto (`g` o `ig`) | 62 | 33 |
 
-El paquete central no tiene coste ni financiación representados. Este saldo **no es** el saldo de ningún programa.
+Importes declarados por el propio partido (E4) y excluidos. No se suman: mezclan niveles, totales y
+transferencias entre administraciones.
+
+| Ficha | Importe | Unidad |
+|---|---|---|
+| `psoe-023` | 19000 | millones_eur |
+| `psoe-008a` | 1.25 | pct_pib |
+| `psoe-008a` | 1.5 | pct_pib |
+| `psoe-229` | 21000 | millones_eur |
+| `psoe-056` | 4700 | millones_eur |
+| `psoe-136` | 7 | pct_pib |
+| `psoe-388` | 500 | millones_eur |
 
 ## 4. Anexo de promesas fuera de la ventana de B1
 

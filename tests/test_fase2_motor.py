@@ -133,7 +133,7 @@ class AccountingIdentities(unittest.TestCase):
                 require_identities(broken, BASE.initial_state, BASE.calibration, P)
 
     def test_number_of_identities(self) -> None:
-        self.assertEqual(len(identity_results(BASE.records[0], BASE.initial_state, BASE.calibration, P)), 36)
+        self.assertEqual(len(identity_results(BASE.records[0], BASE.initial_state, BASE.calibration, P)), 39)
 
 
 class SupplyAndCapital(unittest.TestCase):
@@ -387,6 +387,21 @@ class PublicFinance(unittest.TestCase):
             with self.subTest(instrument=name):
                 self.assertGreater(difference(other, "gdp_real_meur_2025", "2027"), 0.0)
                 self.assertGreater(difference(other, "debt_gdp_pct", "2046"), 0.0)
+
+
+    def test_each_instrument_reaches_its_account_line(self) -> None:
+        """Las identidades no ven una medida que no llegue a las cuentas: se mira la magnitud."""
+        lines = {"iva": ("revenue", "vat"), "irpf": ("revenue", "household_income_tax"),
+                 "is": ("revenue", "corporate_tax"), "cot_trab": ("revenue", "social_contributions"),
+                 "cot_emp": ("revenue", "social_contributions"), "g": ("expenditure", "government_consumption"),
+                 "ig": ("expenditure", "government_investment")}
+        for name, (side, line) in lines.items():
+            record = run(policy(name, 0.5)).record("2027")
+            base = record.state.potential if side == "expenditure" else record.state.gdp
+            expected = 0.5 * INSTRUMENTS[name].lags[0] / 100.0 * record.state.pd * base
+            change = getattr(getattr(record, side), line) - getattr(getattr(BASE.record("2027"), side), line)
+            with self.subTest(instrument=name):
+                self.assertAlmostEqual(change / expected, 1.0, delta=0.25)
 
 
 class PolicyArchitecture(unittest.TestCase):
