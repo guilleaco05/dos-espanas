@@ -25,8 +25,12 @@ from motor.outputs import DISCLAIMER, UNITS, manifest
 from motor.pensions import PENSION_COLUMNS
 from nucleo_contable.schema import ValidationError
 
+from . import juego
+
 AQUI = Path(__file__).resolve().parent
-ESTATICOS = {"/": ("index.html", "text/html"), "/app.js": ("app.js", "text/javascript"),
+ESTATICOS = {"/": ("juego.html", "text/html"), "/juego.js": ("juego.js", "text/javascript"),
+             "/juego.css": ("juego.css", "text/css"), "/laboratorio": ("index.html", "text/html"),
+             "/app.js": ("app.js", "text/javascript"),
              "/estilo.css": ("estilo.css", "text/css")}
 MAX_CUERPO = 64 * 1024
 RANGO_PARAMETROS = ramas.PARAMETROS
@@ -183,7 +187,8 @@ def config() -> dict:
         "ramas": sorted(p.stem for p in ramas.RAMAS.glob("*.json"))}
 
 
-ACCIONES = {"/api/ejecutar": ejecutar, "/api/rango": rango, "/api/guardar": guardar, "/api/plantilla": plantilla}
+ACCIONES = {"/api/ejecutar": ejecutar, "/api/rango": rango, "/api/guardar": guardar, "/api/plantilla": plantilla,
+            "/api/presupuesto": juego.presupuesto}
 
 
 class Manejador(BaseHTTPRequestHandler):
@@ -238,6 +243,8 @@ class Manejador(BaseHTTPRequestHandler):
             self._responder(HTTPStatus.OK, (AQUI / "static" / nombre).read_bytes(), tipo)
         elif self.path == "/api/config":
             self._atender(lambda: self._json(HTTPStatus.OK, config()))
+        elif self.path == "/api/juego":
+            self._atender(lambda: self._json(HTTPStatus.OK, juego.config()))
         elif self.path.startswith("/api/rama/"):
             identificador = self.path.removeprefix("/api/rama/")
             self._atender(lambda: self._json(HTTPStatus.OK, ramas.rama_a_dict(ramas.cargar(identificador, ramas.RAMAS))))

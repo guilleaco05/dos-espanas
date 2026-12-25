@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dos Españas: te toca gobernar</title>
+<link rel="stylesheet" href="/juego.css">
+</head>
+<body>
+<header>
+  <strong>Dos Españas</strong>
+  <nav id="pasos" aria-label="Pasos">
+    <button type="button" data-paso="estamos">1. Cómo estamos</button>
+    <button type="button" data-paso="presupuesto">2. Tu presupuesto</button>
+    <button type="button" data-paso="balance">3. Cuatro años después</button>
+    <button type="button" data-paso="comparar">4. Comparar</button>
+  </nav>
+  <div class="paises" id="paises" role="group" aria-label="Qué España estás gobernando">
+    <button type="button" data-pais="A">España A</button><button type="button" data-pais="B">España B</button>
+  </div>
+  <a href="/laboratorio">Modo técnico</a>
+</header>
+
+<main>
+  <section id="estamos" class="pantalla">
+    <h1>Así se gastan 100 € de dinero público</h1>
+    <p id="entrada"></p>
+    <div class="dos">
+      <div>
+        <h2>En qué se van</h2>
+        <div id="monedas-gasto"></div>
+        <p class="nota">Lo que se gastó en 2024 entre Estado, comunidades, ayuntamientos y Seguridad Social, en millones de euros. A la derecha, cuánto ha cambiado desde 2015 descontando la subida general de precios. Fuente: Eurostat.</p>
+      </div>
+      <div>
+        <h2>De dónde salen</h2>
+        <div id="monedas-ingresos"></div>
+        <h2>¿Qué es lo más importante para ti?</h2>
+        <p>Elige hasta tres. Al final verás si tu presupuesto las cumple. No hay respuestas buenas ni malas.</p>
+        <div id="prioridades" class="fichas"></div>
+        <button type="button" class="principal" data-paso="presupuesto">Hacer el presupuesto</button>
+        <p class="aviso">El gasto y los ingresos son datos reales. Los efectos que verás después salen de un simulador experimental y sin validar: sirven para comparar decisiones, no para predecir el futuro.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="presupuesto" class="pantalla" hidden>
+    <div class="tablero">
+      <div class="columna" id="columna-gasto">
+        <h2>Gasto <small>millones de € al año</small></h2>
+        <div id="lineas-gasto"></div>
+        <h3 id="titulo-fijo"></h3>
+        <div id="lineas-fijas"></div>
+      </div>
+      <div class="columna">
+        <h2>Impuestos <small>millones de € al año</small></h2>
+        <div id="lineas-impuestos"></div>
+        <p class="nota">Las cotizaciones no se mueven aquí: el simulador no calcula cómo cambiarían las pensiones futuras.</p>
+        <h2>¿Se puede hacer?</h2>
+        <div id="ley" aria-live="polite"></div>
+      </div>
+      <div class="columna" id="columna-efectos">
+        <h2>Qué dejas <small id="calculo" role="status"></small></h2>
+        <div class="fichas" id="anios" role="group" aria-label="Año del resultado"></div>
+        <p id="alerta" class="aviso" hidden></p>
+        <div id="efectos"></div>
+        <h2>Lo que no sabemos</h2>
+        <ul id="nosabe"></ul>
+        <div id="grafico" class="grafico"></div>
+      </div>
+    </div>
+    <div class="barra">
+      <div id="cuadre" aria-live="polite"></div>
+      <button type="button" id="cero">Volver a cero</button>
+      <button type="button" class="principal" data-paso="balance">Pasar cuatro años</button>
+    </div>
+  </section>
+
+  <section id="balance" class="pantalla" hidden></section>
+
+  <section id="comparar" class="pantalla" hidden>
+    <h1>Tus dos Españas</h1>
+    <div id="comparacion"></div>
+  </section>
+</main>
+<noscript>Esta página necesita JavaScript.</noscript>
+<script src="/juego.js"></script>
+</body>
+</html>

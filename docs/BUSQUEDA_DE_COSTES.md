@@ -19,7 +19,7 @@ Las dos primeras caen una en cada partido, pero eso no es un equilibrio buscado:
 ## Cómo se ha buscado
 
 - 25 consultas por tema, limitadas a dominios oficiales, con el mismo criterio para los dos partidos.
-- Cubren las 138 fichas con palanca en el motor o de cotizaciones, más algunas que coincidían por tema. Las otras 338 no se han buscado: ningún coste las haría entrar en un paquete. Esto recorta el balance de financiación, que las mostrará como `null`.
+- Cubren las 138 fichas con palanca en el motor o de cotizaciones, más algunas que coincidían por tema. Las otras 338 no se han buscado. A 231 (223 sin palanca en el motor y 8 declaraciones) ningún coste las haría entrar en un paquete. Las 107 restantes (67 del PSOE y 40 del PP) son gasto sin desglose o cambios fiscales sin impuesto identificado: un importe solo no bastaría, pero una estimación oficial que además documentara la naturaleza del gasto o el impuesto sí podría, y no se ha buscado. El texto «no se han buscado estimaciones» de las fichas es anterior a esta búsqueda; qué se buscó está en `busquedas.json`. Esto recorta el balance de financiación, que las mostrará como `null`.
 
 **Límites.** No es una búsqueda exhaustiva: se han leído resúmenes del buscador y solo tres documentos completos o en parte. No se localizaron las memorias de impacto del proyecto de ley de ratios ni del RDL 4/2024. Puede existir alguna estimación que no haya aparecido.
 

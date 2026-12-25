@@ -10,7 +10,18 @@ Hace falta Python 3.14 (`/opt/homebrew/bin/python3.14` en este equipo). Los coma
 /opt/homebrew/bin/python3.14 -m interfaz
 ```
 
-Se abre en `http://127.0.0.1:8765/`, solo en tu ordenador.
+Se abre en `http://127.0.0.1:8765/`, solo en tu ordenador y pensada para pantalla de ordenador.
+
+1. **Cómo estamos:** en qué se van 100 € públicos y de dónde salen. Eliges hasta tres prioridades.
+2. **Tu presupuesto:** subes o bajas diez partidas y tres impuestos. Abajo se ve siempre cuánto pides prestado.
+3. **Cuatro años después:** qué ha pasado en 2030, qué se hereda en 2046, qué no sabemos y qué haría falta para hacerlo.
+4. **Comparar:** tu España A frente a tu España B.
+
+Los cambios se guardan en el navegador. Diseño y límites: [DISENO_JUEGO.md](DISENO_JUEGO.md).
+
+## Modo técnico
+
+En `http://127.0.0.1:8765/laboratorio`, con todas las palancas y variantes:
 
 1. **Añade una decisión:** economía, palanca, cuánto (en puntos del PIB), años y cómo se paga.
    - Positivo = recaudar más o gastar más. Bajar el IVA 0,5 puntos del PIB es `-0,5` en `iva`.
@@ -37,7 +48,7 @@ La batería compara los paquetes congelados de PP y PSOE:
 /opt/homebrew/bin/python3.14 -m comparacion.bateria
 ```
 
-Se niega a ejecutarse si algo cambió desde que se congeló (etiqueta `bateria-congelada`). Los resultados van a `resultados/comparacion_v1/` y no se sobrescriben. Una vez ejecutada, la pantalla ofrece las plantillas «Programa PP» y «Programa PSOE».
+Se niega a ejecutarse si algo cambió desde que se congeló (etiqueta `bateria-congelada`). Los resultados van a `resultados/comparacion_v1/` y no se sobrescriben. Una vez ejecutada, el modo técnico ofrece las plantillas «Programa PP» y «Programa PSOE».
 
 Los resultados de la primera ejecución están explicados en [RESULTADOS_COMPARACION_V1.md](RESULTADOS_COMPARACION_V1.md).
 

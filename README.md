@@ -16,12 +16,15 @@ Experimento reproducible de escenarios comparados entre 2027 y 2047: 20 ejercici
 | **Pensiones por cohortes** | Altas, permanencias y bajas (`motor` 0.8.2): [experimental](docs/PENSIONES_POR_COHORTES.md) |
 | **Corrección de pensiones** | Viudedad y arranque (`motor` 0.8.3): [experimental](docs/CORRECCION_PENSIONES_0_8_3.md) |
 | **Preparación de escenarios** | [Catálogo, perfiles y capa de países gemelos](docs/FASE_0_9_PREPARACION_ESCENARIOS.md) (Fase 0.9); las fichas ya tienen 17 áreas y las medidas extraídas |
-| **Protocolo de comparación** | [Protocolo 1.2 vigente](docs/PROTOCOLO_COMPARACION_POLITICA.md); [1.1 conservada](docs/historico/PROTOCOLO_COMPARACION_POLITICA_1.1.md) |
+| **Protocolo de comparación** | [Protocolo 1.3 vigente](docs/PROTOCOLO_COMPARACION_POLITICA.md); versiones anteriores en `docs/historico/` |
 | **Fase 1.1** | [Protocolo 1.1 y extracción](docs/FASE_1_1_PROTOCOLO_Y_EXTRACCION.md): extracción completa, segunda revisión no independiente; [comparación documental](docs/COMPARACION_DOCUMENTAL_29N.md). Sin simulaciones |
 | **Preparación de la extracción** | [Fichas, senda de PIB propuesta, legislación común y archivo de programas](docs/PREPARACION_EXTRACCION_PROGRAMAS.md) (previo a la extracción) |
-| Proyecciones validadas, comparación entre partidos e interfaz | No existen |
+| **Interfaz «Te toca gobernar»** | Presupuesto de una legislatura y comparación de dos Españas, solo en local ([guía](docs/GUIA.md), [diseño](docs/DISENO_JUEGO.md)): experimental |
+| **Laboratorio** | Decisiones por economía en modo técnico y por consola ([guía](docs/GUIA.md)): experimental |
+| **Comparación de programas (v1)** | Ejecutada: [todo no concluyente por cobertura o no evaluable](docs/RESULTADOS_COMPARACION_V1.md) |
+| Proyecciones validadas | No existen |
 
-**No hay un modelo validado.** El motor calcula trayectorias a partir de hipótesis y supuestos explícitos: no son previsiones ni proyecciones de España y no ofrecen resultados sobre ningún partido. Que el núcleo reproduzca 2025 comprueba la contabilidad, no un modelo económico.
+**No hay un modelo validado.** El motor calcula trayectorias a partir de hipótesis y supuestos explícitos: no son previsiones ni proyecciones de España. La comparación de programas se ejecutó y no permite concluir nada sobre ninguno. Que el núcleo reproduzca 2025 comprueba la contabilidad, no un modelo económico.
 
 ```powershell
 python -m motor                            # trayectoria experimental; no escribe ficheros

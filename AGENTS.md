@@ -133,10 +133,16 @@ Reglas específicas:
 **Aprobado: Plan maestro 2.0** (aprobación expresa del responsable, 05-12-2026). Laboratorio primero, programas como paquetes después, coaliciones en la v2. Sustituye las prohibiciones anteriores de este fichero solo en lo que el plan nombra, y cuando llega su bloque.
 
 - **Ejecución por bloques:** `docs/REGISTRO_EJECUCION.md` contiene la lista aprobada de bloques (del 0 al 21), su estado, las decisiones D1–D9 y cómo se arranca. Cuando el responsable diga «empieza», ejecutar la tanda siguiente según el orden del registro, cerrando cada bloque antes de empezar otro, y detenerse al acabarla. Los bloques con parada esperan su aprobación.
-- **Protocolo:** vigente el 1.2, sellado el 24-12-2026; la 1.1 se conserva en `docs/historico/`. Cambiarlo exige nueva versión.
+- **Protocolo:** vigente el 1.3, sellado el 24-12-2026; las anteriores se conservan en `docs/historico/`. Cambiarlo exige nueva versión.
 - **Fases que autoriza el plan:** 0 a 4, 7 y 8. Las fases 5 y 6 están diferidas (D8) y la 9 exige un encargo propio. La interfaz (fase 2) es local, en `127.0.0.1` (D9).
 - **Descargas que autoriza el plan:** solo las que nombra cada bloque: COFOG que falte (12), datos de la AEAT y del IVA (15) y búsqueda de costes E1 y E2 (18). Los originales no se sobrescriben.
 - **Codex:** bloques 8, 14 y 20, cada ejecución con confirmación expresa en el momento, tras comprobar que no hay `.env`, claves ni datos personales. Sin *review gate*. Para los bloques 8 a 21 rige la ejecución continua aprobada el 24-12-2026 (ver el registro).
 - **Git:** sin commits ni push, salvo los commits locales con etiqueta de los hitos de prerregistro (D1). Se sube cuando el responsable dice «súbelo».
+
+**Autorizada: interfaz «Te toca gobernar», primera versión** (encargo del 25-12-2026, posterior al cierre de la v1). Una legislatura jugable en `interfaz/juego.py` y `interfaz/static/juego.*`, para ordenador y en local. Documentación: `docs/DISENO_JUEGO.md`.
+
+- No toca `motor/`, `comparacion/` ni `politicas/`, que siguen congelados. Sin puntuación, sin ganador y sin simular programas de partidos.
+- La deuda se enseña primero en euros: el porcentaje del PIB puede bajar aunque se deba más.
+- **Limitación abierta:** pensiones, paro, otras prestaciones y cotizaciones no se pueden mover.
 
 **No están aprobados:** proyecciones presentadas como válidas, resultados de escenarios PSOE/PP antes del bloque 21, shocks estocásticos y catálogo de eventos, Monte Carlo, vivienda, la descarga masiva de datos, nuevas APIs externas y el despliegue.

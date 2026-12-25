@@ -8,7 +8,7 @@
 - **Estado:** plan aprobado el 05-12-2026 y corregido ese día tras la [revisión EGM](docs/revisiones/egm_2026-12-05/consolidated_review_report.md). El texto corregido está pendiente de revisión del responsable (parada del bloque 2).
 - **Sustituye a:** el [borrador del responsable](docs/historico/PLAN_MAESTRO_borrador_responsable_2026-12-05.md) del 05-12-2026.
 - **Motor de partida:** 0.8.3
-- **Protocolo de comparación:** [1.2 vigente](docs/PROTOCOLO_COMPARACION_POLITICA.md), sellado el 24-12-2026. La [1.1](docs/historico/PROTOCOLO_COMPARACION_POLITICA_1.1.md) se conserva.
+- **Protocolo de comparación:** [1.3 vigente](docs/PROTOCOLO_COMPARACION_POLITICA.md), sellado el 24-12-2026. Las anteriores se conservan en `docs/historico/`.
 - **Avance:** [registro de ejecución](docs/REGISTRO_EJECUCION.md), con los bloques, su estado y las decisiones D1–D9.
 
 Los términos propios del proyecto están en el [glosario](#12-glosario).

@@ -27,10 +27,17 @@ El detalle está en el historial de [REGISTRO_EJECUCION.md](REGISTRO_EJECUCION.m
 
 ## Pendiente de tu revisión
 
-1. Aprobar o no los dos sellados delegados (método E5 y cotizaciones).
+1. Aprobar o no lo que se selló sin tu revisión: el protocolo 1.3, los paquetes y la batería (con sus reglas de traducción y las correcciones previas al sellado) y los sellos delegados del método E5 y de las cotizaciones. El protocolo pide tu aprobación en cada hito; darla ahora es aprobar después de ver los resultados.
 2. Mirar la interfaz.
 3. P2 sin resolver del motor: retardos de `ig`, `phi` y `omega` sin variar, umbral de cero y valores por defecto ([auditoria_motor.md](revisiones/codex_2026-12-25/auditoria_motor.md)). Los dos primeros exigen nueva versión del protocolo o de la batería.
 4. Revisión independiente del motor con Codex, cuando haya cuota (24-01-2027).
-5. Al subir a GitHub: los CSV de resultados ocupan unos 60 MB.
+
+## Lo que el registro no demuestra
+
+- El protocolo 1.3, los paquetes y la primera batería comparten commit (`0db6905`): Git no prueba que las reglas se fijaran antes que los paquetes.
+- El protocolo (apartado 7) dice que una prueba comprueba el orden de cada registro; solo existe para la batería (`tests/test_paquetes.py`).
+- El protocolo y `DISENO_COTIZACIONES.md` llaman «independiente» a la revisión de otro agente Claude. Léase como segunda pasada, no como revisión independiente.
+
+## Límite de la comparación
 
 La cobertura es lo que limita la comparación. Con más costes externos los subpaquetes serían más representativos, pero la etiqueta seguiría siendo «No concluyente por cobertura» mientras quede una sola exclusión con canal plausible o desconocido (protocolo, apartado 8).

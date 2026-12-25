@@ -2,6 +2,8 @@
 
 **Estado: `experimental_no_validado`.** Ejecutada el 25-12-2026 con el protocolo 1.3 sobre el código congelado `db506e7` (etiqueta `bateria-congelada`): 331 992 diferencias, ninguna ejecución inviable y control B0 correcto en los 212 entornos.
 
+**Advertencia:** la segunda revisión de las fichas de los dos programas **no fue independiente** ([fichas_2026-12-24.md](revisiones/fichas_2026-12-24.md)). El protocolo 1.3 lo admite solo si se declara junto a cada resultado; las tablas `conclusiones*.csv` y `manifiesto.json` no lo llevan escrito.
+
 ## Qué dicen
 
 **Nada sobre los programas.** De las 174 conclusiones (indicador, año y modalidad), 168 son **«No concluyente por cobertura»** y 6 **«No evaluable»** (horas por ocupado, que ninguna medida representada mueve). Lo mismo ocurre en las dos lecturas alternativas. No hay ganador, puntuación ni índice.
@@ -14,6 +16,8 @@ Solo se ha podido representar una medida de cada programa:
 | PSOE (economía B) | Plan de firmes de carreteras (`psoe-032`) | 185 a 550 en 2027–2031 | 1 de 307 fichas |
 
 Las dos cifras son de sensibilidad (E3); el paquete central no representa ninguna medida de ningún partido. Además, las dos medidas son de distinto tipo (rebaja de impuestos frente a inversión) y de tamaño muy distinto, así que las diferencias de abajo reflejan sobre todo eso.
+
+Las 169 fichas del PP no incluyen ocho puntos que su programa anuncia y no publica (83, 109, 132, 164, 167, 173, 200 y 210). No se ha deducido su contenido, así que no cuentan en la cobertura ni en las exclusiones.
 
 ## Diferencia de los subpaquetes representados
 
@@ -44,8 +48,9 @@ Se informan aparte y no se mezclan con la principal. Las etiquetas no cambian.
 
 - Cobertura y balance anual: [informe_cobertura.md](../politicas/paquetes_v1/informe_cobertura.md). Cada medida excluida, con su canal: [matriz_canales.csv](../politicas/paquetes_v1/matriz_canales.csv).
 - Desigualdades conocidas del motor (protocolo, apartado 8): Se publican junto a cualquier resultado: `ig` tiene efecto de oferta y `g` no; IRPF afecta a la oferta de trabajo, y Sociedades e IVA absorbido por márgenes a la inversión; varias áreas del catálogo no tienen palanca por economía; las palancas de cotizaciones no tienen canal de coste laboral ni cambian pensiones futuras; `ig` se ejecuta suponiendo que todo suma capital (`theta_ig` = 1) salvo en su alternativa; la base supone que el IRPF se deflacta solo en las dos economías, así que en la lectura principal proponer deflactarlo no las puede diferenciar y no proponerlo no penaliza (4.2.10); solo el partido que gobierna puede tener planes ministeriales sobre sus propias propuestas, lo que da a un lado más cifras E3 posibles; E5 amplía la cobertura de los impuestos y no la del gasto, con distinto peso en cada paquete; y no se ven efectos de calidad ni distributivos. Hasta completar la cobertura no se sabe a qué paquete favorece cada omisión.
+- Simplificación del código: la regla de cobertura se aplica con un único sí/no para todos los indicadores, no familia por familia. Hoy no cambia nada, porque los dos partidos tienen exclusiones con efecto plausible o desconocido en las cinco familias.
 - Los rangos tampoco varían los retardos de la inversión pública (40, 40 y 20 % en tres años; el IVA entra de golpe) ni los parámetros de precios `phi` y `omega`.
-- Los retardos desajustan la compensación: el saldo efectivo se aparta del decidido hasta 767 M€ en un año (`desfases.csv`).
+- Los retardos desajustan la compensación: el saldo efectivo se aparta del decidido hasta 504 M€ en un año en la lectura principal y hasta 767 M€ en `base_sin_deflactar` (`desfases.csv`).
 
 ## Cómo se revisó
 

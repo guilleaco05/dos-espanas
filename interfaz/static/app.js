@@ -288,6 +288,10 @@ function pintarDivulgacion(anio) {
   const exclusiones = el("ul");
   exclusiones.append(...d.exclusiones.map((t) => el("li", t)));
   salida.append(...d.rotulos.map((t) => el("p", t, "alerta")),
+    el("p", "La segunda revisión de las fichas de los programas no fue independiente.", "alerta"),
+    el("p", "El informe de la comparación resta A − B y esta pantalla B − A: los signos salen al revés.", "nota"),
+    ...(d.rotulos.some((t) => t.startsWith("Programa PP")) ? [el("p", "La plantilla del PP carga la rebaja del IVA de " +
+      "alimentos como temporal, hasta 2030. La lectura permanente solo está en la comparación.", "nota")] : []),
     el("p", `Estado: ${d.estado}. Diferencias frente al neutral: mínimo y máximo, sin valor central.`, "nota"),
     ...tablaRango(d.rango, anio),
     desplegable("Informe de cobertura y balance", el("pre", d.cobertura)),
