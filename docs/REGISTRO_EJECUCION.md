@@ -242,3 +242,8 @@ Las Fases 5 y 6 quedan diferidas (D8).
 - **Decisión pendiente:** esa respuesta. Construir la versión por partidos exige encargo y una versión nueva del protocolo, declarando que ya se vieron resultados. Vox y Frente Amplio siguen sin leer; el PDF de Frente Amplio es posterior al corte.
 - **También pendiente del responsable:** ratificar lo aprobado por delegación (protocolo 1.3, paquetes, batería, reglas E5 y sellado de cotizaciones) y decir si eran intencionados los cambios de `.opencode/` a `.claude/` y el borrado de `PROMPT_CODEX_PRIMERA_REVISION.md`, que siguen preparados en git y sin commit.
 - **Para abrir el juego:** `/opt/homebrew/bin/python3.14 -m interfaz` y `http://127.0.0.1:8765/`. No queda nada en segundo plano.
+
+**26-12-2026, preparación para publicar:**
+- Encargo del responsable: hacer público el repositorio. README nuevo, licencias MIT y CC BY 4.0, `LICENCIAS_Y_FUENTES.md`, aviso en la prueba de sanidad y README anterior en `docs/ESTADO_TECNICO.md`.
+- El cambio de `.opencode/` a `.claude/` entra en esta limpieza, aprobada por el responsable; `PROMPT_CODEX_PRIMERA_REVISION.md` sigue en `docs/historico/`.
+- Aprobado por el responsable el 26-12-2026: subirlo, borrar la rama remota `proyecto-completo` (ya contenida en `main`) y hacer público el repositorio.

@@ -27,3 +27,8 @@ politicas/programas/*.pdf
 # CSV grandes de la comparación: se suben comprimidos (.csv.gz).
 resultados/comparacion_v1/diferencias.csv
 resultados/comparacion_v1/desfases.csv
+
+# Archivos locales de herramientas
+.playwright-mcp/
+.pytest_cache/
+.claude/settings.local.json

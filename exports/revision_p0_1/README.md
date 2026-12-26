@@ -1,7 +1,7 @@
 # Paquete de revisión externa — P0.1
 
 **Generado:** 27-11-2026  
-**Raíz de origen:** `/Users/Guille/2Españas`  
+**Raíz de origen:** raíz del repositorio  
 **Finalidad:** revisión metodológica y documental de P0.1. No contiene datos normalizados, estimaciones de cierre de 2026, motor ni resultados de simulación.
 
 ## Inventario

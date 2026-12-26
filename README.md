@@ -1,92 +1,81 @@
 # Dos Españas
 
-Experimento reproducible de escenarios comparados entre 2027 y 2047: 20 ejercicios anuales completos (2027–2046) y cierre al entrar en 2047.
+Un laboratorio para probar decisiones de gobierno. Dos economías gemelas parten de la España real de 2025; tú cambias los presupuestos de cada una y ves cómo se separan hasta 2046.
 
-## Estado
+> **No es una predicción.** El modelo es experimental y no está validado. No dice qué pasará en España, qué partido gobernaría mejor ni a quién votar.
 
-| Componente | Estado |
+![Primera pantalla: en qué se gastan 100 € de dinero público y de dónde salen](docs/img/como-estamos.png)
+
+## Qué puedes hacer
+
+- **Gobernar una legislatura.** Subes o bajas diez partidas de gasto y tres impuestos, y ves cuánto dinero tienes que pedir prestado.
+- **Ver qué dejas** en 2030, 2038 y 2046: producción, consumo, empleo y deuda, siempre con un rango y con lo que no se sabe.
+- **Comparar dos Españas** con decisiones distintas.
+- **Usar el modo técnico**, con más palancas, variantes y fichas de cada indicador.
+
+![Pantalla del presupuesto, con las partidas y los impuestos que se pueden mover](docs/img/presupuesto.png)
+
+## Cómo abrirlo
+
+Hace falta Python (probado con la versión 3.14) y nada más: no hay que instalar paquetes. Está pensado para pantalla de ordenador.
+
+```
+git clone https://github.com/guilleaco05/dos-espanas.git
+cd dos-espanas
+python3 -m interfaz
+```
+
+Después, abre `http://127.0.0.1:8765/`. Funciona solo en tu ordenador. La [guía](docs/GUIA.md) explica cada pantalla y el uso por consola.
+
+## ¿Y los programas de los partidos?
+
+Se leyeron los programas del PP y del PSOE para las generales del 29-11-2026 y se fichó cada medida con su página. Las reglas de comparación se fijaron antes de ejecutarla.
+
+**El resultado no permite concluir nada sobre ninguno de los dos.** Casi ninguna medida trae un coste que se pueda usar: solo se pudo representar 1 de las 169 fichas del PP y 1 de las 307 del PSOE. De 174 conclusiones, 168 salieron «No concluyente por cobertura» y 6 «No evaluable».
+
+- [Resultados completos](docs/RESULTADOS_COMPARACION_V1.md)
+- [Qué dice cada programa, lado a lado](docs/COMPARACION_DOCUMENTAL_29N.md)
+- [Protocolo de comparación](docs/PROTOCOLO_COMPARACION_POLITICA.md)
+
+## Cómo se intenta que sea justo
+
+- Las dos economías usan las mismas ecuaciones y el mismo punto de partida.
+- Cada dato conserva su origen y se distingue de los supuestos y de lo simulado.
+- No hay puntuación, índice ni ganador.
+- La inteligencia artificial ha ayudado a programar, a fichar los programas y a redactar. Las cifras simuladas las calcula un motor determinista: con las mismas entradas, da siempre lo mismo.
+
+## Límites que conviene conocer
+
+- Muchos parámetros son hipótesis, no estimaciones.
+- En el juego no se pueden mover las pensiones, el paro, otras ayudas ni las cotizaciones.
+- El motor casi no distingue un euro gastado en un servicio de un euro gastado en otro.
+- No hay freno a la deuda ni reacción de los mercados.
+- La segunda revisión de las fichas de los programas no fue independiente.
+
+## Para saber más
+
+| Si buscas | Mira |
 |---|---|
-| Planificación y diseño del modelo | Especificación [spec-0.2](docs/P0_2_MVP_MODEL_SPEC.md), con parámetros mayoritariamente hipotéticos |
-| Datos | Panel anual `core_v2` construido desde originales oficiales (INE, Banco de España, Eurostat) |
-| **Núcleo contable (Fase 1)** | **Funcional y probado:** estado observado de 2025, PIB y componentes, ingresos, gastos, déficit y deuda |
-| **Motor económico (Fases 2 y 2.1)** | **Ejecutable y probado como código**, 2026–2046; salidas y backtest condicional [experimentales](docs/FASE_2_MOTOR_MVP.md) |
-| **Demografía y mercado laboral** | Integrado (`motor` 0.7.0): [población oficial; actividad y horas como supuestos](docs/DEMOGRAFIA_Y_MERCADO_LABORAL.md) |
-| **Pensiones y envejecimiento** | Integrado (`motor` 0.8.0) en los escenarios que lo activan: [experimental, sin reacción fiscal](docs/PENSIONES_Y_SOSTENIBILIDAD.md) |
-| **Ingresos legislados de pensiones** | MEI, solidaridad y tope máximo (`motor` 0.8.1): [experimental](docs/INGRESOS_LEGISLADOS_PENSIONES.md) |
-| **Pensiones por cohortes** | Altas, permanencias y bajas (`motor` 0.8.2): [experimental](docs/PENSIONES_POR_COHORTES.md) |
-| **Corrección de pensiones** | Viudedad y arranque (`motor` 0.8.3): [experimental](docs/CORRECCION_PENSIONES_0_8_3.md) |
-| **Preparación de escenarios** | [Catálogo, perfiles y capa de países gemelos](docs/FASE_0_9_PREPARACION_ESCENARIOS.md) (Fase 0.9); las fichas ya tienen 17 áreas y las medidas extraídas |
-| **Protocolo de comparación** | [Protocolo 1.3 vigente](docs/PROTOCOLO_COMPARACION_POLITICA.md); versiones anteriores en `docs/historico/` |
-| **Fase 1.1** | [Protocolo 1.1 y extracción](docs/FASE_1_1_PROTOCOLO_Y_EXTRACCION.md): extracción completa, segunda revisión no independiente; [comparación documental](docs/COMPARACION_DOCUMENTAL_29N.md). Sin simulaciones |
-| **Preparación de la extracción** | [Fichas, senda de PIB propuesta, legislación común y archivo de programas](docs/PREPARACION_EXTRACCION_PROGRAMAS.md) (previo a la extracción) |
-| **Interfaz «Te toca gobernar»** | Presupuesto de una legislatura y comparación de dos Españas, solo en local ([guía](docs/GUIA.md), [diseño](docs/DISENO_JUEGO.md)): experimental |
-| **Laboratorio** | Decisiones por economía en modo técnico y por consola ([guía](docs/GUIA.md)): experimental |
-| **Comparación de programas (v1)** | Ejecutada: [todo no concluyente por cobertura o no evaluable](docs/RESULTADOS_COMPARACION_V1.md) |
-| Proyecciones validadas | No existen |
+| Estado de cada parte y comandos | [Estado técnico](docs/ESTADO_TECNICO.md) |
+| Objetivo, método y fases | [Plan maestro](PLAN_MAESTRO.md) |
+| Cómo funciona el motor | [Motor económico](docs/FASE_2_MOTOR_MVP.md) |
+| Qué se ha hecho y decidido, paso a paso | [Registro de ejecución](docs/REGISTRO_EJECUCION.md) |
 
-**No hay un modelo validado.** El motor calcula trayectorias a partir de hipótesis y supuestos explícitos: no son previsiones ni proyecciones de España. La comparación de programas se ejecutó y no permite concluir nada sobre ninguno. Que el núcleo reproduzca 2025 comprueba la contabilidad, no un modelo económico.
+Para pasar las pruebas:
 
-```powershell
-python -m motor                            # trayectoria experimental; no escribe ficheros
-python -m comparacion.laboratorio --economia A --instrumento irpf --valor 1 --desde 2028 --financiacion F0   # laboratorio de decisiones (docs/DISENO_FASE_1.md)
-python -m comparacion.laboratorio --economia A --partida defensa --valor 0.5 --desde 2028 --financiacion F0   # por partidas (docs/DISENO_FASE_3.md, motor 0.9.0)
-python -m comparacion.laboratorio --economia A --instrumento cot_emp --valor -1 --desde 2028 --financiacion F0   # cotizaciones (docs/DISENO_COTIZACIONES.md, motor 0.10.0)
-python -m interfaz                          # la misma herramienta en el navegador, solo en local
-python -m motor --escenario escenarios/laboral/laboral_central_v1.json   # con demografía
-python -m motor --escenario escenarios/pensiones/pensiones_central_v1.json   # con pensiones
-python -m motor --escenario escenarios/ingresos/ingresos_legislados_v1.json   # con ingresos legislados
-python -m motor --escenario escenarios/cohortes/cohortes_moderada_v2.json   # pensiones por cohortes (0.8.3)
+```
+python3 -m unittest discover -s tests
+python3 scripts/verificar_integridad.py
 ```
 
-## Uso del núcleo contable
+Los PDF de los programas no se incluyen. Sin ellos se saltan algunas pruebas, y `verificar_integridad.py` termina con error porque los echa en falta; el resto de sus comprobaciones sí se puede leer.
 
-Solo usa la biblioteca estándar de Python. Probado con Python 3.14. Las pruebas de citas necesitan `pdftotext` (poppler) y los PDF, que no se versionan. Desde la raíz:
+## Proyecto en desarrollo
 
-```powershell
-python -m nucleo_contable                  # cierre contable de 2025; no escribe ficheros
-python -m unittest discover -s tests -v    # pruebas
-python scripts/verificar_integridad.py     # originales, core_v2 y baseline; solo lectura (usa git)
-```
+Sigue cambiando: habrá correcciones, partes nuevas y resultados que se revisen. Las versiones congeladas de la comparación se conservan como etiquetas de Git.
 
-Para regenerar productos derivados:
+Si encuentras un error o una fuente mejor, abre una [incidencia](https://github.com/guilleaco05/dos-espanas/issues).
 
-```powershell
-python scripts/p0_2_core_build_v2.py       # reescribe data/processed/core_v2/
-python scripts/trazabilidad_fechas.py      # reescribe data/trazabilidad/
-```
+## Licencia
 
-El núcleo rechaza un `core_v2` cuyo contenido difiera de la versión sellada. **No ejecutes `scripts/p0_2_core_descarga.ps1`:** reescribiría datos originales.
-
-## Estructura
-
-| Ruta | Contenido |
-|---|---|
-| `nucleo_contable/` | Código de la Fase 1 y sello de `core_v2` |
-| `motor/` | Motor de las Fases 2 y 2.1 |
-| `comparacion/`, `politicas/` | Países gemelos sobre un entorno compartido; catálogo, perfiles y fuentes documentales |
-| `parametros/`, `escenarios/` | Parámetros del modelo y supuestos exógenos |
-| `resultados/` | Salidas simuladas |
-| `data/raw/` | Respuestas originales y sus metadatos; no se modifican. `.gitattributes` impide que Git cambie sus finales de línea |
-| `data/processed/core_v2/` | Panel de referencia |
-| `data/processed/core/` | Versión anterior del panel, desactualizada y conservada. Su CSV trimestral no tiene sustituto |
-| `data/trazabilidad/` | Fechas de publicación verificadas y desconocidas |
-| `data/baseline_2026-11-27.json` | Observaciones iniciales; no es la referencia del núcleo |
-| `scripts/` | Adquisición, transformación y verificación |
-| `tests/` | Pruebas automáticas |
-| `docs/` | Documentación; `docs/historico/` guarda versiones auditadas |
-
-## Documentos principales
-
-- [AGENTS.md](AGENTS.md): reglas de trabajo y alcance autorizado.
-- [PLAN_MAESTRO.md](PLAN_MAESTRO.md): objetivo, metodología, neutralidad y fases del plan general. La numeración de fases autorizada es la de la especificación (§10).
-- [FUENTES_OFICIALES.md](FUENTES_OFICIALES.md): registro inicial de fuentes.
-- [PROTOCOLO_INVESTIGACION_IA.md](PROTOCOLO_INVESTIGACION_IA.md): extracción de programas y evidencia sin inventar impactos.
-- [PROMPT_CODEX_PRIMERA_REVISION.md](docs/historico/PROMPT_CODEX_PRIMERA_REVISION.md): primer encargo, de interés histórico.
-- [Núcleo contable](docs/FASE_1_NUCLEO_CONTABLE.md) · [Inventario de datos](docs/P0_2_CORE_DATA_INVENTORY.md) · [Decisiones pendientes](docs/P0_2_DECISIONS_AND_OPEN_QUESTIONS.md) · [Cierre administrativo](docs/FASE_1_CIERRE_ADMINISTRATIVO.md)
-
-## Limitaciones principales
-
-- La fecha de publicación es desconocida para las observaciones de `core_v2`.
-- El PIB de 2024–2025 y otras series figuran como provisionales; la ausencia de marca no significa «definitivo».
-- Vivienda está fuera del alcance actual. Las medidas de pensiones de los programas están fichadas, pero ninguna entra en el motor.
-- `data/source_registry.json` y `docs/REGISTRO_FUENTES.md` no recogen todavía las fuentes del núcleo; usa el inventario de datos. Las demográficas y laborales constan en `data/processed/demografia_v1/manifest.json`.
+Código con licencia [MIT](LICENSE) y textos con [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Los datos oficiales y las citas de los programas conservan las condiciones de sus autores: [licencias y fuentes](LICENCIAS_Y_FUENTES.md).

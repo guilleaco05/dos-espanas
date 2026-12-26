@@ -145,4 +145,8 @@ Reglas específicas:
 - La deuda se enseña primero en euros: el porcentaje del PIB puede bajar aunque se deba más.
 - **Limitación abierta:** pensiones, paro, otras prestaciones y cotizaciones no se pueden mover.
 
+**Autorizada: preparación para publicar el repositorio** (encargo del 26-12-2026; motor, protocolo y fichas sin cambios). README público, `LICENSE` (MIT), `LICENCIAS_Y_FUENTES.md` y aviso en `maquetas/sanidad_12_anos.html`. El detalle técnico está en `docs/ESTADO_TECNICO.md`.
+
+- Subir los cambios y hacer público el repositorio exigen un visto bueno aparte. El historial no se reescribe: los hitos de prerregistro dependen de sus commits.
+
 **No están aprobados:** proyecciones presentadas como válidas, resultados de escenarios PSOE/PP antes del bloque 21, shocks estocásticos y catálogo de eventos, Monte Carlo, vivienda, la descarga masiva de datos, nuevas APIs externas y el despliegue.
